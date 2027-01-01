@@ -1,0 +1,90 @@
+---
+title: "Where New Residents Come From in Adams County, NE"
+description: "In Adams County, NE, 1.1% of residents moved from another state in the past year. That is less than half the U.S. share (2.3%). Adams County has the 3"
+---
+
+# Where New Residents Come From in Adams County, NE
+
+In Adams County, NE, 1.1% of residents moved from another state in the past year. That is less than half the U.S. share (2.3%). Adams County has the 32nd…
+
+In Adams County, NE, 1.1% of residents moved from another state in the past year. That is less than half the U.S. share (2.3%).
+
+Adams County has the 32nd lowest share of 90 Nebraska counties.
+
+## How it compares
+
+Adams County 1.1% Nebraska 2.4% United States 2.3%
+
+## The full picture in Adams County
+
+The dark line marks the U.S. share.
+
+Same home a year ago 86.3% Moved within the county 7.9% From elsewhere in the state 4.1% From another state 1.1% From abroad 0.5% Group Residents Share Nebraska U.S.
+
+Same home a year ago 26,484 86.3% 86.8% 87.7%
+
+Moved within the county 2,433 7.9% 7.0% 6.3%
+
+From elsewhere in the state 1,273 4.1% 3.3% 3.1%
+
+From another state 339 1.1% 2.4% 2.3%
+
+From abroad 159 0.5% 0.5% 0.6%
+
+## Where Adams County falls among Nebraska counties
+
+Each bar counts Nebraska counties. The purple bar is where Adams County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 78 Nebraska counties with 1,000 or more residents, those with a higher share of renters spending 30% or more on rent tend to have a higher share of residents who came from another state (correlation 0.41). Adams County's share of renters spending 30% or more on rent is 51.9%. Going by that alone, you would expect its share of residents who came from another state to be about 3.3%. It is 1.1%.
+
+↑ Share of residents who came from another state (under 0.1% to 9.4%) Share of renters spending 30% or more on rent (15.6% to 57.6%) → Each dot is one of the Nebraska counties. The purple dot is Adams County. Two things moving together does not mean one causes the other.
+
+## Adams County's statistical twins
+
+We compared Adams County with 80 other Nebraska counties across up to 35 measures of housing, income, work and daily life. The closest match is Phelps County.
+
+County Residents Share of residents who came from another state
+
+Adams County 31,052 1.1%
+
+Phelps County 9,009 1.0%
+
+Lincoln County 33,802 1.5%
+
+Buffalo County 50,579 1.5%
+
+Gage County 21,629 0.5%
+
+Red Willow County 10,557 2.8%
+
+## What else is unusual about Adams County
+
+Measure Adams County Against U.S. counties
+
+Income gap between owners and renters 2.95 times higher than about 99%
+
+Share of commuters traveling an hour or more 2.3% lower than about 98%
+
+Share of vacant homes kept for seasonal use 2.8% lower than about 97%
+
+## Cities and towns in Adams County
+
+City or town Residents Share of residents who came from another state
+
+Hastings 25,008 1.3%
+
+Kenesaw 902 0.2%
+
+Juniata 750 1.3%
+
+Roseland 306 0.0%
+
+Holstein 185 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/where-new-residents-come-from/adams-county-ne](https://www.aptologia.com/us/studies/where-new-residents-come-from/adams-county-ne)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

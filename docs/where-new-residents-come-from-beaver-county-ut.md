@@ -1,0 +1,66 @@
+---
+title: "Where New Residents Come From in Beaver County, UT"
+description: "In Beaver County, UT, 1.3% of residents moved from another state in the past year. That is 1.0 percentage points below the U.S. share (2.3%). Beaver C"
+---
+
+# Where New Residents Come From in Beaver County, UT
+
+In Beaver County, UT, 1.3% of residents moved from another state in the past year. That is 1.0 percentage points below the U.S. share (2.3%). Beaver County
+
+In Beaver County, UT, 1.3% of residents moved from another state in the past year. That is 1.0 percentage points below the U.S. share (2.3%).
+
+Beaver County has the 5th lowest share of 29 Utah counties.
+
+It also stands out on “Moved within the county”: 1.7%, against 6.3% nationwide.
+
+## How it compares
+
+Beaver County 1.3% Utah 2.8% United States 2.3%
+
+## The full picture in Beaver County
+
+The dark line marks the U.S. share.
+
+Same home a year ago 91.4% Moved within the county 1.7% From elsewhere in the state 5.7% From another state 1.3% From abroad 0.0% Group Residents Share Utah U.S.
+
+Same home a year ago 6,548 91.4% 86.0% 87.7%
+
+Moved within the county 119 1.7% 7.8% 6.3%
+
+From elsewhere in the state 405 5.7% 2.8% 3.1%
+
+From another state 94 1.3% 2.8% 2.3%
+
+From abroad 0 0.0% 0.6% 0.6%
+
+## What else is unusual about Beaver County
+
+Measure Beaver County Against U.S. counties
+
+Share of remote workers aged 25 to 44 17.0% lower than about 99%
+
+Share of renters spending 30% or more on rent 26.8% lower than about 99%
+
+Share of homes with four or more bedrooms 36.3% higher than about 97%
+
+Share of one-person households 21.2% lower than about 96%
+
+Unemployment rate 1.7% lower than about 95%
+
+Median age 34.4 years lower than about 94%
+
+## Cities and towns in Beaver County
+
+City or town Residents Share of residents who came from another state
+
+Beaver 3,681 2.4%
+
+Milford 1,547 0.4%
+
+Minersville 873 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/where-new-residents-come-from/beaver-county-ut](https://www.aptologia.com/us/studies/where-new-residents-come-from/beaver-county-ut)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
