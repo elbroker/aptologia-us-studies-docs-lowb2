@@ -2001,3 +2001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Household Income in Wisconsin Rapids, WI: $55,253](median-household-income-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wisconsin-rapids-wi>
 - [Median Household Income in Wise County, TX: $93,421](median-household-income-wise-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wise-county-tx>
 - [Median Household Income in Woburn, MA: $111,185](median-household-income-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woburn-ma>
+- [Median Household Income in Wofford Heights, CA: $38,686](median-household-income-wofford-heights-ca.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wofford-heights-ca>
+- [Median Household Income in Wolfeboro, NH: $51,839](median-household-income-wolfeboro-nh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wolfeboro-nh>
+- [Median Household Income in Wood County, OH: $74,216](median-household-income-wood-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wood-county-oh>
+- [Median Household Income in Wood County, TX: $60,300](median-household-income-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wood-county-tx>
+- [Median Household Income in Woodbourne, PA: $186,000](median-household-income-woodbourne-pa.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woodbourne-pa>
+- [Median Household Income in Woodbridge, NJ: $104,926](median-household-income-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woodbridge-nj>
+- [Median Household Income in Woodmoor, CO: $171,875](median-household-income-woodmoor-co.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woodmoor-co>
+- [Median Household Income in Woodruff County, AR: $48,158](median-household-income-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woodruff-county-ar>
+- [Median Household Income in Woodstock, GA: $103,496](median-household-income-woodstock-ga.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woodstock-ga>
+- [Median Household Income in Woodward, OK: $54,463](median-household-income-woodward-ok.md) — source: <https://www.aptologia.com/us/studies/median-household-income/woodward-ok>
+- [Median Household Income in Wooster, OH: $66,898](median-household-income-wooster-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wooster-oh>
+- [Median Household Income in Worcester County, MA: $95,939](median-household-income-worcester-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-household-income/worcester-county-ma>
+- [Median Household Income in Worcester County, MD: $81,745](median-household-income-worcester-county-md.md) — source: <https://www.aptologia.com/us/studies/median-household-income/worcester-county-md>
+- [Median Household Income in Worcester, MA: $70,102](median-household-income-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/median-household-income/worcester-ma>
+- [Median Household Income in Worland, WY: $63,357](median-household-income-worland-wy.md) — source: <https://www.aptologia.com/us/studies/median-household-income/worland-wy>
+- [Median Household Income in Worth County, GA: $58,694](median-household-income-worth-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-household-income/worth-county-ga>
+- [Median Household Income in Wright County, IA: $67,190](median-household-income-wright-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wright-county-ia>
+- [Median Household Income in Wright County, MN: $107,209](median-household-income-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wright-county-mn>
+- [Median Household Income in Wyandotte County, KS: $63,631](median-household-income-wyandotte-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wyandotte-county-ks>
+- [Median Household Income in Wyandotte, MI: $71,987](median-household-income-wyandotte-mi.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wyandotte-mi>
+- [Median Household Income in Wyoming County, NY: $69,110](median-household-income-wyoming-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-household-income/wyoming-county-ny>
+- [Median Household Income in Yadkin County, NC: $62,932](median-household-income-yadkin-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yadkin-county-nc>
+- [Median Household Income in Yamhill County, OR: $90,063](median-household-income-yamhill-county-or.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yamhill-county-or>
+- [Median Household Income in Yankton County, SD: $72,821](median-household-income-yankton-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yankton-county-sd>
+- [Median Household Income in Yankton, SD: $67,804](median-household-income-yankton-sd.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yankton-sd>
+- [Median Household Income in Yazoo City, MS: $28,157](median-household-income-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yazoo-city-ms>
+- [Median Household Income in Yazoo County, MS: $39,295](median-household-income-yazoo-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yazoo-county-ms>
+- [Median Household Income in Yell County, AR: $55,934](median-household-income-yell-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yell-county-ar>
+- [Median Household Income in Yellow Medicine County, MN: $74,000](median-household-income-yellow-medicine-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yellow-medicine-county-mn>
+- [Median Household Income in Yolo County, CA: $91,752](median-household-income-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yolo-county-ca>
+- [Median Household Income in Yonkers, NY: $83,549](median-household-income-yonkers-ny.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yonkers-ny>
+- [Median Household Income in York County, ME: $88,333](median-household-income-york-county-me.md) — source: <https://www.aptologia.com/us/studies/median-household-income/york-county-me>
+- [Median Household Income in York County, SC: $89,095](median-household-income-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-household-income/york-county-sc>
+- [Median Household Income in York, NE: $63,265](median-household-income-york-ne.md) — source: <https://www.aptologia.com/us/studies/median-household-income/york-ne>
+- [Median Household Income in Youngstown, OH: $34,408](median-household-income-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/median-household-income/youngstown-oh>
+- [Median Household Income in Yuma, CO: $48,338](median-household-income-yuma-co.md) — source: <https://www.aptologia.com/us/studies/median-household-income/yuma-co>
+- [Median Household Income in Zavala County, TX: $36,749](median-household-income-zavala-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-household-income/zavala-county-tx>
+- [Median Household Income in Zuni Pueblo, NM: $45,724](median-household-income-zuni-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/median-household-income/zuni-pueblo-nm>
+- [Median Rent by Number of Bedrooms in ZIP Code 01089 (West Springfield, MA)](median-rent-by-bedrooms-01089.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01089>
+- [Median Rent by Number of Bedrooms in ZIP Code 01108 (Springfield, MA): $1,281](median-rent-by-bedrooms-01108.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01108>
+- [Median Rent by Number of Bedrooms in ZIP Code 01109 (Springfield, MA): $1,189](median-rent-by-bedrooms-01109.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01109>
+- [Median Rent by Number of Bedrooms in ZIP Code 01545 (Shrewsbury, MA): $2,116](median-rent-by-bedrooms-01545.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01545>
+- [Median Rent by Number of Bedrooms in ZIP Code 01610 (Worcester, MA): $1,523](median-rent-by-bedrooms-01610.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01610>
+- [Median Rent by Number of Bedrooms in ZIP Code 01702 (Framingham, MA): $2,019](median-rent-by-bedrooms-01702.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01702>
+- [Median Rent by Number of Bedrooms in ZIP Code 01752 (Marlborough, MA): $1,871](median-rent-by-bedrooms-01752.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01752>
+- [Median Rent by Number of Bedrooms in ZIP Code 01760 (Natick, MA): $2,134](median-rent-by-bedrooms-01760.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01760>
+- [Median Rent by Number of Bedrooms in ZIP Code 01810 (Andover, MA): $2,201](median-rent-by-bedrooms-01810.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01810>
+- [Median Rent by Number of Bedrooms in ZIP Code 01821 (Billerica, MA): $2,346](median-rent-by-bedrooms-01821.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01821>
+- [Median Rent by Number of Bedrooms in ZIP Code 01844 (Methuen, MA): $1,749](median-rent-by-bedrooms-01844.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01844>
+- [Median Rent by Number of Bedrooms in ZIP Code 01851 (Lowell, MA): $1,714](median-rent-by-bedrooms-01851.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01851>
+- [Median Rent by Number of Bedrooms in ZIP Code 01880 (Wakefield, MA): $1,958](median-rent-by-bedrooms-01880.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01880>
+- [Median Rent by Number of Bedrooms in ZIP Code 01905 (Lynn, MA): $1,869](median-rent-by-bedrooms-01905.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01905>
+- [Median Rent by Number of Bedrooms in ZIP Code 01970 (Salem, MA): $1,836](median-rent-by-bedrooms-01970.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/01970>
+- [Median Rent by Number of Bedrooms in ZIP Code 02062 (Norwood, MA): $2,116](median-rent-by-bedrooms-02062.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02062>
+- [Median Rent by Number of Bedrooms in ZIP Code 02072 (Stoughton, MA): $2,050](median-rent-by-bedrooms-02072.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02072>
+- [Median Rent by Number of Bedrooms in ZIP Code 02115 (Boston, MA): $2,039](median-rent-by-bedrooms-02115.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02115>
+- [Median Rent by Number of Bedrooms in ZIP Code 02118 (Boston, MA): $1,968](median-rent-by-bedrooms-02118.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02118>
+- [Median Rent by Number of Bedrooms in ZIP Code 02119 (Roxbury, MA): $1,329](median-rent-by-bedrooms-02119.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02119>
+- [Median Rent by Number of Bedrooms in ZIP Code 02125 (Dorchester, MA): $1,949](median-rent-by-bedrooms-02125.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02125>
+- [Median Rent by Number of Bedrooms in ZIP Code 02128 (Boston, MA): $2,064](median-rent-by-bedrooms-02128.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02128>
+- [Median Rent by Number of Bedrooms in ZIP Code 02130 (Jamaica Plain, MA)](median-rent-by-bedrooms-02130.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02130>
+- [Median Rent by Number of Bedrooms in ZIP Code 02138 (Cambridge, MA): $2,772](median-rent-by-bedrooms-02138.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02138>
+- [Median Rent by Number of Bedrooms in ZIP Code 02139 (Cambridge, MA): $2,691](median-rent-by-bedrooms-02139.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02139>
+- [Median Rent by Number of Bedrooms in ZIP Code 02148 (Malden, MA): $2,204](median-rent-by-bedrooms-02148.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02148>
+- [Median Rent by Number of Bedrooms in ZIP Code 02155 (Medford, MA): $2,513](median-rent-by-bedrooms-02155.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02155>
+- [Median Rent by Number of Bedrooms in ZIP Code 02169 (Quincy, MA): $2,089](median-rent-by-bedrooms-02169.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02169>
+- [Median Rent by Number of Bedrooms in ZIP Code 02453 (Waltham, MA): $2,115](median-rent-by-bedrooms-02453.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02453>
+- [Median Rent by Number of Bedrooms in ZIP Code 02760 (North Attleboro, MA)](median-rent-by-bedrooms-02760.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02760>
+- [Median Rent by Number of Bedrooms in ZIP Code 02806 (Barrington, RI): $1,943](median-rent-by-bedrooms-02806.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02806>
+- [Median Rent by Number of Bedrooms in ZIP Code 02840 (Newport, RI): $1,695](median-rent-by-bedrooms-02840.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02840>
+- [Median Rent by Number of Bedrooms in ZIP Code 02842 (Middletown, RI): $1,990](median-rent-by-bedrooms-02842.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02842>
+- [Median Rent by Number of Bedrooms in ZIP Code 02852 (North Kingstown, RI)](median-rent-by-bedrooms-02852.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02852>
+- [Median Rent by Number of Bedrooms in ZIP Code 02881 (Kingston, RI): $1,642](median-rent-by-bedrooms-02881.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02881>
+- [Median Rent by Number of Bedrooms in ZIP Code 02895 (Woonsocket, RI): $1,161](median-rent-by-bedrooms-02895.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02895>
+- [Median Rent by Number of Bedrooms in ZIP Code 02905 (Providence, RI): $1,175](median-rent-by-bedrooms-02905.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02905>
+- [Median Rent by Number of Bedrooms in ZIP Code 02908 (Providence, RI): $1,409](median-rent-by-bedrooms-02908.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/02908>
+- [Median Rent by Number of Bedrooms in ZIP Code 03038 (Derry, NH): $1,547](median-rent-by-bedrooms-03038.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03038>
+- [Median Rent by Number of Bedrooms in ZIP Code 03055 (Milford, NH): $1,661](median-rent-by-bedrooms-03055.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03055>
+- [Median Rent by Number of Bedrooms in ZIP Code 03060 (Nashua, NH): $1,597](median-rent-by-bedrooms-03060.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03060>
+- [Median Rent by Number of Bedrooms in ZIP Code 03064 (Nashua, NH): $1,640](median-rent-by-bedrooms-03064.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03064>
+- [Median Rent by Number of Bedrooms in ZIP Code 03077 (Raymond, NH): $1,376](median-rent-by-bedrooms-03077.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03077>
+- [Median Rent by Number of Bedrooms in ZIP Code 03103 (Manchester, NH): $1,436](median-rent-by-bedrooms-03103.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03103>
+- [Median Rent by Number of Bedrooms in ZIP Code 03235 (Franklin, NH): $1,110](median-rent-by-bedrooms-03235.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03235>
+- [Median Rent by Number of Bedrooms in ZIP Code 03276 (Tilton, NH): $1,019](median-rent-by-bedrooms-03276.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03276>
+- [Median Rent by Number of Bedrooms in ZIP Code 03301 (Concord, NH): $1,441](median-rent-by-bedrooms-03301.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03301>
+- [Median Rent by Number of Bedrooms in ZIP Code 03303 (Concord, NH): $1,415](median-rent-by-bedrooms-03303.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03303>
+- [Median Rent by Number of Bedrooms in ZIP Code 03431 (Keene, NH): $1,343](median-rent-by-bedrooms-03431.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03431>
+- [Median Rent by Number of Bedrooms in ZIP Code 03561 (Littleton, NH): $940](median-rent-by-bedrooms-03561.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03561>
+- [Median Rent by Number of Bedrooms in ZIP Code 03570 (Berlin, NH): $815](median-rent-by-bedrooms-03570.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03570>
+- [Median Rent by Number of Bedrooms in ZIP Code 03743 (Claremont, NH): $1,146](median-rent-by-bedrooms-03743.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03743>
+- [Median Rent by Number of Bedrooms in ZIP Code 03766 (Lebanon, NH): $1,875](median-rent-by-bedrooms-03766.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03766>
+- [Median Rent by Number of Bedrooms in ZIP Code 03773 (Newport, NH): $1,350](median-rent-by-bedrooms-03773.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03773>
+- [Median Rent by Number of Bedrooms in ZIP Code 03784 (West Lebanon, NH): $1,484](median-rent-by-bedrooms-03784.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03784>
+- [Median Rent by Number of Bedrooms in ZIP Code 03818 (Conway, NH): $974](median-rent-by-bedrooms-03818.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03818>
+- [Median Rent by Number of Bedrooms in ZIP Code 03842 (Hampton, NH): $1,641](median-rent-by-bedrooms-03842.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03842>
+- [Median Rent by Number of Bedrooms in ZIP Code 03894 (Wolfeboro, NH): $1,103](median-rent-by-bedrooms-03894.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03894>
+- [Median Rent by Number of Bedrooms in ZIP Code 03903 (Eliot, ME): $1,948](median-rent-by-bedrooms-03903.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03903>
+- [Median Rent by Number of Bedrooms in ZIP Code 03904 (Kittery, ME): $1,651](median-rent-by-bedrooms-03904.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03904>
+- [Median Rent by Number of Bedrooms in ZIP Code 03909 (York, ME): $1,513](median-rent-by-bedrooms-03909.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/03909>
+- [Median Rent by Number of Bedrooms in ZIP Code 04032 (Freeport, ME): $1,439](median-rent-by-bedrooms-04032.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04032>
+- [Median Rent by Number of Bedrooms in ZIP Code 04038 (Gorham, ME): $1,680](median-rent-by-bedrooms-04038.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04038>
+- [Median Rent by Number of Bedrooms in ZIP Code 04039 (Gray, ME): $1,371](median-rent-by-bedrooms-04039.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04039>
+- [Median Rent by Number of Bedrooms in ZIP Code 04043 (Kennebunk, ME): $1,425](median-rent-by-bedrooms-04043.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04043>
+- [Median Rent by Number of Bedrooms in ZIP Code 04046 (Kennebunkport, ME)](median-rent-by-bedrooms-04046.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04046>
+- [Median Rent by Number of Bedrooms in ZIP Code 04072 (Saco, ME): $1,249](median-rent-by-bedrooms-04072.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04072>
+- [Median Rent by Number of Bedrooms in ZIP Code 04090 (Wells, ME): $1,350](median-rent-by-bedrooms-04090.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04090>
+- [Median Rent by Number of Bedrooms in ZIP Code 04096 (Yarmouth, ME): $1,693](median-rent-by-bedrooms-04096.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04096>
+- [Median Rent by Number of Bedrooms in ZIP Code 04102 (Portland, ME): $1,543](median-rent-by-bedrooms-04102.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04102>
+- [Median Rent by Number of Bedrooms in ZIP Code 04103 (Portland, ME): $1,620](median-rent-by-bedrooms-04103.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04103>
+- [Median Rent by Number of Bedrooms in ZIP Code 04105 (Falmouth, ME): $2,120](median-rent-by-bedrooms-04105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04105>
+- [Median Rent by Number of Bedrooms in ZIP Code 04106 (South Portland, ME)](median-rent-by-bedrooms-04106.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04106>
+- [Median Rent by Number of Bedrooms in ZIP Code 04252 (Lisbon Falls, ME): $972](median-rent-by-bedrooms-04252.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04252>
+- [Median Rent by Number of Bedrooms in ZIP Code 04416 (Bucksport, ME): $881](median-rent-by-bedrooms-04416.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04416>
+- [Median Rent by Number of Bedrooms in ZIP Code 04426 (Dover Foxcroft, ME): $876](median-rent-by-bedrooms-04426.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04426>
+- [Median Rent by Number of Bedrooms in ZIP Code 04444 (Hampden, ME): $1,238](median-rent-by-bedrooms-04444.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04444>
+- [Median Rent by Number of Bedrooms in ZIP Code 04468 (Old Town, ME): $967](median-rent-by-bedrooms-04468.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04468>
+- [Median Rent by Number of Bedrooms in ZIP Code 04572 (Waldoboro, ME): $348](median-rent-by-bedrooms-04572.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04572>
+- [Median Rent by Number of Bedrooms in ZIP Code 04915 (Belfast, ME): $972](median-rent-by-bedrooms-04915.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/04915>
+- [Median Rent by Number of Bedrooms in ZIP Code 05089 (Windsor, VT): $1,007](median-rent-by-bedrooms-05089.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05089>
+- [Median Rent by Number of Bedrooms in ZIP Code 05156 (Springfield, VT): $959](median-rent-by-bedrooms-05156.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05156>
+- [Median Rent by Number of Bedrooms in ZIP Code 05401 (Burlington, VT): $1,665](median-rent-by-bedrooms-05401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05401>
+- [Median Rent by Number of Bedrooms in ZIP Code 05452 (Essex Junction, VT)](median-rent-by-bedrooms-05452.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05452>
+- [Median Rent by Number of Bedrooms in ZIP Code 05495 (Williston, VT): $1,820](median-rent-by-bedrooms-05495.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05495>
+- [Median Rent by Number of Bedrooms in ZIP Code 05641 (Barre, VT): $1,127](median-rent-by-bedrooms-05641.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05641>
+- [Median Rent by Number of Bedrooms in ZIP Code 05656 (Johnson, VT): $950](median-rent-by-bedrooms-05656.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05656>
+- [Median Rent by Number of Bedrooms in ZIP Code 05676 (Waterbury, VT): $998](median-rent-by-bedrooms-05676.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05676>
+- [Median Rent by Number of Bedrooms in ZIP Code 05855 (Newport, VT): $861](median-rent-by-bedrooms-05855.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/05855>
+- [Median Rent by Number of Bedrooms in ZIP Code 06066 (Vernon Rockville, CT)](median-rent-by-bedrooms-06066.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06066>
+- [Median Rent by Number of Bedrooms in ZIP Code 06067 (Rocky Hill, CT): $1,783](median-rent-by-bedrooms-06067.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06067>
+- [Median Rent by Number of Bedrooms in ZIP Code 06074 (South Windsor, CT)](median-rent-by-bedrooms-06074.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06074>
+- [Median Rent by Number of Bedrooms in ZIP Code 06106 (Hartford, CT): $1,274](median-rent-by-bedrooms-06106.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06106>
+- [Median Rent by Number of Bedrooms in ZIP Code 06108 (East Hartford, CT)](median-rent-by-bedrooms-06108.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06108>
+- [Median Rent by Number of Bedrooms in ZIP Code 06112 (Hartford, CT): $1,298](median-rent-by-bedrooms-06112.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06112>
+- [Median Rent by Number of Bedrooms in ZIP Code 06320 (New London, CT): $1,341](median-rent-by-bedrooms-06320.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06320>
+- [Median Rent by Number of Bedrooms in ZIP Code 06360 (Norwich, CT): $1,248](median-rent-by-bedrooms-06360.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06360>
+- [Median Rent by Number of Bedrooms in ZIP Code 06443 (Madison, CT): $2,025](median-rent-by-bedrooms-06443.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06443>
+- [Median Rent by Number of Bedrooms in ZIP Code 06511 (New Haven, CT): $1,598](median-rent-by-bedrooms-06511.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06511>
+- [Median Rent by Number of Bedrooms in ZIP Code 06512 (New Haven, CT): $1,499](median-rent-by-bedrooms-06512.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06512>
+- [Median Rent by Number of Bedrooms in ZIP Code 06516 (West Haven, CT): $1,442](median-rent-by-bedrooms-06516.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06516>
+- [Median Rent by Number of Bedrooms in ZIP Code 06518 (Hamden, CT): $2,154](median-rent-by-bedrooms-06518.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06518>
+- [Median Rent by Number of Bedrooms in ZIP Code 06705 (Waterbury, CT): $1,261](median-rent-by-bedrooms-06705.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06705>
+- [Median Rent by Number of Bedrooms in ZIP Code 06708 (Waterbury, CT): $1,313](median-rent-by-bedrooms-06708.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06708>
+- [Median Rent by Number of Bedrooms in ZIP Code 06801 (Bethel, CT): $1,640](median-rent-by-bedrooms-06801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06801>
+- [Median Rent by Number of Bedrooms in ZIP Code 06820 (Darien, CT): over $3,500](median-rent-by-bedrooms-06820.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06820>
+- [Median Rent by Number of Bedrooms in ZIP Code 06840 (New Canaan, CT): $3,401](median-rent-by-bedrooms-06840.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06840>
+- [Median Rent by Number of Bedrooms in ZIP Code 06902 (Stamford, CT): $2,194](median-rent-by-bedrooms-06902.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06902>
+- [Median Rent by Number of Bedrooms in ZIP Code 06905 (Stamford, CT): $2,318](median-rent-by-bedrooms-06905.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/06905>
+- [Median Rent by Number of Bedrooms in ZIP Code 07024 (Fort Lee, NJ): $2,273](median-rent-by-bedrooms-07024.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07024>
+- [Median Rent by Number of Bedrooms in ZIP Code 07087 (Union City, NJ): $1,537](median-rent-by-bedrooms-07087.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07087>
+- [Median Rent by Number of Bedrooms in ZIP Code 07093 (West New York, NJ)](median-rent-by-bedrooms-07093.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07093>
+- [Median Rent by Number of Bedrooms in ZIP Code 07103 (Newark, NJ): $1,323](median-rent-by-bedrooms-07103.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07103>
+- [Median Rent by Number of Bedrooms in ZIP Code 07302 (Jersey City, NJ): $3,093](median-rent-by-bedrooms-07302.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07302>
+- [Median Rent by Number of Bedrooms in ZIP Code 07305 (Jersey City, NJ): $1,712](median-rent-by-bedrooms-07305.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07305>
+- [Median Rent by Number of Bedrooms in ZIP Code 07470 (Wayne, NJ): $2,164](median-rent-by-bedrooms-07470.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07470>
+- [Median Rent by Number of Bedrooms in ZIP Code 07712 (Asbury Park, NJ): $1,603](median-rent-by-bedrooms-07712.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07712>
+- [Median Rent by Number of Bedrooms in ZIP Code 07753 (Neptune, NJ): $1,867](median-rent-by-bedrooms-07753.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/07753>
+- [Median Rent by Number of Bedrooms in ZIP Code 08012 (Blackwood, NJ): $1,656](median-rent-by-bedrooms-08012.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08012>
+- [Median Rent by Number of Bedrooms in ZIP Code 08021 (Clementon, NJ): $1,352](median-rent-by-bedrooms-08021.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08021>
+- [Median Rent by Number of Bedrooms in ZIP Code 08053 (Marlton, NJ): $2,046](median-rent-by-bedrooms-08053.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08053>
+- [Median Rent by Number of Bedrooms in ZIP Code 08081 (Sicklerville, NJ): $1,562](median-rent-by-bedrooms-08081.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08081>
+- [Median Rent by Number of Bedrooms in ZIP Code 08234 (Egg Harbor Township, NJ)](median-rent-by-bedrooms-08234.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08234>
+- [Median Rent by Number of Bedrooms in ZIP Code 08332 (Millville, NJ): $1,269](median-rent-by-bedrooms-08332.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08332>
+- [Median Rent by Number of Bedrooms in ZIP Code 08360 (Vineland, NJ): $1,193](median-rent-by-bedrooms-08360.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08360>
+- [Median Rent by Number of Bedrooms in ZIP Code 08610 (Trenton, NJ): $1,578](median-rent-by-bedrooms-08610.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08610>
+- [Median Rent by Number of Bedrooms in ZIP Code 08701 (Lakewood, NJ): $1,774](median-rent-by-bedrooms-08701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08701>
+- [Median Rent by Number of Bedrooms in ZIP Code 08723 (Brick, NJ): $1,695](median-rent-by-bedrooms-08723.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08723>
+- [Median Rent by Number of Bedrooms in ZIP Code 08822 (Flemington, NJ): $1,580](median-rent-by-bedrooms-08822.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08822>
+- [Median Rent by Number of Bedrooms in ZIP Code 08831 (Monroe Township, NJ)](median-rent-by-bedrooms-08831.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08831>
+- [Median Rent by Number of Bedrooms in ZIP Code 08873 (Somerset, NJ): $2,087](median-rent-by-bedrooms-08873.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08873>
+- [Median Rent by Number of Bedrooms in ZIP Code 08902 (North Brunswick, NJ)](median-rent-by-bedrooms-08902.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/08902>
+- [Median Rent by Number of Bedrooms in ZIP Code 10003 (New York, NY): $3,049](median-rent-by-bedrooms-10003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10003>
+- [Median Rent by Number of Bedrooms in ZIP Code 10009 (New York, NY): $2,006](median-rent-by-bedrooms-10009.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10009>
+- [Median Rent by Number of Bedrooms in ZIP Code 10032 (New York, NY): $1,603](median-rent-by-bedrooms-10032.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10032>
+- [Median Rent by Number of Bedrooms in ZIP Code 10306 (Staten Island, NY)](median-rent-by-bedrooms-10306.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10306>
+- [Median Rent by Number of Bedrooms in ZIP Code 10452 (Bronx, NY): $1,419](median-rent-by-bedrooms-10452.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10452>
+- [Median Rent by Number of Bedrooms in ZIP Code 10456 (Bronx, NY): $1,174](median-rent-by-bedrooms-10456.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10456>
+- [Median Rent by Number of Bedrooms in ZIP Code 10466 (Bronx, NY): $1,549](median-rent-by-bedrooms-10466.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10466>
+- [Median Rent by Number of Bedrooms in ZIP Code 10468 (Bronx, NY): $1,604](median-rent-by-bedrooms-10468.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10468>
+- [Median Rent by Number of Bedrooms in ZIP Code 10469 (Bronx, NY): $1,680](median-rent-by-bedrooms-10469.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10469>
+- [Median Rent by Number of Bedrooms in ZIP Code 10977 (Spring Valley, NY)](median-rent-by-bedrooms-10977.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/10977>
+- [Median Rent by Number of Bedrooms in ZIP Code 11201 (Brooklyn, NY): $3,358](median-rent-by-bedrooms-11201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11201>
+- [Median Rent by Number of Bedrooms in ZIP Code 11207 (Brooklyn, NY): $1,482](median-rent-by-bedrooms-11207.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11207>
+- [Median Rent by Number of Bedrooms in ZIP Code 11209 (Brooklyn, NY): $1,864](median-rent-by-bedrooms-11209.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11209>
+- [Median Rent by Number of Bedrooms in ZIP Code 11218 (Brooklyn, NY): $1,981](median-rent-by-bedrooms-11218.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11218>
+- [Median Rent by Number of Bedrooms in ZIP Code 11220 (Brooklyn, NY): $1,768](median-rent-by-bedrooms-11220.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11220>
+- [Median Rent by Number of Bedrooms in ZIP Code 11223 (Brooklyn, NY): $1,647](median-rent-by-bedrooms-11223.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11223>
+- [Median Rent by Number of Bedrooms in ZIP Code 11375 (Forest Hills, NY): $2,175](median-rent-by-bedrooms-11375.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11375>
+- [Median Rent by Number of Bedrooms in ZIP Code 11432 (Jamaica, NY): $1,872](median-rent-by-bedrooms-11432.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11432>
+- [Median Rent by Number of Bedrooms in ZIP Code 11691 (Far Rockaway, NY): $1,425](median-rent-by-bedrooms-11691.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11691>
+- [Median Rent by Number of Bedrooms in ZIP Code 11758 (Massapequa, NY): $2,106](median-rent-by-bedrooms-11758.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/11758>
+- [Median Rent by Number of Bedrooms in ZIP Code 14580 (Webster, NY): $1,532](median-rent-by-bedrooms-14580.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/14580>
+- [Median Rent by Number of Bedrooms in ZIP Code 14850 (Ithaca, NY): $1,480](median-rent-by-bedrooms-14850.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/14850>
+- [Median Rent by Number of Bedrooms in ZIP Code 15237 (Pittsburgh, PA): $1,384](median-rent-by-bedrooms-15237.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/15237>
+- [Median Rent by Number of Bedrooms in ZIP Code 15301 (Washington, PA): $958](median-rent-by-bedrooms-15301.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/15301>
+- [Median Rent by Number of Bedrooms in ZIP Code 15601 (Greensburg, PA): $904](median-rent-by-bedrooms-15601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/15601>
+- [Median Rent by Number of Bedrooms in ZIP Code 16066 (Cranberry Township, PA)](median-rent-by-bedrooms-16066.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/16066>
+- [Median Rent by Number of Bedrooms in ZIP Code 16801 (State College, PA)](median-rent-by-bedrooms-16801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/16801>
+- [Median Rent by Number of Bedrooms in ZIP Code 17013 (Carlisle, PA): $1,118](median-rent-by-bedrooms-17013.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/17013>
+- [Median Rent by Number of Bedrooms in ZIP Code 17055 (Mechanicsburg, PA)](median-rent-by-bedrooms-17055.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/17055>
+- [Median Rent by Number of Bedrooms in ZIP Code 17112 (Harrisburg, PA): $1,456](median-rent-by-bedrooms-17112.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/17112>
+- [Median Rent by Number of Bedrooms in ZIP Code 17404 (York, PA): $1,134](median-rent-by-bedrooms-17404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/17404>
+- [Median Rent by Number of Bedrooms in ZIP Code 17522 (Ephrata, PA): $1,240](median-rent-by-bedrooms-17522.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/17522>
+- [Median Rent by Number of Bedrooms in ZIP Code 18015 (Bethlehem, PA): $1,353](median-rent-by-bedrooms-18015.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/18015>
+- [Median Rent by Number of Bedrooms in ZIP Code 18104 (Allentown, PA): $1,637](median-rent-by-bedrooms-18104.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/18104>
+- [Median Rent by Number of Bedrooms in ZIP Code 19047 (Langhorne, PA): $1,858](median-rent-by-bedrooms-19047.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19047>
+- [Median Rent by Number of Bedrooms in ZIP Code 19104 (Philadelphia, PA): $1,364](median-rent-by-bedrooms-19104.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19104>
+- [Median Rent by Number of Bedrooms in ZIP Code 19116 (Philadelphia, PA): $1,254](median-rent-by-bedrooms-19116.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19116>
+- [Median Rent by Number of Bedrooms in ZIP Code 19124 (Philadelphia, PA): $1,124](median-rent-by-bedrooms-19124.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19124>
+- [Median Rent by Number of Bedrooms in ZIP Code 19135 (Philadelphia, PA): $1,301](median-rent-by-bedrooms-19135.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19135>
+- [Median Rent by Number of Bedrooms in ZIP Code 19136 (Philadelphia, PA): $1,214](median-rent-by-bedrooms-19136.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19136>
+- [Median Rent by Number of Bedrooms in ZIP Code 19140 (Philadelphia, PA): $1,172](median-rent-by-bedrooms-19140.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19140>
+- [Median Rent by Number of Bedrooms in ZIP Code 19145 (Philadelphia, PA): $1,384](median-rent-by-bedrooms-19145.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19145>
+- [Median Rent by Number of Bedrooms in ZIP Code 19147 (Philadelphia, PA): $1,716](median-rent-by-bedrooms-19147.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19147>
+- [Median Rent by Number of Bedrooms in ZIP Code 19152 (Philadelphia, PA): $1,358](median-rent-by-bedrooms-19152.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19152>
+- [Median Rent by Number of Bedrooms in ZIP Code 19446 (Lansdale, PA): $1,884](median-rent-by-bedrooms-19446.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19446>
+- [Median Rent by Number of Bedrooms in ZIP Code 19601 (Reading, PA): $1,011](median-rent-by-bedrooms-19601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19601>
+- [Median Rent by Number of Bedrooms in ZIP Code 19606 (Reading, PA): $1,243](median-rent-by-bedrooms-19606.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19606>
+- [Median Rent by Number of Bedrooms in ZIP Code 19703 (Claymont, DE): $1,392](median-rent-by-bedrooms-19703.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19703>
+- [Median Rent by Number of Bedrooms in ZIP Code 19709 (Middletown, DE): $1,599](median-rent-by-bedrooms-19709.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19709>
+- [Median Rent by Number of Bedrooms in ZIP Code 19804 (Wilmington, DE): $1,228](median-rent-by-bedrooms-19804.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19804>
+- [Median Rent by Number of Bedrooms in ZIP Code 19934 (Camden Wyoming, DE)](median-rent-by-bedrooms-19934.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19934>
+- [Median Rent by Number of Bedrooms in ZIP Code 19950 (Greenwood, DE): $1,305](median-rent-by-bedrooms-19950.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19950>
+- [Median Rent by Number of Bedrooms in ZIP Code 19962 (Magnolia, DE): $1,467](median-rent-by-bedrooms-19962.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/19962>
+- [Median Rent by Number of Bedrooms in ZIP Code 20003 (Washington, DC): $2,698](median-rent-by-bedrooms-20003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20003>
+- [Median Rent by Number of Bedrooms in ZIP Code 20004 (Washington, DC): $2,997](median-rent-by-bedrooms-20004.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20004>
+- [Median Rent by Number of Bedrooms in ZIP Code 20005 (Washington, DC): $2,298](median-rent-by-bedrooms-20005.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20005>
+- [Median Rent by Number of Bedrooms in ZIP Code 20007 (Washington, DC): $2,106](median-rent-by-bedrooms-20007.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20007>
+- [Median Rent by Number of Bedrooms in ZIP Code 20019 (Washington, DC): $1,222](median-rent-by-bedrooms-20019.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20019>
+- [Median Rent by Number of Bedrooms in ZIP Code 20032 (Washington, DC): $1,317](median-rent-by-bedrooms-20032.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20032>
+- [Median Rent by Number of Bedrooms in ZIP Code 20037 (Washington, DC): $2,538](median-rent-by-bedrooms-20037.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20037>
+- [Median Rent by Number of Bedrooms in ZIP Code 20110 (Manassas, VA): $1,871](median-rent-by-bedrooms-20110.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20110>
+- [Median Rent by Number of Bedrooms in ZIP Code 20147 (Ashburn, VA): $2,416](median-rent-by-bedrooms-20147.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20147>
+- [Median Rent by Number of Bedrooms in ZIP Code 20148 (Ashburn, VA): $2,690](median-rent-by-bedrooms-20148.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20148>
+- [Median Rent by Number of Bedrooms in ZIP Code 20164 (Sterling, VA): $2,251](median-rent-by-bedrooms-20164.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20164>
+- [Median Rent by Number of Bedrooms in ZIP Code 20707 (Laurel, MD): $1,879](median-rent-by-bedrooms-20707.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20707>
+- [Median Rent by Number of Bedrooms in ZIP Code 20744 (Fort Washington, MD)](median-rent-by-bedrooms-20744.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20744>
+- [Median Rent by Number of Bedrooms in ZIP Code 20748 (Temple Hills, MD): $1,650](median-rent-by-bedrooms-20748.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20748>
+- [Median Rent by Number of Bedrooms in ZIP Code 20774 (Upper Marlboro, MD)](median-rent-by-bedrooms-20774.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20774>
+- [Median Rent by Number of Bedrooms in ZIP Code 20783 (Hyattsville, MD): $1,725](median-rent-by-bedrooms-20783.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20783>
+- [Median Rent by Number of Bedrooms in ZIP Code 20784 (Hyattsville, MD): $1,791](median-rent-by-bedrooms-20784.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20784>
+- [Median Rent by Number of Bedrooms in ZIP Code 20904 (Silver Spring, MD)](median-rent-by-bedrooms-20904.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20904>
+- [Median Rent by Number of Bedrooms in ZIP Code 20910 (Silver Spring, MD)](median-rent-by-bedrooms-20910.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/20910>
+- [Median Rent by Number of Bedrooms in ZIP Code 21044 (Columbia, MD): $2,166](median-rent-by-bedrooms-21044.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21044>
+- [Median Rent by Number of Bedrooms in ZIP Code 21093 (Lutherville Timonium, MD)](median-rent-by-bedrooms-21093.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21093>
+- [Median Rent by Number of Bedrooms in ZIP Code 21113 (Odenton, MD): $2,235](median-rent-by-bedrooms-21113.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21113>
+- [Median Rent by Number of Bedrooms in ZIP Code 21117 (Owings Mills, MD): $1,848](median-rent-by-bedrooms-21117.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21117>
+- [Median Rent by Number of Bedrooms in ZIP Code 21136 (Reisterstown, MD): $1,524](median-rent-by-bedrooms-21136.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21136>
+- [Median Rent by Number of Bedrooms in ZIP Code 21207 (Gwynn Oak, MD): $1,432](median-rent-by-bedrooms-21207.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21207>
+- [Median Rent by Number of Bedrooms in ZIP Code 21215 (Baltimore, MD): $1,172](median-rent-by-bedrooms-21215.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21215>
+- [Median Rent by Number of Bedrooms in ZIP Code 21221 (Essex, MD): $1,310](median-rent-by-bedrooms-21221.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21221>
+- [Median Rent by Number of Bedrooms in ZIP Code 21224 (Baltimore, MD): $1,778](median-rent-by-bedrooms-21224.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21224>
+- [Median Rent by Number of Bedrooms in ZIP Code 21225 (Brooklyn, MD): $1,148](median-rent-by-bedrooms-21225.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21225>
+- [Median Rent by Number of Bedrooms in ZIP Code 21228 (Catonsville, MD): $1,701](median-rent-by-bedrooms-21228.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21228>
+- [Median Rent by Number of Bedrooms in ZIP Code 21237 (Rosedale, MD): $1,606](median-rent-by-bedrooms-21237.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21237>
+- [Median Rent by Number of Bedrooms in ZIP Code 21403 (Annapolis, MD): $1,942](median-rent-by-bedrooms-21403.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21403>
+- [Median Rent by Number of Bedrooms in ZIP Code 21703 (Frederick, MD): $1,991](median-rent-by-bedrooms-21703.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21703>
+- [Median Rent by Number of Bedrooms in ZIP Code 21740 (Hagerstown, MD): $1,080](median-rent-by-bedrooms-21740.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21740>
+- [Median Rent by Number of Bedrooms in ZIP Code 21804 (Salisbury, MD): $1,432](median-rent-by-bedrooms-21804.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/21804>
+- [Median Rent by Number of Bedrooms in ZIP Code 22042 (Falls Church, VA): $2,149](median-rent-by-bedrooms-22042.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/22042>
+- [Median Rent by Number of Bedrooms in ZIP Code 22079 (Lorton, VA): $2,454](median-rent-by-bedrooms-22079.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/22079>
+- [Median Rent by Number of Bedrooms in ZIP Code 22191 (Woodbridge, VA): $2,125](median-rent-by-bedrooms-22191.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/22191>
+- [Median Rent by Number of Bedrooms in ZIP Code 22204 (Arlington, VA): $1,894](median-rent-by-bedrooms-22204.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/22204>
+- [Median Rent by Number of Bedrooms in ZIP Code 22314 (Alexandria, VA): $2,352](median-rent-by-bedrooms-22314.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/22314>
+- [Median Rent by Number of Bedrooms in ZIP Code 22554 (Stafford, VA): $2,085](median-rent-by-bedrooms-22554.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/22554>
+- [Median Rent by Number of Bedrooms in ZIP Code 23060 (Glen Allen, VA): $1,782](median-rent-by-bedrooms-23060.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23060>
+- [Median Rent by Number of Bedrooms in ZIP Code 23116 (Mechanicsville, VA)](median-rent-by-bedrooms-23116.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23116>
+- [Median Rent by Number of Bedrooms in ZIP Code 23220 (Richmond, VA): $1,406](median-rent-by-bedrooms-23220.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23220>
+- [Median Rent by Number of Bedrooms in ZIP Code 23320 (Chesapeake, VA): $1,716](median-rent-by-bedrooms-23320.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23320>
+- [Median Rent by Number of Bedrooms in ZIP Code 23322 (Chesapeake, VA): $1,835](median-rent-by-bedrooms-23322.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23322>
+- [Median Rent by Number of Bedrooms in ZIP Code 23451 (Virginia Beach, VA)](median-rent-by-bedrooms-23451.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23451>
+- [Median Rent by Number of Bedrooms in ZIP Code 23452 (Virginia Beach, VA)](median-rent-by-bedrooms-23452.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23452>
+- [Median Rent by Number of Bedrooms in ZIP Code 23456 (Virginia Beach, VA)](median-rent-by-bedrooms-23456.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23456>
+- [Median Rent by Number of Bedrooms in ZIP Code 23462 (Virginia Beach, VA)](median-rent-by-bedrooms-23462.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23462>
+- [Median Rent by Number of Bedrooms in ZIP Code 23669 (Hampton, VA): $1,273](median-rent-by-bedrooms-23669.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/23669>
+- [Median Rent by Number of Bedrooms in ZIP Code 24060 (Blacksburg, VA): $1,314](median-rent-by-bedrooms-24060.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/24060>
+- [Median Rent by Number of Bedrooms in ZIP Code 24401 (Staunton, VA): $1,041](median-rent-by-bedrooms-24401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/24401>
+- [Median Rent by Number of Bedrooms in ZIP Code 24502 (Lynchburg, VA): $1,224](median-rent-by-bedrooms-24502.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/24502>
+- [Median Rent by Number of Bedrooms in ZIP Code 24739 (Princeton, WV): $875](median-rent-by-bedrooms-24739.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/24739>
+- [Median Rent by Number of Bedrooms in ZIP Code 25064 (Dunbar, WV): $919](median-rent-by-bedrooms-25064.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25064>
+- [Median Rent by Number of Bedrooms in ZIP Code 25302 (Charleston, WV): $928](median-rent-by-bedrooms-25302.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25302>
+- [Median Rent by Number of Bedrooms in ZIP Code 25312 (Charleston, WV): $690](median-rent-by-bedrooms-25312.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25312>
+- [Median Rent by Number of Bedrooms in ZIP Code 25387 (Charleston, WV): $807](median-rent-by-bedrooms-25387.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25387>
+- [Median Rent by Number of Bedrooms in ZIP Code 25401 (Martinsburg, WV): $1,101](median-rent-by-bedrooms-25401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25401>
+- [Median Rent by Number of Bedrooms in ZIP Code 25411 (Berkeley Springs, WV)](median-rent-by-bedrooms-25411.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25411>
+- [Median Rent by Number of Bedrooms in ZIP Code 25425 (Harpers Ferry, WV)](median-rent-by-bedrooms-25425.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25425>
+- [Median Rent by Number of Bedrooms in ZIP Code 25506 (Branchland, WV): $780](median-rent-by-bedrooms-25506.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25506>
+- [Median Rent by Number of Bedrooms in ZIP Code 25704 (Huntington, WV): $957](median-rent-by-bedrooms-25704.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25704>
+- [Median Rent by Number of Bedrooms in ZIP Code 25801 (Beckley, WV): $882](median-rent-by-bedrooms-25801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25801>
+- [Median Rent by Number of Bedrooms in ZIP Code 25840 (Fayetteville, WV): $857](median-rent-by-bedrooms-25840.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25840>
+- [Median Rent by Number of Bedrooms in ZIP Code 25951 (Hinton, WV): $908](median-rent-by-bedrooms-25951.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/25951>
+- [Median Rent by Number of Bedrooms in ZIP Code 26003 (Wheeling, WV): $818](median-rent-by-bedrooms-26003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26003>
+- [Median Rent by Number of Bedrooms in ZIP Code 26041 (Moundsville, WV): $852](median-rent-by-bedrooms-26041.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26041>
+- [Median Rent by Number of Bedrooms in ZIP Code 26155 (New Martinsville, WV)](median-rent-by-bedrooms-26155.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26155>
+- [Median Rent by Number of Bedrooms in ZIP Code 26164 (Ravenswood, WV): $773](median-rent-by-bedrooms-26164.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26164>
+- [Median Rent by Number of Bedrooms in ZIP Code 26241 (Elkins, WV): $846](median-rent-by-bedrooms-26241.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26241>
+- [Median Rent by Number of Bedrooms in ZIP Code 26301 (Clarksburg, WV): $791](median-rent-by-bedrooms-26301.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26301>
+- [Median Rent by Number of Bedrooms in ZIP Code 26354 (Grafton, WV): $518](median-rent-by-bedrooms-26354.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26354>
+- [Median Rent by Number of Bedrooms in ZIP Code 26501 (Morgantown, WV): $978](median-rent-by-bedrooms-26501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26501>
+- [Median Rent by Number of Bedrooms in ZIP Code 26508 (Morgantown, WV): $1,011](median-rent-by-bedrooms-26508.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26508>
+- [Median Rent by Number of Bedrooms in ZIP Code 26554 (Fairmont, WV): $978](median-rent-by-bedrooms-26554.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/26554>
+- [Median Rent by Number of Bedrooms in ZIP Code 27107 (Winston-Salem, NC): $883](median-rent-by-bedrooms-27107.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27107>
+- [Median Rent by Number of Bedrooms in ZIP Code 27127 (Winston-Salem, NC)](median-rent-by-bedrooms-27127.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27127>
+- [Median Rent by Number of Bedrooms in ZIP Code 27215 (Burlington, NC): $1,161](median-rent-by-bedrooms-27215.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27215>
+- [Median Rent by Number of Bedrooms in ZIP Code 27295 (Lexington, NC): $932](median-rent-by-bedrooms-27295.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27295>
+- [Median Rent by Number of Bedrooms in ZIP Code 27405 (Greensboro, NC): $1,047](median-rent-by-bedrooms-27405.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27405>
+- [Median Rent by Number of Bedrooms in ZIP Code 27410 (Greensboro, NC): $1,397](median-rent-by-bedrooms-27410.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27410>
+- [Median Rent by Number of Bedrooms in ZIP Code 27529 (Garner, NC): $1,464](median-rent-by-bedrooms-27529.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27529>
+- [Median Rent by Number of Bedrooms in ZIP Code 27606 (Raleigh, NC): $1,432](median-rent-by-bedrooms-27606.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27606>
+- [Median Rent by Number of Bedrooms in ZIP Code 27615 (Raleigh, NC): $1,612](median-rent-by-bedrooms-27615.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27615>
+- [Median Rent by Number of Bedrooms in ZIP Code 27616 (Raleigh, NC): $1,659](median-rent-by-bedrooms-27616.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27616>
+- [Median Rent by Number of Bedrooms in ZIP Code 27704 (Durham, NC): $1,382](median-rent-by-bedrooms-27704.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27704>
+- [Median Rent by Number of Bedrooms in ZIP Code 27858 (Greenville, NC): $1,037](median-rent-by-bedrooms-27858.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/27858>
+- [Median Rent by Number of Bedrooms in ZIP Code 28078 (Huntersville, NC): $1,820](median-rent-by-bedrooms-28078.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28078>
+- [Median Rent by Number of Bedrooms in ZIP Code 28079 (Indian Trail, NC): $2,025](median-rent-by-bedrooms-28079.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28079>
+- [Median Rent by Number of Bedrooms in ZIP Code 28092 (Lincolnton, NC): $996](median-rent-by-bedrooms-28092.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28092>
+- [Median Rent by Number of Bedrooms in ZIP Code 28205 (Charlotte, NC): $1,460](median-rent-by-bedrooms-28205.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28205>
+- [Median Rent by Number of Bedrooms in ZIP Code 28208 (Charlotte, NC): $1,244](median-rent-by-bedrooms-28208.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28208>
+- [Median Rent by Number of Bedrooms in ZIP Code 28213 (Charlotte, NC): $1,444](median-rent-by-bedrooms-28213.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28213>
+- [Median Rent by Number of Bedrooms in ZIP Code 28214 (Charlotte, NC): $1,696](median-rent-by-bedrooms-28214.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28214>
+- [Median Rent by Number of Bedrooms in ZIP Code 28216 (Charlotte, NC): $1,560](median-rent-by-bedrooms-28216.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28216>
+- [Median Rent by Number of Bedrooms in ZIP Code 28262 (Charlotte, NC): $1,569](median-rent-by-bedrooms-28262.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28262>
+- [Median Rent by Number of Bedrooms in ZIP Code 28314 (Fayetteville, NC): $1,278](median-rent-by-bedrooms-28314.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28314>
+- [Median Rent by Number of Bedrooms in ZIP Code 28376 (Raeford, NC): $1,131](median-rent-by-bedrooms-28376.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28376>
+- [Median Rent by Number of Bedrooms in ZIP Code 28546 (Jacksonville, NC): $1,256](median-rent-by-bedrooms-28546.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28546>
+- [Median Rent by Number of Bedrooms in ZIP Code 28625 (Statesville, NC): $1,037](median-rent-by-bedrooms-28625.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/28625>
+- [Median Rent by Number of Bedrooms in ZIP Code 29036 (Chapin, SC): $2,011](median-rent-by-bedrooms-29036.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29036>
+- [Median Rent by Number of Bedrooms in ZIP Code 29201 (Columbia, SC): $1,174](median-rent-by-bedrooms-29201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29201>
+- [Median Rent by Number of Bedrooms in ZIP Code 29210 (Columbia, SC): $1,117](median-rent-by-bedrooms-29210.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29210>
+- [Median Rent by Number of Bedrooms in ZIP Code 29223 (Columbia, SC): $1,277](median-rent-by-bedrooms-29223.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29223>
+- [Median Rent by Number of Bedrooms in ZIP Code 29349 (Inman, SC): $1,188](median-rent-by-bedrooms-29349.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29349>
+- [Median Rent by Number of Bedrooms in ZIP Code 29464 (Mount Pleasant, SC)](median-rent-by-bedrooms-29464.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29464>
+- [Median Rent by Number of Bedrooms in ZIP Code 29486 (Summerville, SC): $1,748](median-rent-by-bedrooms-29486.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29486>
+- [Median Rent by Number of Bedrooms in ZIP Code 29505 (Florence, SC): $1,140](median-rent-by-bedrooms-29505.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29505>
+- [Median Rent by Number of Bedrooms in ZIP Code 29527 (Conway, SC): $964](median-rent-by-bedrooms-29527.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29527>
+- [Median Rent by Number of Bedrooms in ZIP Code 29607 (Greenville, SC): $1,411](median-rent-by-bedrooms-29607.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29607>
+- [Median Rent by Number of Bedrooms in ZIP Code 29615 (Greenville, SC): $1,223](median-rent-by-bedrooms-29615.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29615>
+- [Median Rent by Number of Bedrooms in ZIP Code 29646 (Greenwood, SC): $833](median-rent-by-bedrooms-29646.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29646>
+- [Median Rent by Number of Bedrooms in ZIP Code 29650 (Greer, SC): $1,444](median-rent-by-bedrooms-29650.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29650>
+- [Median Rent by Number of Bedrooms in ZIP Code 29690 (Travelers Rest, SC)](median-rent-by-bedrooms-29690.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29690>
+- [Median Rent by Number of Bedrooms in ZIP Code 29715 (Fort Mill, SC): $1,580](median-rent-by-bedrooms-29715.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29715>
+- [Median Rent by Number of Bedrooms in ZIP Code 29730 (Rock Hill, SC): $1,309](median-rent-by-bedrooms-29730.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29730>
+- [Median Rent by Number of Bedrooms in ZIP Code 29841 (North Augusta, SC)](median-rent-by-bedrooms-29841.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29841>
+- [Median Rent by Number of Bedrooms in ZIP Code 29909 (Okatie, SC): $2,181](median-rent-by-bedrooms-29909.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/29909>
+- [Median Rent by Number of Bedrooms in ZIP Code 30005 (Alpharetta, GA): $2,084](median-rent-by-bedrooms-30005.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30005>
+- [Median Rent by Number of Bedrooms in ZIP Code 30016 (Covington, GA): $1,671](median-rent-by-bedrooms-30016.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30016>
+- [Median Rent by Number of Bedrooms in ZIP Code 30034 (Decatur, GA): $1,541](median-rent-by-bedrooms-30034.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30034>
+- [Median Rent by Number of Bedrooms in ZIP Code 30040 (Cumming, GA): $2,075](median-rent-by-bedrooms-30040.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30040>
+- [Median Rent by Number of Bedrooms in ZIP Code 30044 (Lawrenceville, GA)](median-rent-by-bedrooms-30044.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30044>
+- [Median Rent by Number of Bedrooms in ZIP Code 30052 (Loganville, GA): $1,854](median-rent-by-bedrooms-30052.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30052>
+- [Median Rent by Number of Bedrooms in ZIP Code 30062 (Marietta, GA): $1,819](median-rent-by-bedrooms-30062.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30062>
+- [Median Rent by Number of Bedrooms in ZIP Code 30101 (Acworth, GA): $1,788](median-rent-by-bedrooms-30101.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30101>
+- [Median Rent by Number of Bedrooms in ZIP Code 30127 (Powder Springs, GA)](median-rent-by-bedrooms-30127.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30127>
+- [Median Rent by Number of Bedrooms in ZIP Code 30132 (Dallas, GA): $1,675](median-rent-by-bedrooms-30132.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30132>
+- [Median Rent by Number of Bedrooms in ZIP Code 30135 (Douglasville, GA): $1,679](median-rent-by-bedrooms-30135.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30135>
+- [Median Rent by Number of Bedrooms in ZIP Code 30152 (Kennesaw, GA): $1,755](median-rent-by-bedrooms-30152.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30152>
+- [Median Rent by Number of Bedrooms in ZIP Code 30157 (Dallas, GA): $1,708](median-rent-by-bedrooms-30157.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30157>
+- [Median Rent by Number of Bedrooms in ZIP Code 30213 (Fairburn, GA): $1,667](median-rent-by-bedrooms-30213.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30213>
+- [Median Rent by Number of Bedrooms in ZIP Code 30281 (Stockbridge, GA): $1,499](median-rent-by-bedrooms-30281.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30281>
+- [Median Rent by Number of Bedrooms in ZIP Code 30294 (Ellenwood, GA): $1,603](median-rent-by-bedrooms-30294.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30294>
+- [Median Rent by Number of Bedrooms in ZIP Code 30349 (Atlanta, GA): $1,495](median-rent-by-bedrooms-30349.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30349>
+- [Median Rent by Number of Bedrooms in ZIP Code 30518 (Buford, GA): $1,735](median-rent-by-bedrooms-30518.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30518>
+- [Median Rent by Number of Bedrooms in ZIP Code 30701 (Calhoun, GA): $925](median-rent-by-bedrooms-30701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30701>
+- [Median Rent by Number of Bedrooms in ZIP Code 30736 (Ringgold, GA): $1,014](median-rent-by-bedrooms-30736.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30736>
+- [Median Rent by Number of Bedrooms in ZIP Code 30809 (Evans, GA): $1,714](median-rent-by-bedrooms-30809.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30809>
+- [Median Rent by Number of Bedrooms in ZIP Code 30815 (Hephzibah, GA): $1,179](median-rent-by-bedrooms-30815.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30815>
+- [Median Rent by Number of Bedrooms in ZIP Code 30907 (Augusta, GA): $1,284](median-rent-by-bedrooms-30907.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/30907>
+- [Median Rent by Number of Bedrooms in ZIP Code 31419 (Savannah, GA): $1,403](median-rent-by-bedrooms-31419.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/31419>
+- [Median Rent by Number of Bedrooms in ZIP Code 32068 (Middleburg, FL): $1,391](median-rent-by-bedrooms-32068.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/32068>
+- [Median Rent by Number of Bedrooms in ZIP Code 32218 (Jacksonville, FL): $1,503](median-rent-by-bedrooms-32218.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/32218>
+- [Median Rent by Number of Bedrooms in ZIP Code 32256 (Jacksonville, FL): $1,698](median-rent-by-bedrooms-32256.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/32256>
+- [Median Rent by Number of Bedrooms in ZIP Code 32940 (Melbourne, FL): $2,044](median-rent-by-bedrooms-32940.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/32940>
+- [Median Rent by Number of Bedrooms in ZIP Code 33018 (Hialeah, FL): $2,269](median-rent-by-bedrooms-33018.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33018>
+- [Median Rent by Number of Bedrooms in ZIP Code 33024 (Hollywood, FL): $1,848](median-rent-by-bedrooms-33024.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33024>
+- [Median Rent by Number of Bedrooms in ZIP Code 33025 (Hollywood, FL): $2,109](median-rent-by-bedrooms-33025.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33025>
+- [Median Rent by Number of Bedrooms in ZIP Code 33027 (Hollywood, FL): $1,832](median-rent-by-bedrooms-33027.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33027>
+- [Median Rent by Number of Bedrooms in ZIP Code 33033 (Homestead, FL): $1,766](median-rent-by-bedrooms-33033.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33033>
+- [Median Rent by Number of Bedrooms in ZIP Code 33157 (Miami, FL): $1,653](median-rent-by-bedrooms-33157.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33157>
+- [Median Rent by Number of Bedrooms in ZIP Code 33177 (Miami, FL): $2,174](median-rent-by-bedrooms-33177.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33177>
+- [Median Rent by Number of Bedrooms in ZIP Code 33319 (Fort Lauderdale, FL)](median-rent-by-bedrooms-33319.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33319>
+- [Median Rent by Number of Bedrooms in ZIP Code 33467 (Lake Worth, FL): $2,146](median-rent-by-bedrooms-33467.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33467>
+- [Median Rent by Number of Bedrooms in ZIP Code 33511 (Brandon, FL): $1,801](median-rent-by-bedrooms-33511.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33511>
+- [Median Rent by Number of Bedrooms in ZIP Code 33647 (Tampa, FL): $1,904](median-rent-by-bedrooms-33647.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33647>
+- [Median Rent by Number of Bedrooms in ZIP Code 33810 (Lakeland, FL): $1,539](median-rent-by-bedrooms-33810.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/33810>
+- [Median Rent by Number of Bedrooms in ZIP Code 34741 (Kissimmee, FL): $1,661](median-rent-by-bedrooms-34741.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/34741>
+- [Median Rent by Number of Bedrooms in ZIP Code 34787 (Winter Garden, FL)](median-rent-by-bedrooms-34787.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/34787>
+- [Median Rent by Number of Bedrooms in ZIP Code 35010 (Alexander City, AL): $731](median-rent-by-bedrooms-35010.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35010>
+- [Median Rent by Number of Bedrooms in ZIP Code 35111 (Mc Calla, AL): $1,148](median-rent-by-bedrooms-35111.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35111>
+- [Median Rent by Number of Bedrooms in ZIP Code 35124 (Pelham, AL): $1,577](median-rent-by-bedrooms-35124.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35124>
+- [Median Rent by Number of Bedrooms in ZIP Code 35173 (Trussville, AL): $1,237](median-rent-by-bedrooms-35173.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35173>
+- [Median Rent by Number of Bedrooms in ZIP Code 35205 (Birmingham, AL): $1,084](median-rent-by-bedrooms-35205.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35205>
+- [Median Rent by Number of Bedrooms in ZIP Code 35215 (Birmingham, AL): $1,148](median-rent-by-bedrooms-35215.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35215>
+- [Median Rent by Number of Bedrooms in ZIP Code 35404 (Tuscaloosa, AL): $1,072](median-rent-by-bedrooms-35404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35404>
+- [Median Rent by Number of Bedrooms in ZIP Code 35406 (Tuscaloosa, AL): $1,458](median-rent-by-bedrooms-35406.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35406>
+- [Median Rent by Number of Bedrooms in ZIP Code 35475 (Northport, AL): $998](median-rent-by-bedrooms-35475.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35475>
+- [Median Rent by Number of Bedrooms in ZIP Code 35630 (Florence, AL): $820](median-rent-by-bedrooms-35630.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35630>
+- [Median Rent by Number of Bedrooms in ZIP Code 35749 (Harvest, AL): $1,542](median-rent-by-bedrooms-35749.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35749>
+- [Median Rent by Number of Bedrooms in ZIP Code 35801 (Huntsville, AL): $1,251](median-rent-by-bedrooms-35801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/35801>
+- [Median Rent by Number of Bedrooms in ZIP Code 36066 (Prattville, AL): $1,364](median-rent-by-bedrooms-36066.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36066>
+- [Median Rent by Number of Bedrooms in ZIP Code 36067 (Prattville, AL): $952](median-rent-by-bedrooms-36067.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36067>
+- [Median Rent by Number of Bedrooms in ZIP Code 36109 (Montgomery, AL): $1,142](median-rent-by-bedrooms-36109.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36109>
+- [Median Rent by Number of Bedrooms in ZIP Code 36116 (Montgomery, AL): $1,103](median-rent-by-bedrooms-36116.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36116>
+- [Median Rent by Number of Bedrooms in ZIP Code 36117 (Montgomery, AL): $1,267](median-rent-by-bedrooms-36117.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36117>
+- [Median Rent by Number of Bedrooms in ZIP Code 36203 (Oxford, AL): $890](median-rent-by-bedrooms-36203.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36203>
+- [Median Rent by Number of Bedrooms in ZIP Code 36207 (Anniston, AL): $901](median-rent-by-bedrooms-36207.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36207>
+- [Median Rent by Number of Bedrooms in ZIP Code 36303 (Dothan, AL): $893](median-rent-by-bedrooms-36303.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36303>
+- [Median Rent by Number of Bedrooms in ZIP Code 36360 (Ozark, AL): $687](median-rent-by-bedrooms-36360.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36360>
+- [Median Rent by Number of Bedrooms in ZIP Code 36532 (Fairhope, AL): $1,427](median-rent-by-bedrooms-36532.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36532>
+- [Median Rent by Number of Bedrooms in ZIP Code 36542 (Gulf Shores, AL): $1,502](median-rent-by-bedrooms-36542.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36542>
+- [Median Rent by Number of Bedrooms in ZIP Code 36575 (Semmes, AL): $1,101](median-rent-by-bedrooms-36575.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36575>
+- [Median Rent by Number of Bedrooms in ZIP Code 36582 (Theodore, AL): $889](median-rent-by-bedrooms-36582.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36582>
+- [Median Rent by Number of Bedrooms in ZIP Code 36605 (Mobile, AL): $1,068](median-rent-by-bedrooms-36605.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36605>
+- [Median Rent by Number of Bedrooms in ZIP Code 36608 (Mobile, AL): $1,047](median-rent-by-bedrooms-36608.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36608>
+- [Median Rent by Number of Bedrooms in ZIP Code 36695 (Mobile, AL): $1,263](median-rent-by-bedrooms-36695.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36695>
+- [Median Rent by Number of Bedrooms in ZIP Code 36701 (Selma, AL): $727](median-rent-by-bedrooms-36701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36701>
+- [Median Rent by Number of Bedrooms in ZIP Code 36801 (Opelika, AL): $932](median-rent-by-bedrooms-36801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36801>
+- [Median Rent by Number of Bedrooms in ZIP Code 36804 (Opelika, AL): $824](median-rent-by-bedrooms-36804.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36804>
+- [Median Rent by Number of Bedrooms in ZIP Code 36832 (Auburn, AL): $1,084](median-rent-by-bedrooms-36832.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36832>
+- [Median Rent by Number of Bedrooms in ZIP Code 36869 (Phenix City, AL): $895](median-rent-by-bedrooms-36869.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/36869>
+- [Median Rent by Number of Bedrooms in ZIP Code 37027 (Brentwood, TN): $2,202](median-rent-by-bedrooms-37027.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37027>
+- [Median Rent by Number of Bedrooms in ZIP Code 37043 (Clarksville, TN): $1,319](median-rent-by-bedrooms-37043.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37043>
+- [Median Rent by Number of Bedrooms in ZIP Code 37072 (Goodlettsville, TN)](median-rent-by-bedrooms-37072.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37072>
+- [Median Rent by Number of Bedrooms in ZIP Code 37075 (Hendersonville, TN)](median-rent-by-bedrooms-37075.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37075>
+- [Median Rent by Number of Bedrooms in ZIP Code 37076 (Hermitage, TN): $1,576](median-rent-by-bedrooms-37076.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37076>
+- [Median Rent by Number of Bedrooms in ZIP Code 37129 (Murfreesboro, TN): $1,717](median-rent-by-bedrooms-37129.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37129>
+- [Median Rent by Number of Bedrooms in ZIP Code 37130 (Murfreesboro, TN): $1,204](median-rent-by-bedrooms-37130.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37130>
+- [Median Rent by Number of Bedrooms in ZIP Code 37172 (Springfield, TN): $1,161](median-rent-by-bedrooms-37172.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37172>
+- [Median Rent by Number of Bedrooms in ZIP Code 37207 (Nashville, TN): $1,283](median-rent-by-bedrooms-37207.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37207>
+- [Median Rent by Number of Bedrooms in ZIP Code 37217 (Nashville, TN): $1,384](median-rent-by-bedrooms-37217.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37217>
+- [Median Rent by Number of Bedrooms in ZIP Code 37388 (Tullahoma, TN): $878](median-rent-by-bedrooms-37388.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37388>
+- [Median Rent by Number of Bedrooms in ZIP Code 37601 (Johnson City, TN): $929](median-rent-by-bedrooms-37601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37601>
+- [Median Rent by Number of Bedrooms in ZIP Code 37620 (Bristol, TN): $871](median-rent-by-bedrooms-37620.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37620>
+- [Median Rent by Number of Bedrooms in ZIP Code 37643 (Elizabethton, TN): $732](median-rent-by-bedrooms-37643.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37643>
+- [Median Rent by Number of Bedrooms in ZIP Code 37801 (Maryville, TN): $1,111](median-rent-by-bedrooms-37801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37801>
+- [Median Rent by Number of Bedrooms in ZIP Code 37803 (Maryville, TN): $1,073](median-rent-by-bedrooms-37803.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37803>
+- [Median Rent by Number of Bedrooms in ZIP Code 37814 (Morristown, TN): $877](median-rent-by-bedrooms-37814.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37814>
+- [Median Rent by Number of Bedrooms in ZIP Code 37919 (Knoxville, TN): $1,350](median-rent-by-bedrooms-37919.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/37919>
+- [Median Rent by Number of Bedrooms in ZIP Code 38018 (Cordova, TN): $1,716](median-rent-by-bedrooms-38018.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38018>
+- [Median Rent by Number of Bedrooms in ZIP Code 38111 (Memphis, TN): $1,155](median-rent-by-bedrooms-38111.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38111>
+- [Median Rent by Number of Bedrooms in ZIP Code 38127 (Memphis, TN): $1,160](median-rent-by-bedrooms-38127.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38127>
+- [Median Rent by Number of Bedrooms in ZIP Code 38135 (Memphis, TN): $1,702](median-rent-by-bedrooms-38135.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38135>
+- [Median Rent by Number of Bedrooms in ZIP Code 38305 (Jackson, TN): $1,249](median-rent-by-bedrooms-38305.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38305>
+- [Median Rent by Number of Bedrooms in ZIP Code 38401 (Columbia, TN): $1,187](median-rent-by-bedrooms-38401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38401>
+- [Median Rent by Number of Bedrooms in ZIP Code 38606 (Batesville, MS): $914](median-rent-by-bedrooms-38606.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38606>
+- [Median Rent by Number of Bedrooms in ZIP Code 38611 (Byhalia, MS): $1,082](median-rent-by-bedrooms-38611.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38611>
+- [Median Rent by Number of Bedrooms in ZIP Code 38614 (Clarksdale, MS): $773](median-rent-by-bedrooms-38614.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38614>
+- [Median Rent by Number of Bedrooms in ZIP Code 38632 (Hernando, MS): $1,312](median-rent-by-bedrooms-38632.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38632>
+- [Median Rent by Number of Bedrooms in ZIP Code 38655 (Oxford, MS): $1,090](median-rent-by-bedrooms-38655.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38655>
+- [Median Rent by Number of Bedrooms in ZIP Code 38672 (Southaven, MS): $2,218](median-rent-by-bedrooms-38672.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38672>
+- [Median Rent by Number of Bedrooms in ZIP Code 38701 (Greenville, MS): $864](median-rent-by-bedrooms-38701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38701>
+- [Median Rent by Number of Bedrooms in ZIP Code 38863 (Pontotoc, MS): $864](median-rent-by-bedrooms-38863.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/38863>
+- [Median Rent by Number of Bedrooms in ZIP Code 39046 (Canton, MS): $872](median-rent-by-bedrooms-39046.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39046>
+- [Median Rent by Number of Bedrooms in ZIP Code 39073 (Florence, MS): $884](median-rent-by-bedrooms-39073.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39073>
+- [Median Rent by Number of Bedrooms in ZIP Code 39157 (Ridgeland, MS): $1,337](median-rent-by-bedrooms-39157.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39157>
+- [Median Rent by Number of Bedrooms in ZIP Code 39204 (Jackson, MS): $922](median-rent-by-bedrooms-39204.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39204>
+- [Median Rent by Number of Bedrooms in ZIP Code 39305 (Meridian, MS): $1,155](median-rent-by-bedrooms-39305.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39305>
+- [Median Rent by Number of Bedrooms in ZIP Code 39339 (Louisville, MS): $687](median-rent-by-bedrooms-39339.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39339>
+- [Median Rent by Number of Bedrooms in ZIP Code 39350 (Philadelphia, MS): $836](median-rent-by-bedrooms-39350.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39350>
+- [Median Rent by Number of Bedrooms in ZIP Code 39401 (Hattiesburg, MS): $948](median-rent-by-bedrooms-39401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39401>
+- [Median Rent by Number of Bedrooms in ZIP Code 39426 (Carriere, MS): $900](median-rent-by-bedrooms-39426.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39426>
+- [Median Rent by Number of Bedrooms in ZIP Code 39452 (Lucedale, MS): $853](median-rent-by-bedrooms-39452.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39452>
+- [Median Rent by Number of Bedrooms in ZIP Code 39470 (Poplarville, MS): $897](median-rent-by-bedrooms-39470.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39470>
+- [Median Rent by Number of Bedrooms in ZIP Code 39507 (Gulfport, MS): $1,225](median-rent-by-bedrooms-39507.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39507>
+- [Median Rent by Number of Bedrooms in ZIP Code 39560 (Long Beach, MS): $1,201](median-rent-by-bedrooms-39560.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39560>
+- [Median Rent by Number of Bedrooms in ZIP Code 39702 (Columbus, MS): $944](median-rent-by-bedrooms-39702.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/39702>
+- [Median Rent by Number of Bedrooms in ZIP Code 40031 (La Grange, KY): $1,092](median-rent-by-bedrooms-40031.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40031>
+- [Median Rent by Number of Bedrooms in ZIP Code 40160 (Radcliff, KY): $942](median-rent-by-bedrooms-40160.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40160>
+- [Median Rent by Number of Bedrooms in ZIP Code 40206 (Louisville, KY): $1,187](median-rent-by-bedrooms-40206.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40206>
+- [Median Rent by Number of Bedrooms in ZIP Code 40229 (Louisville, KY): $1,301](median-rent-by-bedrooms-40229.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40229>
+- [Median Rent by Number of Bedrooms in ZIP Code 40504 (Lexington, KY): $970](median-rent-by-bedrooms-40504.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40504>
+- [Median Rent by Number of Bedrooms in ZIP Code 40511 (Lexington, KY): $1,302](median-rent-by-bedrooms-40511.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40511>
+- [Median Rent by Number of Bedrooms in ZIP Code 40517 (Lexington, KY): $1,136](median-rent-by-bedrooms-40517.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/40517>
+- [Median Rent by Number of Bedrooms in ZIP Code 41005 (Burlington, KY): $1,466](median-rent-by-bedrooms-41005.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/41005>
+- [Median Rent by Number of Bedrooms in ZIP Code 41011 (Covington, KY): $1,088](median-rent-by-bedrooms-41011.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/41011>
+- [Median Rent by Number of Bedrooms in ZIP Code 41018 (Erlanger, KY): $1,027](median-rent-by-bedrooms-41018.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/41018>
+- [Median Rent by Number of Bedrooms in ZIP Code 41042 (Florence, KY): $1,351](median-rent-by-bedrooms-41042.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/41042>
+- [Median Rent by Number of Bedrooms in ZIP Code 41051 (Independence, KY): $1,291](median-rent-by-bedrooms-41051.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/41051>
+- [Median Rent by Number of Bedrooms in ZIP Code 41102 (Ashland, KY): $795](median-rent-by-bedrooms-41102.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/41102>
+- [Median Rent by Number of Bedrooms in ZIP Code 42003 (Paducah, KY): $740](median-rent-by-bedrooms-42003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/42003>
+- [Median Rent by Number of Bedrooms in ZIP Code 42101 (Bowling Green, KY): $950](median-rent-by-bedrooms-42101.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/42101>
+- [Median Rent by Number of Bedrooms in ZIP Code 42141 (Glasgow, KY): $857](median-rent-by-bedrooms-42141.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/42141>
+- [Median Rent by Number of Bedrooms in ZIP Code 42718 (Campbellsville, KY): $723](median-rent-by-bedrooms-42718.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/42718>
+- [Median Rent by Number of Bedrooms in ZIP Code 43016 (Dublin, OH): $1,570](median-rent-by-bedrooms-43016.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43016>
+- [Median Rent by Number of Bedrooms in ZIP Code 43017 (Dublin, OH): $1,662](median-rent-by-bedrooms-43017.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43017>
+- [Median Rent by Number of Bedrooms in ZIP Code 43040 (Marysville, OH): $1,231](median-rent-by-bedrooms-43040.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43040>
+- [Median Rent by Number of Bedrooms in ZIP Code 43068 (Reynoldsburg, OH): $1,262](median-rent-by-bedrooms-43068.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43068>
+- [Median Rent by Number of Bedrooms in ZIP Code 43123 (Grove City, OH): $1,341](median-rent-by-bedrooms-43123.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43123>
+- [Median Rent by Number of Bedrooms in ZIP Code 43130 (Lancaster, OH): $1,109](median-rent-by-bedrooms-43130.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43130>
+- [Median Rent by Number of Bedrooms in ZIP Code 43207 (Columbus, OH): $1,161](median-rent-by-bedrooms-43207.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43207>
+- [Median Rent by Number of Bedrooms in ZIP Code 43221 (Columbus, OH): $1,501](median-rent-by-bedrooms-43221.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43221>
+- [Median Rent by Number of Bedrooms in ZIP Code 43229 (Columbus, OH): $1,142](median-rent-by-bedrooms-43229.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43229>
+- [Median Rent by Number of Bedrooms in ZIP Code 43232 (Columbus, OH): $1,119](median-rent-by-bedrooms-43232.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43232>
+- [Median Rent by Number of Bedrooms in ZIP Code 43302 (Marion, OH): $865](median-rent-by-bedrooms-43302.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43302>
+- [Median Rent by Number of Bedrooms in ZIP Code 43701 (Zanesville, OH): $826](median-rent-by-bedrooms-43701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/43701>
+- [Median Rent by Number of Bedrooms in ZIP Code 44035 (Elyria, OH): $924](median-rent-by-bedrooms-44035.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/44035>
+- [Median Rent by Number of Bedrooms in ZIP Code 44107 (Lakewood, OH): $1,070](median-rent-by-bedrooms-44107.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/44107>
+- [Median Rent by Number of Bedrooms in ZIP Code 44118 (Cleveland, OH): $1,305](median-rent-by-bedrooms-44118.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/44118>
+- [Median Rent by Number of Bedrooms in ZIP Code 44224 (Stow, OH): $1,183](median-rent-by-bedrooms-44224.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/44224>
+- [Median Rent by Number of Bedrooms in ZIP Code 44720 (North Canton, OH): $1,032](median-rent-by-bedrooms-44720.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/44720>
+- [Median Rent by Number of Bedrooms in ZIP Code 45013 (Hamilton, OH): $995](median-rent-by-bedrooms-45013.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45013>
+- [Median Rent by Number of Bedrooms in ZIP Code 45044 (Middletown, OH): $1,076](median-rent-by-bedrooms-45044.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45044>
+- [Median Rent by Number of Bedrooms in ZIP Code 45069 (West Chester, OH): $1,672](median-rent-by-bedrooms-45069.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45069>
+- [Median Rent by Number of Bedrooms in ZIP Code 45103 (Batavia, OH): $1,077](median-rent-by-bedrooms-45103.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45103>
+- [Median Rent by Number of Bedrooms in ZIP Code 45140 (Loveland, OH): $1,478](median-rent-by-bedrooms-45140.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45140>
+- [Median Rent by Number of Bedrooms in ZIP Code 45324 (Fairborn, OH): $1,001](median-rent-by-bedrooms-45324.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45324>
+- [Median Rent by Number of Bedrooms in ZIP Code 45373 (Troy, OH): $988](median-rent-by-bedrooms-45373.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45373>
+- [Median Rent by Number of Bedrooms in ZIP Code 45601 (Chillicothe, OH): $915](median-rent-by-bedrooms-45601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45601>
+- [Median Rent by Number of Bedrooms in ZIP Code 45701 (Athens, OH): $996](median-rent-by-bedrooms-45701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/45701>
+- [Median Rent by Number of Bedrooms in ZIP Code 46062 (Noblesville, IN): $1,509](median-rent-by-bedrooms-46062.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46062>
+- [Median Rent by Number of Bedrooms in ZIP Code 46074 (Westfield, IN): $1,690](median-rent-by-bedrooms-46074.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46074>
+- [Median Rent by Number of Bedrooms in ZIP Code 46112 (Brownsburg, IN): $1,461](median-rent-by-bedrooms-46112.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46112>
+- [Median Rent by Number of Bedrooms in ZIP Code 46140 (Greenfield, IN): $1,154](median-rent-by-bedrooms-46140.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46140>
+- [Median Rent by Number of Bedrooms in ZIP Code 46168 (Plainfield, IN): $1,491](median-rent-by-bedrooms-46168.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46168>
+- [Median Rent by Number of Bedrooms in ZIP Code 46201 (Indianapolis, IN): $941](median-rent-by-bedrooms-46201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46201>
+- [Median Rent by Number of Bedrooms in ZIP Code 46218 (Indianapolis, IN): $1,094](median-rent-by-bedrooms-46218.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46218>
+- [Median Rent by Number of Bedrooms in ZIP Code 46229 (Indianapolis, IN): $1,069](median-rent-by-bedrooms-46229.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46229>
+- [Median Rent by Number of Bedrooms in ZIP Code 46235 (Indianapolis, IN): $973](median-rent-by-bedrooms-46235.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46235>
+- [Median Rent by Number of Bedrooms in ZIP Code 46239 (Indianapolis, IN): $1,517](median-rent-by-bedrooms-46239.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46239>
+- [Median Rent by Number of Bedrooms in ZIP Code 46254 (Indianapolis, IN): $1,067](median-rent-by-bedrooms-46254.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46254>
+- [Median Rent by Number of Bedrooms in ZIP Code 46307 (Crown Point, IN): $1,391](median-rent-by-bedrooms-46307.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46307>
+- [Median Rent by Number of Bedrooms in ZIP Code 46342 (Hobart, IN): $1,132](median-rent-by-bedrooms-46342.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46342>
+- [Median Rent by Number of Bedrooms in ZIP Code 46360 (Michigan City, IN): $976](median-rent-by-bedrooms-46360.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46360>
+- [Median Rent by Number of Bedrooms in ZIP Code 46383 (Valparaiso, IN): $1,212](median-rent-by-bedrooms-46383.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46383>
+- [Median Rent by Number of Bedrooms in ZIP Code 46410 (Merrillville, IN): $1,270](median-rent-by-bedrooms-46410.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46410>
+- [Median Rent by Number of Bedrooms in ZIP Code 46514 (Elkhart, IN): $1,113](median-rent-by-bedrooms-46514.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46514>
+- [Median Rent by Number of Bedrooms in ZIP Code 46516 (Elkhart, IN): $1,016](median-rent-by-bedrooms-46516.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46516>
+- [Median Rent by Number of Bedrooms in ZIP Code 46544 (Mishawaka, IN): $1,012](median-rent-by-bedrooms-46544.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46544>
+- [Median Rent by Number of Bedrooms in ZIP Code 46614 (South Bend, IN): $925](median-rent-by-bedrooms-46614.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46614>
+- [Median Rent by Number of Bedrooms in ZIP Code 46628 (South Bend, IN): $1,104](median-rent-by-bedrooms-46628.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46628>
+- [Median Rent by Number of Bedrooms in ZIP Code 46815 (Fort Wayne, IN): $979](median-rent-by-bedrooms-46815.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46815>
+- [Median Rent by Number of Bedrooms in ZIP Code 46845 (Fort Wayne, IN): $1,398](median-rent-by-bedrooms-46845.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46845>
+- [Median Rent by Number of Bedrooms in ZIP Code 46901 (Kokomo, IN): $887](median-rent-by-bedrooms-46901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46901>
+- [Median Rent by Number of Bedrooms in ZIP Code 46902 (Kokomo, IN): $955](median-rent-by-bedrooms-46902.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/46902>
+- [Median Rent by Number of Bedrooms in ZIP Code 47274 (Seymour, IN): $1,017](median-rent-by-bedrooms-47274.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47274>
+- [Median Rent by Number of Bedrooms in ZIP Code 47304 (Muncie, IN): $994](median-rent-by-bedrooms-47304.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47304>
+- [Median Rent by Number of Bedrooms in ZIP Code 47362 (New Castle, IN): $786](median-rent-by-bedrooms-47362.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47362>
+- [Median Rent by Number of Bedrooms in ZIP Code 47630 (Newburgh, IN): $1,145](median-rent-by-bedrooms-47630.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47630>
+- [Median Rent by Number of Bedrooms in ZIP Code 47711 (Evansville, IN): $985](median-rent-by-bedrooms-47711.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47711>
+- [Median Rent by Number of Bedrooms in ZIP Code 47802 (Terre Haute, IN): $893](median-rent-by-bedrooms-47802.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47802>
+- [Median Rent by Number of Bedrooms in ZIP Code 47906 (West Lafayette, IN)](median-rent-by-bedrooms-47906.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47906>
+- [Median Rent by Number of Bedrooms in ZIP Code 47909 (Lafayette, IN): $1,127](median-rent-by-bedrooms-47909.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/47909>
+- [Median Rent by Number of Bedrooms in ZIP Code 48021 (Eastpointe, MI): $1,325](median-rent-by-bedrooms-48021.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48021>
+- [Median Rent by Number of Bedrooms in ZIP Code 48035 (Clinton Township, MI)](median-rent-by-bedrooms-48035.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48035>
+- [Median Rent by Number of Bedrooms in ZIP Code 48103 (Ann Arbor, MI): $1,810](median-rent-by-bedrooms-48103.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48103>
+- [Median Rent by Number of Bedrooms in ZIP Code 48127 (Dearborn Heights, MI)](median-rent-by-bedrooms-48127.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48127>
+- [Median Rent by Number of Bedrooms in ZIP Code 48178 (South Lyon, MI): $1,336](median-rent-by-bedrooms-48178.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48178>
+- [Median Rent by Number of Bedrooms in ZIP Code 48180 (Taylor, MI): $1,101](median-rent-by-bedrooms-48180.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48180>
+- [Median Rent by Number of Bedrooms in ZIP Code 48198 (Ypsilanti, MI): $1,276](median-rent-by-bedrooms-48198.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48198>
+- [Median Rent by Number of Bedrooms in ZIP Code 48205 (Detroit, MI): $1,215](median-rent-by-bedrooms-48205.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48205>
+- [Median Rent by Number of Bedrooms in ZIP Code 48219 (Detroit, MI): $1,079](median-rent-by-bedrooms-48219.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48219>
+- [Median Rent by Number of Bedrooms in ZIP Code 48234 (Detroit, MI): $1,015](median-rent-by-bedrooms-48234.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48234>
+- [Median Rent by Number of Bedrooms in ZIP Code 48430 (Fenton, MI): $1,379](median-rent-by-bedrooms-48430.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48430>
+- [Median Rent by Number of Bedrooms in ZIP Code 48601 (Saginaw, MI): $856](median-rent-by-bedrooms-48601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48601>
+- [Median Rent by Number of Bedrooms in ZIP Code 48858 (Mount Pleasant, MI): $913](median-rent-by-bedrooms-48858.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48858>
+- [Median Rent by Number of Bedrooms in ZIP Code 48917 (Lansing, MI): $1,116](median-rent-by-bedrooms-48917.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/48917>
+- [Median Rent by Number of Bedrooms in ZIP Code 49009 (Kalamazoo, MI): $1,137](median-rent-by-bedrooms-49009.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/49009>
+- [Median Rent by Number of Bedrooms in ZIP Code 49341 (Rockford, MI): $1,320](median-rent-by-bedrooms-49341.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/49341>
+- [Median Rent by Number of Bedrooms in ZIP Code 50111 (Grimes, IA): $1,251](median-rent-by-bedrooms-50111.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50111>
+- [Median Rent by Number of Bedrooms in ZIP Code 50208 (Newton, IA): $833](median-rent-by-bedrooms-50208.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50208>
+- [Median Rent by Number of Bedrooms in ZIP Code 50263 (Waukee, IA): $1,386](median-rent-by-bedrooms-50263.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50263>
+- [Median Rent by Number of Bedrooms in ZIP Code 50310 (Des Moines, IA): $1,113](median-rent-by-bedrooms-50310.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50310>
+- [Median Rent by Number of Bedrooms in ZIP Code 50311 (Des Moines, IA): $1,029](median-rent-by-bedrooms-50311.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50311>
+- [Median Rent by Number of Bedrooms in ZIP Code 50312 (Des Moines, IA): $1,074](median-rent-by-bedrooms-50312.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50312>
+- [Median Rent by Number of Bedrooms in ZIP Code 50401 (Mason City, IA): $875](median-rent-by-bedrooms-50401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50401>
+- [Median Rent by Number of Bedrooms in ZIP Code 50588 (Storm Lake, IA): $897](median-rent-by-bedrooms-50588.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50588>
+- [Median Rent by Number of Bedrooms in ZIP Code 50703 (Waterloo, IA): $952](median-rent-by-bedrooms-50703.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/50703>
+- [Median Rent by Number of Bedrooms in ZIP Code 51105 (Sioux City, IA): $859](median-rent-by-bedrooms-51105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/51105>
+- [Median Rent by Number of Bedrooms in ZIP Code 51301 (Spencer, IA): $807](median-rent-by-bedrooms-51301.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/51301>
+- [Median Rent by Number of Bedrooms in ZIP Code 51401 (Carroll, IA): $726](median-rent-by-bedrooms-51401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/51401>
+- [Median Rent by Number of Bedrooms in ZIP Code 52002 (Dubuque, IA): $1,080](median-rent-by-bedrooms-52002.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52002>
+- [Median Rent by Number of Bedrooms in ZIP Code 52240 (Iowa City, IA): $1,047](median-rent-by-bedrooms-52240.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52240>
+- [Median Rent by Number of Bedrooms in ZIP Code 52246 (Iowa City, IA): $1,057](median-rent-by-bedrooms-52246.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52246>
+- [Median Rent by Number of Bedrooms in ZIP Code 52317 (North Liberty, IA)](median-rent-by-bedrooms-52317.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52317>
+- [Median Rent by Number of Bedrooms in ZIP Code 52405 (Cedar Rapids, IA): $1,087](median-rent-by-bedrooms-52405.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52405>
+- [Median Rent by Number of Bedrooms in ZIP Code 52556 (Fairfield, IA): $878](median-rent-by-bedrooms-52556.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52556>
+- [Median Rent by Number of Bedrooms in ZIP Code 52601 (Burlington, IA): $910](median-rent-by-bedrooms-52601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52601>
+- [Median Rent by Number of Bedrooms in ZIP Code 52627 (Fort Madison, IA): $822](median-rent-by-bedrooms-52627.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52627>
+- [Median Rent by Number of Bedrooms in ZIP Code 52722 (Bettendorf, IA): $1,189](median-rent-by-bedrooms-52722.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52722>
+- [Median Rent by Number of Bedrooms in ZIP Code 52732 (Clinton, IA): $793](median-rent-by-bedrooms-52732.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52732>
+- [Median Rent by Number of Bedrooms in ZIP Code 52761 (Muscatine, IA): $973](median-rent-by-bedrooms-52761.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/52761>
+- [Median Rent by Number of Bedrooms in ZIP Code 53081 (Sheboygan, WI): $916](median-rent-by-bedrooms-53081.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53081>
+- [Median Rent by Number of Bedrooms in ZIP Code 53105 (Burlington, WI): $1,079](median-rent-by-bedrooms-53105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53105>
+- [Median Rent by Number of Bedrooms in ZIP Code 53142 (Kenosha, WI): $1,326](median-rent-by-bedrooms-53142.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53142>
+- [Median Rent by Number of Bedrooms in ZIP Code 53189 (Waukesha, WI): $1,206](median-rent-by-bedrooms-53189.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53189>
+- [Median Rent by Number of Bedrooms in ZIP Code 53204 (Milwaukee, WI): $1,004](median-rent-by-bedrooms-53204.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53204>
+- [Median Rent by Number of Bedrooms in ZIP Code 53211 (Milwaukee, WI): $1,287](median-rent-by-bedrooms-53211.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53211>
+- [Median Rent by Number of Bedrooms in ZIP Code 53217 (Milwaukee, WI): $1,591](median-rent-by-bedrooms-53217.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53217>
+- [Median Rent by Number of Bedrooms in ZIP Code 53218 (Milwaukee, WI): $1,067](median-rent-by-bedrooms-53218.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53218>
+- [Median Rent by Number of Bedrooms in ZIP Code 53545 (Janesville, WI): $1,062](median-rent-by-bedrooms-53545.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/53545>
+- [Median Rent by Number of Bedrooms in ZIP Code 54022 (River Falls, WI): $1,109](median-rent-by-bedrooms-54022.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54022>
+- [Median Rent by Number of Bedrooms in ZIP Code 54130 (Kaukauna, WI): $1,058](median-rent-by-bedrooms-54130.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54130>
+- [Median Rent by Number of Bedrooms in ZIP Code 54303 (Green Bay, WI): $888](median-rent-by-bedrooms-54303.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54303>
+- [Median Rent by Number of Bedrooms in ZIP Code 54401 (Wausau, WI): $1,018](median-rent-by-bedrooms-54401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54401>
+- [Median Rent by Number of Bedrooms in ZIP Code 54403 (Wausau, WI): $1,009](median-rent-by-bedrooms-54403.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54403>
+- [Median Rent by Number of Bedrooms in ZIP Code 54449 (Marshfield, WI): $849](median-rent-by-bedrooms-54449.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54449>
+- [Median Rent by Number of Bedrooms in ZIP Code 54481 (Stevens Point, WI): $869](median-rent-by-bedrooms-54481.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54481>
+- [Median Rent by Number of Bedrooms in ZIP Code 54650 (Onalaska, WI): $1,147](median-rent-by-bedrooms-54650.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54650>
+- [Median Rent by Number of Bedrooms in ZIP Code 54751 (Menomonie, WI): $995](median-rent-by-bedrooms-54751.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54751>
+- [Median Rent by Number of Bedrooms in ZIP Code 54880 (Superior, WI): $910](median-rent-by-bedrooms-54880.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54880>
+- [Median Rent by Number of Bedrooms in ZIP Code 54901 (Oshkosh, WI): $962](median-rent-by-bedrooms-54901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54901>
+- [Median Rent by Number of Bedrooms in ZIP Code 54914 (Appleton, WI): $989](median-rent-by-bedrooms-54914.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54914>
+- [Median Rent by Number of Bedrooms in ZIP Code 54952 (Menasha, WI): $969](median-rent-by-bedrooms-54952.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/54952>
+- [Median Rent by Number of Bedrooms in ZIP Code 55016 (Cottage Grove, MN)](median-rent-by-bedrooms-55016.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55016>
+- [Median Rent by Number of Bedrooms in ZIP Code 55024 (Farmington, MN): $1,483](median-rent-by-bedrooms-55024.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55024>
+- [Median Rent by Number of Bedrooms in ZIP Code 55109 (Saint Paul, MN): $1,369](median-rent-by-bedrooms-55109.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55109>
+- [Median Rent by Number of Bedrooms in ZIP Code 55110 (Saint Paul, MN): $1,554](median-rent-by-bedrooms-55110.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55110>
+- [Median Rent by Number of Bedrooms in ZIP Code 55337 (Burnsville, MN): $1,476](median-rent-by-bedrooms-55337.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55337>
+- [Median Rent by Number of Bedrooms in ZIP Code 55372 (Prior Lake, MN): $1,494](median-rent-by-bedrooms-55372.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55372>
+- [Median Rent by Number of Bedrooms in ZIP Code 55414 (Minneapolis, MN): $1,425](median-rent-by-bedrooms-55414.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55414>
+- [Median Rent by Number of Bedrooms in ZIP Code 55417 (Minneapolis, MN): $1,420](median-rent-by-bedrooms-55417.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55417>
+- [Median Rent by Number of Bedrooms in ZIP Code 55422 (Minneapolis, MN): $1,655](median-rent-by-bedrooms-55422.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55422>
+- [Median Rent by Number of Bedrooms in ZIP Code 55423 (Minneapolis, MN): $1,393](median-rent-by-bedrooms-55423.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55423>
+- [Median Rent by Number of Bedrooms in ZIP Code 55428 (Minneapolis, MN): $1,336](median-rent-by-bedrooms-55428.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55428>
+- [Median Rent by Number of Bedrooms in ZIP Code 55429 (Minneapolis, MN): $1,277](median-rent-by-bedrooms-55429.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55429>
+- [Median Rent by Number of Bedrooms in ZIP Code 55448 (Minneapolis, MN): $1,740](median-rent-by-bedrooms-55448.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55448>
+- [Median Rent by Number of Bedrooms in ZIP Code 55811 (Duluth, MN): $1,392](median-rent-by-bedrooms-55811.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55811>
+- [Median Rent by Number of Bedrooms in ZIP Code 55902 (Rochester, MN): $1,703](median-rent-by-bedrooms-55902.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55902>
+- [Median Rent by Number of Bedrooms in ZIP Code 55904 (Rochester, MN): $1,304](median-rent-by-bedrooms-55904.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55904>
+- [Median Rent by Number of Bedrooms in ZIP Code 55912 (Austin, MN): $951](median-rent-by-bedrooms-55912.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/55912>
+- [Median Rent by Number of Bedrooms in ZIP Code 56303 (Saint Cloud, MN): $927](median-rent-by-bedrooms-56303.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/56303>
+- [Median Rent by Number of Bedrooms in ZIP Code 56401 (Brainerd, MN): $883](median-rent-by-bedrooms-56401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/56401>
+- [Median Rent by Number of Bedrooms in ZIP Code 57006 (Brookings, SD): $887](median-rent-by-bedrooms-57006.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57006>
+- [Median Rent by Number of Bedrooms in ZIP Code 57028 (Flandreau, SD): $681](median-rent-by-bedrooms-57028.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57028>
+- [Median Rent by Number of Bedrooms in ZIP Code 57042 (Madison, SD): $963](median-rent-by-bedrooms-57042.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57042>
+- [Median Rent by Number of Bedrooms in ZIP Code 57078 (Yankton, SD): $788](median-rent-by-bedrooms-57078.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57078>
+- [Median Rent by Number of Bedrooms in ZIP Code 57104 (Sioux Falls, SD): $862](median-rent-by-bedrooms-57104.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57104>
+- [Median Rent by Number of Bedrooms in ZIP Code 57105 (Sioux Falls, SD): $953](median-rent-by-bedrooms-57105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57105>
+- [Median Rent by Number of Bedrooms in ZIP Code 57107 (Sioux Falls, SD): $1,092](median-rent-by-bedrooms-57107.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57107>
+- [Median Rent by Number of Bedrooms in ZIP Code 57108 (Sioux Falls, SD): $1,290](median-rent-by-bedrooms-57108.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57108>
+- [Median Rent by Number of Bedrooms in ZIP Code 57262 (Sisseton, SD): $656](median-rent-by-bedrooms-57262.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57262>
+- [Median Rent by Number of Bedrooms in ZIP Code 57401 (Aberdeen, SD): $766](median-rent-by-bedrooms-57401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57401>
+- [Median Rent by Number of Bedrooms in ZIP Code 57580 (Winner, SD): $835](median-rent-by-bedrooms-57580.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57580>
+- [Median Rent by Number of Bedrooms in ZIP Code 57625 (Eagle Butte, SD): $713](median-rent-by-bedrooms-57625.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57625>
+- [Median Rent by Number of Bedrooms in ZIP Code 57701 (Rapid City, SD): $961](median-rent-by-bedrooms-57701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57701>
+- [Median Rent by Number of Bedrooms in ZIP Code 57717 (Belle Fourche, SD): $973](median-rent-by-bedrooms-57717.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57717>
+- [Median Rent by Number of Bedrooms in ZIP Code 57719 (Box Elder, SD): $1,374](median-rent-by-bedrooms-57719.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57719>
+- [Median Rent by Number of Bedrooms in ZIP Code 57730 (Custer, SD): $1,087](median-rent-by-bedrooms-57730.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57730>
+- [Median Rent by Number of Bedrooms in ZIP Code 57747 (Hot Springs, SD): $920](median-rent-by-bedrooms-57747.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57747>
+- [Median Rent by Number of Bedrooms in ZIP Code 57785 (Sturgis, SD): $805](median-rent-by-bedrooms-57785.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/57785>
+- [Median Rent by Number of Bedrooms in ZIP Code 58104 (Fargo, ND): $1,115](median-rent-by-bedrooms-58104.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/58104>
+- [Median Rent by Number of Bedrooms in ZIP Code 58201 (Grand Forks, ND): $987](median-rent-by-bedrooms-58201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/58201>
+- [Median Rent by Number of Bedrooms in ZIP Code 58203 (Grand Forks, ND): $950](median-rent-by-bedrooms-58203.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/58203>
+- [Median Rent by Number of Bedrooms in ZIP Code 58401 (Jamestown, ND): $774](median-rent-by-bedrooms-58401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/58401>
+- [Median Rent by Number of Bedrooms in ZIP Code 59044 (Laurel, MT): $967](median-rent-by-bedrooms-59044.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59044>
+- [Median Rent by Number of Bedrooms in ZIP Code 59068 (Red Lodge, MT): $724](median-rent-by-bedrooms-59068.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59068>
+- [Median Rent by Number of Bedrooms in ZIP Code 59102 (Billings, MT): $1,180](median-rent-by-bedrooms-59102.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59102>
+- [Median Rent by Number of Bedrooms in ZIP Code 59105 (Billings, MT): $1,294](median-rent-by-bedrooms-59105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59105>
+- [Median Rent by Number of Bedrooms in ZIP Code 59201 (Wolf Point, MT): $732](median-rent-by-bedrooms-59201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59201>
+- [Median Rent by Number of Bedrooms in ZIP Code 59270 (Sidney, MT): $938](median-rent-by-bedrooms-59270.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59270>
+- [Median Rent by Number of Bedrooms in ZIP Code 59301 (Miles City, MT): $897](median-rent-by-bedrooms-59301.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59301>
+- [Median Rent by Number of Bedrooms in ZIP Code 59401 (Great Falls, MT): $824](median-rent-by-bedrooms-59401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59401>
+- [Median Rent by Number of Bedrooms in ZIP Code 59404 (Great Falls, MT): $1,176](median-rent-by-bedrooms-59404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59404>
+- [Median Rent by Number of Bedrooms in ZIP Code 59405 (Great Falls, MT): $965](median-rent-by-bedrooms-59405.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59405>
+- [Median Rent by Number of Bedrooms in ZIP Code 59417 (Browning, MT): $474](median-rent-by-bedrooms-59417.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59417>
+- [Median Rent by Number of Bedrooms in ZIP Code 59602 (Helena, MT): $1,464](median-rent-by-bedrooms-59602.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59602>
+- [Median Rent by Number of Bedrooms in ZIP Code 59714 (Belgrade, MT): $1,794](median-rent-by-bedrooms-59714.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59714>
+- [Median Rent by Number of Bedrooms in ZIP Code 59801 (Missoula, MT): $1,124](median-rent-by-bedrooms-59801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59801>
+- [Median Rent by Number of Bedrooms in ZIP Code 59802 (Missoula, MT): $1,099](median-rent-by-bedrooms-59802.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59802>
+- [Median Rent by Number of Bedrooms in ZIP Code 59840 (Hamilton, MT): $1,033](median-rent-by-bedrooms-59840.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59840>
+- [Median Rent by Number of Bedrooms in ZIP Code 59912 (Columbia Falls, MT)](median-rent-by-bedrooms-59912.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59912>
+- [Median Rent by Number of Bedrooms in ZIP Code 59923 (Libby, MT): $665](median-rent-by-bedrooms-59923.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/59923>
+- [Median Rent by Number of Bedrooms in ZIP Code 60016 (Des Plaines, IL): $1,558](median-rent-by-bedrooms-60016.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60016>
+- [Median Rent by Number of Bedrooms in ZIP Code 60047 (Lake Zurich, IL): $1,930](median-rent-by-bedrooms-60047.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60047>
+- [Median Rent by Number of Bedrooms in ZIP Code 60073 (Round Lake, IL): $1,615](median-rent-by-bedrooms-60073.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60073>
+- [Median Rent by Number of Bedrooms in ZIP Code 60089 (Buffalo Grove, IL)](median-rent-by-bedrooms-60089.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60089>
+- [Median Rent by Number of Bedrooms in ZIP Code 60126 (Elmhurst, IL): $1,983](median-rent-by-bedrooms-60126.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60126>
+- [Median Rent by Number of Bedrooms in ZIP Code 60188 (Carol Stream, IL): $1,529](median-rent-by-bedrooms-60188.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60188>
+- [Median Rent by Number of Bedrooms in ZIP Code 60193 (Schaumburg, IL): $1,750](median-rent-by-bedrooms-60193.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60193>
+- [Median Rent by Number of Bedrooms in ZIP Code 60411 (Chicago Heights, IL)](median-rent-by-bedrooms-60411.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60411>
+- [Median Rent by Number of Bedrooms in ZIP Code 60435 (Joliet, IL): $1,168](median-rent-by-bedrooms-60435.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60435>
+- [Median Rent by Number of Bedrooms in ZIP Code 60440 (Bolingbrook, IL): $1,695](median-rent-by-bedrooms-60440.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60440>
+- [Median Rent by Number of Bedrooms in ZIP Code 60543 (Oswego, IL): $1,616](median-rent-by-bedrooms-60543.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60543>
+- [Median Rent by Number of Bedrooms in ZIP Code 60564 (Naperville, IL): $2,217](median-rent-by-bedrooms-60564.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60564>
+- [Median Rent by Number of Bedrooms in ZIP Code 60565 (Naperville, IL): $1,784](median-rent-by-bedrooms-60565.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60565>
+- [Median Rent by Number of Bedrooms in ZIP Code 60620 (Chicago, IL): $1,122](median-rent-by-bedrooms-60620.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60620>
+- [Median Rent by Number of Bedrooms in ZIP Code 60637 (Chicago, IL): $1,187](median-rent-by-bedrooms-60637.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60637>
+- [Median Rent by Number of Bedrooms in ZIP Code 60639 (Chicago, IL): $1,270](median-rent-by-bedrooms-60639.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60639>
+- [Median Rent by Number of Bedrooms in ZIP Code 60643 (Chicago, IL): $1,410](median-rent-by-bedrooms-60643.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60643>
+- [Median Rent by Number of Bedrooms in ZIP Code 60647 (Chicago, IL): $1,774](median-rent-by-bedrooms-60647.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60647>
+- [Median Rent by Number of Bedrooms in ZIP Code 60649 (Chicago, IL): $1,107](median-rent-by-bedrooms-60649.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60649>
+- [Median Rent by Number of Bedrooms in ZIP Code 60657 (Chicago, IL): $1,869](median-rent-by-bedrooms-60657.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60657>
+- [Median Rent by Number of Bedrooms in ZIP Code 60707 (Elmwood Park, IL): $1,333](median-rent-by-bedrooms-60707.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/60707>
+- [Median Rent by Number of Bedrooms in ZIP Code 62040 (Granite City, IL): $910](median-rent-by-bedrooms-62040.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/62040>
+- [Median Rent by Number of Bedrooms in ZIP Code 63010 (Arnold, MO): $1,088](median-rent-by-bedrooms-63010.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63010>
+- [Median Rent by Number of Bedrooms in ZIP Code 63021 (Ballwin, MO): $1,423](median-rent-by-bedrooms-63021.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63021>
+- [Median Rent by Number of Bedrooms in ZIP Code 63033 (Florissant, MO): $1,206](median-rent-by-bedrooms-63033.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63033>
+- [Median Rent by Number of Bedrooms in ZIP Code 63090 (Washington, MO): $881](median-rent-by-bedrooms-63090.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63090>
+- [Median Rent by Number of Bedrooms in ZIP Code 63109 (Saint Louis, MO): $971](median-rent-by-bedrooms-63109.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63109>
+- [Median Rent by Number of Bedrooms in ZIP Code 63114 (Saint Louis, MO): $1,096](median-rent-by-bedrooms-63114.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63114>
+- [Median Rent by Number of Bedrooms in ZIP Code 63125 (Saint Louis, MO): $957](median-rent-by-bedrooms-63125.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63125>
+- [Median Rent by Number of Bedrooms in ZIP Code 63129 (Saint Louis, MO): $1,108](median-rent-by-bedrooms-63129.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63129>
+- [Median Rent by Number of Bedrooms in ZIP Code 63303 (Saint Charles, MO)](median-rent-by-bedrooms-63303.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/63303>
+- [Median Rent by Number of Bedrooms in ZIP Code 64055 (Independence, MO): $1,166](median-rent-by-bedrooms-64055.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64055>
+- [Median Rent by Number of Bedrooms in ZIP Code 64068 (Liberty, MO): $1,158](median-rent-by-bedrooms-64068.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64068>
+- [Median Rent by Number of Bedrooms in ZIP Code 64086 (Lees Summit, MO): $1,359](median-rent-by-bedrooms-64086.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64086>
+- [Median Rent by Number of Bedrooms in ZIP Code 64133 (Kansas City, MO): $1,217](median-rent-by-bedrooms-64133.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64133>
+- [Median Rent by Number of Bedrooms in ZIP Code 64157 (Kansas City, MO): $2,169](median-rent-by-bedrooms-64157.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64157>
+- [Median Rent by Number of Bedrooms in ZIP Code 64836 (Carthage, MO): $968](median-rent-by-bedrooms-64836.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64836>
+- [Median Rent by Number of Bedrooms in ZIP Code 64850 (Neosho, MO): $774](median-rent-by-bedrooms-64850.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/64850>
+- [Median Rent by Number of Bedrooms in ZIP Code 65101 (Jefferson City, MO): $791](median-rent-by-bedrooms-65101.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/65101>
+- [Median Rent by Number of Bedrooms in ZIP Code 65203 (Columbia, MO): $1,077](median-rent-by-bedrooms-65203.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/65203>
+- [Median Rent by Number of Bedrooms in ZIP Code 65536 (Lebanon, MO): $824](median-rent-by-bedrooms-65536.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/65536>
+- [Median Rent by Number of Bedrooms in ZIP Code 65804 (Springfield, MO): $960](median-rent-by-bedrooms-65804.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/65804>
+- [Median Rent by Number of Bedrooms in ZIP Code 66002 (Atchison, KS): $747](median-rent-by-bedrooms-66002.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66002>
+- [Median Rent by Number of Bedrooms in ZIP Code 66047 (Lawrence, KS): $1,147](median-rent-by-bedrooms-66047.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66047>
+- [Median Rent by Number of Bedrooms in ZIP Code 66049 (Lawrence, KS): $1,183](median-rent-by-bedrooms-66049.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66049>
+- [Median Rent by Number of Bedrooms in ZIP Code 66071 (Paola, KS): $1,092](median-rent-by-bedrooms-66071.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66071>
+- [Median Rent by Number of Bedrooms in ZIP Code 66112 (Kansas City, KS): $1,153](median-rent-by-bedrooms-66112.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66112>
+- [Median Rent by Number of Bedrooms in ZIP Code 66202 (Mission, KS): $1,243](median-rent-by-bedrooms-66202.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66202>
+- [Median Rent by Number of Bedrooms in ZIP Code 66203 (Shawnee, KS): $1,244](median-rent-by-bedrooms-66203.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66203>
+- [Median Rent by Number of Bedrooms in ZIP Code 66207 (Overland Park, KS)](median-rent-by-bedrooms-66207.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66207>
+- [Median Rent by Number of Bedrooms in ZIP Code 66208 (Prairie Village, KS)](median-rent-by-bedrooms-66208.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66208>
+- [Median Rent by Number of Bedrooms in ZIP Code 66215 (Lenexa, KS): $1,406](median-rent-by-bedrooms-66215.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66215>
+- [Median Rent by Number of Bedrooms in ZIP Code 66216 (Shawnee, KS): $1,484](median-rent-by-bedrooms-66216.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66216>
+- [Median Rent by Number of Bedrooms in ZIP Code 66502 (Manhattan, KS): $949](median-rent-by-bedrooms-66502.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66502>
+- [Median Rent by Number of Bedrooms in ZIP Code 66503 (Manhattan, KS): $1,225](median-rent-by-bedrooms-66503.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66503>
+- [Median Rent by Number of Bedrooms in ZIP Code 66604 (Topeka, KS): $1,082](median-rent-by-bedrooms-66604.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66604>
+- [Median Rent by Number of Bedrooms in ZIP Code 66605 (Topeka, KS): $884](median-rent-by-bedrooms-66605.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66605>
+- [Median Rent by Number of Bedrooms in ZIP Code 66762 (Pittsburg, KS): $861](median-rent-by-bedrooms-66762.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/66762>
+- [Median Rent by Number of Bedrooms in ZIP Code 67005 (Arkansas City, KS): $807](median-rent-by-bedrooms-67005.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67005>
+- [Median Rent by Number of Bedrooms in ZIP Code 67010 (Augusta, KS): $871](median-rent-by-bedrooms-67010.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67010>
+- [Median Rent by Number of Bedrooms in ZIP Code 67204 (Wichita, KS): $1,064](median-rent-by-bedrooms-67204.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67204>
+- [Median Rent by Number of Bedrooms in ZIP Code 67205 (Wichita, KS): $1,286](median-rent-by-bedrooms-67205.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67205>
+- [Median Rent by Number of Bedrooms in ZIP Code 67209 (Wichita, KS): $939](median-rent-by-bedrooms-67209.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67209>
+- [Median Rent by Number of Bedrooms in ZIP Code 67216 (Wichita, KS): $894](median-rent-by-bedrooms-67216.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67216>
+- [Median Rent by Number of Bedrooms in ZIP Code 67218 (Wichita, KS): $905](median-rent-by-bedrooms-67218.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67218>
+- [Median Rent by Number of Bedrooms in ZIP Code 67226 (Wichita, KS): $1,202](median-rent-by-bedrooms-67226.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67226>
+- [Median Rent by Number of Bedrooms in ZIP Code 67301 (Independence, KS): $790](median-rent-by-bedrooms-67301.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67301>
+- [Median Rent by Number of Bedrooms in ZIP Code 67401 (Salina, KS): $960](median-rent-by-bedrooms-67401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67401>
+- [Median Rent by Number of Bedrooms in ZIP Code 67460 (Mcpherson, KS): $935](median-rent-by-bedrooms-67460.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67460>
+- [Median Rent by Number of Bedrooms in ZIP Code 67501 (Hutchinson, KS): $859](median-rent-by-bedrooms-67501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67501>
+- [Median Rent by Number of Bedrooms in ZIP Code 67846 (Garden City, KS): $1,051](median-rent-by-bedrooms-67846.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/67846>
+- [Median Rent by Number of Bedrooms in ZIP Code 68025 (Fremont, NE): $1,068](median-rent-by-bedrooms-68025.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68025>
+- [Median Rent by Number of Bedrooms in ZIP Code 68048 (Plattsmouth, NE): $947](median-rent-by-bedrooms-68048.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68048>
+- [Median Rent by Number of Bedrooms in ZIP Code 68106 (Omaha, NE): $1,277](median-rent-by-bedrooms-68106.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68106>
+- [Median Rent by Number of Bedrooms in ZIP Code 68110 (Omaha, NE): $960](median-rent-by-bedrooms-68110.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68110>
+- [Median Rent by Number of Bedrooms in ZIP Code 68114 (Omaha, NE): $1,227](median-rent-by-bedrooms-68114.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68114>
+- [Median Rent by Number of Bedrooms in ZIP Code 68118 (Omaha, NE): $1,754](median-rent-by-bedrooms-68118.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68118>
+- [Median Rent by Number of Bedrooms in ZIP Code 68130 (Omaha, NE): $1,605](median-rent-by-bedrooms-68130.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68130>
+- [Median Rent by Number of Bedrooms in ZIP Code 68135 (Omaha, NE): $1,764](median-rent-by-bedrooms-68135.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68135>
+- [Median Rent by Number of Bedrooms in ZIP Code 68137 (Omaha, NE): $1,400](median-rent-by-bedrooms-68137.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68137>
+- [Median Rent by Number of Bedrooms in ZIP Code 68138 (Omaha, NE): $1,242](median-rent-by-bedrooms-68138.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68138>
+- [Median Rent by Number of Bedrooms in ZIP Code 68154 (Omaha, NE): $1,220](median-rent-by-bedrooms-68154.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68154>
+- [Median Rent by Number of Bedrooms in ZIP Code 68310 (Beatrice, NE): $761](median-rent-by-bedrooms-68310.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68310>
+- [Median Rent by Number of Bedrooms in ZIP Code 68410 (Nebraska City, NE): $953](median-rent-by-bedrooms-68410.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68410>
+- [Median Rent by Number of Bedrooms in ZIP Code 68503 (Lincoln, NE): $1,023](median-rent-by-bedrooms-68503.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68503>
+- [Median Rent by Number of Bedrooms in ZIP Code 68528 (Lincoln, NE): $1,351](median-rent-by-bedrooms-68528.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68528>
+- [Median Rent by Number of Bedrooms in ZIP Code 68803 (Grand Island, NE): $927](median-rent-by-bedrooms-68803.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68803>
+- [Median Rent by Number of Bedrooms in ZIP Code 68845 (Kearney, NE): $931](median-rent-by-bedrooms-68845.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68845>
+- [Median Rent by Number of Bedrooms in ZIP Code 68847 (Kearney, NE): $976](median-rent-by-bedrooms-68847.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68847>
+- [Median Rent by Number of Bedrooms in ZIP Code 68850 (Lexington, NE): $963](median-rent-by-bedrooms-68850.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68850>
+- [Median Rent by Number of Bedrooms in ZIP Code 68901 (Hastings, NE): $858](median-rent-by-bedrooms-68901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68901>
+- [Median Rent by Number of Bedrooms in ZIP Code 68949 (Holdrege, NE): $810](median-rent-by-bedrooms-68949.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/68949>
+- [Median Rent by Number of Bedrooms in ZIP Code 69341 (Gering, NE): $826](median-rent-by-bedrooms-69341.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/69341>
+- [Median Rent by Number of Bedrooms in ZIP Code 70003 (Metairie, LA): $1,222](median-rent-by-bedrooms-70003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70003>
+- [Median Rent by Number of Bedrooms in ZIP Code 70005 (Metairie, LA): $1,178](median-rent-by-bedrooms-70005.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70005>
+- [Median Rent by Number of Bedrooms in ZIP Code 70056 (Gretna, LA): $1,219](median-rent-by-bedrooms-70056.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70056>
+- [Median Rent by Number of Bedrooms in ZIP Code 70065 (Kenner, LA): $1,161](median-rent-by-bedrooms-70065.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70065>
+- [Median Rent by Number of Bedrooms in ZIP Code 70068 (La Place, LA): $1,378](median-rent-by-bedrooms-70068.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70068>
+- [Median Rent by Number of Bedrooms in ZIP Code 70072 (Marrero, LA): $1,138](median-rent-by-bedrooms-70072.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70072>
+- [Median Rent by Number of Bedrooms in ZIP Code 70094 (Westwego, LA): $1,186](median-rent-by-bedrooms-70094.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70094>
+- [Median Rent by Number of Bedrooms in ZIP Code 70119 (New Orleans, LA): $1,354](median-rent-by-bedrooms-70119.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70119>
+- [Median Rent by Number of Bedrooms in ZIP Code 70128 (New Orleans, LA): $1,182](median-rent-by-bedrooms-70128.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70128>
+- [Median Rent by Number of Bedrooms in ZIP Code 70471 (Mandeville, LA): $1,310](median-rent-by-bedrooms-70471.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70471>
+- [Median Rent by Number of Bedrooms in ZIP Code 70503 (Lafayette, LA): $1,150](median-rent-by-bedrooms-70503.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70503>
+- [Median Rent by Number of Bedrooms in ZIP Code 70510 (Abbeville, LA): $823](median-rent-by-bedrooms-70510.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70510>
+- [Median Rent by Number of Bedrooms in ZIP Code 70560 (New Iberia, LA): $881](median-rent-by-bedrooms-70560.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70560>
+- [Median Rent by Number of Bedrooms in ZIP Code 70592 (Youngsville, LA): $893](median-rent-by-bedrooms-70592.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70592>
+- [Median Rent by Number of Bedrooms in ZIP Code 70605 (Lake Charles, LA): $1,309](median-rent-by-bedrooms-70605.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70605>
+- [Median Rent by Number of Bedrooms in ZIP Code 70769 (Prairieville, LA): $1,324](median-rent-by-bedrooms-70769.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70769>
+- [Median Rent by Number of Bedrooms in ZIP Code 70791 (Zachary, LA): $1,439](median-rent-by-bedrooms-70791.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70791>
+- [Median Rent by Number of Bedrooms in ZIP Code 70802 (Baton Rouge, LA): $973](median-rent-by-bedrooms-70802.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70802>
+- [Median Rent by Number of Bedrooms in ZIP Code 70806 (Baton Rouge, LA): $1,034](median-rent-by-bedrooms-70806.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70806>
+- [Median Rent by Number of Bedrooms in ZIP Code 70808 (Baton Rouge, LA): $1,352](median-rent-by-bedrooms-70808.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70808>
+- [Median Rent by Number of Bedrooms in ZIP Code 70809 (Baton Rouge, LA): $1,437](median-rent-by-bedrooms-70809.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70809>
+- [Median Rent by Number of Bedrooms in ZIP Code 70810 (Baton Rouge, LA): $1,400](median-rent-by-bedrooms-70810.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70810>
+- [Median Rent by Number of Bedrooms in ZIP Code 70815 (Baton Rouge, LA): $1,021](median-rent-by-bedrooms-70815.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/70815>
+- [Median Rent by Number of Bedrooms in ZIP Code 71107 (Shreveport, LA): $958](median-rent-by-bedrooms-71107.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/71107>
+- [Median Rent by Number of Bedrooms in ZIP Code 71201 (Monroe, LA): $950](median-rent-by-bedrooms-71201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/71201>
+- [Median Rent by Number of Bedrooms in ZIP Code 71291 (West Monroe, LA): $1,014](median-rent-by-bedrooms-71291.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/71291>
+- [Median Rent by Number of Bedrooms in ZIP Code 71303 (Alexandria, LA): $1,141](median-rent-by-bedrooms-71303.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/71303>
+- [Median Rent by Number of Bedrooms in ZIP Code 71601 (Pine Bluff, AR): $828](median-rent-by-bedrooms-71601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/71601>
+- [Median Rent by Number of Bedrooms in ZIP Code 71730 (El Dorado, AR): $859](median-rent-by-bedrooms-71730.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/71730>
+- [Median Rent by Number of Bedrooms in ZIP Code 72012 (Beebe, AR): $787](median-rent-by-bedrooms-72012.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72012>
+- [Median Rent by Number of Bedrooms in ZIP Code 72015 (Benton, AR): $1,089](median-rent-by-bedrooms-72015.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72015>
+- [Median Rent by Number of Bedrooms in ZIP Code 72023 (Cabot, AR): $1,103](median-rent-by-bedrooms-72023.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72023>
+- [Median Rent by Number of Bedrooms in ZIP Code 72032 (Conway, AR): $992](median-rent-by-bedrooms-72032.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72032>
+- [Median Rent by Number of Bedrooms in ZIP Code 72086 (Lonoke, AR): $919](median-rent-by-bedrooms-72086.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72086>
+- [Median Rent by Number of Bedrooms in ZIP Code 72143 (Searcy, AR): $904](median-rent-by-bedrooms-72143.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72143>
+- [Median Rent by Number of Bedrooms in ZIP Code 72150 (Sheridan, AR): $793](median-rent-by-bedrooms-72150.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72150>
+- [Median Rent by Number of Bedrooms in ZIP Code 72204 (Little Rock, AR): $1,064](median-rent-by-bedrooms-72204.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72204>
+- [Median Rent by Number of Bedrooms in ZIP Code 72205 (Little Rock, AR): $1,115](median-rent-by-bedrooms-72205.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72205>
+- [Median Rent by Number of Bedrooms in ZIP Code 72223 (Little Rock, AR): $1,365](median-rent-by-bedrooms-72223.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72223>
+- [Median Rent by Number of Bedrooms in ZIP Code 72315 (Blytheville, AR): $855](median-rent-by-bedrooms-72315.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72315>
+- [Median Rent by Number of Bedrooms in ZIP Code 72364 (Marion, AR): $1,100](median-rent-by-bedrooms-72364.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72364>
+- [Median Rent by Number of Bedrooms in ZIP Code 72404 (Jonesboro, AR): $946](median-rent-by-bedrooms-72404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72404>
+- [Median Rent by Number of Bedrooms in ZIP Code 72450 (Paragould, AR): $914](median-rent-by-bedrooms-72450.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72450>
+- [Median Rent by Number of Bedrooms in ZIP Code 72455 (Pocahontas, AR): $692](median-rent-by-bedrooms-72455.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72455>
+- [Median Rent by Number of Bedrooms in ZIP Code 72714 (Bella Vista, AR): $1,338](median-rent-by-bedrooms-72714.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72714>
+- [Median Rent by Number of Bedrooms in ZIP Code 72802 (Russellville, AR): $888](median-rent-by-bedrooms-72802.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72802>
+- [Median Rent by Number of Bedrooms in ZIP Code 72921 (Alma, AR): $949](median-rent-by-bedrooms-72921.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/72921>
+- [Median Rent by Number of Bedrooms in ZIP Code 73003 (Edmond, OK): $1,382](median-rent-by-bedrooms-73003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73003>
+- [Median Rent by Number of Bedrooms in ZIP Code 73008 (Bethany, OK): $1,071](median-rent-by-bedrooms-73008.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73008>
+- [Median Rent by Number of Bedrooms in ZIP Code 73012 (Edmond, OK): $1,826](median-rent-by-bedrooms-73012.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73012>
+- [Median Rent by Number of Bedrooms in ZIP Code 73020 (Choctaw, OK): $1,406](median-rent-by-bedrooms-73020.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73020>
+- [Median Rent by Number of Bedrooms in ZIP Code 73034 (Edmond, OK): $1,194](median-rent-by-bedrooms-73034.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73034>
+- [Median Rent by Number of Bedrooms in ZIP Code 73036 (El Reno, OK): $972](median-rent-by-bedrooms-73036.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73036>
+- [Median Rent by Number of Bedrooms in ZIP Code 73107 (Oklahoma City, OK)](median-rent-by-bedrooms-73107.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73107>
+- [Median Rent by Number of Bedrooms in ZIP Code 73112 (Oklahoma City, OK)](median-rent-by-bedrooms-73112.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73112>
+- [Median Rent by Number of Bedrooms in ZIP Code 73115 (Oklahoma City, OK)](median-rent-by-bedrooms-73115.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73115>
+- [Median Rent by Number of Bedrooms in ZIP Code 73119 (Oklahoma City, OK): $949](median-rent-by-bedrooms-73119.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73119>
+- [Median Rent by Number of Bedrooms in ZIP Code 73129 (Oklahoma City, OK): $939](median-rent-by-bedrooms-73129.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73129>
+- [Median Rent by Number of Bedrooms in ZIP Code 73159 (Oklahoma City, OK)](median-rent-by-bedrooms-73159.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73159>
+- [Median Rent by Number of Bedrooms in ZIP Code 73170 (Oklahoma City, OK)](median-rent-by-bedrooms-73170.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73170>
+- [Median Rent by Number of Bedrooms in ZIP Code 73501 (Lawton, OK): $863](median-rent-by-bedrooms-73501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73501>
+- [Median Rent by Number of Bedrooms in ZIP Code 73505 (Lawton, OK): $952](median-rent-by-bedrooms-73505.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73505>
+- [Median Rent by Number of Bedrooms in ZIP Code 73521 (Altus, OK): $861](median-rent-by-bedrooms-73521.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73521>
+- [Median Rent by Number of Bedrooms in ZIP Code 73701 (Enid, OK): $816](median-rent-by-bedrooms-73701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/73701>
+- [Median Rent by Number of Bedrooms in ZIP Code 74008 (Bixby, OK): $1,365](median-rent-by-bedrooms-74008.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74008>
+- [Median Rent by Number of Bedrooms in ZIP Code 74012 (Broken Arrow, OK): $1,297](median-rent-by-bedrooms-74012.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74012>
+- [Median Rent by Number of Bedrooms in ZIP Code 74014 (Broken Arrow, OK): $1,483](median-rent-by-bedrooms-74014.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74014>
+- [Median Rent by Number of Bedrooms in ZIP Code 74017 (Claremore, OK): $1,029](median-rent-by-bedrooms-74017.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74017>
+- [Median Rent by Number of Bedrooms in ZIP Code 74019 (Claremore, OK): $997](median-rent-by-bedrooms-74019.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74019>
+- [Median Rent by Number of Bedrooms in ZIP Code 74055 (Owasso, OK): $1,268](median-rent-by-bedrooms-74055.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74055>
+- [Median Rent by Number of Bedrooms in ZIP Code 74063 (Sand Springs, OK): $996](median-rent-by-bedrooms-74063.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74063>
+- [Median Rent by Number of Bedrooms in ZIP Code 74105 (Tulsa, OK): $992](median-rent-by-bedrooms-74105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74105>
+- [Median Rent by Number of Bedrooms in ZIP Code 74112 (Tulsa, OK): $1,095](median-rent-by-bedrooms-74112.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74112>
+- [Median Rent by Number of Bedrooms in ZIP Code 74146 (Tulsa, OK): $861](median-rent-by-bedrooms-74146.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74146>
+- [Median Rent by Number of Bedrooms in ZIP Code 74464 (Tahlequah, OK): $833](median-rent-by-bedrooms-74464.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74464>
+- [Median Rent by Number of Bedrooms in ZIP Code 74701 (Durant, OK): $962](median-rent-by-bedrooms-74701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74701>
+- [Median Rent by Number of Bedrooms in ZIP Code 74801 (Shawnee, OK): $875](median-rent-by-bedrooms-74801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74801>
+- [Median Rent by Number of Bedrooms in ZIP Code 74804 (Shawnee, OK): $1,013](median-rent-by-bedrooms-74804.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74804>
+- [Median Rent by Number of Bedrooms in ZIP Code 74820 (Ada, OK): $891](median-rent-by-bedrooms-74820.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/74820>
+- [Median Rent by Number of Bedrooms in ZIP Code 75052 (Grand Prairie, TX)](median-rent-by-bedrooms-75052.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/75052>
+- [Median Rent by Number of Bedrooms in ZIP Code 75070 (Mckinney, TX): $1,858](median-rent-by-bedrooms-75070.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/75070>
+- [Median Rent by Number of Bedrooms in ZIP Code 75098 (Wylie, TX): $2,182](median-rent-by-bedrooms-75098.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/75098>
+- [Median Rent by Number of Bedrooms in ZIP Code 75211 (Dallas, TX): $1,292](median-rent-by-bedrooms-75211.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/75211>
+- [Median Rent by Number of Bedrooms in ZIP Code 75217 (Dallas, TX): $1,248](median-rent-by-bedrooms-75217.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/75217>
+- [Median Rent by Number of Bedrooms in ZIP Code 76028 (Burleson, TX): $1,677](median-rent-by-bedrooms-76028.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/76028>
+- [Median Rent by Number of Bedrooms in ZIP Code 76179 (Fort Worth, TX): $1,861](median-rent-by-bedrooms-76179.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/76179>
+- [Median Rent by Number of Bedrooms in ZIP Code 76244 (Keller, TX): $2,024](median-rent-by-bedrooms-76244.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/76244>
+- [Median Rent by Number of Bedrooms in ZIP Code 77077 (Houston, TX): $1,430](median-rent-by-bedrooms-77077.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77077>
+- [Median Rent by Number of Bedrooms in ZIP Code 77083 (Houston, TX): $1,447](median-rent-by-bedrooms-77083.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77083>
+- [Median Rent by Number of Bedrooms in ZIP Code 77373 (Spring, TX): $1,706](median-rent-by-bedrooms-77373.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77373>
+- [Median Rent by Number of Bedrooms in ZIP Code 77386 (Spring, TX): $1,944](median-rent-by-bedrooms-77386.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77386>
+- [Median Rent by Number of Bedrooms in ZIP Code 77396 (Humble, TX): $1,517](median-rent-by-bedrooms-77396.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77396>
+- [Median Rent by Number of Bedrooms in ZIP Code 77433 (Cypress, TX): $1,960](median-rent-by-bedrooms-77433.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77433>
+- [Median Rent by Number of Bedrooms in ZIP Code 77494 (Katy, TX): $2,167](median-rent-by-bedrooms-77494.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77494>
+- [Median Rent by Number of Bedrooms in ZIP Code 77521 (Baytown, TX): $1,390](median-rent-by-bedrooms-77521.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77521>
+- [Median Rent by Number of Bedrooms in ZIP Code 77845 (College Station, TX)](median-rent-by-bedrooms-77845.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/77845>
+- [Median Rent by Number of Bedrooms in ZIP Code 78130 (New Braunfels, TX)](median-rent-by-bedrooms-78130.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/78130>
+- [Median Rent by Number of Bedrooms in ZIP Code 78521 (Brownsville, TX): $889](median-rent-by-bedrooms-78521.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/78521>
+- [Median Rent by Number of Bedrooms in ZIP Code 78577 (Pharr, TX): $1,034](median-rent-by-bedrooms-78577.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/78577>
+- [Median Rent by Number of Bedrooms in ZIP Code 78660 (Pflugerville, TX): $1,863](median-rent-by-bedrooms-78660.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/78660>
+- [Median Rent by Number of Bedrooms in ZIP Code 79924 (El Paso, TX): $1,107](median-rent-by-bedrooms-79924.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/79924>
+- [Median Rent by Number of Bedrooms in ZIP Code 80015 (Aurora, CO): $2,337](median-rent-by-bedrooms-80015.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80015>
+- [Median Rent by Number of Bedrooms in ZIP Code 80021 (Broomfield, CO): $2,117](median-rent-by-bedrooms-80021.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80021>
+- [Median Rent by Number of Bedrooms in ZIP Code 80027 (Louisville, CO): $2,334](median-rent-by-bedrooms-80027.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80027>
+- [Median Rent by Number of Bedrooms in ZIP Code 80127 (Littleton, CO): $2,177](median-rent-by-bedrooms-80127.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80127>
+- [Median Rent by Number of Bedrooms in ZIP Code 80204 (Denver, CO): $1,811](median-rent-by-bedrooms-80204.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80204>
+- [Median Rent by Number of Bedrooms in ZIP Code 80205 (Denver, CO): $1,905](median-rent-by-bedrooms-80205.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80205>
+- [Median Rent by Number of Bedrooms in ZIP Code 80220 (Denver, CO): $1,639](median-rent-by-bedrooms-80220.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80220>
+- [Median Rent by Number of Bedrooms in ZIP Code 80221 (Denver, CO): $1,666](median-rent-by-bedrooms-80221.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80221>
+- [Median Rent by Number of Bedrooms in ZIP Code 80239 (Denver, CO): $2,005](median-rent-by-bedrooms-80239.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80239>
+- [Median Rent by Number of Bedrooms in ZIP Code 80521 (Fort Collins, CO): $1,444](median-rent-by-bedrooms-80521.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80521>
+- [Median Rent by Number of Bedrooms in ZIP Code 80525 (Fort Collins, CO): $1,753](median-rent-by-bedrooms-80525.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80525>
+- [Median Rent by Number of Bedrooms in ZIP Code 80537 (Loveland, CO): $1,684](median-rent-by-bedrooms-80537.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80537>
+- [Median Rent by Number of Bedrooms in ZIP Code 80601 (Brighton, CO): $1,774](median-rent-by-bedrooms-80601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80601>
+- [Median Rent by Number of Bedrooms in ZIP Code 80831 (Peyton, CO): $2,411](median-rent-by-bedrooms-80831.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80831>
+- [Median Rent by Number of Bedrooms in ZIP Code 80909 (Colorado Springs, CO)](median-rent-by-bedrooms-80909.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80909>
+- [Median Rent by Number of Bedrooms in ZIP Code 80911 (Colorado Springs, CO)](median-rent-by-bedrooms-80911.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80911>
+- [Median Rent by Number of Bedrooms in ZIP Code 80918 (Colorado Springs, CO)](median-rent-by-bedrooms-80918.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80918>
+- [Median Rent by Number of Bedrooms in ZIP Code 80922 (Colorado Springs, CO)](median-rent-by-bedrooms-80922.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/80922>
+- [Median Rent by Number of Bedrooms in ZIP Code 82007 (Cheyenne, WY): $1,221](median-rent-by-bedrooms-82007.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82007>
+- [Median Rent by Number of Bedrooms in ZIP Code 82240 (Torrington, WY): $785](median-rent-by-bedrooms-82240.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82240>
+- [Median Rent by Number of Bedrooms in ZIP Code 82401 (Worland, WY): $721](median-rent-by-bedrooms-82401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82401>
+- [Median Rent by Number of Bedrooms in ZIP Code 82414 (Cody, WY): $1,019](median-rent-by-bedrooms-82414.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82414>
+- [Median Rent by Number of Bedrooms in ZIP Code 82435 (Powell, WY): $778](median-rent-by-bedrooms-82435.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82435>
+- [Median Rent by Number of Bedrooms in ZIP Code 82716 (Gillette, WY): $959](median-rent-by-bedrooms-82716.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82716>
+- [Median Rent by Number of Bedrooms in ZIP Code 82801 (Sheridan, WY): $930](median-rent-by-bedrooms-82801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82801>
+- [Median Rent by Number of Bedrooms in ZIP Code 82834 (Buffalo, WY): $1,025](median-rent-by-bedrooms-82834.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82834>
+- [Median Rent by Number of Bedrooms in ZIP Code 82901 (Rock Springs, WY): $908](median-rent-by-bedrooms-82901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/82901>
+- [Median Rent by Number of Bedrooms in ZIP Code 83202 (Pocatello, ID): $1,013](median-rent-by-bedrooms-83202.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83202>
+- [Median Rent by Number of Bedrooms in ZIP Code 83221 (Blackfoot, ID): $883](median-rent-by-bedrooms-83221.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83221>
+- [Median Rent by Number of Bedrooms in ZIP Code 83316 (Buhl, ID): $915](median-rent-by-bedrooms-83316.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83316>
+- [Median Rent by Number of Bedrooms in ZIP Code 83330 (Gooding, ID): $894](median-rent-by-bedrooms-83330.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83330>
+- [Median Rent by Number of Bedrooms in ZIP Code 83333 (Hailey, ID): $1,547](median-rent-by-bedrooms-83333.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83333>
+- [Median Rent by Number of Bedrooms in ZIP Code 83350 (Rupert, ID): $856](median-rent-by-bedrooms-83350.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83350>
+- [Median Rent by Number of Bedrooms in ZIP Code 83404 (Idaho Falls, ID): $1,070](median-rent-by-bedrooms-83404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83404>
+- [Median Rent by Number of Bedrooms in ZIP Code 83442 (Rigby, ID): $1,171](median-rent-by-bedrooms-83442.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83442>
+- [Median Rent by Number of Bedrooms in ZIP Code 83467 (Salmon, ID): $753](median-rent-by-bedrooms-83467.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83467>
+- [Median Rent by Number of Bedrooms in ZIP Code 83501 (Lewiston, ID): $1,028](median-rent-by-bedrooms-83501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83501>
+- [Median Rent by Number of Bedrooms in ZIP Code 83605 (Caldwell, ID): $1,124](median-rent-by-bedrooms-83605.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83605>
+- [Median Rent by Number of Bedrooms in ZIP Code 83607 (Caldwell, ID): $1,483](median-rent-by-bedrooms-83607.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83607>
+- [Median Rent by Number of Bedrooms in ZIP Code 83617 (Emmett, ID): $1,036](median-rent-by-bedrooms-83617.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83617>
+- [Median Rent by Number of Bedrooms in ZIP Code 83634 (Kuna, ID): $1,690](median-rent-by-bedrooms-83634.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83634>
+- [Median Rent by Number of Bedrooms in ZIP Code 83646 (Meridian, ID): $1,892](median-rent-by-bedrooms-83646.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83646>
+- [Median Rent by Number of Bedrooms in ZIP Code 83672 (Weiser, ID): $937](median-rent-by-bedrooms-83672.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83672>
+- [Median Rent by Number of Bedrooms in ZIP Code 83704 (Boise, ID): $1,490](median-rent-by-bedrooms-83704.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83704>
+- [Median Rent by Number of Bedrooms in ZIP Code 83705 (Boise, ID): $1,232](median-rent-by-bedrooms-83705.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83705>
+- [Median Rent by Number of Bedrooms in ZIP Code 83837 (Kellogg, ID): $1,024](median-rent-by-bedrooms-83837.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/83837>
+- [Median Rent by Number of Bedrooms in ZIP Code 84009 (South Jordan, UT): $2,296](median-rent-by-bedrooms-84009.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84009>
+- [Median Rent by Number of Bedrooms in ZIP Code 84020 (Draper, UT): $1,894](median-rent-by-bedrooms-84020.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84020>
+- [Median Rent by Number of Bedrooms in ZIP Code 84040 (Layton, UT): $1,831](median-rent-by-bedrooms-84040.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84040>
+- [Median Rent by Number of Bedrooms in ZIP Code 84058 (Orem, UT): $1,413](median-rent-by-bedrooms-84058.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84058>
+- [Median Rent by Number of Bedrooms in ZIP Code 84059 (Orem, UT): $1,851](median-rent-by-bedrooms-84059.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84059>
+- [Median Rent by Number of Bedrooms in ZIP Code 84062 (Pleasant Grove, UT)](median-rent-by-bedrooms-84062.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84062>
+- [Median Rent by Number of Bedrooms in ZIP Code 84065 (Riverton, UT): $1,908](median-rent-by-bedrooms-84065.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84065>
+- [Median Rent by Number of Bedrooms in ZIP Code 84066 (Roosevelt, UT): $991](median-rent-by-bedrooms-84066.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84066>
+- [Median Rent by Number of Bedrooms in ZIP Code 84070 (Sandy, UT): $1,692](median-rent-by-bedrooms-84070.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84070>
+- [Median Rent by Number of Bedrooms in ZIP Code 84094 (Sandy, UT): $1,837](median-rent-by-bedrooms-84094.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84094>
+- [Median Rent by Number of Bedrooms in ZIP Code 84095 (South Jordan, UT): $1,910](median-rent-by-bedrooms-84095.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84095>
+- [Median Rent by Number of Bedrooms in ZIP Code 84102 (Salt Lake City, UT)](median-rent-by-bedrooms-84102.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84102>
+- [Median Rent by Number of Bedrooms in ZIP Code 84103 (Salt Lake City, UT)](median-rent-by-bedrooms-84103.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84103>
+- [Median Rent by Number of Bedrooms in ZIP Code 84105 (Salt Lake City, UT)](median-rent-by-bedrooms-84105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84105>
+- [Median Rent by Number of Bedrooms in ZIP Code 84107 (Salt Lake City, UT)](median-rent-by-bedrooms-84107.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84107>
+- [Median Rent by Number of Bedrooms in ZIP Code 84117 (Salt Lake City, UT)](median-rent-by-bedrooms-84117.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84117>
+- [Median Rent by Number of Bedrooms in ZIP Code 84118 (Salt Lake City, UT)](median-rent-by-bedrooms-84118.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84118>
+- [Median Rent by Number of Bedrooms in ZIP Code 84119 (West Valley City, UT)](median-rent-by-bedrooms-84119.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84119>
+- [Median Rent by Number of Bedrooms in ZIP Code 84123 (Salt Lake City, UT)](median-rent-by-bedrooms-84123.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84123>
+- [Median Rent by Number of Bedrooms in ZIP Code 84129 (Salt Lake City, UT)](median-rent-by-bedrooms-84129.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84129>
+- [Median Rent by Number of Bedrooms in ZIP Code 84335 (Smithfield, UT): $1,341](median-rent-by-bedrooms-84335.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84335>
+- [Median Rent by Number of Bedrooms in ZIP Code 84341 (Logan, UT): $1,363](median-rent-by-bedrooms-84341.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84341>
+- [Median Rent by Number of Bedrooms in ZIP Code 84404 (Ogden, UT): $1,330](median-rent-by-bedrooms-84404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84404>
+- [Median Rent by Number of Bedrooms in ZIP Code 84405 (Ogden, UT): $1,405](median-rent-by-bedrooms-84405.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84405>
+- [Median Rent by Number of Bedrooms in ZIP Code 84414 (Ogden, UT): $1,590](median-rent-by-bedrooms-84414.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84414>
+- [Median Rent by Number of Bedrooms in ZIP Code 84601 (Provo, UT): $1,208](median-rent-by-bedrooms-84601.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84601>
+- [Median Rent by Number of Bedrooms in ZIP Code 84606 (Provo, UT): $1,188](median-rent-by-bedrooms-84606.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84606>
+- [Median Rent by Number of Bedrooms in ZIP Code 84651 (Payson, UT): $1,525](median-rent-by-bedrooms-84651.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84651>
+- [Median Rent by Number of Bedrooms in ZIP Code 84790 (Saint George, UT): $1,685](median-rent-by-bedrooms-84790.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/84790>
+- [Median Rent by Number of Bedrooms in ZIP Code 85009 (Phoenix, AZ): $1,208](median-rent-by-bedrooms-85009.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85009>
+- [Median Rent by Number of Bedrooms in ZIP Code 85015 (Phoenix, AZ): $1,287](median-rent-by-bedrooms-85015.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85015>
+- [Median Rent by Number of Bedrooms in ZIP Code 85033 (Phoenix, AZ): $1,457](median-rent-by-bedrooms-85033.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85033>
+- [Median Rent by Number of Bedrooms in ZIP Code 85035 (Phoenix, AZ): $1,481](median-rent-by-bedrooms-85035.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85035>
+- [Median Rent by Number of Bedrooms in ZIP Code 85051 (Phoenix, AZ): $1,322](median-rent-by-bedrooms-85051.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85051>
+- [Median Rent by Number of Bedrooms in ZIP Code 85086 (Phoenix, AZ): $2,330](median-rent-by-bedrooms-85086.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85086>
+- [Median Rent by Number of Bedrooms in ZIP Code 85132 (Florence, AZ): $1,419](median-rent-by-bedrooms-85132.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85132>
+- [Median Rent by Number of Bedrooms in ZIP Code 85142 (Queen Creek, AZ): $2,187](median-rent-by-bedrooms-85142.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85142>
+- [Median Rent by Number of Bedrooms in ZIP Code 85203 (Mesa, AZ): $1,534](median-rent-by-bedrooms-85203.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85203>
+- [Median Rent by Number of Bedrooms in ZIP Code 85212 (Mesa, AZ): $2,209](median-rent-by-bedrooms-85212.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85212>
+- [Median Rent by Number of Bedrooms in ZIP Code 85225 (Chandler, AZ): $1,738](median-rent-by-bedrooms-85225.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85225>
+- [Median Rent by Number of Bedrooms in ZIP Code 85233 (Gilbert, AZ): $1,972](median-rent-by-bedrooms-85233.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85233>
+- [Median Rent by Number of Bedrooms in ZIP Code 85254 (Scottsdale, AZ): $2,156](median-rent-by-bedrooms-85254.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85254>
+- [Median Rent by Number of Bedrooms in ZIP Code 85260 (Scottsdale, AZ): $2,132](median-rent-by-bedrooms-85260.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85260>
+- [Median Rent by Number of Bedrooms in ZIP Code 85296 (Gilbert, AZ): $2,227](median-rent-by-bedrooms-85296.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85296>
+- [Median Rent by Number of Bedrooms in ZIP Code 85298 (Gilbert, AZ): $2,785](median-rent-by-bedrooms-85298.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85298>
+- [Median Rent by Number of Bedrooms in ZIP Code 85383 (Peoria, AZ): $2,355](median-rent-by-bedrooms-85383.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85383>
+- [Median Rent by Number of Bedrooms in ZIP Code 85746 (Tucson, AZ): $1,303](median-rent-by-bedrooms-85746.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/85746>
+- [Median Rent by Number of Bedrooms in ZIP Code 87002 (Belen, NM): $959](median-rent-by-bedrooms-87002.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87002>
+- [Median Rent by Number of Bedrooms in ZIP Code 87004 (Bernalillo, NM): $949](median-rent-by-bedrooms-87004.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87004>
+- [Median Rent by Number of Bedrooms in ZIP Code 87020 (Grants, NM): $766](median-rent-by-bedrooms-87020.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87020>
+- [Median Rent by Number of Bedrooms in ZIP Code 87031 (Los Lunas, NM): $1,062](median-rent-by-bedrooms-87031.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87031>
+- [Median Rent by Number of Bedrooms in ZIP Code 87104 (Albuquerque, NM): $1,082](median-rent-by-bedrooms-87104.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87104>
+- [Median Rent by Number of Bedrooms in ZIP Code 87105 (Albuquerque, NM): $991](median-rent-by-bedrooms-87105.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87105>
+- [Median Rent by Number of Bedrooms in ZIP Code 87108 (Albuquerque, NM): $872](median-rent-by-bedrooms-87108.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87108>
+- [Median Rent by Number of Bedrooms in ZIP Code 87120 (Albuquerque, NM): $1,429](median-rent-by-bedrooms-87120.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87120>
+- [Median Rent by Number of Bedrooms in ZIP Code 87301 (Gallup, NM): $930](median-rent-by-bedrooms-87301.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87301>
+- [Median Rent by Number of Bedrooms in ZIP Code 87313 (Crownpoint, NM): $610](median-rent-by-bedrooms-87313.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87313>
+- [Median Rent by Number of Bedrooms in ZIP Code 87401 (Farmington, NM): $1,005](median-rent-by-bedrooms-87401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87401>
+- [Median Rent by Number of Bedrooms in ZIP Code 87501 (Santa Fe, NM): $1,635](median-rent-by-bedrooms-87501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87501>
+- [Median Rent by Number of Bedrooms in ZIP Code 87506 (Santa Fe, NM): $1,117](median-rent-by-bedrooms-87506.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87506>
+- [Median Rent by Number of Bedrooms in ZIP Code 87529 (El Prado, NM): $1,310](median-rent-by-bedrooms-87529.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87529>
+- [Median Rent by Number of Bedrooms in ZIP Code 87532 (Espanola, NM): $877](median-rent-by-bedrooms-87532.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87532>
+- [Median Rent by Number of Bedrooms in ZIP Code 87544 (Los Alamos, NM): $1,360](median-rent-by-bedrooms-87544.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87544>
+- [Median Rent by Number of Bedrooms in ZIP Code 87701 (Las Vegas, NM): $811](median-rent-by-bedrooms-87701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87701>
+- [Median Rent by Number of Bedrooms in ZIP Code 87901 (Truth Or Consequences, NM)](median-rent-by-bedrooms-87901.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/87901>
+- [Median Rent by Number of Bedrooms in ZIP Code 88008 (Santa Teresa, NM): $1,363](median-rent-by-bedrooms-88008.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88008>
+- [Median Rent by Number of Bedrooms in ZIP Code 88012 (Las Cruces, NM): $1,325](median-rent-by-bedrooms-88012.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88012>
+- [Median Rent by Number of Bedrooms in ZIP Code 88021 (Anthony, NM): $608](median-rent-by-bedrooms-88021.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88021>
+- [Median Rent by Number of Bedrooms in ZIP Code 88030 (Deming, NM): $659](median-rent-by-bedrooms-88030.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88030>
+- [Median Rent by Number of Bedrooms in ZIP Code 88061 (Silver City, NM): $863](median-rent-by-bedrooms-88061.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88061>
+- [Median Rent by Number of Bedrooms in ZIP Code 88203 (Roswell, NM): $789](median-rent-by-bedrooms-88203.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88203>
+- [Median Rent by Number of Bedrooms in ZIP Code 88220 (Carlsbad, NM): $1,241](median-rent-by-bedrooms-88220.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88220>
+- [Median Rent by Number of Bedrooms in ZIP Code 88260 (Lovington, NM): $1,024](median-rent-by-bedrooms-88260.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88260>
+- [Median Rent by Number of Bedrooms in ZIP Code 88310 (Alamogordo, NM): $894](median-rent-by-bedrooms-88310.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88310>
+- [Median Rent by Number of Bedrooms in ZIP Code 88346 (Ruidoso Downs, NM): $953](median-rent-by-bedrooms-88346.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/88346>
+- [Median Rent by Number of Bedrooms in ZIP Code 89011 (Henderson, NV): $1,822](median-rent-by-bedrooms-89011.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89011>
+- [Median Rent by Number of Bedrooms in ZIP Code 89014 (Henderson, NV): $1,700](median-rent-by-bedrooms-89014.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89014>
+- [Median Rent by Number of Bedrooms in ZIP Code 89015 (Henderson, NV): $1,391](median-rent-by-bedrooms-89015.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89015>
+- [Median Rent by Number of Bedrooms in ZIP Code 89030 (North Las Vegas, NV)](median-rent-by-bedrooms-89030.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89030>
+- [Median Rent by Number of Bedrooms in ZIP Code 89074 (Henderson, NV): $1,883](median-rent-by-bedrooms-89074.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89074>
+- [Median Rent by Number of Bedrooms in ZIP Code 89118 (Las Vegas, NV): $1,620](median-rent-by-bedrooms-89118.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89118>
+- [Median Rent by Number of Bedrooms in ZIP Code 89119 (Las Vegas, NV): $1,252](median-rent-by-bedrooms-89119.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89119>
+- [Median Rent by Number of Bedrooms in ZIP Code 89128 (Las Vegas, NV): $1,736](median-rent-by-bedrooms-89128.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89128>
+- [Median Rent by Number of Bedrooms in ZIP Code 89131 (Las Vegas, NV): $2,100](median-rent-by-bedrooms-89131.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89131>
+- [Median Rent by Number of Bedrooms in ZIP Code 89135 (Las Vegas, NV): $2,509](median-rent-by-bedrooms-89135.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89135>
+- [Median Rent by Number of Bedrooms in ZIP Code 89139 (Las Vegas, NV): $2,047](median-rent-by-bedrooms-89139.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89139>
+- [Median Rent by Number of Bedrooms in ZIP Code 89141 (Las Vegas, NV): $2,367](median-rent-by-bedrooms-89141.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89141>
+- [Median Rent by Number of Bedrooms in ZIP Code 89147 (Las Vegas, NV): $1,807](median-rent-by-bedrooms-89147.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89147>
+- [Median Rent by Number of Bedrooms in ZIP Code 89149 (Las Vegas, NV): $1,897](median-rent-by-bedrooms-89149.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89149>
+- [Median Rent by Number of Bedrooms in ZIP Code 89166 (Las Vegas, NV): $1,824](median-rent-by-bedrooms-89166.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89166>
+- [Median Rent by Number of Bedrooms in ZIP Code 89445 (Winnemucca, NV): $990](median-rent-by-bedrooms-89445.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89445>
+- [Median Rent by Number of Bedrooms in ZIP Code 89509 (Reno, NV): $1,495](median-rent-by-bedrooms-89509.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89509>
+- [Median Rent by Number of Bedrooms in ZIP Code 89512 (Reno, NV): $1,200](median-rent-by-bedrooms-89512.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89512>
+- [Median Rent by Number of Bedrooms in ZIP Code 89523 (Reno, NV): $1,845](median-rent-by-bedrooms-89523.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89523>
+- [Median Rent by Number of Bedrooms in ZIP Code 89801 (Elko, NV): $1,276](median-rent-by-bedrooms-89801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89801>
+- [Median Rent by Number of Bedrooms in ZIP Code 89815 (Spring Creek, NV): $1,390](median-rent-by-bedrooms-89815.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/89815>
+- [Median Rent by Number of Bedrooms in ZIP Code 90003 (Los Angeles, CA): $1,537](median-rent-by-bedrooms-90003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90003>
+- [Median Rent by Number of Bedrooms in ZIP Code 90044 (Los Angeles, CA): $1,477](median-rent-by-bedrooms-90044.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90044>
+- [Median Rent by Number of Bedrooms in ZIP Code 90201 (Bell Gardens, CA): $1,658](median-rent-by-bedrooms-90201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90201>
+- [Median Rent by Number of Bedrooms in ZIP Code 90255 (Huntington Park, CA)](median-rent-by-bedrooms-90255.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90255>
