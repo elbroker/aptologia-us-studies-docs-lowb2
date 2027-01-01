@@ -39001,3 +39001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [When Residents Moved In in Shively, KY: 10.5% Moved In Since 2020](when-residents-moved-in-shively-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/shively-ky>
 - [When Residents Moved In in Shoreview, MN: 21.1% Moved In Since 2020](when-residents-moved-in-shoreview-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/shoreview-mn>
 - [When Residents Moved In in Short Pump, VA: 37.2% Moved In Since 2020](when-residents-moved-in-short-pump-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/short-pump-va>
+- [When Residents Moved In in Shoshone County, ID: 20.3% Moved In Since 2020](when-residents-moved-in-shoshone-county-id.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/shoshone-county-id>
+- [When Residents Moved In in Sibley County, MN: 18.1% Moved In Since 2020](when-residents-moved-in-sibley-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sibley-county-mn>
+- [When Residents Moved In in Sierra County, NM: 20.3% Moved In Since 2020](when-residents-moved-in-sierra-county-nm.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sierra-county-nm>
+- [When Residents Moved In in Signal Mountain, TN: 13.8% Moved In Since 2020](when-residents-moved-in-signal-mountain-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/signal-mountain-tn>
+- [When Residents Moved In in Siloam Springs, AR: 33.3% Moved In Since 2020](when-residents-moved-in-siloam-springs-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/siloam-springs-ar>
+- [When Residents Moved In in Simpson County, KY: 23.8% Moved In Since 2020](when-residents-moved-in-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/simpson-county-ky>
+- [When Residents Moved In in Simpson County, MS: 14.5% Moved In Since 2020](when-residents-moved-in-simpson-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/simpson-county-ms>
+- [When Residents Moved In in Sioux Center, IA: 24.2% Moved In Since 2020](when-residents-moved-in-sioux-center-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sioux-center-ia>
+- [When Residents Moved In in Siskiyou County, CA: 22.0% Moved In Since 2020](when-residents-moved-in-siskiyou-county-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/siskiyou-county-ca>
+- [When Residents Moved In in Sisters, OR: 47.1% Moved In Since 2020](when-residents-moved-in-sisters-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sisters-or>
+- [When Residents Moved In in Sitka City and Borough, AK](when-residents-moved-in-sitka-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sitka-city-and-borough-ak>
+- [When Residents Moved In in Skamania County, WA: 16.2% Moved In Since 2020](when-residents-moved-in-skamania-county-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/skamania-county-wa>
+- [When Residents Moved In in Skiatook, OK: 32.5% Moved In Since 2020](when-residents-moved-in-skiatook-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/skiatook-ok>
+- [When Residents Moved In in Skowhegan, ME: 21.7% Moved In Since 2020](when-residents-moved-in-skowhegan-me.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/skowhegan-me>
+- [When Residents Moved In in Smith County, TN: 21.1% Moved In Since 2020](when-residents-moved-in-smith-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/smith-county-tn>
+- [When Residents Moved In in Smyrna, DE: 25.8% Moved In Since 2020](when-residents-moved-in-smyrna-de.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/smyrna-de>
+- [When Residents Moved In in Smyrna, GA: 35.3% Moved In Since 2020](when-residents-moved-in-smyrna-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/smyrna-ga>
+- [When Residents Moved In in Smyth County, VA: 18.8% Moved In Since 2020](when-residents-moved-in-smyth-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/smyth-county-va>
+- [When Residents Moved In in Snellville, GA: 23.6% Moved In Since 2020](when-residents-moved-in-snellville-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/snellville-ga>
+- [When Residents Moved In in Socorro County, NM: 16.5% Moved In Since 2020](when-residents-moved-in-socorro-county-nm.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/socorro-county-nm>
+- [When Residents Moved In in Soda Springs, ID: 26.6% Moved In Since 2020](when-residents-moved-in-soda-springs-id.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/soda-springs-id>
+- [When Residents Moved In in Soddy-Daisy, TN: 26.4% Moved In Since 2020](when-residents-moved-in-soddy-daisy-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/soddy-daisy-tn>
+- [When Residents Moved In in Somerset, NJ: 23.2% Moved In Since 2020](when-residents-moved-in-somerset-nj.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/somerset-nj>
+- [When Residents Moved In in South Bend, IN: 26.5% Moved In Since 2020](when-residents-moved-in-south-bend-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-bend-in>
+- [When Residents Moved In in South Charleston, WV: 24.6% Moved In Since 2020](when-residents-moved-in-south-charleston-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-charleston-wv>
+- [When Residents Moved In in South Eliot, ME: 18.0% Moved In Since 2020](when-residents-moved-in-south-eliot-me.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-eliot-me>
+- [When Residents Moved In in South Hooksett, NH: 24.2% Moved In Since 2020](when-residents-moved-in-south-hooksett-nh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-hooksett-nh>
+- [When Residents Moved In in South Lakes, AK: 27.5% Moved In Since 2020](when-residents-moved-in-south-lakes-ak.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-lakes-ak>
+- [When Residents Moved In in South Paris, ME: 7.0% Moved In Since 2020](when-residents-moved-in-south-paris-me.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-paris-me>
+- [When Residents Moved In in South Plainfield, NJ: 13.1% Moved In Since 2020](when-residents-moved-in-south-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-plainfield-nj>
+- [When Residents Moved In in South Riding, VA: 22.7% Moved In Since 2020](when-residents-moved-in-south-riding-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-riding-va>
+- [When Residents Moved In in South Rosemary, NC: 13.5% Moved In Since 2020](when-residents-moved-in-south-rosemary-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-rosemary-nc>
+- [When Residents Moved In in South Russell, OH: 8.8% Moved In Since 2020](when-residents-moved-in-south-russell-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-russell-oh>
+- [When Residents Moved In in South Valley, NM: 18.4% Moved In Since 2020](when-residents-moved-in-south-valley-nm.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-valley-nm>
+- [When Residents Moved In in South Weber, UT: 16.1% Moved In Since 2020](when-residents-moved-in-south-weber-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/south-weber-ut>
+- [When Residents Moved In in Southern Gateway, VA: 55.5% Moved In Since 2020](when-residents-moved-in-southern-gateway-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/southern-gateway-va>
+- [When Residents Moved In in Southern Pines, NC: 43.1% Moved In Since 2020](when-residents-moved-in-southern-pines-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/southern-pines-nc>
+- [When Residents Moved In in Spalding County, GA: 26.5% Moved In Since 2020](when-residents-moved-in-spalding-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spalding-county-ga>
+- [When Residents Moved In in Spanish Springs, NV: 18.1% Moved In Since 2020](when-residents-moved-in-spanish-springs-nv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spanish-springs-nv>
+- [When Residents Moved In in Spartanburg County, SC: 26.9% Moved In Since 2020](when-residents-moved-in-spartanburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spartanburg-county-sc>
+- [When Residents Moved In in Spartanburg, SC: 32.8% Moved In Since 2020](when-residents-moved-in-spartanburg-sc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spartanburg-sc>
+- [When Residents Moved In in Spencer County, IN: 16.7% Moved In Since 2020](when-residents-moved-in-spencer-county-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spencer-county-in>
+- [When Residents Moved In in Spotsylvania County, VA: 24.6% Moved In Since 2020](when-residents-moved-in-spotsylvania-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spotsylvania-county-va>
+- [When Residents Moved In in Spring Hill, FL: 22.3% Moved In Since 2020](when-residents-moved-in-spring-hill-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spring-hill-fl>
+- [When Residents Moved In in Spring Ridge, MD: 9.8% Moved In Since 2020](when-residents-moved-in-spring-ridge-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spring-ridge-md>
+- [When Residents Moved In in Spring Valley, NV: 33.1% Moved In Since 2020](when-residents-moved-in-spring-valley-nv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/spring-valley-nv>
+- [When Residents Moved In in Springfield, IL: 26.5% Moved In Since 2020](when-residents-moved-in-springfield-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/springfield-il>
+- [When Residents Moved In in Springfield, OH: 26.4% Moved In Since 2020](when-residents-moved-in-springfield-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/springfield-oh>
+- [When Residents Moved In in Springfield, OR: 24.8% Moved In Since 2020](when-residents-moved-in-springfield-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/springfield-or>
+- [When Residents Moved In in Springfield, VA: 22.8% Moved In Since 2020](when-residents-moved-in-springfield-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/springfield-va>
+- [When Residents Moved In in Springville, UT: 27.6% Moved In Since 2020](when-residents-moved-in-springville-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/springville-ut>
+- [When Residents Moved In in St. Charles, MO: 27.2% Moved In Since 2020](when-residents-moved-in-st-charles-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-charles-mo>
+- [When Residents Moved In in St. Clair County, AL: 23.3% Moved In Since 2020](when-residents-moved-in-st-clair-county-al.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-clair-county-al>
+- [When Residents Moved In in St. Clair Shores, MI: 15.9% Moved In Since 2020](when-residents-moved-in-st-clair-shores-mi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-clair-shores-mi>
+- [When Residents Moved In in St. Cloud, MN: 35.6% Moved In Since 2020](when-residents-moved-in-st-cloud-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-cloud-mn>
+- [When Residents Moved In in St. Francis County, AR: 19.5% Moved In Since 2020](when-residents-moved-in-st-francis-county-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-francis-county-ar>
+- [When Residents Moved In in St. Helena Parish, LA: 15.8% Moved In Since 2020](when-residents-moved-in-st-helena-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-helena-parish-la>
+- [When Residents Moved In in St. Helens, OR: 27.2% Moved In Since 2020](when-residents-moved-in-st-helens-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-helens-or>
+- [When Residents Moved In in St. James Parish, LA: 11.5% Moved In Since 2020](when-residents-moved-in-st-james-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-james-parish-la>
+- [When Residents Moved In in St. John the Baptist Parish, LA](when-residents-moved-in-st-john-the-baptist-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-john-the-baptist-parish-la>
+- [When Residents Moved In in St. Joseph County, MI: 18.7% Moved In Since 2020](when-residents-moved-in-st-joseph-county-mi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-joseph-county-mi>
+- [When Residents Moved In in St. Louis, MO: 28.7% Moved In Since 2020](when-residents-moved-in-st-louis-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-louis-mo>
+- [When Residents Moved In in St. Martin, MS: 36.7% Moved In Since 2020](when-residents-moved-in-st-martin-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-martin-ms>
+- [When Residents Moved In in St. Matthews, KY: 37.3% Moved In Since 2020](when-residents-moved-in-st-matthews-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-matthews-ky>
+- [When Residents Moved In in St. Paul, MN: 30.9% Moved In Since 2020](when-residents-moved-in-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-paul-mn>
+- [When Residents Moved In in St. Paul, NE: 17.5% Moved In Since 2020](when-residents-moved-in-st-paul-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-paul-ne>
+- [When Residents Moved In in St. Peters, MO: 21.2% Moved In Since 2020](when-residents-moved-in-st-peters-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-peters-mo>
+- [When Residents Moved In in St. Petersburg, FL: 28.5% Moved In Since 2020](when-residents-moved-in-st-petersburg-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-petersburg-fl>
+- [When Residents Moved In in St. Tammany Parish, LA: 22.6% Moved In Since 2020](when-residents-moved-in-st-tammany-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/st-tammany-parish-la>
+- [When Residents Moved In in Stafford County, KS: 23.5% Moved In Since 2020](when-residents-moved-in-stafford-county-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stafford-county-ks>
+- [When Residents Moved In in Stafford County, VA: 25.8% Moved In Since 2020](when-residents-moved-in-stafford-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stafford-county-va>
+- [When Residents Moved In in Star Valley, AZ: 49.0% Moved In Since 2020](when-residents-moved-in-star-valley-az.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/star-valley-az>
+- [When Residents Moved In in Stark County, IL: 19.9% Moved In Since 2020](when-residents-moved-in-stark-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stark-county-il>
+- [When Residents Moved In in Ste. Genevieve County, MO](when-residents-moved-in-ste-genevieve-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ste-genevieve-county-mo>
+- [When Residents Moved In in Steele County, MN: 19.3% Moved In Since 2020](when-residents-moved-in-steele-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/steele-county-mn>
+- [When Residents Moved In in Stephens County, GA: 23.4% Moved In Since 2020](when-residents-moved-in-stephens-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stephens-county-ga>
+- [When Residents Moved In in Sterling Heights, MI: 19.1% Moved In Since 2020](when-residents-moved-in-sterling-heights-mi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sterling-heights-mi>
+- [When Residents Moved In in Sterling, VA: 23.0% Moved In Since 2020](when-residents-moved-in-sterling-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sterling-va>
+- [When Residents Moved In in Steuben County, NY: 19.2% Moved In Since 2020](when-residents-moved-in-steuben-county-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/steuben-county-ny>
+- [When Residents Moved In in Stevens County, KS: 14.9% Moved In Since 2020](when-residents-moved-in-stevens-county-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stevens-county-ks>
+- [When Residents Moved In in Stevens County, MN: 30.1% Moved In Since 2020](when-residents-moved-in-stevens-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stevens-county-mn>
+- [When Residents Moved In in Stevens Point, WI: 35.7% Moved In Since 2020](when-residents-moved-in-stevens-point-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stevens-point-wi>
+- [When Residents Moved In in Stillwater County, MT: 16.5% Moved In Since 2020](when-residents-moved-in-stillwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stillwater-county-mt>
+- [When Residents Moved In in Stillwater, OK: 44.3% Moved In Since 2020](when-residents-moved-in-stillwater-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stillwater-ok>
+- [When Residents Moved In in Stone County, MO: 22.6% Moved In Since 2020](when-residents-moved-in-stone-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stone-county-mo>
+- [When Residents Moved In in Stone County, MS: 22.9% Moved In Since 2020](when-residents-moved-in-stone-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stone-county-ms>
+- [When Residents Moved In in Stonebridge, NJ: 8.9% Moved In Since 2020](when-residents-moved-in-stonebridge-nj.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stonebridge-nj>
+- [When Residents Moved In in Storm Lake, IA: 25.1% Moved In Since 2020](when-residents-moved-in-storm-lake-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/storm-lake-ia>
+- [When Residents Moved In in Stow, OH: 22.5% Moved In Since 2020](when-residents-moved-in-stow-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/stow-oh>
+- [When Residents Moved In in Suffolk city, VA: 26.6% Moved In Since 2020](when-residents-moved-in-suffolk-city-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/suffolk-city-va>
+- [When Residents Moved In in Sullivan County, NH: 19.7% Moved In Since 2020](when-residents-moved-in-sullivan-county-nh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sullivan-county-nh>
+- [When Residents Moved In in Sullivan County, TN: 21.4% Moved In Since 2020](when-residents-moved-in-sullivan-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sullivan-county-tn>
+- [When Residents Moved In in Sulphur, LA: 25.5% Moved In Since 2020](when-residents-moved-in-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sulphur-la>
+- [When Residents Moved In in Summit, IL: 11.5% Moved In Since 2020](when-residents-moved-in-summit-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/summit-il>
+- [When Residents Moved In in Sumner County, TN: 26.7% Moved In Since 2020](when-residents-moved-in-sumner-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sumner-county-tn>
+- [When Residents Moved In in Sumter County, GA: 20.4% Moved In Since 2020](when-residents-moved-in-sumter-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sumter-county-ga>
+- [When Residents Moved In in Sun Prairie, WI: 29.4% Moved In Since 2020](when-residents-moved-in-sun-prairie-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sun-prairie-wi>
+- [When Residents Moved In in Sunland Park, NM: 21.6% Moved In Since 2020](when-residents-moved-in-sunland-park-nm.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sunland-park-nm>
+- [When Residents Moved In in Sunrise, FL: 25.3% Moved In Since 2020](when-residents-moved-in-sunrise-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sunrise-fl>
+- [When Residents Moved In in Superior, WI: 23.1% Moved In Since 2020](when-residents-moved-in-superior-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/superior-wi>
+- [When Residents Moved In in Sussex County, DE: 23.4% Moved In Since 2020](when-residents-moved-in-sussex-county-de.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sussex-county-de>
+- [When Residents Moved In in Sussex County, VA: 19.2% Moved In Since 2020](when-residents-moved-in-sussex-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sussex-county-va>
+- [When Residents Moved In in Sutton County, TX: 26.1% Moved In Since 2020](when-residents-moved-in-sutton-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sutton-county-tx>
+- [When Residents Moved In in Swain County, NC: 16.2% Moved In Since 2020](when-residents-moved-in-swain-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/swain-county-nc>
+- [When Residents Moved In in Sweet Grass County, MT: 21.8% Moved In Since 2020](when-residents-moved-in-sweet-grass-county-mt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/sweet-grass-county-mt>
+- [When Residents Moved In in Syracuse, UT: 19.7% Moved In Since 2020](when-residents-moved-in-syracuse-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/syracuse-ut>
+- [When Residents Moved In in Talbot County, MD: 22.1% Moved In Since 2020](when-residents-moved-in-talbot-county-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/talbot-county-md>
+- [When Residents Moved In in Tangipahoa Parish, LA: 27.7% Moved In Since 2020](when-residents-moved-in-tangipahoa-parish-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tangipahoa-parish-la>
+- [When Residents Moved In in Tarrant County, TX: 29.7% Moved In Since 2020](when-residents-moved-in-tarrant-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tarrant-county-tx>
+- [When Residents Moved In in Tattnall County, GA: 20.2% Moved In Since 2020](when-residents-moved-in-tattnall-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tattnall-county-ga>
+- [When Residents Moved In in Taylor Lake Village, TX: 4.4% Moved In Since 2020](when-residents-moved-in-taylor-lake-village-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/taylor-lake-village-tx>
+- [When Residents Moved In in Taylor Mill, KY: 16.3% Moved In Since 2020](when-residents-moved-in-taylor-mill-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/taylor-mill-ky>
+- [When Residents Moved In in Taylors, SC: 22.2% Moved In Since 2020](when-residents-moved-in-taylors-sc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/taylors-sc>
+- [When Residents Moved In in Taylorsville, UT: 24.7% Moved In Since 2020](when-residents-moved-in-taylorsville-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/taylorsville-ut>
+- [When Residents Moved In in Tazewell County, IL: 20.8% Moved In Since 2020](when-residents-moved-in-tazewell-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tazewell-county-il>
+- [When Residents Moved In in Tazewell County, VA: 16.9% Moved In Since 2020](when-residents-moved-in-tazewell-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tazewell-county-va>
+- [When Residents Moved In in Teays Valley, WV: 21.8% Moved In Since 2020](when-residents-moved-in-teays-valley-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/teays-valley-wv>
+- [When Residents Moved In in Tega Cay, SC: 20.2% Moved In Since 2020](when-residents-moved-in-tega-cay-sc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tega-cay-sc>
+- [When Residents Moved In in Tehama County, CA: 19.6% Moved In Since 2020](when-residents-moved-in-tehama-county-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tehama-county-ca>
+- [When Residents Moved In in Temecula, CA: 27.4% Moved In Since 2020](when-residents-moved-in-temecula-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/temecula-ca>
+- [When Residents Moved In in Terrell County, GA: 15.5% Moved In Since 2020](when-residents-moved-in-terrell-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/terrell-county-ga>
+- [When Residents Moved In in Teton County, ID: 24.4% Moved In Since 2020](when-residents-moved-in-teton-county-id.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/teton-county-id>
+- [When Residents Moved In in Teton County, MT: 21.3% Moved In Since 2020](when-residents-moved-in-teton-county-mt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/teton-county-mt>
+- [When Residents Moved In in Texarkana, AR: 28.4% Moved In Since 2020](when-residents-moved-in-texarkana-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/texarkana-ar>
+- [When Residents Moved In in Thayer County, NE: 19.2% Moved In Since 2020](when-residents-moved-in-thayer-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/thayer-county-ne>
+- [When Residents Moved In in The Dalles, OR: 21.3% Moved In Since 2020](when-residents-moved-in-the-dalles-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/the-dalles-or>
+- [When Residents Moved In in The Village, OK: 34.3% Moved In Since 2020](when-residents-moved-in-the-village-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/the-village-ok>
+- [When Residents Moved In in Thibodaux, LA: 25.1% Moved In Since 2020](when-residents-moved-in-thibodaux-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/thibodaux-la>
+- [When Residents Moved In in Thomasville, NC: 23.2% Moved In Since 2020](when-residents-moved-in-thomasville-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/thomasville-nc>
+- [When Residents Moved In in Thornton, CO: 28.9% Moved In Since 2020](when-residents-moved-in-thornton-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/thornton-co>
+- [When Residents Moved In in Throckmorton County, TX: 20.5% Moved In Since 2020](when-residents-moved-in-throckmorton-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/throckmorton-county-tx>
+- [When Residents Moved In in Tinley Park, IL: 16.3% Moved In Since 2020](when-residents-moved-in-tinley-park-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tinley-park-il>
+- [When Residents Moved In in Tioga County, PA: 18.3% Moved In Since 2020](when-residents-moved-in-tioga-county-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tioga-county-pa>
+- [When Residents Moved In in Titus County, TX: 21.9% Moved In Since 2020](when-residents-moved-in-titus-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/titus-county-tx>
+- [When Residents Moved In in Todd County, MN: 13.8% Moved In Since 2020](when-residents-moved-in-todd-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/todd-county-mn>
+- [When Residents Moved In in Toftrees, PA: 56.9% Moved In Since 2020](when-residents-moved-in-toftrees-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/toftrees-pa>
+- [When Residents Moved In in Toledo, OH: 26.4% Moved In Since 2020](when-residents-moved-in-toledo-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/toledo-oh>
+- [When Residents Moved In in Tonganoxie, KS: 29.2% Moved In Since 2020](when-residents-moved-in-tonganoxie-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tonganoxie-ks>
+- [When Residents Moved In in Tooele County, UT: 25.5% Moved In Since 2020](when-residents-moved-in-tooele-county-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tooele-county-ut>
+- [When Residents Moved In in Tooele, UT: 25.0% Moved In Since 2020](when-residents-moved-in-tooele-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tooele-ut>
+- [When Residents Moved In in Towson, MD: 35.3% Moved In Since 2020](when-residents-moved-in-towson-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/towson-md>
+- [When Residents Moved In in Transylvania County, NC: 21.2% Moved In Since 2020](when-residents-moved-in-transylvania-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/transylvania-county-nc>
+- [When Residents Moved In in Tremonton, UT: 33.5% Moved In Since 2020](when-residents-moved-in-tremonton-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tremonton-ut>
+- [When Residents Moved In in Tripp County, SD: 19.6% Moved In Since 2020](when-residents-moved-in-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tripp-county-sd>
+- [When Residents Moved In in Troup County, GA: 23.7% Moved In Since 2020](when-residents-moved-in-troup-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/troup-county-ga>
+- [When Residents Moved In in Troy Hills, NJ: 7.5% Moved In Since 2020](when-residents-moved-in-troy-hills-nj.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/troy-hills-nj>
+- [When Residents Moved In in Troy, OH: 24.3% Moved In Since 2020](when-residents-moved-in-troy-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/troy-oh>
+- [When Residents Moved In in Tuba City, AZ: 13.9% Moved In Since 2020](when-residents-moved-in-tuba-city-az.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tuba-city-az>
+- [When Residents Moved In in Tuckahoe, VA: 25.4% Moved In Since 2020](when-residents-moved-in-tuckahoe-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tuckahoe-va>
+- [When Residents Moved In in Tucson Estates, AZ: 16.6% Moved In Since 2020](when-residents-moved-in-tucson-estates-az.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tucson-estates-az>
+- [When Residents Moved In in Tulsa County, OK: 30.0% Moved In Since 2020](when-residents-moved-in-tulsa-county-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tulsa-county-ok>
+- [When Residents Moved In in Tuolumne County, CA: 19.3% Moved In Since 2020](when-residents-moved-in-tuolumne-county-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tuolumne-county-ca>
+- [When Residents Moved In in Turner County, GA: 20.1% Moved In Since 2020](when-residents-moved-in-turner-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/turner-county-ga>
+- [When Residents Moved In in Tuscaloosa, AL: 34.2% Moved In Since 2020](when-residents-moved-in-tuscaloosa-al.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tuscaloosa-al>
+- [When Residents Moved In in Twentynine Palms, CA: 50.5% Moved In Since 2020](when-residents-moved-in-twentynine-palms-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/twentynine-palms-ca>
+- [When Residents Moved In in Tyler County, TX: 21.8% Moved In Since 2020](when-residents-moved-in-tyler-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tyler-county-tx>
+- [When Residents Moved In in Tysons, VA: 47.6% Moved In Since 2020](when-residents-moved-in-tysons-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/tysons-va>
+- [When Residents Moved In in Umatilla County, OR: 22.3% Moved In Since 2020](when-residents-moved-in-umatilla-county-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/umatilla-county-or>
+- [When Residents Moved In in Union County, FL: 27.4% Moved In Since 2020](when-residents-moved-in-union-county-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/union-county-fl>
+- [When Residents Moved In in Union County, IN: 20.7% Moved In Since 2020](when-residents-moved-in-union-county-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/union-county-in>
+- [When Residents Moved In in Union County, KY: 20.6% Moved In Since 2020](when-residents-moved-in-union-county-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/union-county-ky>
+- [When Residents Moved In in Union County, NM: 9.5% Moved In Since 2020](when-residents-moved-in-union-county-nm.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/union-county-nm>
+- [When Residents Moved In in Union County, SC: 16.3% Moved In Since 2020](when-residents-moved-in-union-county-sc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/union-county-sc>
+- [When Residents Moved In in Union Hill-Novelty Hill, WA](when-residents-moved-in-union-hill-novelty-hill-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/union-hill-novelty-hill-wa>
+- [When Residents Moved In in Union Mill, VA: 12.3% Moved In Since 2020](when-residents-moved-in-union-mill-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/union-mill-va>
+- [When Residents Moved In in Uniondale, NY: 17.9% Moved In Since 2020](when-residents-moved-in-uniondale-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/uniondale-ny>
+- [When Residents Moved In in University of California-Davis, CA](when-residents-moved-in-university-of-california-davis-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/university-of-california-davis-ca>
+- [When Residents Moved In in University Place, WA: 29.3% Moved In Since 2020](when-residents-moved-in-university-place-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/university-place-wa>
+- [When Residents Moved In in Upshur County, TX: 22.4% Moved In Since 2020](when-residents-moved-in-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/upshur-county-tx>
+- [When Residents Moved In in Upshur County, WV: 15.5% Moved In Since 2020](when-residents-moved-in-upshur-county-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/upshur-county-wv>
+- [When Residents Moved In in Utah County, UT: 34.3% Moved In Since 2020](when-residents-moved-in-utah-county-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/utah-county-ut>
+- [When Residents Moved In in Utqiaġvik, AK: 15.1% Moved In Since 2020](when-residents-moved-in-utqiagvik-ak.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/utqiagvik-ak>
+- [When Residents Moved In in Vail, AZ: 21.6% Moved In Since 2020](when-residents-moved-in-vail-az.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/vail-az>
+- [When Residents Moved In in Valdez, AK: 32.5% Moved In Since 2020](when-residents-moved-in-valdez-ak.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/valdez-ak>
+- [When Residents Moved In in Valley Center, KS: 21.0% Moved In Since 2020](when-residents-moved-in-valley-center-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/valley-center-ks>
+- [When Residents Moved In in Valley City, ND: 30.1% Moved In Since 2020](when-residents-moved-in-valley-city-nd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/valley-city-nd>
+- [When Residents Moved In in Valley County, ID: 18.2% Moved In Since 2020](when-residents-moved-in-valley-county-id.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/valley-county-id>
+- [When Residents Moved In in Valley Falls, RI: 21.2% Moved In Since 2020](when-residents-moved-in-valley-falls-ri.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/valley-falls-ri>
+- [When Residents Moved In in Van Buren, AR: 26.3% Moved In Since 2020](when-residents-moved-in-van-buren-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/van-buren-ar>
+- [When Residents Moved In in Van Buren County, IA: 16.5% Moved In Since 2020](when-residents-moved-in-van-buren-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/van-buren-county-ia>
+- [When Residents Moved In in Vance County, NC: 17.8% Moved In Since 2020](when-residents-moved-in-vance-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/vance-county-nc>
+- [When Residents Moved In in Venango County, PA: 16.2% Moved In Since 2020](when-residents-moved-in-venango-county-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/venango-county-pa>
+- [When Residents Moved In in Ventura County, CA: 19.3% Moved In Since 2020](when-residents-moved-in-ventura-county-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ventura-county-ca>
+- [When Residents Moved In in Vermillion, SD: 45.3% Moved In Since 2020](when-residents-moved-in-vermillion-sd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/vermillion-sd>
+- [When Residents Moved In in Victoria County, TX: 27.1% Moved In Since 2020](when-residents-moved-in-victoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/victoria-county-tx>
+- [When Residents Moved In in Vienna, WV: 25.5% Moved In Since 2020](when-residents-moved-in-vienna-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/vienna-wv>
+- [When Residents Moved In in Vineyard, UT: 54.3% Moved In Since 2020](when-residents-moved-in-vineyard-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/vineyard-ut>
+- [When Residents Moved In in Violet, LA: 5.4% Moved In Since 2020](when-residents-moved-in-violet-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/violet-la>
+- [When Residents Moved In in Virginia Beach, VA: 28.5% Moved In Since 2020](when-residents-moved-in-virginia-beach-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/virginia-beach-va>
+- [When Residents Moved In in Visalia, CA: 24.5% Moved In Since 2020](when-residents-moved-in-visalia-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/visalia-ca>
+- [When Residents Moved In in Vivian, LA: 13.1% Moved In Since 2020](when-residents-moved-in-vivian-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/vivian-la>
+- [When Residents Moved In in Wabasha County, MN: 17.5% Moved In Since 2020](when-residents-moved-in-wabasha-county-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wabasha-county-mn>
+- [When Residents Moved In in Wabaunsee County, KS: 14.0% Moved In Since 2020](when-residents-moved-in-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wabaunsee-county-ks>
+- [When Residents Moved In in Wagoner County, OK: 25.0% Moved In Since 2020](when-residents-moved-in-wagoner-county-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wagoner-county-ok>
+- [When Residents Moved In in Wagoner, OK: 29.5% Moved In Since 2020](when-residents-moved-in-wagoner-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wagoner-ok>
+- [When Residents Moved In in Wahkiakum County, WA: 22.5% Moved In Since 2020](when-residents-moved-in-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wahkiakum-county-wa>
+- [When Residents Moved In in Wahpeton, ND: 29.3% Moved In Since 2020](when-residents-moved-in-wahpeton-nd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wahpeton-nd>
+- [When Residents Moved In in Waikapu, HI: 13.7% Moved In Since 2020](when-residents-moved-in-waikapu-hi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/waikapu-hi>
+- [When Residents Moved In in Wailua Homesteads, HI: 16.2% Moved In Since 2020](when-residents-moved-in-wailua-homesteads-hi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wailua-homesteads-hi>
+- [When Residents Moved In in Waipio Acres, HI: 26.3% Moved In Since 2020](when-residents-moved-in-waipio-acres-hi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/waipio-acres-hi>
+- [When Residents Moved In in Wake Forest, NC: 32.6% Moved In Since 2020](when-residents-moved-in-wake-forest-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wake-forest-nc>
+- [When Residents Moved In in Wakefield, MA: 20.0% Moved In Since 2020](when-residents-moved-in-wakefield-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wakefield-ma>
+- [When Residents Moved In in Walker County, AL: 17.9% Moved In Since 2020](when-residents-moved-in-walker-county-al.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/walker-county-al>
+- [When Residents Moved In in Walsh County, ND: 17.0% Moved In Since 2020](when-residents-moved-in-walsh-county-nd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/walsh-county-nd>
+- [When Residents Moved In in Walton County, GA: 21.0% Moved In Since 2020](when-residents-moved-in-walton-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/walton-county-ga>
+- [When Residents Moved In in Ward County, ND: 32.7% Moved In Since 2020](when-residents-moved-in-ward-county-nd.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ward-county-nd>
+- [When Residents Moved In in Ward County, TX: 16.9% Moved In Since 2020](when-residents-moved-in-ward-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ward-county-tx>
+- [When Residents Moved In in Ware, MA: 29.7% Moved In Since 2020](when-residents-moved-in-ware-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/ware-ma>
+- [When Residents Moved In in Warren, AR: 20.2% Moved In Since 2020](when-residents-moved-in-warren-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-ar>
+- [When Residents Moved In in Warren County, IA: 21.4% Moved In Since 2020](when-residents-moved-in-warren-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-county-ia>
+- [When Residents Moved In in Warren County, KY: 32.7% Moved In Since 2020](when-residents-moved-in-warren-county-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-county-ky>
+- [When Residents Moved In in Warren County, MS: 19.5% Moved In Since 2020](when-residents-moved-in-warren-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-county-ms>
+- [When Residents Moved In in Warren County, NC: 18.6% Moved In Since 2020](when-residents-moved-in-warren-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-county-nc>
+- [When Residents Moved In in Warren County, TN: 20.6% Moved In Since 2020](when-residents-moved-in-warren-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-county-tn>
+- [When Residents Moved In in Warren, MI: 19.9% Moved In Since 2020](when-residents-moved-in-warren-mi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-mi>
+- [When Residents Moved In in Warren, OH: 23.7% Moved In Since 2020](when-residents-moved-in-warren-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warren-oh>
+- [When Residents Moved In in Warrick County, IN: 19.5% Moved In Since 2020](when-residents-moved-in-warrick-county-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warrick-county-in>
+- [When Residents Moved In in Warwick, RI: 20.1% Moved In Since 2020](when-residents-moved-in-warwick-ri.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/warwick-ri>
+- [When Residents Moved In in Wasatch County, UT: 31.1% Moved In Since 2020](when-residents-moved-in-wasatch-county-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wasatch-county-ut>
+- [When Residents Moved In in Washburn County, WI: 17.7% Moved In Since 2020](when-residents-moved-in-washburn-county-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washburn-county-wi>
+- [When Residents Moved In in Washington County, AR: 32.4% Moved In Since 2020](when-residents-moved-in-washington-county-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-ar>
+- [When Residents Moved In in Washington County, CO: 20.4% Moved In Since 2020](when-residents-moved-in-washington-county-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-co>
+- [When Residents Moved In in Washington County, FL: 23.6% Moved In Since 2020](when-residents-moved-in-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-fl>
+- [When Residents Moved In in Washington County, ID: 19.8% Moved In Since 2020](when-residents-moved-in-washington-county-id.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-id>
+- [When Residents Moved In in Washington County, IL: 14.8% Moved In Since 2020](when-residents-moved-in-washington-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-il>
+- [When Residents Moved In in Washington County, IN: 19.4% Moved In Since 2020](when-residents-moved-in-washington-county-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-in>
+- [When Residents Moved In in Washington County, ME: 20.1% Moved In Since 2020](when-residents-moved-in-washington-county-me.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-me>
+- [When Residents Moved In in Washington County, MO: 18.1% Moved In Since 2020](when-residents-moved-in-washington-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-mo>
+- [When Residents Moved In in Washington County, NY: 16.1% Moved In Since 2020](when-residents-moved-in-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-ny>
+- [When Residents Moved In in Washington County, OH: 17.5% Moved In Since 2020](when-residents-moved-in-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-oh>
+- [When Residents Moved In in Washington County, PA: 18.9% Moved In Since 2020](when-residents-moved-in-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-pa>
+- [When Residents Moved In in Washington County, TX: 24.1% Moved In Since 2020](when-residents-moved-in-washington-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-tx>
+- [When Residents Moved In in Washington County, UT: 29.8% Moved In Since 2020](when-residents-moved-in-washington-county-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-ut>
+- [When Residents Moved In in Washington County, VT: 19.1% Moved In Since 2020](when-residents-moved-in-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-county-vt>
+- [When Residents Moved In in Washington, DC: 36.4% Moved In Since 2020](when-residents-moved-in-washington-dc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-dc>
+- [When Residents Moved In in Washington, IA: 28.1% Moved In Since 2020](when-residents-moved-in-washington-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-ia>
+- [When Residents Moved In in Washington, UT: 37.2% Moved In Since 2020](when-residents-moved-in-washington-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washington-ut>
+- [When Residents Moved In in Washoe Valley, NV: 16.5% Moved In Since 2020](when-residents-moved-in-washoe-valley-nv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/washoe-valley-nv>
+- [When Residents Moved In in Watertown, MA: 28.0% Moved In Since 2020](when-residents-moved-in-watertown-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/watertown-ma>
+- [When Residents Moved In in Waunakee, WI: 19.0% Moved In Since 2020](when-residents-moved-in-waunakee-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/waunakee-wi>
+- [When Residents Moved In in Wausau, WI: 26.1% Moved In Since 2020](when-residents-moved-in-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wausau-wi>
+- [When Residents Moved In in Waveland, MS: 27.8% Moved In Since 2020](when-residents-moved-in-waveland-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/waveland-ms>
+- [When Residents Moved In in Wayne County, IL: 16.9% Moved In Since 2020](when-residents-moved-in-wayne-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wayne-county-il>
+- [When Residents Moved In in Wayne County, NE: 33.1% Moved In Since 2020](when-residents-moved-in-wayne-county-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wayne-county-ne>
+- [When Residents Moved In in Wayne County, OH: 18.2% Moved In Since 2020](when-residents-moved-in-wayne-county-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wayne-county-oh>
+- [When Residents Moved In in Weatogue, CT: 40.5% Moved In Since 2020](when-residents-moved-in-weatogue-ct.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/weatogue-ct>
+- [When Residents Moved In in Webster City, IA: 21.4% Moved In Since 2020](when-residents-moved-in-webster-city-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/webster-city-ia>
+- [When Residents Moved In in Webster County, MS: 17.9% Moved In Since 2020](when-residents-moved-in-webster-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/webster-county-ms>
+- [When Residents Moved In in Weirton, WV: 16.8% Moved In Since 2020](when-residents-moved-in-weirton-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/weirton-wv>
+- [When Residents Moved In in Weiser, ID: 21.4% Moved In Since 2020](when-residents-moved-in-weiser-id.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/weiser-id>
+- [When Residents Moved In in Welby, CO: 18.6% Moved In Since 2020](when-residents-moved-in-welby-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/welby-co>
+- [When Residents Moved In in Wells County, IN: 21.1% Moved In Since 2020](when-residents-moved-in-wells-county-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wells-county-in>
+- [When Residents Moved In in Wenatchee, WA: 26.6% Moved In Since 2020](when-residents-moved-in-wenatchee-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wenatchee-wa>
+- [When Residents Moved In in West Bradenton, FL: 11.9% Moved In Since 2020](when-residents-moved-in-west-bradenton-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-bradenton-fl>
+- [When Residents Moved In in West Hattiesburg, MS: 37.4% Moved In Since 2020](when-residents-moved-in-west-hattiesburg-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-hattiesburg-ms>
+- [When Residents Moved In in West Haven-Sylvan, OR: 35.0% Moved In Since 2020](when-residents-moved-in-west-haven-sylvan-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-haven-sylvan-or>
+- [When Residents Moved In in West Lafayette, IN: 54.6% Moved In Since 2020](when-residents-moved-in-west-lafayette-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-lafayette-in>
+- [When Residents Moved In in West Loch Estate, HI: 12.4% Moved In Since 2020](when-residents-moved-in-west-loch-estate-hi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-loch-estate-hi>
+- [When Residents Moved In in West Point, NE: 22.7% Moved In Since 2020](when-residents-moved-in-west-point-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-point-ne>
+- [When Residents Moved In in West Point, NY: 54.3% Moved In Since 2020](when-residents-moved-in-west-point-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-point-ny>
+- [When Residents Moved In in West Point, UT: 17.9% Moved In Since 2020](when-residents-moved-in-west-point-ut.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-point-ut>
+- [When Residents Moved In in West Springfield Town, MA](when-residents-moved-in-west-springfield-town-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-springfield-town-ma>
+- [When Residents Moved In in West St. Paul, MN: 26.9% Moved In Since 2020](when-residents-moved-in-west-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-st-paul-mn>
+- [When Residents Moved In in West Wendover, NV: 20.2% Moved In Since 2020](when-residents-moved-in-west-wendover-nv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/west-wendover-nv>
+- [When Residents Moved In in Westbrook, ME: 26.9% Moved In Since 2020](when-residents-moved-in-westbrook-me.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westbrook-me>
+- [When Residents Moved In in Westerly, RI: 18.8% Moved In Since 2020](when-residents-moved-in-westerly-ri.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westerly-ri>
+- [When Residents Moved In in Western Connecticut Planning Region, CT](when-residents-moved-in-western-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/western-connecticut-planning-region-ct>
+- [When Residents Moved In in Westerville, OH: 19.4% Moved In Since 2020](when-residents-moved-in-westerville-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westerville-oh>
+- [When Residents Moved In in Westfield, IN: 37.3% Moved In Since 2020](when-residents-moved-in-westfield-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westfield-in>
+- [When Residents Moved In in Westlake, FL: 80.3% Moved In Since 2020](when-residents-moved-in-westlake-fl.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westlake-fl>
+- [When Residents Moved In in Westmoreland County, PA: 15.7% Moved In Since 2020](when-residents-moved-in-westmoreland-county-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westmoreland-county-pa>
+- [When Residents Moved In in Westover, WV: 24.6% Moved In Since 2020](when-residents-moved-in-westover-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westover-wv>
+- [When Residents Moved In in Westvale, NY: 7.5% Moved In Since 2020](when-residents-moved-in-westvale-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westvale-ny>
+- [When Residents Moved In in Westwood, KY: 9.1% Moved In Since 2020](when-residents-moved-in-westwood-ky.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/westwood-ky>
+- [When Residents Moved In in Wetzel County, WV: 15.4% Moved In Since 2020](when-residents-moved-in-wetzel-county-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wetzel-county-wv>
+- [When Residents Moved In in Wexford County, MI: 17.9% Moved In Since 2020](when-residents-moved-in-wexford-county-mi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wexford-county-mi>
+- [When Residents Moved In in Wheatland County, MT: 17.4% Moved In Since 2020](when-residents-moved-in-wheatland-county-mt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wheatland-county-mt>
+- [When Residents Moved In in Wheaton, MD: 20.7% Moved In Since 2020](when-residents-moved-in-wheaton-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wheaton-md>
+- [When Residents Moved In in Wheeler County, OR: 21.3% Moved In Since 2020](when-residents-moved-in-wheeler-county-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wheeler-county-or>
+- [When Residents Moved In in Wheeler County, TX: 17.3% Moved In Since 2020](when-residents-moved-in-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wheeler-county-tx>
+- [When Residents Moved In in Wheeling, IL: 28.8% Moved In Since 2020](when-residents-moved-in-wheeling-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wheeling-il>
+- [When Residents Moved In in White Bear Lake, MN: 27.4% Moved In Since 2020](when-residents-moved-in-white-bear-lake-mn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/white-bear-lake-mn>
+- [When Residents Moved In in White County, AR: 27.4% Moved In Since 2020](when-residents-moved-in-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/white-county-ar>
+- [When Residents Moved In in White County, GA: 20.4% Moved In Since 2020](when-residents-moved-in-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/white-county-ga>
+- [When Residents Moved In in White House, TN: 32.1% Moved In Since 2020](when-residents-moved-in-white-house-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/white-house-tn>
+- [When Residents Moved In in White Plains, NY: 26.2% Moved In Since 2020](when-residents-moved-in-white-plains-ny.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/white-plains-ny>
+- [When Residents Moved In in White River Junction, VT: 39.0% Moved In Since 2020](when-residents-moved-in-white-river-junction-vt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/white-river-junction-vt>
+- [When Residents Moved In in White Rock, NM: 21.7% Moved In Since 2020](when-residents-moved-in-white-rock-nm.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/white-rock-nm>
+- [When Residents Moved In in Whitefish, MT: 20.4% Moved In Since 2020](when-residents-moved-in-whitefish-mt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/whitefish-mt>
+- [When Residents Moved In in Whitehall, PA: 20.0% Moved In Since 2020](when-residents-moved-in-whitehall-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/whitehall-pa>
+- [When Residents Moved In in Whitestown, IN: 41.9% Moved In Since 2020](when-residents-moved-in-whitestown-in.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/whitestown-in>
+- [When Residents Moved In in Whitewater, WI: 44.9% Moved In Since 2020](when-residents-moved-in-whitewater-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/whitewater-wi>
+- [When Residents Moved In in Whitman County, WA: 39.8% Moved In Since 2020](when-residents-moved-in-whitman-county-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/whitman-county-wa>
+- [When Residents Moved In in Whitney, NV: 28.7% Moved In Since 2020](when-residents-moved-in-whitney-nv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/whitney-nv>
+- [When Residents Moved In in Wichita Falls, TX: 32.0% Moved In Since 2020](when-residents-moved-in-wichita-falls-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wichita-falls-tx>
+- [When Residents Moved In in Wicomico County, MD: 26.2% Moved In Since 2020](when-residents-moved-in-wicomico-county-md.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wicomico-county-md>
+- [When Residents Moved In in Wilcox County, GA: 12.2% Moved In Since 2020](when-residents-moved-in-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilcox-county-ga>
+- [When Residents Moved In in Wilder, VT: 26.7% Moved In Since 2020](when-residents-moved-in-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilder-vt>
+- [When Residents Moved In in Wilkes-Barre, PA: 25.4% Moved In Since 2020](when-residents-moved-in-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilkes-barre-pa>
+- [When Residents Moved In in Wilkes County, NC: 17.0% Moved In Since 2020](when-residents-moved-in-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilkes-county-nc>
+- [When Residents Moved In in Wilkinson County, MS: 14.4% Moved In Since 2020](when-residents-moved-in-wilkinson-county-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilkinson-county-ms>
+- [When Residents Moved In in Williamson County, IL: 25.3% Moved In Since 2020](when-residents-moved-in-williamson-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/williamson-county-il>
+- [When Residents Moved In in Williamson County, TX: 35.6% Moved In Since 2020](when-residents-moved-in-williamson-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/williamson-county-tx>
+- [When Residents Moved In in Williamsport, PA: 31.0% Moved In Since 2020](when-residents-moved-in-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/williamsport-pa>
+- [When Residents Moved In in Wilmington, NC: 37.1% Moved In Since 2020](when-residents-moved-in-wilmington-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilmington-nc>
+- [When Residents Moved In in Wilson County, KS: 20.0% Moved In Since 2020](when-residents-moved-in-wilson-county-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilson-county-ks>
+- [When Residents Moved In in Wilson County, NC: 22.5% Moved In Since 2020](when-residents-moved-in-wilson-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilson-county-nc>
+- [When Residents Moved In in Wilson County, TN: 27.0% Moved In Since 2020](when-residents-moved-in-wilson-county-tn.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wilson-county-tn>
+- [When Residents Moved In in Winchester city, VA: 28.2% Moved In Since 2020](when-residents-moved-in-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/winchester-city-va>
+- [When Residents Moved In in Windham County, VT: 20.3% Moved In Since 2020](when-residents-moved-in-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/windham-county-vt>
+- [When Residents Moved In in Windsor, CO: 31.1% Moved In Since 2020](when-residents-moved-in-windsor-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/windsor-co>
+- [When Residents Moved In in Windsor County, VT: 21.0% Moved In Since 2020](when-residents-moved-in-windsor-county-vt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/windsor-county-vt>
+- [When Residents Moved In in Windsor, VT: 29.5% Moved In Since 2020](when-residents-moved-in-windsor-vt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/windsor-vt>
+- [When Residents Moved In in Winfield, KS: 26.1% Moved In Since 2020](when-residents-moved-in-winfield-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/winfield-ks>
+- [When Residents Moved In in Winneshiek County, IA: 17.4% Moved In Since 2020](when-residents-moved-in-winneshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/winneshiek-county-ia>
+- [When Residents Moved In in Winona, MS: 16.5% Moved In Since 2020](when-residents-moved-in-winona-ms.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/winona-ms>
+- [When Residents Moved In in Winston County, AL: 19.2% Moved In Since 2020](when-residents-moved-in-winston-county-al.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/winston-county-al>
+- [When Residents Moved In in Winston-Salem, NC: 28.9% Moved In Since 2020](when-residents-moved-in-winston-salem-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/winston-salem-nc>
+- [When Residents Moved In in Wirt County, WV: 15.1% Moved In Since 2020](when-residents-moved-in-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wirt-county-wv>
+- [When Residents Moved In in Wisconsin Rapids, WI: 32.4% Moved In Since 2020](when-residents-moved-in-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wisconsin-rapids-wi>
+- [When Residents Moved In in Wise County, TX: 26.3% Moved In Since 2020](when-residents-moved-in-wise-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wise-county-tx>
+- [When Residents Moved In in Wolf Trap, VA: 13.7% Moved In Since 2020](when-residents-moved-in-wolf-trap-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wolf-trap-va>
+- [When Residents Moved In in Wolfeboro, NH: 15.8% Moved In Since 2020](when-residents-moved-in-wolfeboro-nh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wolfeboro-nh>
+- [When Residents Moved In in Wood County, WV: 19.6% Moved In Since 2020](when-residents-moved-in-wood-county-wv.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wood-county-wv>
+- [When Residents Moved In in Woodburn, OR: 25.6% Moved In Since 2020](when-residents-moved-in-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/woodburn-or>
+- [When Residents Moved In in Woodbury County, IA: 22.9% Moved In Since 2020](when-residents-moved-in-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/woodbury-county-ia>
+- [When Residents Moved In in Woodford County, IL: 17.5% Moved In Since 2020](when-residents-moved-in-woodford-county-il.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/woodford-county-il>
+- [When Residents Moved In in Woodlawn CDP (Fairfax County), VA](when-residents-moved-in-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/woodlawn-cdp-fairfax-county-va>
+- [When Residents Moved In in Woodmere, LA: 10.1% Moved In Since 2020](when-residents-moved-in-woodmere-la.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/woodmere-la>
+- [When Residents Moved In in Woodward County, OK: 23.9% Moved In Since 2020](when-residents-moved-in-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/woodward-county-ok>
+- [When Residents Moved In in Woonsocket, RI: 27.9% Moved In Since 2020](when-residents-moved-in-woonsocket-ri.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/woonsocket-ri>
+- [When Residents Moved In in Worcester County, MA: 20.7% Moved In Since 2020](when-residents-moved-in-worcester-county-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/worcester-county-ma>
+- [When Residents Moved In in Worcester, MA: 28.6% Moved In Since 2020](when-residents-moved-in-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/worcester-ma>
+- [When Residents Moved In in Worland, WY: 30.1% Moved In Since 2020](when-residents-moved-in-worland-wy.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/worland-wy>
+- [When Residents Moved In in Worth County, IA: 18.5% Moved In Since 2020](when-residents-moved-in-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/worth-county-ia>
+- [When Residents Moved In in Worth County, MO: 13.1% Moved In Since 2020](when-residents-moved-in-worth-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/worth-county-mo>
+- [When Residents Moved In in Wrangell City and Borough, AK](when-residents-moved-in-wrangell-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wrangell-city-and-borough-ak>
+- [When Residents Moved In in Wright County, MO: 20.4% Moved In Since 2020](when-residents-moved-in-wright-county-mo.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wright-county-mo>
+- [When Residents Moved In in Wrightsville Beach, NC: 10.6% Moved In Since 2020](when-residents-moved-in-wrightsville-beach-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wrightsville-beach-nc>
+- [When Residents Moved In in Wyandot County, OH: 13.7% Moved In Since 2020](when-residents-moved-in-wyandot-county-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wyandot-county-oh>
+- [When Residents Moved In in Wyandotte County, KS: 24.5% Moved In Since 2020](when-residents-moved-in-wyandotte-county-ks.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/wyandotte-county-ks>
+- [When Residents Moved In in Yadkin County, NC: 16.3% Moved In Since 2020](when-residents-moved-in-yadkin-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yadkin-county-nc>
+- [When Residents Moved In in Yakima County, WA: 22.5% Moved In Since 2020](when-residents-moved-in-yakima-county-wa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yakima-county-wa>
+- [When Residents Moved In in Yancey County, NC: 17.2% Moved In Since 2020](when-residents-moved-in-yancey-county-nc.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yancey-county-nc>
+- [When Residents Moved In in Yell County, AR: 22.4% Moved In Since 2020](when-residents-moved-in-yell-county-ar.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yell-county-ar>
+- [When Residents Moved In in Yellowstone County, MT: 27.7% Moved In Since 2020](when-residents-moved-in-yellowstone-county-mt.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yellowstone-county-mt>
+- [When Residents Moved In in Yoakum County, TX: 18.1% Moved In Since 2020](when-residents-moved-in-yoakum-county-tx.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yoakum-county-tx>
+- [When Residents Moved In in York County, PA: 18.9% Moved In Since 2020](when-residents-moved-in-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/york-county-pa>
+- [When Residents Moved In in York County, VA: 26.9% Moved In Since 2020](when-residents-moved-in-york-county-va.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/york-county-va>
+- [When Residents Moved In in York, NE: 28.8% Moved In Since 2020](when-residents-moved-in-york-ne.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/york-ne>
+- [When Residents Moved In in Youngstown, OH: 22.8% Moved In Since 2020](when-residents-moved-in-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/youngstown-oh>
+- [When Residents Moved In in Yuba County, CA: 24.7% Moved In Since 2020](when-residents-moved-in-yuba-county-ca.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yuba-county-ca>
+- [When Residents Moved In in Yukon-Koyukuk Census Area, AK](when-residents-moved-in-yukon-koyukuk-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yukon-koyukuk-census-area-ak>
+- [When Residents Moved In in Yuma County, CO: 20.0% Moved In Since 2020](when-residents-moved-in-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/when-residents-moved-in/yuma-county-co>
+- [Where New Residents Come From in ZIP Code 01020 (Chicopee, MA)](where-new-residents-come-from-01020.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01020>
+- [Where New Residents Come From in ZIP Code 01085 (Westfield, MA)](where-new-residents-come-from-01085.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01085>
+- [Where New Residents Come From in ZIP Code 01089 (West Springfield, MA)](where-new-residents-come-from-01089.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01089>
+- [Where New Residents Come From in ZIP Code 01109 (Springfield, MA)](where-new-residents-come-from-01109.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01109>
+- [Where New Residents Come From in ZIP Code 01201 (Pittsfield, MA)](where-new-residents-come-from-01201.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01201>
+- [Where New Residents Come From in ZIP Code 01610 (Worcester, MA)](where-new-residents-come-from-01610.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01610>
+- [Where New Residents Come From in ZIP Code 01702 (Framingham, MA)](where-new-residents-come-from-01702.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01702>
+- [Where New Residents Come From in ZIP Code 01826 (Dracut, MA)](where-new-residents-come-from-01826.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01826>
+- [Where New Residents Come From in ZIP Code 01841 (Lawrence, MA)](where-new-residents-come-from-01841.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01841>
+- [Where New Residents Come From in ZIP Code 01851 (Lowell, MA)](where-new-residents-come-from-01851.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01851>
+- [Where New Residents Come From in ZIP Code 01854 (Lowell, MA)](where-new-residents-come-from-01854.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01854>
+- [Where New Residents Come From in ZIP Code 01905 (Lynn, MA)](where-new-residents-come-from-01905.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01905>
+- [Where New Residents Come From in ZIP Code 01915 (Beverly, MA)](where-new-residents-come-from-01915.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01915>
+- [Where New Residents Come From in ZIP Code 01930 (Gloucester, MA)](where-new-residents-come-from-01930.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/01930>
+- [Where New Residents Come From in ZIP Code 02038 (Franklin, MA)](where-new-residents-come-from-02038.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02038>
+- [Where New Residents Come From in ZIP Code 02072 (Stoughton, MA)](where-new-residents-come-from-02072.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02072>
+- [Where New Residents Come From in ZIP Code 02119 (Roxbury, MA)](where-new-residents-come-from-02119.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02119>
+- [Where New Residents Come From in ZIP Code 02148 (Malden, MA)](where-new-residents-come-from-02148.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02148>
+- [Where New Residents Come From in ZIP Code 02149 (Everett, MA)](where-new-residents-come-from-02149.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02149>
+- [Where New Residents Come From in ZIP Code 02155 (Medford, MA)](where-new-residents-come-from-02155.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02155>
+- [Where New Residents Come From in ZIP Code 02186 (Milton, MA)](where-new-residents-come-from-02186.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02186>
+- [Where New Residents Come From in ZIP Code 02302 (Brockton, MA)](where-new-residents-come-from-02302.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02302>
+- [Where New Residents Come From in ZIP Code 02474 (Arlington, MA)](where-new-residents-come-from-02474.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02474>
+- [Where New Residents Come From in ZIP Code 02703 (Attleboro, MA)](where-new-residents-come-from-02703.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02703>
+- [Where New Residents Come From in ZIP Code 02740 (New Bedford, MA)](where-new-residents-come-from-02740.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02740>
+- [Where New Residents Come From in ZIP Code 02809 (Bristol, RI)](where-new-residents-come-from-02809.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02809>
+- [Where New Residents Come From in ZIP Code 02812 (Carolina, RI)](where-new-residents-come-from-02812.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02812>
+- [Where New Residents Come From in ZIP Code 02828 (Greenville, RI)](where-new-residents-come-from-02828.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02828>
+- [Where New Residents Come From in ZIP Code 02835 (Jamestown, RI)](where-new-residents-come-from-02835.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02835>
+- [Where New Residents Come From in ZIP Code 02837 (Little Compton, RI)](where-new-residents-come-from-02837.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02837>
+- [Where New Residents Come From in ZIP Code 02857 (North Scituate, RI)](where-new-residents-come-from-02857.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02857>
+- [Where New Residents Come From in ZIP Code 02860 (Pawtucket, RI)](where-new-residents-come-from-02860.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02860>
+- [Where New Residents Come From in ZIP Code 02863 (Central Falls, RI)](where-new-residents-come-from-02863.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02863>
+- [Where New Residents Come From in ZIP Code 02871 (Portsmouth, RI)](where-new-residents-come-from-02871.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02871>
+- [Where New Residents Come From in ZIP Code 02881 (Kingston, RI)](where-new-residents-come-from-02881.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02881>
+- [Where New Residents Come From in ZIP Code 02882 (Narragansett, RI)](where-new-residents-come-from-02882.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02882>
+- [Where New Residents Come From in ZIP Code 02891 (Westerly, RI)](where-new-residents-come-from-02891.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02891>
+- [Where New Residents Come From in ZIP Code 02892 (West Kingston, RI)](where-new-residents-come-from-02892.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02892>
+- [Where New Residents Come From in ZIP Code 02894 (Wood River Junction, RI)](where-new-residents-come-from-02894.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02894>
+- [Where New Residents Come From in ZIP Code 02895 (Woonsocket, RI)](where-new-residents-come-from-02895.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02895>
+- [Where New Residents Come From in ZIP Code 02903 (Providence, RI)](where-new-residents-come-from-02903.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02903>
+- [Where New Residents Come From in ZIP Code 02904 (Providence, RI)](where-new-residents-come-from-02904.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02904>
+- [Where New Residents Come From in ZIP Code 02910 (Cranston, RI)](where-new-residents-come-from-02910.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02910>
+- [Where New Residents Come From in ZIP Code 02915 (Riverside, RI)](where-new-residents-come-from-02915.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02915>
+- [Where New Residents Come From in ZIP Code 02920 (Cranston, RI)](where-new-residents-come-from-02920.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/02920>
+- [Where New Residents Come From in ZIP Code 03032 (Auburn, NH)](where-new-residents-come-from-03032.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03032>
+- [Where New Residents Come From in ZIP Code 03036 (Chester, NH)](where-new-residents-come-from-03036.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03036>
+- [Where New Residents Come From in ZIP Code 03038 (Derry, NH)](where-new-residents-come-from-03038.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03038>
+- [Where New Residents Come From in ZIP Code 03049 (Hollis, NH)](where-new-residents-come-from-03049.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03049>
+- [Where New Residents Come From in ZIP Code 03060 (Nashua, NH)](where-new-residents-come-from-03060.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03060>
+- [Where New Residents Come From in ZIP Code 03062 (Nashua, NH)](where-new-residents-come-from-03062.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03062>
+- [Where New Residents Come From in ZIP Code 03087 (Windham, NH)](where-new-residents-come-from-03087.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03087>
+- [Where New Residents Come From in ZIP Code 03106 (Hooksett, NH)](where-new-residents-come-from-03106.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03106>
+- [Where New Residents Come From in ZIP Code 03110 (Bedford, NH)](where-new-residents-come-from-03110.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03110>
+- [Where New Residents Come From in ZIP Code 03229 (Contoocook, NH)](where-new-residents-come-from-03229.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03229>
+- [Where New Residents Come From in ZIP Code 03249 (Gilford, NH)](where-new-residents-come-from-03249.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03249>
+- [Where New Residents Come From in ZIP Code 03253 (Meredith, NH)](where-new-residents-come-from-03253.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03253>
+- [Where New Residents Come From in ZIP Code 03275 (Suncook, NH)](where-new-residents-come-from-03275.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03275>
+- [Where New Residents Come From in ZIP Code 03281 (Weare, NH)](where-new-residents-come-from-03281.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03281>
+- [Where New Residents Come From in ZIP Code 03303 (Concord, NH)](where-new-residents-come-from-03303.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03303>
+- [Where New Residents Come From in ZIP Code 03304 (Bow, NH)](where-new-residents-come-from-03304.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03304>
+- [Where New Residents Come From in ZIP Code 03446 (Swanzey, NH)](where-new-residents-come-from-03446.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03446>
+- [Where New Residents Come From in ZIP Code 03561 (Littleton, NH)](where-new-residents-come-from-03561.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03561>
+- [Where New Residents Come From in ZIP Code 03570 (Berlin, NH)](where-new-residents-come-from-03570.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03570>
+- [Where New Residents Come From in ZIP Code 03603 (Charlestown, NH)](where-new-residents-come-from-03603.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03603>
+- [Where New Residents Come From in ZIP Code 03766 (Lebanon, NH)](where-new-residents-come-from-03766.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03766>
+- [Where New Residents Come From in ZIP Code 03773 (Newport, NH)](where-new-residents-come-from-03773.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03773>
+- [Where New Residents Come From in ZIP Code 03801 (Portsmouth, NH)](where-new-residents-come-from-03801.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03801>
+- [Where New Residents Come From in ZIP Code 03811 (Atkinson, NH)](where-new-residents-come-from-03811.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03811>
+- [Where New Residents Come From in ZIP Code 03833 (Exeter, NH)](where-new-residents-come-from-03833.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03833>
+- [Where New Residents Come From in ZIP Code 03835 (Farmington, NH)](where-new-residents-come-from-03835.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03835>
+- [Where New Residents Come From in ZIP Code 03841 (Hampstead, NH)](where-new-residents-come-from-03841.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03841>
+- [Where New Residents Come From in ZIP Code 03868 (Rochester, NH)](where-new-residents-come-from-03868.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03868>
+- [Where New Residents Come From in ZIP Code 03894 (Wolfeboro, NH)](where-new-residents-come-from-03894.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03894>
+- [Where New Residents Come From in ZIP Code 03904 (Kittery, ME)](where-new-residents-come-from-03904.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03904>
+- [Where New Residents Come From in ZIP Code 03906 (North Berwick, ME)](where-new-residents-come-from-03906.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03906>
+- [Where New Residents Come From in ZIP Code 03908 (South Berwick, ME)](where-new-residents-come-from-03908.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03908>
+- [Where New Residents Come From in ZIP Code 03909 (York, ME)](where-new-residents-come-from-03909.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/03909>
+- [Where New Residents Come From in ZIP Code 04005 (Biddeford, ME)](where-new-residents-come-from-04005.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04005>
+- [Where New Residents Come From in ZIP Code 04039 (Gray, ME)](where-new-residents-come-from-04039.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04039>
+- [Where New Residents Come From in ZIP Code 04046 (Kennebunkport, ME)](where-new-residents-come-from-04046.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04046>
+- [Where New Residents Come From in ZIP Code 04062 (Windham, ME)](where-new-residents-come-from-04062.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04062>
+- [Where New Residents Come From in ZIP Code 04071 (Raymond, ME)](where-new-residents-come-from-04071.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04071>
+- [Where New Residents Come From in ZIP Code 04084 (Standish, ME)](where-new-residents-come-from-04084.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04084>
+- [Where New Residents Come From in ZIP Code 04210 (Auburn, ME)](where-new-residents-come-from-04210.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04210>
+- [Where New Residents Come From in ZIP Code 04240 (Lewiston, ME)](where-new-residents-come-from-04240.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04240>
+- [Where New Residents Come From in ZIP Code 04260 (New Gloucester, ME)](where-new-residents-come-from-04260.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04260>
+- [Where New Residents Come From in ZIP Code 04330 (Augusta, ME)](where-new-residents-come-from-04330.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04330>
+- [Where New Residents Come From in ZIP Code 04444 (Hampden, ME)](where-new-residents-come-from-04444.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04444>
+- [Where New Residents Come From in ZIP Code 04530 (Bath, ME)](where-new-residents-come-from-04530.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04530>
+- [Where New Residents Come From in ZIP Code 04578 (Wiscasset, ME)](where-new-residents-come-from-04578.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04578>
+- [Where New Residents Come From in ZIP Code 04609 (Bar Harbor, ME)](where-new-residents-come-from-04609.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04609>
+- [Where New Residents Come From in ZIP Code 04841 (Rockland, ME)](where-new-residents-come-from-04841.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04841>
+- [Where New Residents Come From in ZIP Code 04937 (Fairfield, ME)](where-new-residents-come-from-04937.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04937>
+- [Where New Residents Come From in ZIP Code 04938 (Farmington, ME)](where-new-residents-come-from-04938.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04938>
+- [Where New Residents Come From in ZIP Code 04950 (Madison, ME)](where-new-residents-come-from-04950.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04950>
+- [Where New Residents Come From in ZIP Code 04976 (Skowhegan, ME)](where-new-residents-come-from-04976.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/04976>
+- [Where New Residents Come From in ZIP Code 05001 (White River Junction, VT)](where-new-residents-come-from-05001.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05001>
+- [Where New Residents Come From in ZIP Code 05032 (Bethel, VT)](where-new-residents-come-from-05032.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05032>
+- [Where New Residents Come From in ZIP Code 05033 (Bradford, VT)](where-new-residents-come-from-05033.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05033>
+- [Where New Residents Come From in ZIP Code 05143 (Chester, VT)](where-new-residents-come-from-05143.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05143>
+- [Where New Residents Come From in ZIP Code 05261 (Pownal, VT)](where-new-residents-come-from-05261.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05261>
+- [Where New Residents Come From in ZIP Code 05301 (Brattleboro, VT)](where-new-residents-come-from-05301.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05301>
+- [Where New Residents Come From in ZIP Code 05404 (Winooski, VT)](where-new-residents-come-from-05404.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05404>
+- [Where New Residents Come From in ZIP Code 05408 (Burlington, VT)](where-new-residents-come-from-05408.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05408>
+- [Where New Residents Come From in ZIP Code 05446 (Colchester, VT)](where-new-residents-come-from-05446.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05446>
+- [Where New Residents Come From in ZIP Code 05450 (Enosburg Falls, VT)](where-new-residents-come-from-05450.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05450>
+- [Where New Residents Come From in ZIP Code 05464 (Jeffersonville, VT)](where-new-residents-come-from-05464.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05464>
+- [Where New Residents Come From in ZIP Code 05468 (Milton, VT)](where-new-residents-come-from-05468.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05468>
+- [Where New Residents Come From in ZIP Code 05478 (Saint Albans, VT)](where-new-residents-come-from-05478.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05478>
+- [Where New Residents Come From in ZIP Code 05488 (Swanton, VT)](where-new-residents-come-from-05488.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05488>
+- [Where New Residents Come From in ZIP Code 05489 (Underhill, VT)](where-new-residents-come-from-05489.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05489>
+- [Where New Residents Come From in ZIP Code 05491 (Vergennes, VT)](where-new-residents-come-from-05491.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05491>
+- [Where New Residents Come From in ZIP Code 05656 (Johnson, VT)](where-new-residents-come-from-05656.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05656>
+- [Where New Residents Come From in ZIP Code 05663 (Northfield, VT)](where-new-residents-come-from-05663.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05663>
+- [Where New Residents Come From in ZIP Code 05672 (Stowe, VT)](where-new-residents-come-from-05672.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05672>
+- [Where New Residents Come From in ZIP Code 05679 (Williamstown, VT)](where-new-residents-come-from-05679.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05679>
+- [Where New Residents Come From in ZIP Code 05743 (Fair Haven, VT)](where-new-residents-come-from-05743.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05743>
+- [Where New Residents Come From in ZIP Code 05753 (Middlebury, VT)](where-new-residents-come-from-05753.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05753>
+- [Where New Residents Come From in ZIP Code 05759 (North Clarendon, VT)](where-new-residents-come-from-05759.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05759>
+- [Where New Residents Come From in ZIP Code 05764 (Poultney, VT)](where-new-residents-come-from-05764.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05764>
+- [Where New Residents Come From in ZIP Code 05773 (Wallingford, VT)](where-new-residents-come-from-05773.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05773>
+- [Where New Residents Come From in ZIP Code 05819 (Saint Johnsbury, VT)](where-new-residents-come-from-05819.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05819>
+- [Where New Residents Come From in ZIP Code 05828 (Danville, VT)](where-new-residents-come-from-05828.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/05828>
+- [Where New Residents Come From in ZIP Code 06037 (Berlin, CT)](where-new-residents-come-from-06037.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06037>
+- [Where New Residents Come From in ZIP Code 06040 (Manchester, CT)](where-new-residents-come-from-06040.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06040>
+- [Where New Residents Come From in ZIP Code 06053 (New Britain, CT)](where-new-residents-come-from-06053.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06053>
+- [Where New Residents Come From in ZIP Code 06067 (Rocky Hill, CT)](where-new-residents-come-from-06067.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06067>
+- [Where New Residents Come From in ZIP Code 06106 (Hartford, CT)](where-new-residents-come-from-06106.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06106>
+- [Where New Residents Come From in ZIP Code 06111 (Newington, CT)](where-new-residents-come-from-06111.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06111>
+- [Where New Residents Come From in ZIP Code 06114 (Hartford, CT)](where-new-residents-come-from-06114.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06114>
+- [Where New Residents Come From in ZIP Code 06118 (East Hartford, CT)](where-new-residents-come-from-06118.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06118>
+- [Where New Residents Come From in ZIP Code 06405 (Branford, CT)](where-new-residents-come-from-06405.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06405>
+- [Where New Residents Come From in ZIP Code 06492 (Wallingford, CT)](where-new-residents-come-from-06492.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06492>
+- [Where New Residents Come From in ZIP Code 06513 (New Haven, CT)](where-new-residents-come-from-06513.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06513>
+- [Where New Residents Come From in ZIP Code 06515 (New Haven, CT)](where-new-residents-come-from-06515.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06515>
+- [Where New Residents Come From in ZIP Code 06605 (Bridgeport, CT)](where-new-residents-come-from-06605.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06605>
+- [Where New Residents Come From in ZIP Code 06606 (Bridgeport, CT)](where-new-residents-come-from-06606.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06606>
+- [Where New Residents Come From in ZIP Code 06704 (Waterbury, CT)](where-new-residents-come-from-06704.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06704>
+- [Where New Residents Come From in ZIP Code 06804 (Brookfield, CT)](where-new-residents-come-from-06804.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06804>
+- [Where New Residents Come From in ZIP Code 06811 (Danbury, CT)](where-new-residents-come-from-06811.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06811>
+- [Where New Residents Come From in ZIP Code 06830 (Greenwich, CT)](where-new-residents-come-from-06830.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06830>
+- [Where New Residents Come From in ZIP Code 06840 (New Canaan, CT)](where-new-residents-come-from-06840.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/06840>
+- [Where New Residents Come From in ZIP Code 07003 (Bloomfield, NJ)](where-new-residents-come-from-07003.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07003>
+- [Where New Residents Come From in ZIP Code 07026 (Garfield, NJ)](where-new-residents-come-from-07026.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07026>
+- [Where New Residents Come From in ZIP Code 07032 (Kearny, NJ)](where-new-residents-come-from-07032.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07032>
+- [Where New Residents Come From in ZIP Code 07060 (Plainfield, NJ)](where-new-residents-come-from-07060.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07060>
+- [Where New Residents Come From in ZIP Code 07087 (Union City, NJ)](where-new-residents-come-from-07087.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07087>
+- [Where New Residents Come From in ZIP Code 07093 (West New York, NJ)](where-new-residents-come-from-07093.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07093>
+- [Where New Residents Come From in ZIP Code 07103 (Newark, NJ)](where-new-residents-come-from-07103.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07103>
+- [Where New Residents Come From in ZIP Code 07302 (Jersey City, NJ)](where-new-residents-come-from-07302.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07302>
+- [Where New Residents Come From in ZIP Code 07304 (Jersey City, NJ)](where-new-residents-come-from-07304.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07304>
+- [Where New Residents Come From in ZIP Code 07306 (Jersey City, NJ)](where-new-residents-come-from-07306.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07306>
+- [Where New Residents Come From in ZIP Code 07307 (Jersey City, NJ)](where-new-residents-come-from-07307.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07307>
+- [Where New Residents Come From in ZIP Code 07601 (Hackensack, NJ)](where-new-residents-come-from-07601.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07601>
+- [Where New Residents Come From in ZIP Code 07740 (Long Branch, NJ)](where-new-residents-come-from-07740.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07740>
+- [Where New Residents Come From in ZIP Code 07753 (Neptune, NJ)](where-new-residents-come-from-07753.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/07753>
+- [Where New Residents Come From in ZIP Code 08016 (Burlington, NJ)](where-new-residents-come-from-08016.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08016>
+- [Where New Residents Come From in ZIP Code 08053 (Marlton, NJ)](where-new-residents-come-from-08053.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08053>
+- [Where New Residents Come From in ZIP Code 08054 (Mount Laurel, NJ)](where-new-residents-come-from-08054.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08054>
+- [Where New Residents Come From in ZIP Code 08081 (Sicklerville, NJ)](where-new-residents-come-from-08081.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08081>
+- [Where New Residents Come From in ZIP Code 08096 (Deptford, NJ)](where-new-residents-come-from-08096.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08096>
+- [Where New Residents Come From in ZIP Code 08302 (Bridgeton, NJ)](where-new-residents-come-from-08302.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08302>
+- [Where New Residents Come From in ZIP Code 08332 (Millville, NJ)](where-new-residents-come-from-08332.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08332>
+- [Where New Residents Come From in ZIP Code 08401 (Atlantic City, NJ)](where-new-residents-come-from-08401.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08401>
+- [Where New Residents Come From in ZIP Code 08753 (Toms River, NJ)](where-new-residents-come-from-08753.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08753>
+- [Where New Residents Come From in ZIP Code 08757 (Toms River, NJ)](where-new-residents-come-from-08757.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08757>
+- [Where New Residents Come From in ZIP Code 08816 (East Brunswick, NJ)](where-new-residents-come-from-08816.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08816>
+- [Where New Residents Come From in ZIP Code 08822 (Flemington, NJ)](where-new-residents-come-from-08822.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08822>
+- [Where New Residents Come From in ZIP Code 08844 (Hillsborough, NJ)](where-new-residents-come-from-08844.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08844>
+- [Where New Residents Come From in ZIP Code 08861 (Perth Amboy, NJ)](where-new-residents-come-from-08861.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08861>
+- [Where New Residents Come From in ZIP Code 08902 (North Brunswick, NJ)](where-new-residents-come-from-08902.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/08902>
+- [Where New Residents Come From in ZIP Code 10025 (New York, NY)](where-new-residents-come-from-10025.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10025>
+- [Where New Residents Come From in ZIP Code 10027 (New York, NY)](where-new-residents-come-from-10027.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10027>
+- [Where New Residents Come From in ZIP Code 10031 (New York, NY)](where-new-residents-come-from-10031.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10031>
+- [Where New Residents Come From in ZIP Code 10032 (New York, NY)](where-new-residents-come-from-10032.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10032>
+- [Where New Residents Come From in ZIP Code 10033 (New York, NY)](where-new-residents-come-from-10033.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10033>
+- [Where New Residents Come From in ZIP Code 10128 (New York, NY)](where-new-residents-come-from-10128.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10128>
+- [Where New Residents Come From in ZIP Code 10312 (Staten Island, NY)](where-new-residents-come-from-10312.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10312>
+- [Where New Residents Come From in ZIP Code 10452 (Bronx, NY)](where-new-residents-come-from-10452.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10452>
+- [Where New Residents Come From in ZIP Code 10456 (Bronx, NY)](where-new-residents-come-from-10456.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10456>
+- [Where New Residents Come From in ZIP Code 10463 (Bronx, NY)](where-new-residents-come-from-10463.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10463>
+- [Where New Residents Come From in ZIP Code 10469 (Bronx, NY)](where-new-residents-come-from-10469.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10469>
+- [Where New Residents Come From in ZIP Code 10701 (Yonkers, NY)](where-new-residents-come-from-10701.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10701>
+- [Where New Residents Come From in ZIP Code 10940 (Middletown, NY)](where-new-residents-come-from-10940.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/10940>
+- [Where New Residents Come From in ZIP Code 11208 (Brooklyn, NY)](where-new-residents-come-from-11208.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11208>
+- [Where New Residents Come From in ZIP Code 11209 (Brooklyn, NY)](where-new-residents-come-from-11209.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11209>
+- [Where New Residents Come From in ZIP Code 11211 (Brooklyn, NY)](where-new-residents-come-from-11211.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11211>
+- [Where New Residents Come From in ZIP Code 11213 (Brooklyn, NY)](where-new-residents-come-from-11213.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11213>
+- [Where New Residents Come From in ZIP Code 11215 (Brooklyn, NY)](where-new-residents-come-from-11215.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11215>
+- [Where New Residents Come From in ZIP Code 11218 (Brooklyn, NY)](where-new-residents-come-from-11218.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11218>
+- [Where New Residents Come From in ZIP Code 11223 (Brooklyn, NY)](where-new-residents-come-from-11223.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11223>
+- [Where New Residents Come From in ZIP Code 11226 (Brooklyn, NY)](where-new-residents-come-from-11226.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11226>
+- [Where New Residents Come From in ZIP Code 11230 (Brooklyn, NY)](where-new-residents-come-from-11230.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11230>
+- [Where New Residents Come From in ZIP Code 11355 (Flushing, NY)](where-new-residents-come-from-11355.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11355>
+- [Where New Residents Come From in ZIP Code 11368 (Corona, NY)](where-new-residents-come-from-11368.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11368>
+- [Where New Residents Come From in ZIP Code 11373 (Elmhurst, NY)](where-new-residents-come-from-11373.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11373>
+- [Where New Residents Come From in ZIP Code 11432 (Jamaica, NY)](where-new-residents-come-from-11432.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11432>
+- [Where New Residents Come From in ZIP Code 11746 (Huntington Station, NY)](where-new-residents-come-from-11746.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/11746>
+- [Where New Residents Come From in ZIP Code 14850 (Ithaca, NY)](where-new-residents-come-from-14850.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/14850>
+- [Where New Residents Come From in ZIP Code 15301 (Washington, PA)](where-new-residents-come-from-15301.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/15301>
+- [Where New Residents Come From in ZIP Code 15317 (Canonsburg, PA)](where-new-residents-come-from-15317.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/15317>
+- [Where New Residents Come From in ZIP Code 15601 (Greensburg, PA)](where-new-residents-come-from-15601.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/15601>
+- [Where New Residents Come From in ZIP Code 16066 (Cranberry Township, PA)](where-new-residents-come-from-16066.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/16066>
+- [Where New Residents Come From in ZIP Code 17011 (Camp Hill, PA)](where-new-residents-come-from-17011.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/17011>
+- [Where New Residents Come From in ZIP Code 17050 (Mechanicsburg, PA)](where-new-residents-come-from-17050.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/17050>
+- [Where New Residents Come From in ZIP Code 17055 (Mechanicsburg, PA)](where-new-residents-come-from-17055.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/17055>
+- [Where New Residents Come From in ZIP Code 17112 (Harrisburg, PA)](where-new-residents-come-from-17112.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/17112>
+- [Where New Residents Come From in ZIP Code 17331 (Hanover, PA)](where-new-residents-come-from-17331.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/17331>
+- [Where New Residents Come From in ZIP Code 17402 (York, PA)](where-new-residents-come-from-17402.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/17402>
+- [Where New Residents Come From in ZIP Code 17543 (Lititz, PA)](where-new-residents-come-from-17543.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/17543>
+- [Where New Residents Come From in ZIP Code 18042 (Easton, PA)](where-new-residents-come-from-18042.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/18042>
+- [Where New Residents Come From in ZIP Code 18951 (Quakertown, PA)](where-new-residents-come-from-18951.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/18951>
+- [Where New Residents Come From in ZIP Code 19063 (Media, PA)](where-new-residents-come-from-19063.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19063>
+- [Where New Residents Come From in ZIP Code 19082 (Upper Darby, PA)](where-new-residents-come-from-19082.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19082>
+- [Where New Residents Come From in ZIP Code 19104 (Philadelphia, PA)](where-new-residents-come-from-19104.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19104>
+- [Where New Residents Come From in ZIP Code 19144 (Philadelphia, PA)](where-new-residents-come-from-19144.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19144>
+- [Where New Residents Come From in ZIP Code 19149 (Philadelphia, PA)](where-new-residents-come-from-19149.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19149>
+- [Where New Residents Come From in ZIP Code 19154 (Philadelphia, PA)](where-new-residents-come-from-19154.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19154>
+- [Where New Residents Come From in ZIP Code 19401 (Norristown, PA)](where-new-residents-come-from-19401.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19401>
+- [Where New Residents Come From in ZIP Code 19601 (Reading, PA)](where-new-residents-come-from-19601.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19601>
+- [Where New Residents Come From in ZIP Code 19606 (Reading, PA)](where-new-residents-come-from-19606.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19606>
+- [Where New Residents Come From in ZIP Code 19709 (Middletown, DE)](where-new-residents-come-from-19709.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19709>
+- [Where New Residents Come From in ZIP Code 19731 (Port Penn, DE)](where-new-residents-come-from-19731.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19731>
+- [Where New Residents Come From in ZIP Code 19803 (Wilmington, DE)](where-new-residents-come-from-19803.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19803>
+- [Where New Residents Come From in ZIP Code 19808 (Wilmington, DE)](where-new-residents-come-from-19808.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19808>
+- [Where New Residents Come From in ZIP Code 19901 (Dover, DE)](where-new-residents-come-from-19901.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19901>
+- [Where New Residents Come From in ZIP Code 19941 (Ellendale, DE)](where-new-residents-come-from-19941.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19941>
+- [Where New Residents Come From in ZIP Code 19953 (Hartly, DE)](where-new-residents-come-from-19953.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19953>
+- [Where New Residents Come From in ZIP Code 19954 (Houston, DE)](where-new-residents-come-from-19954.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19954>
+- [Where New Residents Come From in ZIP Code 19956 (Laurel, DE)](where-new-residents-come-from-19956.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19956>
+- [Where New Residents Come From in ZIP Code 19960 (Lincoln, DE)](where-new-residents-come-from-19960.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19960>
+- [Where New Residents Come From in ZIP Code 19966 (Millsboro, DE)](where-new-residents-come-from-19966.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19966>
+- [Where New Residents Come From in ZIP Code 19968 (Milton, DE)](where-new-residents-come-from-19968.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19968>
+- [Where New Residents Come From in ZIP Code 19975 (Selbyville, DE)](where-new-residents-come-from-19975.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/19975>
+- [Where New Residents Come From in ZIP Code 20002 (Washington, DC)](where-new-residents-come-from-20002.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20002>
+- [Where New Residents Come From in ZIP Code 20008 (Washington, DC)](where-new-residents-come-from-20008.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20008>
+- [Where New Residents Come From in ZIP Code 20011 (Washington, DC)](where-new-residents-come-from-20011.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20011>
+- [Where New Residents Come From in ZIP Code 20015 (Washington, DC)](where-new-residents-come-from-20015.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20015>
+- [Where New Residents Come From in ZIP Code 20032 (Washington, DC)](where-new-residents-come-from-20032.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20032>
+- [Where New Residents Come From in ZIP Code 20052 (Washington, DC)](where-new-residents-come-from-20052.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20052>
+- [Where New Residents Come From in ZIP Code 20059 (Washington, DC)](where-new-residents-come-from-20059.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20059>
+- [Where New Residents Come From in ZIP Code 20105 (Aldie, VA)](where-new-residents-come-from-20105.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20105>
+- [Where New Residents Come From in ZIP Code 20120 (Centreville, VA)](where-new-residents-come-from-20120.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20120>
+- [Where New Residents Come From in ZIP Code 20164 (Sterling, VA)](where-new-residents-come-from-20164.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20164>
+- [Where New Residents Come From in ZIP Code 20706 (Lanham, MD)](where-new-residents-come-from-20706.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20706>
+- [Where New Residents Come From in ZIP Code 20723 (Laurel, MD)](where-new-residents-come-from-20723.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20723>
+- [Where New Residents Come From in ZIP Code 20747 (District Heights, MD)](where-new-residents-come-from-20747.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20747>
+- [Where New Residents Come From in ZIP Code 20748 (Temple Hills, MD)](where-new-residents-come-from-20748.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20748>
+- [Where New Residents Come From in ZIP Code 20774 (Upper Marlboro, MD)](where-new-residents-come-from-20774.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20774>
+- [Where New Residents Come From in ZIP Code 20783 (Hyattsville, MD)](where-new-residents-come-from-20783.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20783>
+- [Where New Residents Come From in ZIP Code 20817 (Bethesda, MD)](where-new-residents-come-from-20817.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20817>
+- [Where New Residents Come From in ZIP Code 20850 (Rockville, MD)](where-new-residents-come-from-20850.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20850>
+- [Where New Residents Come From in ZIP Code 20852 (Rockville, MD)](where-new-residents-come-from-20852.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20852>
+- [Where New Residents Come From in ZIP Code 20874 (Germantown, MD)](where-new-residents-come-from-20874.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20874>
+- [Where New Residents Come From in ZIP Code 20877 (Gaithersburg, MD)](where-new-residents-come-from-20877.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20877>
+- [Where New Residents Come From in ZIP Code 20902 (Silver Spring, MD)](where-new-residents-come-from-20902.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20902>
+- [Where New Residents Come From in ZIP Code 20906 (Silver Spring, MD)](where-new-residents-come-from-20906.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20906>
+- [Where New Residents Come From in ZIP Code 20910 (Silver Spring, MD)](where-new-residents-come-from-20910.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/20910>
+- [Where New Residents Come From in ZIP Code 21014 (Bel Air, MD)](where-new-residents-come-from-21014.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21014>
+- [Where New Residents Come From in ZIP Code 21044 (Columbia, MD)](where-new-residents-come-from-21044.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21044>
+- [Where New Residents Come From in ZIP Code 21061 (Glen Burnie, MD)](where-new-residents-come-from-21061.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21061>
+- [Where New Residents Come From in ZIP Code 21075 (Elkridge, MD)](where-new-residents-come-from-21075.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21075>
+- [Where New Residents Come From in ZIP Code 21117 (Owings Mills, MD)](where-new-residents-come-from-21117.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21117>
+- [Where New Residents Come From in ZIP Code 21122 (Pasadena, MD)](where-new-residents-come-from-21122.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21122>
+- [Where New Residents Come From in ZIP Code 21133 (Randallstown, MD)](where-new-residents-come-from-21133.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21133>
+- [Where New Residents Come From in ZIP Code 21136 (Reisterstown, MD)](where-new-residents-come-from-21136.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21136>
+- [Where New Residents Come From in ZIP Code 21206 (Baltimore, MD)](where-new-residents-come-from-21206.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21206>
+- [Where New Residents Come From in ZIP Code 21208 (Pikesville, MD)](where-new-residents-come-from-21208.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21208>
+- [Where New Residents Come From in ZIP Code 21221 (Essex, MD)](where-new-residents-come-from-21221.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21221>
+- [Where New Residents Come From in ZIP Code 21230 (Baltimore, MD)](where-new-residents-come-from-21230.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21230>
+- [Where New Residents Come From in ZIP Code 21234 (Parkville, MD)](where-new-residents-come-from-21234.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21234>
+- [Where New Residents Come From in ZIP Code 21403 (Annapolis, MD)](where-new-residents-come-from-21403.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21403>
+- [Where New Residents Come From in ZIP Code 21703 (Frederick, MD)](where-new-residents-come-from-21703.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21703>
+- [Where New Residents Come From in ZIP Code 21740 (Hagerstown, MD)](where-new-residents-come-from-21740.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21740>
+- [Where New Residents Come From in ZIP Code 21804 (Salisbury, MD)](where-new-residents-come-from-21804.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21804>
+- [Where New Residents Come From in ZIP Code 21921 (Elkton, MD)](where-new-residents-come-from-21921.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/21921>
+- [Where New Residents Come From in ZIP Code 22015 (Burke, VA)](where-new-residents-come-from-22015.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22015>
+- [Where New Residents Come From in ZIP Code 22030 (Fairfax, VA)](where-new-residents-come-from-22030.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22030>
+- [Where New Residents Come From in ZIP Code 22079 (Lorton, VA)](where-new-residents-come-from-22079.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22079>
+- [Where New Residents Come From in ZIP Code 22192 (Woodbridge, VA)](where-new-residents-come-from-22192.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22192>
+- [Where New Residents Come From in ZIP Code 22193 (Woodbridge, VA)](where-new-residents-come-from-22193.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22193>
+- [Where New Residents Come From in ZIP Code 22204 (Arlington, VA)](where-new-residents-come-from-22204.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22204>
+- [Where New Residents Come From in ZIP Code 22309 (Alexandria, VA)](where-new-residents-come-from-22309.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22309>
+- [Where New Residents Come From in ZIP Code 22554 (Stafford, VA)](where-new-residents-come-from-22554.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22554>
+- [Where New Residents Come From in ZIP Code 22901 (Charlottesville, VA)](where-new-residents-come-from-22901.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/22901>
+- [Where New Residents Come From in ZIP Code 23059 (Glen Allen, VA)](where-new-residents-come-from-23059.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23059>
+- [Where New Residents Come From in ZIP Code 23116 (Mechanicsville, VA)](where-new-residents-come-from-23116.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23116>
+- [Where New Residents Come From in ZIP Code 23188 (Williamsburg, VA)](where-new-residents-come-from-23188.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23188>
+- [Where New Residents Come From in ZIP Code 23224 (Richmond, VA)](where-new-residents-come-from-23224.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23224>
+- [Where New Residents Come From in ZIP Code 23229 (Henrico, VA)](where-new-residents-come-from-23229.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23229>
+- [Where New Residents Come From in ZIP Code 23322 (Chesapeake, VA)](where-new-residents-come-from-23322.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23322>
+- [Where New Residents Come From in ZIP Code 23434 (Suffolk, VA)](where-new-residents-come-from-23434.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23434>
+- [Where New Residents Come From in ZIP Code 23456 (Virginia Beach, VA)](where-new-residents-come-from-23456.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23456>
+- [Where New Residents Come From in ZIP Code 23608 (Newport News, VA)](where-new-residents-come-from-23608.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23608>
+- [Where New Residents Come From in ZIP Code 23666 (Hampton, VA)](where-new-residents-come-from-23666.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23666>
+- [Where New Residents Come From in ZIP Code 23832 (Chesterfield, VA)](where-new-residents-come-from-23832.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/23832>
+- [Where New Residents Come From in ZIP Code 24153 (Salem, VA)](where-new-residents-come-from-24153.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/24153>
+- [Where New Residents Come From in ZIP Code 24502 (Lynchburg, VA)](where-new-residents-come-from-24502.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/24502>
+- [Where New Residents Come From in ZIP Code 24701 (Bluefield, WV)](where-new-residents-come-from-24701.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/24701>
+- [Where New Residents Come From in ZIP Code 24901 (Lewisburg, WV)](where-new-residents-come-from-24901.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/24901>
+- [Where New Residents Come From in ZIP Code 25064 (Dunbar, WV)](where-new-residents-come-from-25064.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25064>
+- [Where New Residents Come From in ZIP Code 25071 (Elkview, WV)](where-new-residents-come-from-25071.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25071>
+- [Where New Residents Come From in ZIP Code 25304 (Charleston, WV)](where-new-residents-come-from-25304.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25304>
+- [Where New Residents Come From in ZIP Code 25311 (Charleston, WV)](where-new-residents-come-from-25311.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25311>
+- [Where New Residents Come From in ZIP Code 25403 (Martinsburg, WV)](where-new-residents-come-from-25403.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25403>
+- [Where New Residents Come From in ZIP Code 25413 (Bunker Hill, WV)](where-new-residents-come-from-25413.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25413>
+- [Where New Residents Come From in ZIP Code 25427 (Hedgesville, WV)](where-new-residents-come-from-25427.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25427>
+- [Where New Residents Come From in ZIP Code 25430 (Kearneysville, WV)](where-new-residents-come-from-25430.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25430>
+- [Where New Residents Come From in ZIP Code 25541 (Milton, WV)](where-new-residents-come-from-25541.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25541>
+- [Where New Residents Come From in ZIP Code 25560 (Scott Depot, WV)](where-new-residents-come-from-25560.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25560>
+- [Where New Residents Come From in ZIP Code 25570 (Wayne, WV)](where-new-residents-come-from-25570.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25570>
+- [Where New Residents Come From in ZIP Code 25702 (Huntington, WV)](where-new-residents-come-from-25702.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25702>
+- [Where New Residents Come From in ZIP Code 25704 (Huntington, WV)](where-new-residents-come-from-25704.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25704>
+- [Where New Residents Come From in ZIP Code 25705 (Huntington, WV)](where-new-residents-come-from-25705.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25705>
+- [Where New Residents Come From in ZIP Code 25813 (Beaver, WV)](where-new-residents-come-from-25813.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/25813>
+- [Where New Residents Come From in ZIP Code 26164 (Ravenswood, WV)](where-new-residents-come-from-26164.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/26164>
+- [Where New Residents Come From in ZIP Code 26416 (Philippi, WV)](where-new-residents-come-from-26416.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/26416>
+- [Where New Residents Come From in ZIP Code 26501 (Morgantown, WV)](where-new-residents-come-from-26501.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/26501>
+- [Where New Residents Come From in ZIP Code 26651 (Summersville, WV)](where-new-residents-come-from-26651.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/26651>
+- [Where New Residents Come From in ZIP Code 26726 (Keyser, WV)](where-new-residents-come-from-26726.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/26726>
+- [Where New Residents Come From in ZIP Code 27406 (Greensboro, NC)](where-new-residents-come-from-27406.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27406>
+- [Where New Residents Come From in ZIP Code 27410 (Greensboro, NC)](where-new-residents-come-from-27410.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27410>
+- [Where New Residents Come From in ZIP Code 27516 (Chapel Hill, NC)](where-new-residents-come-from-27516.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27516>
+- [Where New Residents Come From in ZIP Code 27529 (Garner, NC)](where-new-residents-come-from-27529.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27529>
+- [Where New Residents Come From in ZIP Code 27540 (Holly Springs, NC)](where-new-residents-come-from-27540.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27540>
+- [Where New Residents Come From in ZIP Code 27610 (Raleigh, NC)](where-new-residents-come-from-27610.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27610>
+- [Where New Residents Come From in ZIP Code 27613 (Raleigh, NC)](where-new-residents-come-from-27613.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27613>
+- [Where New Residents Come From in ZIP Code 27704 (Durham, NC)](where-new-residents-come-from-27704.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/27704>
+- [Where New Residents Come From in ZIP Code 28173 (Waxhaw, NC)](where-new-residents-come-from-28173.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28173>
+- [Where New Residents Come From in ZIP Code 28213 (Charlotte, NC)](where-new-residents-come-from-28213.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28213>
+- [Where New Residents Come From in ZIP Code 28214 (Charlotte, NC)](where-new-residents-come-from-28214.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28214>
+- [Where New Residents Come From in ZIP Code 28215 (Charlotte, NC)](where-new-residents-come-from-28215.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28215>
+- [Where New Residents Come From in ZIP Code 28376 (Raeford, NC)](where-new-residents-come-from-28376.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28376>
+- [Where New Residents Come From in ZIP Code 28601 (Hickory, NC)](where-new-residents-come-from-28601.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28601>
+- [Where New Residents Come From in ZIP Code 28645 (Lenoir, NC)](where-new-residents-come-from-28645.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/28645>
+- [Where New Residents Come From in ZIP Code 29045 (Elgin, SC)](where-new-residents-come-from-29045.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29045>
+- [Where New Residents Come From in ZIP Code 29072 (Lexington, SC)](where-new-residents-come-from-29072.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29072>
+- [Where New Residents Come From in ZIP Code 29201 (Columbia, SC)](where-new-residents-come-from-29201.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29201>
+- [Where New Residents Come From in ZIP Code 29303 (Spartanburg, SC)](where-new-residents-come-from-29303.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29303>
+- [Where New Residents Come From in ZIP Code 29349 (Inman, SC)](where-new-residents-come-from-29349.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29349>
+- [Where New Residents Come From in ZIP Code 29440 (Georgetown, SC)](where-new-residents-come-from-29440.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29440>
+- [Where New Residents Come From in ZIP Code 29461 (Moncks Corner, SC)](where-new-residents-come-from-29461.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29461>
+- [Where New Residents Come From in ZIP Code 29483 (Summerville, SC)](where-new-residents-come-from-29483.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29483>
+- [Where New Residents Come From in ZIP Code 29501 (Florence, SC)](where-new-residents-come-from-29501.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29501>
+- [Where New Residents Come From in ZIP Code 29576 (Murrells Inlet, SC)](where-new-residents-come-from-29576.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29576>
+- [Where New Residents Come From in ZIP Code 29577 (Myrtle Beach, SC)](where-new-residents-come-from-29577.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29577>
+- [Where New Residents Come From in ZIP Code 29605 (Greenville, SC)](where-new-residents-come-from-29605.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29605>
+- [Where New Residents Come From in ZIP Code 29607 (Greenville, SC)](where-new-residents-come-from-29607.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29607>
+- [Where New Residents Come From in ZIP Code 29642 (Easley, SC)](where-new-residents-come-from-29642.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29642>
+- [Where New Residents Come From in ZIP Code 29649 (Greenwood, SC)](where-new-residents-come-from-29649.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29649>
+- [Where New Residents Come From in ZIP Code 29650 (Greer, SC)](where-new-residents-come-from-29650.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29650>
+- [Where New Residents Come From in ZIP Code 29673 (Piedmont, SC)](where-new-residents-come-from-29673.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29673>
+- [Where New Residents Come From in ZIP Code 29680 (Simpsonville, SC)](where-new-residents-come-from-29680.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29680>
+- [Where New Residents Come From in ZIP Code 29690 (Travelers Rest, SC)](where-new-residents-come-from-29690.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29690>
+- [Where New Residents Come From in ZIP Code 29715 (Fort Mill, SC)](where-new-residents-come-from-29715.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29715>
+- [Where New Residents Come From in ZIP Code 29720 (Lancaster, SC)](where-new-residents-come-from-29720.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29720>
+- [Where New Residents Come From in ZIP Code 29745 (York, SC)](where-new-residents-come-from-29745.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29745>
+- [Where New Residents Come From in ZIP Code 29909 (Okatie, SC)](where-new-residents-come-from-29909.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29909>
+- [Where New Residents Come From in ZIP Code 29910 (Bluffton, SC)](where-new-residents-come-from-29910.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/29910>
+- [Where New Residents Come From in ZIP Code 30005 (Alpharetta, GA)](where-new-residents-come-from-30005.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30005>
+- [Where New Residents Come From in ZIP Code 30016 (Covington, GA)](where-new-residents-come-from-30016.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30016>
+- [Where New Residents Come From in ZIP Code 30024 (Suwanee, GA)](where-new-residents-come-from-30024.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30024>
+- [Where New Residents Come From in ZIP Code 30032 (Decatur, GA)](where-new-residents-come-from-30032.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30032>
+- [Where New Residents Come From in ZIP Code 30034 (Decatur, GA)](where-new-residents-come-from-30034.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30034>
+- [Where New Residents Come From in ZIP Code 30041 (Cumming, GA)](where-new-residents-come-from-30041.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30041>
+- [Where New Residents Come From in ZIP Code 30043 (Lawrenceville, GA)](where-new-residents-come-from-30043.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30043>
+- [Where New Residents Come From in ZIP Code 30044 (Lawrenceville, GA)](where-new-residents-come-from-30044.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30044>
+- [Where New Residents Come From in ZIP Code 30045 (Lawrenceville, GA)](where-new-residents-come-from-30045.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30045>
+- [Where New Residents Come From in ZIP Code 30052 (Loganville, GA)](where-new-residents-come-from-30052.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30052>
+- [Where New Residents Come From in ZIP Code 30062 (Marietta, GA)](where-new-residents-come-from-30062.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30062>
+- [Where New Residents Come From in ZIP Code 30064 (Marietta, GA)](where-new-residents-come-from-30064.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30064>
+- [Where New Residents Come From in ZIP Code 30066 (Marietta, GA)](where-new-residents-come-from-30066.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30066>
+- [Where New Residents Come From in ZIP Code 30076 (Roswell, GA)](where-new-residents-come-from-30076.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30076>
+- [Where New Residents Come From in ZIP Code 30080 (Smyrna, GA)](where-new-residents-come-from-30080.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30080>
+- [Where New Residents Come From in ZIP Code 30101 (Acworth, GA)](where-new-residents-come-from-30101.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30101>
+- [Where New Residents Come From in ZIP Code 30102 (Acworth, GA)](where-new-residents-come-from-30102.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30102>
+- [Where New Residents Come From in ZIP Code 30114 (Canton, GA)](where-new-residents-come-from-30114.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30114>
+- [Where New Residents Come From in ZIP Code 30132 (Dallas, GA)](where-new-residents-come-from-30132.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30132>
+- [Where New Residents Come From in ZIP Code 30236 (Jonesboro, GA)](where-new-residents-come-from-30236.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30236>
+- [Where New Residents Come From in ZIP Code 30253 (Mcdonough, GA)](where-new-residents-come-from-30253.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30253>
+- [Where New Residents Come From in ZIP Code 30263 (Newnan, GA)](where-new-residents-come-from-30263.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30263>
+- [Where New Residents Come From in ZIP Code 30318 (Atlanta, GA)](where-new-residents-come-from-30318.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30318>
+- [Where New Residents Come From in ZIP Code 30458 (Statesboro, GA)](where-new-residents-come-from-30458.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30458>
+- [Where New Residents Come From in ZIP Code 30506 (Gainesville, GA)](where-new-residents-come-from-30506.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30506>
+- [Where New Residents Come From in ZIP Code 30519 (Buford, GA)](where-new-residents-come-from-30519.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30519>
+- [Where New Residents Come From in ZIP Code 30680 (Winder, GA)](where-new-residents-come-from-30680.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30680>
+- [Where New Residents Come From in ZIP Code 30721 (Dalton, GA)](where-new-residents-come-from-30721.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30721>
+- [Where New Residents Come From in ZIP Code 30736 (Ringgold, GA)](where-new-residents-come-from-30736.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30736>
+- [Where New Residents Come From in ZIP Code 30907 (Augusta, GA)](where-new-residents-come-from-30907.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30907>
+- [Where New Residents Come From in ZIP Code 30909 (Augusta, GA)](where-new-residents-come-from-30909.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/30909>
+- [Where New Residents Come From in ZIP Code 31061 (Milledgeville, GA)](where-new-residents-come-from-31061.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/31061>
+- [Where New Residents Come From in ZIP Code 31419 (Savannah, GA)](where-new-residents-come-from-31419.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/31419>
+- [Where New Residents Come From in ZIP Code 31907 (Columbus, GA)](where-new-residents-come-from-31907.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/31907>
+- [Where New Residents Come From in ZIP Code 32068 (Middleburg, FL)](where-new-residents-come-from-32068.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32068>
+- [Where New Residents Come From in ZIP Code 32092 (Saint Augustine, FL)](where-new-residents-come-from-32092.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32092>
+- [Where New Residents Come From in ZIP Code 32244 (Jacksonville, FL)](where-new-residents-come-from-32244.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32244>
+- [Where New Residents Come From in ZIP Code 32703 (Apopka, FL)](where-new-residents-come-from-32703.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32703>
+- [Where New Residents Come From in ZIP Code 32771 (Sanford, FL)](where-new-residents-come-from-32771.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32771>
+- [Where New Residents Come From in ZIP Code 32792 (Winter Park, FL)](where-new-residents-come-from-32792.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32792>
+- [Where New Residents Come From in ZIP Code 32808 (Orlando, FL)](where-new-residents-come-from-32808.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32808>
+- [Where New Residents Come From in ZIP Code 32824 (Orlando, FL)](where-new-residents-come-from-32824.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32824>
+- [Where New Residents Come From in ZIP Code 32825 (Orlando, FL)](where-new-residents-come-from-32825.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32825>
+- [Where New Residents Come From in ZIP Code 32828 (Orlando, FL)](where-new-residents-come-from-32828.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/32828>
+- [Where New Residents Come From in ZIP Code 33012 (Hialeah, FL)](where-new-residents-come-from-33012.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33012>
+- [Where New Residents Come From in ZIP Code 33025 (Hollywood, FL)](where-new-residents-come-from-33025.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33025>
+- [Where New Residents Come From in ZIP Code 33063 (Pompano Beach, FL)](where-new-residents-come-from-33063.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33063>
+- [Where New Residents Come From in ZIP Code 33064 (Pompano Beach, FL)](where-new-residents-come-from-33064.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33064>
+- [Where New Residents Come From in ZIP Code 33065 (Pompano Beach, FL)](where-new-residents-come-from-33065.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33065>
+- [Where New Residents Come From in ZIP Code 33157 (Miami, FL)](where-new-residents-come-from-33157.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33157>
+- [Where New Residents Come From in ZIP Code 33179 (Miami, FL)](where-new-residents-come-from-33179.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33179>
+- [Where New Residents Come From in ZIP Code 33321 (Fort Lauderdale, FL)](where-new-residents-come-from-33321.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33321>
+- [Where New Residents Come From in ZIP Code 33414 (Wellington, FL)](where-new-residents-come-from-33414.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33414>
+- [Where New Residents Come From in ZIP Code 33415 (West Palm Beach, FL)](where-new-residents-come-from-33415.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33415>
+- [Where New Residents Come From in ZIP Code 33467 (Lake Worth, FL)](where-new-residents-come-from-33467.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33467>
+- [Where New Residents Come From in ZIP Code 33511 (Brandon, FL)](where-new-residents-come-from-33511.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33511>
+- [Where New Residents Come From in ZIP Code 33810 (Lakeland, FL)](where-new-residents-come-from-33810.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/33810>
+- [Where New Residents Come From in ZIP Code 34221 (Palmetto, FL)](where-new-residents-come-from-34221.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/34221>
+- [Where New Residents Come From in ZIP Code 34741 (Kissimmee, FL)](where-new-residents-come-from-34741.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/34741>
+- [Where New Residents Come From in ZIP Code 34953 (Port Saint Lucie, FL)](where-new-residents-come-from-34953.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/34953>
+- [Where New Residents Come From in ZIP Code 35007 (Alabaster, AL)](where-new-residents-come-from-35007.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35007>
+- [Where New Residents Come From in ZIP Code 35010 (Alexander City, AL)](where-new-residents-come-from-35010.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35010>
+- [Where New Residents Come From in ZIP Code 35020 (Bessemer, AL)](where-new-residents-come-from-35020.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35020>
+- [Where New Residents Come From in ZIP Code 35022 (Bessemer, AL)](where-new-residents-come-from-35022.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35022>
+- [Where New Residents Come From in ZIP Code 35023 (Bessemer, AL)](where-new-residents-come-from-35023.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35023>
+- [Where New Residents Come From in ZIP Code 35080 (Helena, AL)](where-new-residents-come-from-35080.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35080>
+- [Where New Residents Come From in ZIP Code 35111 (Mc Calla, AL)](where-new-residents-come-from-35111.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35111>
+- [Where New Residents Come From in ZIP Code 35126 (Pinson, AL)](where-new-residents-come-from-35126.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35126>
+- [Where New Residents Come From in ZIP Code 35205 (Birmingham, AL)](where-new-residents-come-from-35205.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35205>
+- [Where New Residents Come From in ZIP Code 35209 (Birmingham, AL)](where-new-residents-come-from-35209.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35209>
+- [Where New Residents Come From in ZIP Code 35215 (Birmingham, AL)](where-new-residents-come-from-35215.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35215>
+- [Where New Residents Come From in ZIP Code 35226 (Birmingham, AL)](where-new-residents-come-from-35226.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35226>
+- [Where New Residents Come From in ZIP Code 35235 (Birmingham, AL)](where-new-residents-come-from-35235.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35235>
+- [Where New Residents Come From in ZIP Code 35242 (Birmingham, AL)](where-new-residents-come-from-35242.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35242>
+- [Where New Residents Come From in ZIP Code 35404 (Tuscaloosa, AL)](where-new-residents-come-from-35404.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35404>
+- [Where New Residents Come From in ZIP Code 35603 (Decatur, AL)](where-new-residents-come-from-35603.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35603>
+- [Where New Residents Come From in ZIP Code 35661 (Muscle Shoals, AL)](where-new-residents-come-from-35661.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35661>
+- [Where New Residents Come From in ZIP Code 35674 (Tuscumbia, AL)](where-new-residents-come-from-35674.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35674>
+- [Where New Residents Come From in ZIP Code 35756 (Madison, AL)](where-new-residents-come-from-35756.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35756>
+- [Where New Residents Come From in ZIP Code 35801 (Huntsville, AL)](where-new-residents-come-from-35801.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35801>
+- [Where New Residents Come From in ZIP Code 35805 (Huntsville, AL)](where-new-residents-come-from-35805.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35805>
+- [Where New Residents Come From in ZIP Code 35806 (Huntsville, AL)](where-new-residents-come-from-35806.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/35806>
+- [Where New Residents Come From in ZIP Code 36066 (Prattville, AL)](where-new-residents-come-from-36066.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36066>
+- [Where New Residents Come From in ZIP Code 36067 (Prattville, AL)](where-new-residents-come-from-36067.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36067>
+- [Where New Residents Come From in ZIP Code 36092 (Wetumpka, AL)](where-new-residents-come-from-36092.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36092>
+- [Where New Residents Come From in ZIP Code 36109 (Montgomery, AL)](where-new-residents-come-from-36109.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36109>
+- [Where New Residents Come From in ZIP Code 36526 (Daphne, AL)](where-new-residents-come-from-36526.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36526>
+- [Where New Residents Come From in ZIP Code 36535 (Foley, AL)](where-new-residents-come-from-36535.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36535>
+- [Where New Residents Come From in ZIP Code 36608 (Mobile, AL)](where-new-residents-come-from-36608.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36608>
+- [Where New Residents Come From in ZIP Code 36695 (Mobile, AL)](where-new-residents-come-from-36695.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36695>
+- [Where New Residents Come From in ZIP Code 36832 (Auburn, AL)](where-new-residents-come-from-36832.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/36832>
+- [Where New Residents Come From in ZIP Code 37055 (Dickson, TN)](where-new-residents-come-from-37055.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37055>
+- [Where New Residents Come From in ZIP Code 37067 (Franklin, TN)](where-new-residents-come-from-37067.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37067>
+- [Where New Residents Come From in ZIP Code 37076 (Hermitage, TN)](where-new-residents-come-from-37076.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37076>
+- [Where New Residents Come From in ZIP Code 37086 (La Vergne, TN)](where-new-residents-come-from-37086.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37086>
+- [Where New Residents Come From in ZIP Code 37087 (Lebanon, TN)](where-new-residents-come-from-37087.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37087>
+- [Where New Residents Come From in ZIP Code 37115 (Madison, TN)](where-new-residents-come-from-37115.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37115>
+- [Where New Residents Come From in ZIP Code 37128 (Murfreesboro, TN)](where-new-residents-come-from-37128.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37128>
+- [Where New Residents Come From in ZIP Code 37174 (Spring Hill, TN)](where-new-residents-come-from-37174.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37174>
+- [Where New Residents Come From in ZIP Code 37209 (Nashville, TN)](where-new-residents-come-from-37209.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37209>
+- [Where New Residents Come From in ZIP Code 37312 (Cleveland, TN)](where-new-residents-come-from-37312.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37312>
+- [Where New Residents Come From in ZIP Code 37355 (Manchester, TN)](where-new-residents-come-from-37355.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37355>
+- [Where New Residents Come From in ZIP Code 37421 (Chattanooga, TN)](where-new-residents-come-from-37421.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37421>
+- [Where New Residents Come From in ZIP Code 37601 (Johnson City, TN)](where-new-residents-come-from-37601.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37601>
+- [Where New Residents Come From in ZIP Code 37620 (Bristol, TN)](where-new-residents-come-from-37620.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37620>
+- [Where New Residents Come From in ZIP Code 37659 (Jonesborough, TN)](where-new-residents-come-from-37659.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37659>
+- [Where New Residents Come From in ZIP Code 37660 (Kingsport, TN)](where-new-residents-come-from-37660.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37660>
+- [Where New Residents Come From in ZIP Code 37664 (Kingsport, TN)](where-new-residents-come-from-37664.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37664>
+- [Where New Residents Come From in ZIP Code 37814 (Morristown, TN)](where-new-residents-come-from-37814.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37814>
+- [Where New Residents Come From in ZIP Code 37849 (Powell, TN)](where-new-residents-come-from-37849.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37849>
+- [Where New Residents Come From in ZIP Code 37918 (Knoxville, TN)](where-new-residents-come-from-37918.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37918>
+- [Where New Residents Come From in ZIP Code 37919 (Knoxville, TN)](where-new-residents-come-from-37919.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37919>
+- [Where New Residents Come From in ZIP Code 37920 (Knoxville, TN)](where-new-residents-come-from-37920.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/37920>
+- [Where New Residents Come From in ZIP Code 38002 (Arlington, TN)](where-new-residents-come-from-38002.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38002>
+- [Where New Residents Come From in ZIP Code 38018 (Cordova, TN)](where-new-residents-come-from-38018.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38018>
+- [Where New Residents Come From in ZIP Code 38115 (Memphis, TN)](where-new-residents-come-from-38115.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38115>
+- [Where New Residents Come From in ZIP Code 38118 (Memphis, TN)](where-new-residents-come-from-38118.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38118>
+- [Where New Residents Come From in ZIP Code 38134 (Memphis, TN)](where-new-residents-come-from-38134.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38134>
+- [Where New Residents Come From in ZIP Code 38401 (Columbia, TN)](where-new-residents-come-from-38401.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38401>
+- [Where New Residents Come From in ZIP Code 38606 (Batesville, MS)](where-new-residents-come-from-38606.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38606>
+- [Where New Residents Come From in ZIP Code 38635 (Holly Springs, MS)](where-new-residents-come-from-38635.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38635>
+- [Where New Residents Come From in ZIP Code 38668 (Senatobia, MS)](where-new-residents-come-from-38668.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38668>
+- [Where New Residents Come From in ZIP Code 38671 (Southaven, MS)](where-new-residents-come-from-38671.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38671>
+- [Where New Residents Come From in ZIP Code 38732 (Cleveland, MS)](where-new-residents-come-from-38732.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38732>
+- [Where New Residents Come From in ZIP Code 38804 (Tupelo, MS)](where-new-residents-come-from-38804.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38804>
+- [Where New Residents Come From in ZIP Code 38863 (Pontotoc, MS)](where-new-residents-come-from-38863.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38863>
+- [Where New Residents Come From in ZIP Code 38930 (Greenwood, MS)](where-new-residents-come-from-38930.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/38930>
+- [Where New Residents Come From in ZIP Code 39051 (Carthage, MS)](where-new-residents-come-from-39051.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39051>
+- [Where New Residents Come From in ZIP Code 39056 (Clinton, MS)](where-new-residents-come-from-39056.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39056>
+- [Where New Residents Come From in ZIP Code 39074 (Forest, MS)](where-new-residents-come-from-39074.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39074>
+- [Where New Residents Come From in ZIP Code 39157 (Ridgeland, MS)](where-new-residents-come-from-39157.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39157>
+- [Where New Residents Come From in ZIP Code 39180 (Vicksburg, MS)](where-new-residents-come-from-39180.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39180>
+- [Where New Residents Come From in ZIP Code 39183 (Vicksburg, MS)](where-new-residents-come-from-39183.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39183>
+- [Where New Residents Come From in ZIP Code 39194 (Yazoo City, MS)](where-new-residents-come-from-39194.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39194>
+- [Where New Residents Come From in ZIP Code 39204 (Jackson, MS)](where-new-residents-come-from-39204.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39204>
+- [Where New Residents Come From in ZIP Code 39209 (Jackson, MS)](where-new-residents-come-from-39209.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39209>
+- [Where New Residents Come From in ZIP Code 39213 (Jackson, MS)](where-new-residents-come-from-39213.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39213>
+- [Where New Residents Come From in ZIP Code 39301 (Meridian, MS)](where-new-residents-come-from-39301.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39301>
+- [Where New Residents Come From in ZIP Code 39429 (Columbia, MS)](where-new-residents-come-from-39429.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39429>
+- [Where New Residents Come From in ZIP Code 39475 (Purvis, MS)](where-new-residents-come-from-39475.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39475>
+- [Where New Residents Come From in ZIP Code 39503 (Gulfport, MS)](where-new-residents-come-from-39503.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39503>
+- [Where New Residents Come From in ZIP Code 39520 (Bay Saint Louis, MS)](where-new-residents-come-from-39520.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39520>
+- [Where New Residents Come From in ZIP Code 39531 (Biloxi, MS)](where-new-residents-come-from-39531.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39531>
+- [Where New Residents Come From in ZIP Code 39571 (Pass Christian, MS)](where-new-residents-come-from-39571.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39571>
+- [Where New Residents Come From in ZIP Code 39574 (Saucier, MS)](where-new-residents-come-from-39574.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39574>
+- [Where New Residents Come From in ZIP Code 39648 (Mccomb, MS)](where-new-residents-come-from-39648.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39648>
+- [Where New Residents Come From in ZIP Code 39759 (Starkville, MS)](where-new-residents-come-from-39759.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/39759>
+- [Where New Residents Come From in ZIP Code 40165 (Shepherdsville, KY)](where-new-residents-come-from-40165.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40165>
+- [Where New Residents Come From in ZIP Code 40205 (Louisville, KY)](where-new-residents-come-from-40205.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40205>
+- [Where New Residents Come From in ZIP Code 40211 (Louisville, KY)](where-new-residents-come-from-40211.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40211>
+- [Where New Residents Come From in ZIP Code 40215 (Louisville, KY)](where-new-residents-come-from-40215.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40215>
+- [Where New Residents Come From in ZIP Code 40216 (Louisville, KY)](where-new-residents-come-from-40216.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40216>
+- [Where New Residents Come From in ZIP Code 40218 (Louisville, KY)](where-new-residents-come-from-40218.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40218>
+- [Where New Residents Come From in ZIP Code 40220 (Louisville, KY)](where-new-residents-come-from-40220.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40220>
+- [Where New Residents Come From in ZIP Code 40229 (Louisville, KY)](where-new-residents-come-from-40229.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40229>
+- [Where New Residents Come From in ZIP Code 40241 (Louisville, KY)](where-new-residents-come-from-40241.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40241>
+- [Where New Residents Come From in ZIP Code 40245 (Louisville, KY)](where-new-residents-come-from-40245.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40245>
+- [Where New Residents Come From in ZIP Code 40272 (Louisville, KY)](where-new-residents-come-from-40272.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40272>
+- [Where New Residents Come From in ZIP Code 40291 (Louisville, KY)](where-new-residents-come-from-40291.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40291>
+- [Where New Residents Come From in ZIP Code 40342 (Lawrenceburg, KY)](where-new-residents-come-from-40342.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40342>
+- [Where New Residents Come From in ZIP Code 40351 (Morehead, KY)](where-new-residents-come-from-40351.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40351>
+- [Where New Residents Come From in ZIP Code 40356 (Nicholasville, KY)](where-new-residents-come-from-40356.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40356>
+- [Where New Residents Come From in ZIP Code 40383 (Versailles, KY)](where-new-residents-come-from-40383.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40383>
+- [Where New Residents Come From in ZIP Code 40391 (Winchester, KY)](where-new-residents-come-from-40391.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40391>
+- [Where New Residents Come From in ZIP Code 40403 (Berea, KY)](where-new-residents-come-from-40403.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40403>
+- [Where New Residents Come From in ZIP Code 40475 (Richmond, KY)](where-new-residents-come-from-40475.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40475>
+- [Where New Residents Come From in ZIP Code 40504 (Lexington, KY)](where-new-residents-come-from-40504.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40504>
+- [Where New Residents Come From in ZIP Code 40509 (Lexington, KY)](where-new-residents-come-from-40509.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40509>
+- [Where New Residents Come From in ZIP Code 40744 (London, KY)](where-new-residents-come-from-40744.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/40744>
+- [Where New Residents Come From in ZIP Code 41015 (Latonia, KY)](where-new-residents-come-from-41015.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/41015>
+- [Where New Residents Come From in ZIP Code 41051 (Independence, KY)](where-new-residents-come-from-41051.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/41051>
+- [Where New Residents Come From in ZIP Code 41071 (Newport, KY)](where-new-residents-come-from-41071.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/41071>
+- [Where New Residents Come From in ZIP Code 41501 (Pikeville, KY)](where-new-residents-come-from-41501.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/41501>
+- [Where New Residents Come From in ZIP Code 42003 (Paducah, KY)](where-new-residents-come-from-42003.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42003>
+- [Where New Residents Come From in ZIP Code 42025 (Benton, KY)](where-new-residents-come-from-42025.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42025>
+- [Where New Residents Come From in ZIP Code 42101 (Bowling Green, KY)](where-new-residents-come-from-42101.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42101>
+- [Where New Residents Come From in ZIP Code 42104 (Bowling Green, KY)](where-new-residents-come-from-42104.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42104>
+- [Where New Residents Come From in ZIP Code 42134 (Franklin, KY)](where-new-residents-come-from-42134.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42134>
+- [Where New Residents Come From in ZIP Code 42141 (Glasgow, KY)](where-new-residents-come-from-42141.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42141>
+- [Where New Residents Come From in ZIP Code 42301 (Owensboro, KY)](where-new-residents-come-from-42301.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42301>
+- [Where New Residents Come From in ZIP Code 42718 (Campbellsville, KY)](where-new-residents-come-from-42718.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/42718>
+- [Where New Residents Come From in ZIP Code 43055 (Newark, OH)](where-new-residents-come-from-43055.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/43055>
+- [Where New Residents Come From in ZIP Code 43065 (Powell, OH)](where-new-residents-come-from-43065.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/43065>
+- [Where New Residents Come From in ZIP Code 43110 (Canal Winchester, OH)](where-new-residents-come-from-43110.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/43110>
+- [Where New Residents Come From in ZIP Code 43235 (Columbus, OH)](where-new-residents-come-from-43235.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/43235>
+- [Where New Residents Come From in ZIP Code 43302 (Marion, OH)](where-new-residents-come-from-43302.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/43302>
+- [Where New Residents Come From in ZIP Code 43615 (Toledo, OH)](where-new-residents-come-from-43615.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/43615>
+- [Where New Residents Come From in ZIP Code 44035 (Elyria, OH)](where-new-residents-come-from-44035.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/44035>
+- [Where New Residents Come From in ZIP Code 44118 (Cleveland, OH)](where-new-residents-come-from-44118.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/44118>
+- [Where New Residents Come From in ZIP Code 44134 (Cleveland, OH)](where-new-residents-come-from-44134.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/44134>
+- [Where New Residents Come From in ZIP Code 44870 (Sandusky, OH)](where-new-residents-come-from-44870.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/44870>
+- [Where New Residents Come From in ZIP Code 45014 (Fairfield, OH)](where-new-residents-come-from-45014.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45014>
+- [Where New Residents Come From in ZIP Code 45036 (Lebanon, OH)](where-new-residents-come-from-45036.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45036>
+- [Where New Residents Come From in ZIP Code 45103 (Batavia, OH)](where-new-residents-come-from-45103.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45103>
+- [Where New Residents Come From in ZIP Code 45140 (Loveland, OH)](where-new-residents-come-from-45140.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45140>
+- [Where New Residents Come From in ZIP Code 45385 (Xenia, OH)](where-new-residents-come-from-45385.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45385>
+- [Where New Residents Come From in ZIP Code 45424 (Dayton, OH)](where-new-residents-come-from-45424.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45424>
+- [Where New Residents Come From in ZIP Code 45840 (Findlay, OH)](where-new-residents-come-from-45840.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/45840>
+- [Where New Residents Come From in ZIP Code 46060 (Noblesville, IN)](where-new-residents-come-from-46060.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46060>
+- [Where New Residents Come From in ZIP Code 46074 (Westfield, IN)](where-new-residents-come-from-46074.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46074>
+- [Where New Residents Come From in ZIP Code 46142 (Greenwood, IN)](where-new-residents-come-from-46142.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46142>
+- [Where New Residents Come From in ZIP Code 46176 (Shelbyville, IN)](where-new-residents-come-from-46176.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46176>
+- [Where New Residents Come From in ZIP Code 46203 (Indianapolis, IN)](where-new-residents-come-from-46203.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46203>
+- [Where New Residents Come From in ZIP Code 46227 (Indianapolis, IN)](where-new-residents-come-from-46227.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46227>
+- [Where New Residents Come From in ZIP Code 46229 (Indianapolis, IN)](where-new-residents-come-from-46229.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46229>
+- [Where New Residents Come From in ZIP Code 46234 (Indianapolis, IN)](where-new-residents-come-from-46234.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46234>
+- [Where New Residents Come From in ZIP Code 46237 (Indianapolis, IN)](where-new-residents-come-from-46237.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46237>
+- [Where New Residents Come From in ZIP Code 46239 (Indianapolis, IN)](where-new-residents-come-from-46239.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46239>
+- [Where New Residents Come From in ZIP Code 46241 (Indianapolis, IN)](where-new-residents-come-from-46241.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46241>
+- [Where New Residents Come From in ZIP Code 46254 (Indianapolis, IN)](where-new-residents-come-from-46254.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46254>
+- [Where New Residents Come From in ZIP Code 46368 (Portage, IN)](where-new-residents-come-from-46368.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46368>
+- [Where New Residents Come From in ZIP Code 46385 (Valparaiso, IN)](where-new-residents-come-from-46385.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46385>
+- [Where New Residents Come From in ZIP Code 46544 (Mishawaka, IN)](where-new-residents-come-from-46544.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46544>
+- [Where New Residents Come From in ZIP Code 46628 (South Bend, IN)](where-new-residents-come-from-46628.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46628>
+- [Where New Residents Come From in ZIP Code 46804 (Fort Wayne, IN)](where-new-residents-come-from-46804.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46804>
+- [Where New Residents Come From in ZIP Code 46815 (Fort Wayne, IN)](where-new-residents-come-from-46815.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46815>
+- [Where New Residents Come From in ZIP Code 46845 (Fort Wayne, IN)](where-new-residents-come-from-46845.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46845>
+- [Where New Residents Come From in ZIP Code 46902 (Kokomo, IN)](where-new-residents-come-from-46902.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/46902>
+- [Where New Residents Come From in ZIP Code 47130 (Jeffersonville, IN)](where-new-residents-come-from-47130.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/47130>
+- [Where New Residents Come From in ZIP Code 47274 (Seymour, IN)](where-new-residents-come-from-47274.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/47274>
+- [Where New Residents Come From in ZIP Code 47421 (Bedford, IN)](where-new-residents-come-from-47421.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/47421>
+- [Where New Residents Come From in ZIP Code 47714 (Evansville, IN)](where-new-residents-come-from-47714.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/47714>
+- [Where New Residents Come From in ZIP Code 48035 (Clinton Township, MI)](where-new-residents-come-from-48035.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48035>
+- [Where New Residents Come From in ZIP Code 48060 (Port Huron, MI)](where-new-residents-come-from-48060.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48060>
+- [Where New Residents Come From in ZIP Code 48066 (Roseville, MI)](where-new-residents-come-from-48066.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48066>
+- [Where New Residents Come From in ZIP Code 48089 (Warren, MI)](where-new-residents-come-from-48089.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48089>
+- [Where New Residents Come From in ZIP Code 48103 (Ann Arbor, MI)](where-new-residents-come-from-48103.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48103>
+- [Where New Residents Come From in ZIP Code 48124 (Dearborn, MI)](where-new-residents-come-from-48124.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48124>
+- [Where New Residents Come From in ZIP Code 48127 (Dearborn Heights, MI)](where-new-residents-come-from-48127.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48127>
+- [Where New Residents Come From in ZIP Code 48174 (Romulus, MI)](where-new-residents-come-from-48174.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48174>
+- [Where New Residents Come From in ZIP Code 48186 (Westland, MI)](where-new-residents-come-from-48186.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48186>
+- [Where New Residents Come From in ZIP Code 48197 (Ypsilanti, MI)](where-new-residents-come-from-48197.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48197>
+- [Where New Residents Come From in ZIP Code 48221 (Detroit, MI)](where-new-residents-come-from-48221.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48221>
+- [Where New Residents Come From in ZIP Code 48228 (Detroit, MI)](where-new-residents-come-from-48228.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48228>
+- [Where New Residents Come From in ZIP Code 48234 (Detroit, MI)](where-new-residents-come-from-48234.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48234>
+- [Where New Residents Come From in ZIP Code 48310 (Sterling Heights, MI)](where-new-residents-come-from-48310.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48310>
+- [Where New Residents Come From in ZIP Code 48312 (Sterling Heights, MI)](where-new-residents-come-from-48312.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48312>
+- [Where New Residents Come From in ZIP Code 48423 (Davison, MI)](where-new-residents-come-from-48423.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48423>
+- [Where New Residents Come From in ZIP Code 48430 (Fenton, MI)](where-new-residents-come-from-48430.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48430>
+- [Where New Residents Come From in ZIP Code 48823 (East Lansing, MI)](where-new-residents-come-from-48823.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48823>
+- [Where New Residents Come From in ZIP Code 48911 (Lansing, MI)](where-new-residents-come-from-48911.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/48911>
+- [Where New Residents Come From in ZIP Code 49221 (Adrian, MI)](where-new-residents-come-from-49221.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/49221>
+- [Where New Residents Come From in ZIP Code 49424 (Holland, MI)](where-new-residents-come-from-49424.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/49424>
+- [Where New Residents Come From in ZIP Code 49441 (Muskegon, MI)](where-new-residents-come-from-49441.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/49441>
+- [Where New Residents Come From in ZIP Code 49506 (Grand Rapids, MI)](where-new-residents-come-from-49506.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/49506>
+- [Where New Residents Come From in ZIP Code 49508 (Grand Rapids, MI)](where-new-residents-come-from-49508.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/49508>
+- [Where New Residents Come From in ZIP Code 50003 (Adel, IA)](where-new-residents-come-from-50003.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50003>
+- [Where New Residents Come From in ZIP Code 50158 (Marshalltown, IA)](where-new-residents-come-from-50158.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50158>
+- [Where New Residents Come From in ZIP Code 50208 (Newton, IA)](where-new-residents-come-from-50208.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50208>
+- [Where New Residents Come From in ZIP Code 50219 (Pella, IA)](where-new-residents-come-from-50219.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50219>
+- [Where New Residents Come From in ZIP Code 50266 (West Des Moines, IA)](where-new-residents-come-from-50266.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50266>
+- [Where New Residents Come From in ZIP Code 50310 (Des Moines, IA)](where-new-residents-come-from-50310.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50310>
+- [Where New Residents Come From in ZIP Code 50312 (Des Moines, IA)](where-new-residents-come-from-50312.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50312>
+- [Where New Residents Come From in ZIP Code 50316 (Des Moines, IA)](where-new-residents-come-from-50316.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/50316>
+- [Where New Residents Come From in ZIP Code 51104 (Sioux City, IA)](where-new-residents-come-from-51104.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/51104>
+- [Where New Residents Come From in ZIP Code 51250 (Sioux Center, IA)](where-new-residents-come-from-51250.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/51250>
+- [Where New Residents Come From in ZIP Code 51401 (Carroll, IA)](where-new-residents-come-from-51401.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/51401>
+- [Where New Residents Come From in ZIP Code 51501 (Council Bluffs, IA)](where-new-residents-come-from-51501.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/51501>
+- [Where New Residents Come From in ZIP Code 52002 (Dubuque, IA)](where-new-residents-come-from-52002.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52002>
+- [Where New Residents Come From in ZIP Code 52003 (Dubuque, IA)](where-new-residents-come-from-52003.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52003>
+- [Where New Residents Come From in ZIP Code 52240 (Iowa City, IA)](where-new-residents-come-from-52240.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52240>
+- [Where New Residents Come From in ZIP Code 52246 (Iowa City, IA)](where-new-residents-come-from-52246.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52246>
+- [Where New Residents Come From in ZIP Code 52403 (Cedar Rapids, IA)](where-new-residents-come-from-52403.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52403>
+- [Where New Residents Come From in ZIP Code 52501 (Ottumwa, IA)](where-new-residents-come-from-52501.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52501>
+- [Where New Residents Come From in ZIP Code 52556 (Fairfield, IA)](where-new-residents-come-from-52556.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52556>
+- [Where New Residents Come From in ZIP Code 52601 (Burlington, IA)](where-new-residents-come-from-52601.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52601>
+- [Where New Residents Come From in ZIP Code 52632 (Keokuk, IA)](where-new-residents-come-from-52632.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52632>
+- [Where New Residents Come From in ZIP Code 52732 (Clinton, IA)](where-new-residents-come-from-52732.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52732>
+- [Where New Residents Come From in ZIP Code 52804 (Davenport, IA)](where-new-residents-come-from-52804.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/52804>
+- [Where New Residents Come From in ZIP Code 53105 (Burlington, WI)](where-new-residents-come-from-53105.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53105>
+- [Where New Residents Come From in ZIP Code 53150 (Muskego, WI)](where-new-residents-come-from-53150.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53150>
+- [Where New Residents Come From in ZIP Code 53186 (Waukesha, WI)](where-new-residents-come-from-53186.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53186>
+- [Where New Residents Come From in ZIP Code 53208 (Milwaukee, WI)](where-new-residents-come-from-53208.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53208>
+- [Where New Residents Come From in ZIP Code 53209 (Milwaukee, WI)](where-new-residents-come-from-53209.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53209>
+- [Where New Residents Come From in ZIP Code 53214 (Milwaukee, WI)](where-new-residents-come-from-53214.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53214>
+- [Where New Residents Come From in ZIP Code 53216 (Milwaukee, WI)](where-new-residents-come-from-53216.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53216>
+- [Where New Residents Come From in ZIP Code 53218 (Milwaukee, WI)](where-new-residents-come-from-53218.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53218>
+- [Where New Residents Come From in ZIP Code 53219 (Milwaukee, WI)](where-new-residents-come-from-53219.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53219>
+- [Where New Residents Come From in ZIP Code 53220 (Milwaukee, WI)](where-new-residents-come-from-53220.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53220>
+- [Where New Residents Come From in ZIP Code 53221 (Milwaukee, WI)](where-new-residents-come-from-53221.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53221>
+- [Where New Residents Come From in ZIP Code 53225 (Milwaukee, WI)](where-new-residents-come-from-53225.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53225>
+- [Where New Residents Come From in ZIP Code 53511 (Beloit, WI)](where-new-residents-come-from-53511.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53511>
+- [Where New Residents Come From in ZIP Code 53545 (Janesville, WI)](where-new-residents-come-from-53545.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53545>
+- [Where New Residents Come From in ZIP Code 53546 (Janesville, WI)](where-new-residents-come-from-53546.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53546>
+- [Where New Residents Come From in ZIP Code 53590 (Sun Prairie, WI)](where-new-residents-come-from-53590.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53590>
+- [Where New Residents Come From in ZIP Code 53719 (Madison, WI)](where-new-residents-come-from-53719.md) — source: <https://www.aptologia.com/us/studies/where-new-residents-come-from/53719>
