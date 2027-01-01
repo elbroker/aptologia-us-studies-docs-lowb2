@@ -1,0 +1,102 @@
+---
+title: "Rooms per Home in ZIP Code 85756 (Tucson, AZ): 8.7% Have 9 or More Rooms"
+description: "In ZIP Code 85756 (Tucson, AZ), 8.7% of homes have nine or more rooms. That is 3.8 percentage points below the U.S. share (12.5%). It also stands out "
+---
+
+# Rooms per Home in ZIP Code 85756 (Tucson, AZ): 8.7% Have 9 or More Rooms
+
+In ZIP Code 85756 (Tucson, AZ), 8.7% of homes have nine or more rooms. That is 3.8 percentage points below the U.S. share (12.5%). It also stands out on “7
+
+## Rooms per Home in ZIP Code 85756 (Tucson, AZ)
+
+In ZIP Code 85756 (Tucson, AZ), 8.7% of homes have nine or more rooms. That is 3.8 percentage points below the U.S. share (12.5%).
+
+It also stands out on “7 rooms”: 15.9%, against 11.9% nationwide.
+
+ZIP 85756 has the 107th highest share of 339 Arizona ZIP codes.
+
+## How it compares
+
+ZIP 85756 8.7% Pima County 7.4% Arizona 8.5% United States 12.5%
+
+## The full picture in ZIP 85756
+
+The dark line marks the U.S. share.
+
+1–2 rooms 1.9% 3 rooms 7.1% 4 rooms 18.1% 5 rooms 21.4% 6 rooms 19.5% 7 rooms 15.9% 8 rooms 7.5% 9 or more 8.7% Group Homes Share Arizona U.S.
+
+1–2 rooms 243 1.9% 7.0% 5.8%
+
+3 rooms 917 7.1% 9.3% 9.2%
+
+4 rooms 2,337 18.1% 16.6% 15.8%
+
+5 rooms 2,774 21.4% 20.2% 18.4%
+
+6 rooms 2,527 19.5% 18.5% 17.4%
+
+7 rooms 2,059 15.9% 11.9% 11.9%
+
+8 rooms 966 7.5% 7.9% 9.0%
+
+9 or more 1,120 8.7% 8.5% 12.5%
+
+## Where ZIP 85756 falls among Arizona ZIP codes
+
+Each bar counts Arizona ZIP codes. The purple bar is where ZIP 85756 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 332 Arizona ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.80). ZIP 85756's median household income is $72,490. Going by that alone, you would expect its share of homes with nine or more rooms to be about 7.2%. It is 8.7%, close to what you would expect.
+
+↑ Share of homes with nine or more rooms (0.0% to 29.2%) Median household income ($24,271 to $156,146) → Each dot is one of the Arizona ZIP codes; 166 of 332 are drawn. The purple dot is ZIP 85756. Two things moving together does not mean one causes the other.
+
+## ZIP 85756's statistical twins
+
+We compared ZIP 85756 with 335 other Arizona ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 85746.
+
+ZIP code Residents Share of homes with nine or more rooms
+
+ZIP 85756 37,700 8.7%
+
+ZIP 85746 42,835 6.1%
+
+ZIP 85122 61,624 8.4%
+
+ZIP 85041 63,862 8.2%
+
+ZIP 86401 30,124 5.2%
+
+ZIP 85757 21,259 8.8%
+
+## Highest and lowest in Pima County
+
+ZIP code Share of homes with nine or more rooms
+
+ZIP 85641 19.9%
+
+ZIP 85749 18.4%
+
+ZIP 85629 16.7%
+
+ZIP 85718 16.5%
+
+ZIP 85750 13.9%
+
+ZIP 85713 2.4%
+
+ZIP 85705 2.1%
+
+ZIP 85701 2.1%
+
+ZIP 85645 1.9%
+
+ZIP 85634 0.0%
+
+38 ZIP codes in Pima County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/85756](https://www.aptologia.com/us/studies/rooms-per-home/85756)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
