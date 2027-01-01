@@ -7001,3 +7001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Mortgage-Free Homes in Moline, IL: 40.5% Have No Mortgage](mortgage-free-homes-moline-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/moline-il>
 - [Mortgage-Free Homes in Moniteau County, MO: 47.1% Have No Mortgage](mortgage-free-homes-moniteau-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/moniteau-county-mo>
 - [Mortgage-Free Homes in Monmouth County, NJ: 36.0% Have No Mortgage](mortgage-free-homes-monmouth-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monmouth-county-nj>
+- [Mortgage-Free Homes in Monona County, IA: 52.3% Have No Mortgage](mortgage-free-homes-monona-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monona-county-ia>
+- [Mortgage-Free Homes in Monroe County, AL: 62.6% Have No Mortgage](mortgage-free-homes-monroe-county-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-county-al>
+- [Mortgage-Free Homes in Monroe County, AR: 63.3% Have No Mortgage](mortgage-free-homes-monroe-county-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-county-ar>
+- [Mortgage-Free Homes in Monroe County, IA: 51.9% Have No Mortgage](mortgage-free-homes-monroe-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-county-ia>
+- [Mortgage-Free Homes in Monroe County, IN: 38.3% Have No Mortgage](mortgage-free-homes-monroe-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-county-in>
+- [Mortgage-Free Homes in Monroe County, MI: 39.5% Have No Mortgage](mortgage-free-homes-monroe-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-county-mi>
+- [Mortgage-Free Homes in Monroe County, MO: 66.6% Have No Mortgage](mortgage-free-homes-monroe-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-county-mo>
+- [Mortgage-Free Homes in Monroe County, OH: 65.5% Have No Mortgage](mortgage-free-homes-monroe-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-county-oh>
+- [Mortgage-Free Homes in Monroe, LA: 53.0% Have No Mortgage](mortgage-free-homes-monroe-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-la>
+- [Mortgage-Free Homes in Monroe, NC: 30.0% Have No Mortgage](mortgage-free-homes-monroe-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monroe-nc>
+- [Mortgage-Free Homes in Monrovia, MD: 12.9% Have No Mortgage](mortgage-free-homes-monrovia-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monrovia-md>
+- [Mortgage-Free Homes in Montana City, MT: 28.3% Have No Mortgage](mortgage-free-homes-montana-city-mt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montana-city-mt>
+- [Mortgage-Free Homes in Montcalm County, MI: 43.0% Have No Mortgage](mortgage-free-homes-montcalm-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montcalm-county-mi>
+- [Mortgage-Free Homes in Montclair, VA: 21.5% Have No Mortgage](mortgage-free-homes-montclair-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montclair-va>
+- [Mortgage-Free Homes in Montezuma County, CO: 45.8% Have No Mortgage](mortgage-free-homes-montezuma-county-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montezuma-county-co>
+- [Mortgage-Free Homes in Montgomery County, IA: 49.1% Have No Mortgage](mortgage-free-homes-montgomery-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montgomery-county-ia>
+- [Mortgage-Free Homes in Montgomery County, IL: 49.4% Have No Mortgage](mortgage-free-homes-montgomery-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montgomery-county-il>
+- [Mortgage-Free Homes in Montgomery County, OH: 38.7% Have No Mortgage](mortgage-free-homes-montgomery-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montgomery-county-oh>
+- [Mortgage-Free Homes in Montgomery County, PA: 34.0% Have No Mortgage](mortgage-free-homes-montgomery-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montgomery-county-pa>
+- [Mortgage-Free Homes in Montgomery County, TX: 38.0% Have No Mortgage](mortgage-free-homes-montgomery-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montgomery-county-tx>
+- [Mortgage-Free Homes in Monticello, KY: 53.3% Have No Mortgage](mortgage-free-homes-monticello-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monticello-ky>
+- [Mortgage-Free Homes in Monticello, LA: 18.2% Have No Mortgage](mortgage-free-homes-monticello-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/monticello-la>
+- [Mortgage-Free Homes in Montour County, PA: 48.5% Have No Mortgage](mortgage-free-homes-montour-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montour-county-pa>
+- [Mortgage-Free Homes in Montrose, MN: 18.7% Have No Mortgage](mortgage-free-homes-montrose-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/montrose-mn>
+- [Mortgage-Free Homes in Moody, AL: 30.0% Have No Mortgage](mortgage-free-homes-moody-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/moody-al>
+- [Mortgage-Free Homes in Moore County, TN: 45.3% Have No Mortgage](mortgage-free-homes-moore-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/moore-county-tn>
+- [Mortgage-Free Homes in Morgan County, AL: 47.2% Have No Mortgage](mortgage-free-homes-morgan-county-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morgan-county-al>
+- [Mortgage-Free Homes in Morgan County, CO: 38.9% Have No Mortgage](mortgage-free-homes-morgan-county-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morgan-county-co>
+- [Mortgage-Free Homes in Morgan County, MO: 50.2% Have No Mortgage](mortgage-free-homes-morgan-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morgan-county-mo>
+- [Mortgage-Free Homes in Morgan County, OH: 60.8% Have No Mortgage](mortgage-free-homes-morgan-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morgan-county-oh>
+- [Mortgage-Free Homes in Morgan County, UT: 36.0% Have No Mortgage](mortgage-free-homes-morgan-county-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morgan-county-ut>
+- [Mortgage-Free Homes in Morgantown, WV: 47.4% Have No Mortgage](mortgage-free-homes-morgantown-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morgantown-wv>
+- [Mortgage-Free Homes in Morrill County, NE: 62.9% Have No Mortgage](mortgage-free-homes-morrill-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morrill-county-ne>
+- [Mortgage-Free Homes in Morrilton, AR: 50.5% Have No Mortgage](mortgage-free-homes-morrilton-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morrilton-ar>
+- [Mortgage-Free Homes in Morris County, KS: 55.8% Have No Mortgage](mortgage-free-homes-morris-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morris-county-ks>
+- [Mortgage-Free Homes in Morris County, NJ: 35.5% Have No Mortgage](mortgage-free-homes-morris-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morris-county-nj>
+- [Mortgage-Free Homes in Morrison County, MN: 43.8% Have No Mortgage](mortgage-free-homes-morrison-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morrison-county-mn>
+- [Mortgage-Free Homes in Morristown, NJ: 30.7% Have No Mortgage](mortgage-free-homes-morristown-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/morristown-nj>
+- [Mortgage-Free Homes in Moultrie County, IL: 50.2% Have No Mortgage](mortgage-free-homes-moultrie-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/moultrie-county-il>
+- [Mortgage-Free Homes in Moundsville, WV: 65.7% Have No Mortgage](mortgage-free-homes-moundsville-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/moundsville-wv>
+- [Mortgage-Free Homes in Mount Juliet, TN: 25.7% Have No Mortgage](mortgage-free-homes-mount-juliet-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mount-juliet-tn>
+- [Mortgage-Free Homes in Mount Pleasant, IA: 46.3% Have No Mortgage](mortgage-free-homes-mount-pleasant-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mount-pleasant-ia>
+- [Mortgage-Free Homes in Mount Pleasant, SC: 26.7% Have No Mortgage](mortgage-free-homes-mount-pleasant-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mount-pleasant-sc>
+- [Mortgage-Free Homes in Mount Pleasant, WI: 32.6% Have No Mortgage](mortgage-free-homes-mount-pleasant-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mount-pleasant-wi>
+- [Mortgage-Free Homes in Mount Prospect, IL: 42.9% Have No Mortgage](mortgage-free-homes-mount-prospect-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mount-prospect-il>
+- [Mortgage-Free Homes in Mount Sterling, KY: 34.1% Have No Mortgage](mortgage-free-homes-mount-sterling-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mount-sterling-ky>
+- [Mortgage-Free Homes in Mountain Home, ID: 30.7% Have No Mortgage](mortgage-free-homes-mountain-home-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mountain-home-id>
+- [Mortgage-Free Homes in Mountlake Terrace, WA: 32.7% Have No Mortgage](mortgage-free-homes-mountlake-terrace-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mountlake-terrace-wa>
+- [Mortgage-Free Homes in Mountrail County, ND: 66.8% Have No Mortgage](mortgage-free-homes-mountrail-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mountrail-county-nd>
+- [Mortgage-Free Homes in Mower County, MN: 39.9% Have No Mortgage](mortgage-free-homes-mower-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mower-county-mn>
+- [Mortgage-Free Homes in Multnomah County, OR: 28.4% Have No Mortgage](mortgage-free-homes-multnomah-county-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/multnomah-county-or>
+- [Mortgage-Free Homes in Mulvane, KS: 29.4% Have No Mortgage](mortgage-free-homes-mulvane-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mulvane-ks>
+- [Mortgage-Free Homes in Munford, TN: 25.3% Have No Mortgage](mortgage-free-homes-munford-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/munford-tn>
+- [Mortgage-Free Homes in Murfreesboro, TN: 27.9% Have No Mortgage](mortgage-free-homes-murfreesboro-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/murfreesboro-tn>
+- [Mortgage-Free Homes in Murray, KY: 48.8% Have No Mortgage](mortgage-free-homes-murray-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/murray-ky>
+- [Mortgage-Free Homes in Murrieta, CA: 23.3% Have No Mortgage](mortgage-free-homes-murrieta-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/murrieta-ca>
+- [Mortgage-Free Homes in Murrysville, PA: 49.7% Have No Mortgage](mortgage-free-homes-murrysville-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/murrysville-pa>
+- [Mortgage-Free Homes in Muscatine County, IA: 41.3% Have No Mortgage](mortgage-free-homes-muscatine-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/muscatine-county-ia>
+- [Mortgage-Free Homes in Muskegon County, MI: 43.4% Have No Mortgage](mortgage-free-homes-muskegon-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/muskegon-county-mi>
+- [Mortgage-Free Homes in Musselshell County, MT: 56.9% Have No Mortgage](mortgage-free-homes-musselshell-county-mt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/musselshell-county-mt>
+- [Mortgage-Free Homes in Mystic, CT: 56.3% Have No Mortgage](mortgage-free-homes-mystic-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/mystic-ct>
+- [Mortgage-Free Homes in Napa County, CA: 37.7% Have No Mortgage](mortgage-free-homes-napa-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/napa-county-ca>
+- [Mortgage-Free Homes in Nashua, NH: 33.0% Have No Mortgage](mortgage-free-homes-nashua-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nashua-nh>
+- [Mortgage-Free Homes in Nashville-Davidson, TN: 31.0% Have No Mortgage](mortgage-free-homes-nashville-davidson-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nashville-davidson-tn>
+- [Mortgage-Free Homes in Natchitoches Parish, LA: 55.8% Have No Mortgage](mortgage-free-homes-natchitoches-parish-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/natchitoches-parish-la>
+- [Mortgage-Free Homes in Naugatuck, CT: 36.9% Have No Mortgage](mortgage-free-homes-naugatuck-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/naugatuck-ct>
+- [Mortgage-Free Homes in Navarro County, TX: 54.6% Have No Mortgage](mortgage-free-homes-navarro-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/navarro-county-tx>
+- [Mortgage-Free Homes in Needham, MA: 33.4% Have No Mortgage](mortgage-free-homes-needham-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/needham-ma>
+- [Mortgage-Free Homes in Needles, CA: 60.1% Have No Mortgage](mortgage-free-homes-needles-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/needles-ca>
+- [Mortgage-Free Homes in Nelson County, KY: 40.8% Have No Mortgage](mortgage-free-homes-nelson-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nelson-county-ky>
+- [Mortgage-Free Homes in Nelson County, ND: 65.2% Have No Mortgage](mortgage-free-homes-nelson-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nelson-county-nd>
+- [Mortgage-Free Homes in Nemaha County, NE: 52.6% Have No Mortgage](mortgage-free-homes-nemaha-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nemaha-county-ne>
+- [Mortgage-Free Homes in Nevada County, AR: 59.2% Have No Mortgage](mortgage-free-homes-nevada-county-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nevada-county-ar>
+- [Mortgage-Free Homes in Nevada, MO: 50.9% Have No Mortgage](mortgage-free-homes-nevada-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nevada-mo>
+- [Mortgage-Free Homes in New Berlin, WI: 44.3% Have No Mortgage](mortgage-free-homes-new-berlin-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-berlin-wi>
+- [Mortgage-Free Homes in New Britain, CT: 37.6% Have No Mortgage](mortgage-free-homes-new-britain-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-britain-ct>
+- [Mortgage-Free Homes in New City, NY: 35.6% Have No Mortgage](mortgage-free-homes-new-city-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-city-ny>
+- [Mortgage-Free Homes in New Hanover County, NC: 32.8% Have No Mortgage](mortgage-free-homes-new-hanover-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-hanover-county-nc>
+- [Mortgage-Free Homes in New Martinsville, WV: 55.6% Have No Mortgage](mortgage-free-homes-new-martinsville-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-martinsville-wv>
+- [Mortgage-Free Homes in New Milford, CT: 38.0% Have No Mortgage](mortgage-free-homes-new-milford-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-milford-ct>
+- [Mortgage-Free Homes in New Rochelle, NY: 42.2% Have No Mortgage](mortgage-free-homes-new-rochelle-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/new-rochelle-ny>
+- [Mortgage-Free Homes in Newark, DE: 37.6% Have No Mortgage](mortgage-free-homes-newark-de.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newark-de>
+- [Mortgage-Free Homes in Newberry County, SC: 55.9% Have No Mortgage](mortgage-free-homes-newberry-county-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newberry-county-sc>
+- [Mortgage-Free Homes in Newmarket, NH: 26.3% Have No Mortgage](mortgage-free-homes-newmarket-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newmarket-nh>
+- [Mortgage-Free Homes in Newport News, VA: 28.6% Have No Mortgage](mortgage-free-homes-newport-news-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newport-news-va>
+- [Mortgage-Free Homes in Newport, VT: 44.7% Have No Mortgage](mortgage-free-homes-newport-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newport-vt>
+- [Mortgage-Free Homes in Newton County, GA: 27.4% Have No Mortgage](mortgage-free-homes-newton-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newton-county-ga>
+- [Mortgage-Free Homes in Newton County, MS: 62.4% Have No Mortgage](mortgage-free-homes-newton-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newton-county-ms>
+- [Mortgage-Free Homes in Newton, IA: 37.0% Have No Mortgage](mortgage-free-homes-newton-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/newton-ia>
+- [Mortgage-Free Homes in Niagara County, NY: 46.1% Have No Mortgage](mortgage-free-homes-niagara-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/niagara-county-ny>
+- [Mortgage-Free Homes in Niantic, CT: 49.6% Have No Mortgage](mortgage-free-homes-niantic-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/niantic-ct>
+- [Mortgage-Free Homes in Nicholas County, WV: 62.6% Have No Mortgage](mortgage-free-homes-nicholas-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nicholas-county-wv>
+- [Mortgage-Free Homes in Nicollet County, MN: 37.6% Have No Mortgage](mortgage-free-homes-nicollet-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nicollet-county-mn>
+- [Mortgage-Free Homes in Nitro, WV: 49.7% Have No Mortgage](mortgage-free-homes-nitro-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nitro-wv>
+- [Mortgage-Free Homes in Nixa, MO: 25.8% Have No Mortgage](mortgage-free-homes-nixa-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nixa-mo>
+- [Mortgage-Free Homes in Noble County, IN: 36.9% Have No Mortgage](mortgage-free-homes-noble-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/noble-county-in>
+- [Mortgage-Free Homes in Noble, OK: 43.0% Have No Mortgage](mortgage-free-homes-noble-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/noble-ok>
+- [Mortgage-Free Homes in Nobles County, MN: 54.2% Have No Mortgage](mortgage-free-homes-nobles-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nobles-county-mn>
+- [Mortgage-Free Homes in Nogales, AZ: 47.1% Have No Mortgage](mortgage-free-homes-nogales-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nogales-az>
+- [Mortgage-Free Homes in Nolensville, TN: 18.0% Have No Mortgage](mortgage-free-homes-nolensville-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nolensville-tn>
+- [Mortgage-Free Homes in Nome Census Area, AK: 63.3% Have No Mortgage](mortgage-free-homes-nome-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nome-census-area-ak>
+- [Mortgage-Free Homes in Norfolk County, MA: 33.3% Have No Mortgage](mortgage-free-homes-norfolk-county-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/norfolk-county-ma>
+- [Mortgage-Free Homes in Normal, IL: 37.5% Have No Mortgage](mortgage-free-homes-normal-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/normal-il>
+- [Mortgage-Free Homes in North Attleborough Town, MA: 34.9% Have No Mortgage](mortgage-free-homes-north-attleborough-town-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-attleborough-town-ma>
+- [Mortgage-Free Homes in North Augusta, SC: 36.7% Have No Mortgage](mortgage-free-homes-north-augusta-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-augusta-sc>
+- [Mortgage-Free Homes in North Charleston, SC: 32.8% Have No Mortgage](mortgage-free-homes-north-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-charleston-sc>
+- [Mortgage-Free Homes in North Hills, NY: 60.4% Have No Mortgage](mortgage-free-homes-north-hills-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-hills-ny>
+- [Mortgage-Free Homes in North Hudson, WI: 21.6% Have No Mortgage](mortgage-free-homes-north-hudson-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-hudson-wi>
+- [Mortgage-Free Homes in North Las Vegas, NV: 24.3% Have No Mortgage](mortgage-free-homes-north-las-vegas-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-las-vegas-nv>
+- [Mortgage-Free Homes in North Seekonk, MA: 18.3% Have No Mortgage](mortgage-free-homes-north-seekonk-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-seekonk-ma>
+- [Mortgage-Free Homes in North Terre Haute, IN: 48.2% Have No Mortgage](mortgage-free-homes-north-terre-haute-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-terre-haute-in>
+- [Mortgage-Free Homes in North Valley, NM: 56.7% Have No Mortgage](mortgage-free-homes-north-valley-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/north-valley-nm>
+- [Mortgage-Free Homes in Northbrook, IL: 43.1% Have No Mortgage](mortgage-free-homes-northbrook-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/northbrook-il>
+- [Mortgage-Free Homes in Northfield, OH: 17.5% Have No Mortgage](mortgage-free-homes-northfield-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/northfield-oh>
+- [Mortgage-Free Homes in Northumberland County, VA: 52.5% Have No Mortgage](mortgage-free-homes-northumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/northumberland-county-va>
+- [Mortgage-Free Homes in Northwest Arctic Borough, AK: 72.3% Have No Mortgage](mortgage-free-homes-northwest-arctic-borough-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/northwest-arctic-borough-ak>
+- [Mortgage-Free Homes in Norton Shores, MI: 41.6% Have No Mortgage](mortgage-free-homes-norton-shores-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/norton-shores-mi>
+- [Mortgage-Free Homes in Nowata County, OK: 55.2% Have No Mortgage](mortgage-free-homes-nowata-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nowata-county-ok>
+- [Mortgage-Free Homes in Nuckolls County, NE: 69.5% Have No Mortgage](mortgage-free-homes-nuckolls-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/nuckolls-county-ne>
+- [Mortgage-Free Homes in Oak Creek, WI: 36.6% Have No Mortgage](mortgage-free-homes-oak-creek-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oak-creek-wi>
+- [Mortgage-Free Homes in Oak Grove, KY: 14.1% Have No Mortgage](mortgage-free-homes-oak-grove-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oak-grove-ky>
+- [Mortgage-Free Homes in Oak Hill, ME: 42.7% Have No Mortgage](mortgage-free-homes-oak-hill-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oak-hill-me>
+- [Mortgage-Free Homes in Oak Lawn, IL: 39.9% Have No Mortgage](mortgage-free-homes-oak-lawn-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oak-lawn-il>
+- [Mortgage-Free Homes in Oak Valley, NJ: 21.3% Have No Mortgage](mortgage-free-homes-oak-valley-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oak-valley-nj>
+- [Mortgage-Free Homes in Oakdale, LA: 71.0% Have No Mortgage](mortgage-free-homes-oakdale-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oakdale-la>
+- [Mortgage-Free Homes in Oakland, CA: 27.3% Have No Mortgage](mortgage-free-homes-oakland-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oakland-ca>
+- [Mortgage-Free Homes in Oakland County, MI: 35.5% Have No Mortgage](mortgage-free-homes-oakland-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oakland-county-mi>
+- [Mortgage-Free Homes in Oakville, MO: 42.4% Have No Mortgage](mortgage-free-homes-oakville-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oakville-mo>
+- [Mortgage-Free Homes in Obion County, TN: 52.5% Have No Mortgage](mortgage-free-homes-obion-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/obion-county-tn>
+- [Mortgage-Free Homes in Ocean Bluff-Brant Rock, MA: 44.6% Have No Mortgage](mortgage-free-homes-ocean-bluff-brant-rock-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ocean-bluff-brant-rock-ma>
+- [Mortgage-Free Homes in Ocean Grove, NJ: 60.8% Have No Mortgage](mortgage-free-homes-ocean-grove-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ocean-grove-nj>
+- [Mortgage-Free Homes in Ocean Shores, WA: 48.4% Have No Mortgage](mortgage-free-homes-ocean-shores-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ocean-shores-wa>
+- [Mortgage-Free Homes in Ocean Springs, MS: 35.2% Have No Mortgage](mortgage-free-homes-ocean-springs-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ocean-springs-ms>
+- [Mortgage-Free Homes in Ocean View, DE: 37.9% Have No Mortgage](mortgage-free-homes-ocean-view-de.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ocean-view-de>
+- [Mortgage-Free Homes in Oconee County, GA: 34.1% Have No Mortgage](mortgage-free-homes-oconee-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oconee-county-ga>
+- [Mortgage-Free Homes in Oconee County, SC: 53.3% Have No Mortgage](mortgage-free-homes-oconee-county-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oconee-county-sc>
+- [Mortgage-Free Homes in Oconto County, WI: 43.7% Have No Mortgage](mortgage-free-homes-oconto-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oconto-county-wi>
+- [Mortgage-Free Homes in O'Fallon, IL: 24.6% Have No Mortgage](mortgage-free-homes-ofallon-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ofallon-il>
+- [Mortgage-Free Homes in Ogemaw County, MI: 54.6% Have No Mortgage](mortgage-free-homes-ogemaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ogemaw-county-mi>
+- [Mortgage-Free Homes in Ohio County, IN: 41.1% Have No Mortgage](mortgage-free-homes-ohio-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ohio-county-in>
+- [Mortgage-Free Homes in Oil City, PA: 62.8% Have No Mortgage](mortgage-free-homes-oil-city-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oil-city-pa>
+- [Mortgage-Free Homes in Old Bridge, NJ: 33.5% Have No Mortgage](mortgage-free-homes-old-bridge-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/old-bridge-nj>
+- [Mortgage-Free Homes in Old Orchard Beach, ME: 47.6% Have No Mortgage](mortgage-free-homes-old-orchard-beach-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/old-orchard-beach-me>
+- [Mortgage-Free Homes in Old Town, ME: 46.7% Have No Mortgage](mortgage-free-homes-old-town-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/old-town-me>
+- [Mortgage-Free Homes in Olivarez, TX: 85.4% Have No Mortgage](mortgage-free-homes-olivarez-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/olivarez-tx>
+- [Mortgage-Free Homes in Olmsted County, MN: 38.6% Have No Mortgage](mortgage-free-homes-olmsted-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/olmsted-county-mn>
+- [Mortgage-Free Homes in Olympia Fields, IL: 20.3% Have No Mortgage](mortgage-free-homes-olympia-fields-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/olympia-fields-il>
+- [Mortgage-Free Homes in Omaha, NE: 35.6% Have No Mortgage](mortgage-free-homes-omaha-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/omaha-ne>
+- [Mortgage-Free Homes in Omak, WA: 50.5% Have No Mortgage](mortgage-free-homes-omak-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/omak-wa>
+- [Mortgage-Free Homes in Onalaska, WI: 45.6% Have No Mortgage](mortgage-free-homes-onalaska-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/onalaska-wi>
+- [Mortgage-Free Homes in Oneida County, ID: 38.5% Have No Mortgage](mortgage-free-homes-oneida-county-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oneida-county-id>
+- [Mortgage-Free Homes in Oneida County, WI: 46.1% Have No Mortgage](mortgage-free-homes-oneida-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oneida-county-wi>
+- [Mortgage-Free Homes in Onslow County, NC: 29.2% Have No Mortgage](mortgage-free-homes-onslow-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/onslow-county-nc>
+- [Mortgage-Free Homes in Ontario, OR: 44.6% Have No Mortgage](mortgage-free-homes-ontario-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ontario-or>
+- [Mortgage-Free Homes in Opp, AL: 60.5% Have No Mortgage](mortgage-free-homes-opp-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/opp-al>
+- [Mortgage-Free Homes in Orange, CT: 35.8% Have No Mortgage](mortgage-free-homes-orange-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orange-ct>
+- [Mortgage-Free Homes in Orangeburg, SC: 49.0% Have No Mortgage](mortgage-free-homes-orangeburg-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orangeburg-sc>
+- [Mortgage-Free Homes in Orem, UT: 35.4% Have No Mortgage](mortgage-free-homes-orem-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orem-ut>
+- [Mortgage-Free Homes in Orlando, FL: 32.9% Have No Mortgage](mortgage-free-homes-orlando-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orlando-fl>
+- [Mortgage-Free Homes in Orleans County, NY: 43.4% Have No Mortgage](mortgage-free-homes-orleans-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orleans-county-ny>
+- [Mortgage-Free Homes in Orleans County, VT: 43.8% Have No Mortgage](mortgage-free-homes-orleans-county-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orleans-county-vt>
+- [Mortgage-Free Homes in Orono, ME: 59.5% Have No Mortgage](mortgage-free-homes-orono-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orono-me>
+- [Mortgage-Free Homes in Orting, WA: 19.1% Have No Mortgage](mortgage-free-homes-orting-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/orting-wa>
+- [Mortgage-Free Homes in Osage Beach, MO: 51.7% Have No Mortgage](mortgage-free-homes-osage-beach-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/osage-beach-mo>
+- [Mortgage-Free Homes in Osage County, KS: 44.8% Have No Mortgage](mortgage-free-homes-osage-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/osage-county-ks>
+- [Mortgage-Free Homes in Osborne County, KS: 63.7% Have No Mortgage](mortgage-free-homes-osborne-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/osborne-county-ks>
+- [Mortgage-Free Homes in Osceola County, FL: 31.1% Have No Mortgage](mortgage-free-homes-osceola-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/osceola-county-fl>
+- [Mortgage-Free Homes in Oshkosh, WI: 37.9% Have No Mortgage](mortgage-free-homes-oshkosh-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oshkosh-wi>
+- [Mortgage-Free Homes in Otero County, CO: 50.0% Have No Mortgage](mortgage-free-homes-otero-county-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/otero-county-co>
+- [Mortgage-Free Homes in Otero County, NM: 54.4% Have No Mortgage](mortgage-free-homes-otero-county-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/otero-county-nm>
+- [Mortgage-Free Homes in Otsego County, MI: 37.6% Have No Mortgage](mortgage-free-homes-otsego-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/otsego-county-mi>
+- [Mortgage-Free Homes in Otsego County, NY: 50.6% Have No Mortgage](mortgage-free-homes-otsego-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/otsego-county-ny>
+- [Mortgage-Free Homes in Ottawa County, KS: 54.4% Have No Mortgage](mortgage-free-homes-ottawa-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ottawa-county-ks>
+- [Mortgage-Free Homes in Ottawa County, OH: 46.9% Have No Mortgage](mortgage-free-homes-ottawa-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ottawa-county-oh>
+- [Mortgage-Free Homes in Ottawa County, OK: 52.7% Have No Mortgage](mortgage-free-homes-ottawa-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ottawa-county-ok>
+- [Mortgage-Free Homes in Overton County, TN: 60.6% Have No Mortgage](mortgage-free-homes-overton-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/overton-county-tn>
+- [Mortgage-Free Homes in Owatonna, MN: 38.5% Have No Mortgage](mortgage-free-homes-owatonna-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/owatonna-mn>
+- [Mortgage-Free Homes in Owensboro, KY: 42.2% Have No Mortgage](mortgage-free-homes-owensboro-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/owensboro-ky>
+- [Mortgage-Free Homes in Oxford, MI: 26.1% Have No Mortgage](mortgage-free-homes-oxford-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oxford-mi>
+- [Mortgage-Free Homes in Oxnard, CA: 35.0% Have No Mortgage](mortgage-free-homes-oxnard-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/oxnard-ca>
+- [Mortgage-Free Homes in Ozark, AL: 54.3% Have No Mortgage](mortgage-free-homes-ozark-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ozark-al>
+- [Mortgage-Free Homes in Ozark County, MO: 61.4% Have No Mortgage](mortgage-free-homes-ozark-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ozark-county-mo>
+- [Mortgage-Free Homes in Ozaukee County, WI: 36.1% Have No Mortgage](mortgage-free-homes-ozaukee-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ozaukee-county-wi>
+- [Mortgage-Free Homes in Pacific County, WA: 49.9% Have No Mortgage](mortgage-free-homes-pacific-county-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pacific-county-wa>
+- [Mortgage-Free Homes in Palatine, IL: 37.1% Have No Mortgage](mortgage-free-homes-palatine-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/palatine-il>
+- [Mortgage-Free Homes in Palermo, CA: 59.8% Have No Mortgage](mortgage-free-homes-palermo-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/palermo-ca>
+- [Mortgage-Free Homes in Palm Beach County, FL: 47.6% Have No Mortgage](mortgage-free-homes-palm-beach-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/palm-beach-county-fl>
+- [Mortgage-Free Homes in Palm Coast, FL: 37.7% Have No Mortgage](mortgage-free-homes-palm-coast-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/palm-coast-fl>
+- [Mortgage-Free Homes in Palmer, AK: 30.3% Have No Mortgage](mortgage-free-homes-palmer-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/palmer-ak>
+- [Mortgage-Free Homes in Palmyra, MO: 48.8% Have No Mortgage](mortgage-free-homes-palmyra-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/palmyra-mo>
+- [Mortgage-Free Homes in Palo Pinto County, TX: 61.0% Have No Mortgage](mortgage-free-homes-palo-pinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/palo-pinto-county-tx>
+- [Mortgage-Free Homes in Pamlico County, NC: 50.3% Have No Mortgage](mortgage-free-homes-pamlico-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pamlico-county-nc>
+- [Mortgage-Free Homes in Papillion, NE: 33.3% Have No Mortgage](mortgage-free-homes-papillion-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/papillion-ne>
+- [Mortgage-Free Homes in Paramus, NJ: 41.1% Have No Mortgage](mortgage-free-homes-paramus-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/paramus-nj>
+- [Mortgage-Free Homes in Parker County, TX: 40.3% Have No Mortgage](mortgage-free-homes-parker-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/parker-county-tx>
+- [Mortgage-Free Homes in Parkersburg, WV: 49.4% Have No Mortgage](mortgage-free-homes-parkersburg-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/parkersburg-wv>
+- [Mortgage-Free Homes in Parkwood, WA: 18.5% Have No Mortgage](mortgage-free-homes-parkwood-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/parkwood-wa>
+- [Mortgage-Free Homes in Parsons, KS: 58.2% Have No Mortgage](mortgage-free-homes-parsons-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/parsons-ks>
+- [Mortgage-Free Homes in Pasadena, CA: 31.5% Have No Mortgage](mortgage-free-homes-pasadena-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pasadena-ca>
+- [Mortgage-Free Homes in Pasadena, MD: 18.3% Have No Mortgage](mortgage-free-homes-pasadena-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pasadena-md>
+- [Mortgage-Free Homes in Pasco County, FL: 43.2% Have No Mortgage](mortgage-free-homes-pasco-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pasco-county-fl>
+- [Mortgage-Free Homes in Pascoag, RI: 27.6% Have No Mortgage](mortgage-free-homes-pascoag-ri.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pascoag-ri>
+- [Mortgage-Free Homes in Pasquotank County, NC: 39.3% Have No Mortgage](mortgage-free-homes-pasquotank-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pasquotank-county-nc>
+- [Mortgage-Free Homes in Passaic County, NJ: 34.6% Have No Mortgage](mortgage-free-homes-passaic-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/passaic-county-nj>
+- [Mortgage-Free Homes in Passaic, NJ: 33.7% Have No Mortgage](mortgage-free-homes-passaic-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/passaic-nj>
+- [Mortgage-Free Homes in Paulding County, GA: 24.1% Have No Mortgage](mortgage-free-homes-paulding-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/paulding-county-ga>
+- [Mortgage-Free Homes in Paulding County, OH: 47.9% Have No Mortgage](mortgage-free-homes-paulding-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/paulding-county-oh>
+- [Mortgage-Free Homes in Pawnee County, KS: 59.5% Have No Mortgage](mortgage-free-homes-pawnee-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pawnee-county-ks>
+- [Mortgage-Free Homes in Pawnee County, OK: 59.0% Have No Mortgage](mortgage-free-homes-pawnee-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pawnee-county-ok>
+- [Mortgage-Free Homes in Pawtucket, RI: 29.3% Have No Mortgage](mortgage-free-homes-pawtucket-ri.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pawtucket-ri>
+- [Mortgage-Free Homes in Pea Ridge, AR: 27.9% Have No Mortgage](mortgage-free-homes-pea-ridge-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pea-ridge-ar>
+- [Mortgage-Free Homes in Pea Ridge, WV: 47.3% Have No Mortgage](mortgage-free-homes-pea-ridge-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pea-ridge-wv>
+- [Mortgage-Free Homes in Peach County, GA: 42.1% Have No Mortgage](mortgage-free-homes-peach-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/peach-county-ga>
+- [Mortgage-Free Homes in Pearl City, HI: 36.6% Have No Mortgage](mortgage-free-homes-pearl-city-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pearl-city-hi>
+- [Mortgage-Free Homes in Pearl, MS: 37.3% Have No Mortgage](mortgage-free-homes-pearl-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pearl-ms>
+- [Mortgage-Free Homes in Pearl River County, MS: 56.4% Have No Mortgage](mortgage-free-homes-pearl-river-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pearl-river-county-ms>
+- [Mortgage-Free Homes in Pearl River, MS: 75.7% Have No Mortgage](mortgage-free-homes-pearl-river-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pearl-river-ms>
+- [Mortgage-Free Homes in Pelham, AL: 30.4% Have No Mortgage](mortgage-free-homes-pelham-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pelham-al>
+- [Mortgage-Free Homes in Pembina County, ND: 64.0% Have No Mortgage](mortgage-free-homes-pembina-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pembina-county-nd>
+- [Mortgage-Free Homes in Pen Argyl, PA: 21.4% Have No Mortgage](mortgage-free-homes-pen-argyl-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pen-argyl-pa>
+- [Mortgage-Free Homes in Pendleton County, WV: 66.5% Have No Mortgage](mortgage-free-homes-pendleton-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pendleton-county-wv>
+- [Mortgage-Free Homes in Pendleton, OR: 36.2% Have No Mortgage](mortgage-free-homes-pendleton-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pendleton-or>
+- [Mortgage-Free Homes in Pennington County, SD: 41.0% Have No Mortgage](mortgage-free-homes-pennington-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pennington-county-sd>
+- [Mortgage-Free Homes in Pennsburg, PA: 16.1% Have No Mortgage](mortgage-free-homes-pennsburg-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pennsburg-pa>
+- [Mortgage-Free Homes in Peoria County, IL: 43.9% Have No Mortgage](mortgage-free-homes-peoria-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/peoria-county-il>
+- [Mortgage-Free Homes in Peralta, NM: 39.1% Have No Mortgage](mortgage-free-homes-peralta-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/peralta-nm>
+- [Mortgage-Free Homes in Perkins County, SD: 73.6% Have No Mortgage](mortgage-free-homes-perkins-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/perkins-county-sd>
+- [Mortgage-Free Homes in Perry County, IL: 55.1% Have No Mortgage](mortgage-free-homes-perry-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/perry-county-il>
+- [Mortgage-Free Homes in Perry County, IN: 40.8% Have No Mortgage](mortgage-free-homes-perry-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/perry-county-in>
+- [Mortgage-Free Homes in Perry County, MO: 47.2% Have No Mortgage](mortgage-free-homes-perry-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/perry-county-mo>
+- [Mortgage-Free Homes in Perry County, MS: 65.0% Have No Mortgage](mortgage-free-homes-perry-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/perry-county-ms>
+- [Mortgage-Free Homes in Perry County, OH: 45.9% Have No Mortgage](mortgage-free-homes-perry-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/perry-county-oh>
+- [Mortgage-Free Homes in Perry County, TN: 56.4% Have No Mortgage](mortgage-free-homes-perry-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/perry-county-tn>
+- [Mortgage-Free Homes in Pershing County, NV: 48.1% Have No Mortgage](mortgage-free-homes-pershing-county-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pershing-county-nv>
+- [Mortgage-Free Homes in Peru, IN: 50.2% Have No Mortgage](mortgage-free-homes-peru-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/peru-in>
+- [Mortgage-Free Homes in Pettis County, MO: 46.9% Have No Mortgage](mortgage-free-homes-pettis-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pettis-county-mo>
+- [Mortgage-Free Homes in Phelps County, MO: 47.5% Have No Mortgage](mortgage-free-homes-phelps-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/phelps-county-mo>
+- [Mortgage-Free Homes in Phillips County, CO: 51.0% Have No Mortgage](mortgage-free-homes-phillips-county-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/phillips-county-co>
+- [Mortgage-Free Homes in Pickaway County, OH: 37.9% Have No Mortgage](mortgage-free-homes-pickaway-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pickaway-county-oh>
+- [Mortgage-Free Homes in Pickens County, GA: 40.8% Have No Mortgage](mortgage-free-homes-pickens-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pickens-county-ga>
+- [Mortgage-Free Homes in Pickett County, TN: 64.3% Have No Mortgage](mortgage-free-homes-pickett-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pickett-county-tn>
+- [Mortgage-Free Homes in Piedmont, OK: 40.5% Have No Mortgage](mortgage-free-homes-piedmont-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/piedmont-ok>
+- [Mortgage-Free Homes in Pierce County, NE: 55.9% Have No Mortgage](mortgage-free-homes-pierce-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pierce-county-ne>
+- [Mortgage-Free Homes in Pike County, KY: 64.7% Have No Mortgage](mortgage-free-homes-pike-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pike-county-ky>
+- [Mortgage-Free Homes in Pinardville, NH: 17.2% Have No Mortgage](mortgage-free-homes-pinardville-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pinardville-nh>
+- [Mortgage-Free Homes in Pinch, WV: 47.6% Have No Mortgage](mortgage-free-homes-pinch-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pinch-wv>
+- [Mortgage-Free Homes in Pine County, MN: 43.0% Have No Mortgage](mortgage-free-homes-pine-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pine-county-mn>
+- [Mortgage-Free Homes in Pinetop Country Club, AZ: 62.9% Have No Mortgage](mortgage-free-homes-pinetop-country-club-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pinetop-country-club-az>
+- [Mortgage-Free Homes in Pineville, LA: 37.1% Have No Mortgage](mortgage-free-homes-pineville-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pineville-la>
+- [Mortgage-Free Homes in Pineville, NC: 16.5% Have No Mortgage](mortgage-free-homes-pineville-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pineville-nc>
+- [Mortgage-Free Homes in Piscataquis County, ME: 54.8% Have No Mortgage](mortgage-free-homes-piscataquis-county-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/piscataquis-county-me>
+- [Mortgage-Free Homes in Pittsburg County, OK: 54.3% Have No Mortgage](mortgage-free-homes-pittsburg-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pittsburg-county-ok>
+- [Mortgage-Free Homes in Pittsfield, MA: 38.8% Have No Mortgage](mortgage-free-homes-pittsfield-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pittsfield-ma>
+- [Mortgage-Free Homes in Placer County, CA: 30.5% Have No Mortgage](mortgage-free-homes-placer-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/placer-county-ca>
+- [Mortgage-Free Homes in Placitas CDP (Sandoval County), NM](mortgage-free-homes-placitas-cdp-sandoval-county-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/placitas-cdp-sandoval-county-nm>
+- [Mortgage-Free Homes in Plain City, OH: 19.6% Have No Mortgage](mortgage-free-homes-plain-city-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/plain-city-oh>
+- [Mortgage-Free Homes in Plainfield, IL: 24.2% Have No Mortgage](mortgage-free-homes-plainfield-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/plainfield-il>
+- [Mortgage-Free Homes in Plantation, FL: 38.6% Have No Mortgage](mortgage-free-homes-plantation-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/plantation-fl>
+- [Mortgage-Free Homes in Pleasant Valley, WV: 45.1% Have No Mortgage](mortgage-free-homes-pleasant-valley-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pleasant-valley-wv>
+- [Mortgage-Free Homes in Pleasants County, WV: 54.7% Have No Mortgage](mortgage-free-homes-pleasants-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pleasants-county-wv>
+- [Mortgage-Free Homes in Plum, PA: 43.8% Have No Mortgage](mortgage-free-homes-plum-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/plum-pa>
+- [Mortgage-Free Homes in Plymouth County, IA: 48.1% Have No Mortgage](mortgage-free-homes-plymouth-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/plymouth-county-ia>
+- [Mortgage-Free Homes in Pocatello, ID: 38.8% Have No Mortgage](mortgage-free-homes-pocatello-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pocatello-id>
+- [Mortgage-Free Homes in Pocola, OK: 54.8% Have No Mortgage](mortgage-free-homes-pocola-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pocola-ok>
+- [Mortgage-Free Homes in Polk City, IA: 27.8% Have No Mortgage](mortgage-free-homes-polk-city-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/polk-city-ia>
+- [Mortgage-Free Homes in Polk County, MN: 42.7% Have No Mortgage](mortgage-free-homes-polk-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/polk-county-mn>
+- [Mortgage-Free Homes in Polk County, NC: 48.8% Have No Mortgage](mortgage-free-homes-polk-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/polk-county-nc>
+- [Mortgage-Free Homes in Polk County, TX: 62.6% Have No Mortgage](mortgage-free-homes-polk-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/polk-county-tx>
+- [Mortgage-Free Homes in Pontiac, MI: 43.2% Have No Mortgage](mortgage-free-homes-pontiac-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pontiac-mi>
+- [Mortgage-Free Homes in Pope County, IL: 60.7% Have No Mortgage](mortgage-free-homes-pope-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pope-county-il>
+- [Mortgage-Free Homes in Port Chester, NY: 32.5% Have No Mortgage](mortgage-free-homes-port-chester-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/port-chester-ny>
+- [Mortgage-Free Homes in Port St. Lucie, FL: 35.2% Have No Mortgage](mortgage-free-homes-port-st-lucie-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/port-st-lucie-fl>
+- [Mortgage-Free Homes in Port Townsend, WA: 53.7% Have No Mortgage](mortgage-free-homes-port-townsend-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/port-townsend-wa>
+- [Mortgage-Free Homes in Port Wentworth, GA: 19.7% Have No Mortgage](mortgage-free-homes-port-wentworth-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/port-wentworth-ga>
+- [Mortgage-Free Homes in Portales, NM: 49.1% Have No Mortgage](mortgage-free-homes-portales-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/portales-nm>
+- [Mortgage-Free Homes in Portland, CT: 26.4% Have No Mortgage](mortgage-free-homes-portland-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/portland-ct>
+- [Mortgage-Free Homes in Portland, ME: 35.0% Have No Mortgage](mortgage-free-homes-portland-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/portland-me>
+- [Mortgage-Free Homes in Portland, OR: 27.6% Have No Mortgage](mortgage-free-homes-portland-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/portland-or>
+- [Mortgage-Free Homes in Portsmouth, OH: 55.0% Have No Mortgage](mortgage-free-homes-portsmouth-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/portsmouth-oh>
+- [Mortgage-Free Homes in Post Falls, ID: 25.7% Have No Mortgage](mortgage-free-homes-post-falls-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/post-falls-id>
+- [Mortgage-Free Homes in Poteau, OK: 45.0% Have No Mortgage](mortgage-free-homes-poteau-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/poteau-ok>
+- [Mortgage-Free Homes in Potter County, PA: 56.8% Have No Mortgage](mortgage-free-homes-potter-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/potter-county-pa>
+- [Mortgage-Free Homes in Potter County, SD: 65.0% Have No Mortgage](mortgage-free-homes-potter-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/potter-county-sd>
+- [Mortgage-Free Homes in Powell, TN: 36.1% Have No Mortgage](mortgage-free-homes-powell-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/powell-tn>
+- [Mortgage-Free Homes in Pratt, KS: 55.1% Have No Mortgage](mortgage-free-homes-pratt-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pratt-ks>
+- [Mortgage-Free Homes in Prattville, AL: 33.8% Have No Mortgage](mortgage-free-homes-prattville-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/prattville-al>
+- [Mortgage-Free Homes in Price County, WI: 55.5% Have No Mortgage](mortgage-free-homes-price-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/price-county-wi>
+- [Mortgage-Free Homes in Prince George County, VA: 36.2% Have No Mortgage](mortgage-free-homes-prince-george-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/prince-george-county-va>
+- [Mortgage-Free Homes in Prineville, OR: 36.3% Have No Mortgage](mortgage-free-homes-prineville-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/prineville-or>
+- [Mortgage-Free Homes in Providence, RI: 29.0% Have No Mortgage](mortgage-free-homes-providence-ri.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/providence-ri>
+- [Mortgage-Free Homes in Providence Village, TX: 14.9% Have No Mortgage](mortgage-free-homes-providence-village-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/providence-village-tx>
+- [Mortgage-Free Homes in Pueblo County, CO: 36.3% Have No Mortgage](mortgage-free-homes-pueblo-county-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pueblo-county-co>
+- [Mortgage-Free Homes in Pueblo West, CO: 27.7% Have No Mortgage](mortgage-free-homes-pueblo-west-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pueblo-west-co>
+- [Mortgage-Free Homes in Pulaski County, IN: 48.5% Have No Mortgage](mortgage-free-homes-pulaski-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pulaski-county-in>
+- [Mortgage-Free Homes in Pulaski County, VA: 45.4% Have No Mortgage](mortgage-free-homes-pulaski-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pulaski-county-va>
+- [Mortgage-Free Homes in Pullman, WA: 32.4% Have No Mortgage](mortgage-free-homes-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/pullman-wa>
+- [Mortgage-Free Homes in Putnam County, FL: 60.5% Have No Mortgage](mortgage-free-homes-putnam-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/putnam-county-fl>
+- [Mortgage-Free Homes in Putnam County, GA: 47.0% Have No Mortgage](mortgage-free-homes-putnam-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/putnam-county-ga>
+- [Mortgage-Free Homes in Putnam County, TN: 45.1% Have No Mortgage](mortgage-free-homes-putnam-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/putnam-county-tn>
+- [Mortgage-Free Homes in Putnam, CT: 34.1% Have No Mortgage](mortgage-free-homes-putnam-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/putnam-ct>
+- [Mortgage-Free Homes in Quincy, MA: 38.5% Have No Mortgage](mortgage-free-homes-quincy-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/quincy-ma>
+- [Mortgage-Free Homes in Quitman County, GA: 73.4% Have No Mortgage](mortgage-free-homes-quitman-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/quitman-county-ga>
+- [Mortgage-Free Homes in Raleigh County, WV: 55.4% Have No Mortgage](mortgage-free-homes-raleigh-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/raleigh-county-wv>
+- [Mortgage-Free Homes in Ranchettes, WY: 46.1% Have No Mortgage](mortgage-free-homes-ranchettes-wy.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ranchettes-wy>
+- [Mortgage-Free Homes in Randolph County, IN: 45.1% Have No Mortgage](mortgage-free-homes-randolph-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/randolph-county-in>
+- [Mortgage-Free Homes in Randolph County, WV: 62.3% Have No Mortgage](mortgage-free-homes-randolph-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/randolph-county-wv>
+- [Mortgage-Free Homes in Rapid City, SD: 39.6% Have No Mortgage](mortgage-free-homes-rapid-city-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rapid-city-sd>
+- [Mortgage-Free Homes in Rapides Parish, LA: 49.6% Have No Mortgage](mortgage-free-homes-rapides-parish-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rapides-parish-la>
+- [Mortgage-Free Homes in Rappahannock County, VA: 42.6% Have No Mortgage](mortgage-free-homes-rappahannock-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rappahannock-county-va>
+- [Mortgage-Free Homes in Rathdrum, ID: 31.2% Have No Mortgage](mortgage-free-homes-rathdrum-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rathdrum-id>
+- [Mortgage-Free Homes in Raton, NM: 57.6% Have No Mortgage](mortgage-free-homes-raton-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/raton-nm>
+- [Mortgage-Free Homes in Rawlins County, KS: 67.1% Have No Mortgage](mortgage-free-homes-rawlins-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rawlins-county-ks>
+- [Mortgage-Free Homes in Ray County, MO: 42.3% Have No Mortgage](mortgage-free-homes-ray-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ray-county-mo>
+- [Mortgage-Free Homes in Raymond, WA: 50.0% Have No Mortgage](mortgage-free-homes-raymond-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/raymond-wa>
+- [Mortgage-Free Homes in Reading, PA: 46.7% Have No Mortgage](mortgage-free-homes-reading-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/reading-pa>
+- [Mortgage-Free Homes in Reagan County, TX: 71.4% Have No Mortgage](mortgage-free-homes-reagan-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/reagan-county-tx>
+- [Mortgage-Free Homes in Red Bank, TN: 43.2% Have No Mortgage](mortgage-free-homes-red-bank-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/red-bank-tn>
+- [Mortgage-Free Homes in Red Hill, SC: 47.5% Have No Mortgage](mortgage-free-homes-red-hill-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/red-hill-sc>
+- [Mortgage-Free Homes in Redan, GA: 29.0% Have No Mortgage](mortgage-free-homes-redan-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/redan-ga>
+- [Mortgage-Free Homes in Redland, AL: 19.8% Have No Mortgage](mortgage-free-homes-redland-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/redland-al>
+- [Mortgage-Free Homes in Redmond, OR: 26.8% Have No Mortgage](mortgage-free-homes-redmond-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/redmond-or>
+- [Mortgage-Free Homes in Redwood County, MN: 55.3% Have No Mortgage](mortgage-free-homes-redwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/redwood-county-mn>
+- [Mortgage-Free Homes in Reisterstown, MD: 33.1% Have No Mortgage](mortgage-free-homes-reisterstown-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/reisterstown-md>
+- [Mortgage-Free Homes in Reno, NV: 35.5% Have No Mortgage](mortgage-free-homes-reno-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/reno-nv>
+- [Mortgage-Free Homes in Rensselaer County, NY: 38.9% Have No Mortgage](mortgage-free-homes-rensselaer-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rensselaer-county-ny>
+- [Mortgage-Free Homes in Renville County, MN: 54.3% Have No Mortgage](mortgage-free-homes-renville-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/renville-county-mn>
+- [Mortgage-Free Homes in Republic County, KS: 63.8% Have No Mortgage](mortgage-free-homes-republic-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/republic-county-ks>
+- [Mortgage-Free Homes in Reston, VA: 27.6% Have No Mortgage](mortgage-free-homes-reston-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/reston-va>
+- [Mortgage-Free Homes in Rice County, MN: 39.5% Have No Mortgage](mortgage-free-homes-rice-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rice-county-mn>
+- [Mortgage-Free Homes in Richardson County, NE: 60.3% Have No Mortgage](mortgage-free-homes-richardson-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richardson-county-ne>
+- [Mortgage-Free Homes in Richland County, MT: 56.8% Have No Mortgage](mortgage-free-homes-richland-county-mt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richland-county-mt>
+- [Mortgage-Free Homes in Richland County, ND: 55.2% Have No Mortgage](mortgage-free-homes-richland-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richland-county-nd>
+- [Mortgage-Free Homes in Richland County, SC: 33.1% Have No Mortgage](mortgage-free-homes-richland-county-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richland-county-sc>
+- [Mortgage-Free Homes in Richlands, VA: 68.4% Have No Mortgage](mortgage-free-homes-richlands-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richlands-va>
+- [Mortgage-Free Homes in Richmond city, VA: 29.4% Have No Mortgage](mortgage-free-homes-richmond-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richmond-city-va>
+- [Mortgage-Free Homes in Richmond County, VA: 42.8% Have No Mortgage](mortgage-free-homes-richmond-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/richmond-county-va>
+- [Mortgage-Free Homes in Rio Rancho, NM: 29.8% Have No Mortgage](mortgage-free-homes-rio-rancho-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rio-rancho-nm>
+- [Mortgage-Free Homes in Riverside, CA: 27.2% Have No Mortgage](mortgage-free-homes-riverside-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/riverside-ca>
+- [Mortgage-Free Homes in Riverside, CT: 29.6% Have No Mortgage](mortgage-free-homes-riverside-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/riverside-ct>
+- [Mortgage-Free Homes in Riverton, WY: 47.6% Have No Mortgage](mortgage-free-homes-riverton-wy.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/riverton-wy>
+- [Mortgage-Free Homes in Roane County, WV: 64.2% Have No Mortgage](mortgage-free-homes-roane-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roane-county-wv>
+- [Mortgage-Free Homes in Robertson County, TX: 65.4% Have No Mortgage](mortgage-free-homes-robertson-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/robertson-county-tx>
+- [Mortgage-Free Homes in Rochester Hills, MI: 36.6% Have No Mortgage](mortgage-free-homes-rochester-hills-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rochester-hills-mi>
+- [Mortgage-Free Homes in Rochester, NY: 39.4% Have No Mortgage](mortgage-free-homes-rochester-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rochester-ny>
+- [Mortgage-Free Homes in Rock Island County, IL: 42.1% Have No Mortgage](mortgage-free-homes-rock-island-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rock-island-county-il>
+- [Mortgage-Free Homes in Rock Island, IL: 42.2% Have No Mortgage](mortgage-free-homes-rock-island-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rock-island-il>
+- [Mortgage-Free Homes in Rockford, MI: 28.6% Have No Mortgage](mortgage-free-homes-rockford-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rockford-mi>
+- [Mortgage-Free Homes in Rockingham County, NC: 46.3% Have No Mortgage](mortgage-free-homes-rockingham-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rockingham-county-nc>
+- [Mortgage-Free Homes in Rockingham County, VA: 44.4% Have No Mortgage](mortgage-free-homes-rockingham-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rockingham-county-va>
+- [Mortgage-Free Homes in Rockland, ME: 37.7% Have No Mortgage](mortgage-free-homes-rockland-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rockland-me>
+- [Mortgage-Free Homes in Rockwood, TN: 64.7% Have No Mortgage](mortgage-free-homes-rockwood-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rockwood-tn>
+- [Mortgage-Free Homes in Roeland Park, KS: 26.7% Have No Mortgage](mortgage-free-homes-roeland-park-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roeland-park-ks>
+- [Mortgage-Free Homes in Rogers, MN: 18.2% Have No Mortgage](mortgage-free-homes-rogers-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rogers-mn>
+- [Mortgage-Free Homes in Rolesville, NC: 10.8% Have No Mortgage](mortgage-free-homes-rolesville-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rolesville-nc>
+- [Mortgage-Free Homes in Rolla, MO: 49.7% Have No Mortgage](mortgage-free-homes-rolla-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rolla-mo>
+- [Mortgage-Free Homes in Roma, TX: 92.4% Have No Mortgage](mortgage-free-homes-roma-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roma-tx>
+- [Mortgage-Free Homes in Rome, GA: 50.7% Have No Mortgage](mortgage-free-homes-rome-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rome-ga>
+- [Mortgage-Free Homes in Romeoville, IL: 23.5% Have No Mortgage](mortgage-free-homes-romeoville-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/romeoville-il>
+- [Mortgage-Free Homes in Roosevelt County, NM: 51.2% Have No Mortgage](mortgage-free-homes-roosevelt-county-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roosevelt-county-nm>
+- [Mortgage-Free Homes in Roosevelt, NY: 15.9% Have No Mortgage](mortgage-free-homes-roosevelt-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roosevelt-ny>
+- [Mortgage-Free Homes in Rose Hill, KS: 20.4% Have No Mortgage](mortgage-free-homes-rose-hill-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rose-hill-ks>
+- [Mortgage-Free Homes in Roseau County, MN: 48.2% Have No Mortgage](mortgage-free-homes-roseau-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roseau-county-mn>
+- [Mortgage-Free Homes in Rosedale, WA: 48.4% Have No Mortgage](mortgage-free-homes-rosedale-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rosedale-wa>
+- [Mortgage-Free Homes in Roseville, MI: 39.1% Have No Mortgage](mortgage-free-homes-roseville-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/roseville-mi>
+- [Mortgage-Free Homes in Ross County, OH: 45.2% Have No Mortgage](mortgage-free-homes-ross-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ross-county-oh>
+- [Mortgage-Free Homes in Rupert, ID: 31.6% Have No Mortgage](mortgage-free-homes-rupert-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rupert-id>
+- [Mortgage-Free Homes in Rush County, IN: 42.2% Have No Mortgage](mortgage-free-homes-rush-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rush-county-in>
+- [Mortgage-Free Homes in Rusk County, TX: 59.0% Have No Mortgage](mortgage-free-homes-rusk-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rusk-county-tx>
+- [Mortgage-Free Homes in Russell County, KY: 56.0% Have No Mortgage](mortgage-free-homes-russell-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/russell-county-ky>
+- [Mortgage-Free Homes in Russell County, VA: 61.6% Have No Mortgage](mortgage-free-homes-russell-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/russell-county-va>
+- [Mortgage-Free Homes in Russell, KY: 50.1% Have No Mortgage](mortgage-free-homes-russell-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/russell-ky>
+- [Mortgage-Free Homes in Russellville, AL: 65.3% Have No Mortgage](mortgage-free-homes-russellville-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/russellville-al>
+- [Mortgage-Free Homes in Rutherford County, NC: 52.3% Have No Mortgage](mortgage-free-homes-rutherford-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rutherford-county-nc>
+- [Mortgage-Free Homes in Rutland County, VT: 45.2% Have No Mortgage](mortgage-free-homes-rutland-county-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/rutland-county-vt>
+- [Mortgage-Free Homes in Sac County, IA: 60.0% Have No Mortgage](mortgage-free-homes-sac-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sac-county-ia>
+- [Mortgage-Free Homes in Saginaw County, MI: 49.6% Have No Mortgage](mortgage-free-homes-saginaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/saginaw-county-mi>
+- [Mortgage-Free Homes in Saginaw, MI: 57.0% Have No Mortgage](mortgage-free-homes-saginaw-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/saginaw-mi>
+- [Mortgage-Free Homes in Sahuarita, AZ: 29.7% Have No Mortgage](mortgage-free-homes-sahuarita-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sahuarita-az>
+- [Mortgage-Free Homes in Salem County, NJ: 43.3% Have No Mortgage](mortgage-free-homes-salem-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/salem-county-nj>
+- [Mortgage-Free Homes in Saline County, AR: 40.2% Have No Mortgage](mortgage-free-homes-saline-county-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/saline-county-ar>
+- [Mortgage-Free Homes in Saline County, IL: 60.1% Have No Mortgage](mortgage-free-homes-saline-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/saline-county-il>
+- [Mortgage-Free Homes in Salisbury, MA: 24.2% Have No Mortgage](mortgage-free-homes-salisbury-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/salisbury-ma>
+- [Mortgage-Free Homes in Salisbury, NC: 35.4% Have No Mortgage](mortgage-free-homes-salisbury-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/salisbury-nc>
+- [Mortgage-Free Homes in Salt Lake County, UT: 30.0% Have No Mortgage](mortgage-free-homes-salt-lake-county-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/salt-lake-county-ut>
+- [Mortgage-Free Homes in Saltillo, MS: 23.4% Have No Mortgage](mortgage-free-homes-saltillo-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/saltillo-ms>
+- [Mortgage-Free Homes in San Diego Country Estates, CA: 15.5% Have No Mortgage](mortgage-free-homes-san-diego-country-estates-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/san-diego-country-estates-ca>
+- [Mortgage-Free Homes in San Francisco, CA: 35.9% Have No Mortgage](mortgage-free-homes-san-francisco-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/san-francisco-ca>
+- [Mortgage-Free Homes in San Joaquin County, CA: 30.2% Have No Mortgage](mortgage-free-homes-san-joaquin-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/san-joaquin-county-ca>
+- [Mortgage-Free Homes in San Juan County, UT: 63.8% Have No Mortgage](mortgage-free-homes-san-juan-county-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/san-juan-county-ut>
+- [Mortgage-Free Homes in San Luis, AZ: 21.9% Have No Mortgage](mortgage-free-homes-san-luis-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/san-luis-az>
+- [Mortgage-Free Homes in San Saba County, TX: 76.2% Have No Mortgage](mortgage-free-homes-san-saba-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/san-saba-county-tx>
+- [Mortgage-Free Homes in Sandia Heights, NM: 54.7% Have No Mortgage](mortgage-free-homes-sandia-heights-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sandia-heights-nm>
+- [Mortgage-Free Homes in Sandy, OR: 21.0% Have No Mortgage](mortgage-free-homes-sandy-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sandy-or>
+- [Mortgage-Free Homes in Sandy, UT: 33.3% Have No Mortgage](mortgage-free-homes-sandy-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sandy-ut>
+- [Mortgage-Free Homes in Sanford, ME: 31.3% Have No Mortgage](mortgage-free-homes-sanford-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sanford-me>
+- [Mortgage-Free Homes in Santa Barbara County, CA: 36.6% Have No Mortgage](mortgage-free-homes-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/santa-barbara-county-ca>
+- [Mortgage-Free Homes in Santa Clara County, CA: 33.0% Have No Mortgage](mortgage-free-homes-santa-clara-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/santa-clara-county-ca>
+- [Mortgage-Free Homes in Santa Cruz County, CA: 36.9% Have No Mortgage](mortgage-free-homes-santa-cruz-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/santa-cruz-county-ca>
+- [Mortgage-Free Homes in Santa Rita Ranch, TX: 17.1% Have No Mortgage](mortgage-free-homes-santa-rita-ranch-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/santa-rita-ranch-tx>
+- [Mortgage-Free Homes in Santa Rosa, CA: 31.7% Have No Mortgage](mortgage-free-homes-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/santa-rosa-ca>
+- [Mortgage-Free Homes in Sapulpa, OK: 43.6% Have No Mortgage](mortgage-free-homes-sapulpa-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sapulpa-ok>
+- [Mortgage-Free Homes in Saraland, AL: 38.2% Have No Mortgage](mortgage-free-homes-saraland-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/saraland-al>
+- [Mortgage-Free Homes in Sarasota County, FL: 51.6% Have No Mortgage](mortgage-free-homes-sarasota-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sarasota-county-fl>
+- [Mortgage-Free Homes in Sauk City, WI: 23.7% Have No Mortgage](mortgage-free-homes-sauk-city-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sauk-city-wi>
+- [Mortgage-Free Homes in Sauk County, WI: 38.5% Have No Mortgage](mortgage-free-homes-sauk-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sauk-county-wi>
+- [Mortgage-Free Homes in Savage, MD: 14.4% Have No Mortgage](mortgage-free-homes-savage-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/savage-md>
+- [Mortgage-Free Homes in Savannah, GA: 37.2% Have No Mortgage](mortgage-free-homes-savannah-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/savannah-ga>
+- [Mortgage-Free Homes in Savannah, TN: 52.5% Have No Mortgage](mortgage-free-homes-savannah-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/savannah-tn>
+- [Mortgage-Free Homes in Schaumburg, IL: 34.4% Have No Mortgage](mortgage-free-homes-schaumburg-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/schaumburg-il>
+- [Mortgage-Free Homes in Schenectady, NY: 38.7% Have No Mortgage](mortgage-free-homes-schenectady-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/schenectady-ny>
+- [Mortgage-Free Homes in Schley County, GA: 43.4% Have No Mortgage](mortgage-free-homes-schley-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/schley-county-ga>
+- [Mortgage-Free Homes in Schoharie County, NY: 50.9% Have No Mortgage](mortgage-free-homes-schoharie-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/schoharie-county-ny>
+- [Mortgage-Free Homes in Schuyler County, IL: 55.9% Have No Mortgage](mortgage-free-homes-schuyler-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/schuyler-county-il>
+- [Mortgage-Free Homes in Schuylkill County, PA: 52.4% Have No Mortgage](mortgage-free-homes-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/schuylkill-county-pa>
+- [Mortgage-Free Homes in Scotland County, MO: 54.1% Have No Mortgage](mortgage-free-homes-scotland-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scotland-county-mo>
+- [Mortgage-Free Homes in Scotland County, NC: 53.7% Have No Mortgage](mortgage-free-homes-scotland-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scotland-county-nc>
+- [Mortgage-Free Homes in Scott County, KS: 41.5% Have No Mortgage](mortgage-free-homes-scott-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scott-county-ks>
+- [Mortgage-Free Homes in Scott County, VA: 66.4% Have No Mortgage](mortgage-free-homes-scott-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scott-county-va>
+- [Mortgage-Free Homes in Scotts Bluff County, NE: 45.3% Have No Mortgage](mortgage-free-homes-scotts-bluff-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scotts-bluff-county-ne>
+- [Mortgage-Free Homes in Scottsboro, AL: 52.9% Have No Mortgage](mortgage-free-homes-scottsboro-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scottsboro-al>
+- [Mortgage-Free Homes in Scranton, PA: 53.3% Have No Mortgage](mortgage-free-homes-scranton-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scranton-pa>
+- [Mortgage-Free Homes in Screven County, GA: 58.2% Have No Mortgage](mortgage-free-homes-screven-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/screven-county-ga>
+- [Mortgage-Free Homes in Scurry County, TX: 57.5% Have No Mortgage](mortgage-free-homes-scurry-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/scurry-county-tx>
+- [Mortgage-Free Homes in Searcy, AR: 38.6% Have No Mortgage](mortgage-free-homes-searcy-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/searcy-ar>
+- [Mortgage-Free Homes in SeaTac, WA: 36.5% Have No Mortgage](mortgage-free-homes-seatac-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/seatac-wa>
+- [Mortgage-Free Homes in Secaucus, NJ: 35.4% Have No Mortgage](mortgage-free-homes-secaucus-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/secaucus-nj>
+- [Mortgage-Free Homes in Security-Widefield, CO: 24.4% Have No Mortgage](mortgage-free-homes-security-widefield-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/security-widefield-co>
+- [Mortgage-Free Homes in Sedgwick County, KS: 39.5% Have No Mortgage](mortgage-free-homes-sedgwick-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sedgwick-county-ks>
+- [Mortgage-Free Homes in Seminole County, OK: 63.4% Have No Mortgage](mortgage-free-homes-seminole-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/seminole-county-ok>
+- [Mortgage-Free Homes in Senatobia, MS: 41.8% Have No Mortgage](mortgage-free-homes-senatobia-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/senatobia-ms>
+- [Mortgage-Free Homes in Seneca County, OH: 47.9% Have No Mortgage](mortgage-free-homes-seneca-county-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/seneca-county-oh>
+- [Mortgage-Free Homes in Sequatchie County, TN: 55.8% Have No Mortgage](mortgage-free-homes-sequatchie-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sequatchie-county-tn>
+- [Mortgage-Free Homes in Sequim, WA: 57.9% Have No Mortgage](mortgage-free-homes-sequim-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sequim-wa>
+- [Mortgage-Free Homes in Severance, CO: 13.9% Have No Mortgage](mortgage-free-homes-severance-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/severance-co>
+- [Mortgage-Free Homes in Seward County, NE: 45.5% Have No Mortgage](mortgage-free-homes-seward-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/seward-county-ne>
+- [Mortgage-Free Homes in Seward, NE: 45.0% Have No Mortgage](mortgage-free-homes-seward-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/seward-ne>
+- [Mortgage-Free Homes in Seymour, IN: 41.2% Have No Mortgage](mortgage-free-homes-seymour-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/seymour-in>
+- [Mortgage-Free Homes in Shawnee, KS: 30.7% Have No Mortgage](mortgage-free-homes-shawnee-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shawnee-ks>
+- [Mortgage-Free Homes in Shawnee, OK: 48.3% Have No Mortgage](mortgage-free-homes-shawnee-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shawnee-ok>
+- [Mortgage-Free Homes in Shelby County, IN: 37.1% Have No Mortgage](mortgage-free-homes-shelby-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shelby-county-in>
+- [Mortgage-Free Homes in Shelby County, MO: 62.8% Have No Mortgage](mortgage-free-homes-shelby-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shelby-county-mo>
+- [Mortgage-Free Homes in Shelby County, TN: 37.7% Have No Mortgage](mortgage-free-homes-shelby-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shelby-county-tn>
+- [Mortgage-Free Homes in Shelbyville, KY: 22.9% Have No Mortgage](mortgage-free-homes-shelbyville-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shelbyville-ky>
+- [Mortgage-Free Homes in Shelley, ID: 43.4% Have No Mortgage](mortgage-free-homes-shelley-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shelley-id>
+- [Mortgage-Free Homes in Sheridan County, NE: 60.1% Have No Mortgage](mortgage-free-homes-sheridan-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sheridan-county-ne>
+- [Mortgage-Free Homes in Sheridan County, WY: 43.6% Have No Mortgage](mortgage-free-homes-sheridan-county-wy.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sheridan-county-wy>
+- [Mortgage-Free Homes in Sherman County, KS: 49.0% Have No Mortgage](mortgage-free-homes-sherman-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sherman-county-ks>
+- [Mortgage-Free Homes in Sherman County, TX: 57.1% Have No Mortgage](mortgage-free-homes-sherman-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sherman-county-tx>
+- [Mortgage-Free Homes in Shoshone County, ID: 49.5% Have No Mortgage](mortgage-free-homes-shoshone-county-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/shoshone-county-id>
+- [Mortgage-Free Homes in Sidney, MT: 41.6% Have No Mortgage](mortgage-free-homes-sidney-mt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sidney-mt>
+- [Mortgage-Free Homes in Sierra Vista Southeast, AZ: 48.2% Have No Mortgage](mortgage-free-homes-sierra-vista-southeast-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sierra-vista-southeast-az>
+- [Mortgage-Free Homes in Sikeston, MO: 40.4% Have No Mortgage](mortgage-free-homes-sikeston-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sikeston-mo>
+- [Mortgage-Free Homes in Siler City, NC: 59.2% Have No Mortgage](mortgage-free-homes-siler-city-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/siler-city-nc>
+- [Mortgage-Free Homes in Silver City, NM: 55.8% Have No Mortgage](mortgage-free-homes-silver-city-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/silver-city-nm>
+- [Mortgage-Free Homes in Simi Valley, CA: 26.6% Have No Mortgage](mortgage-free-homes-simi-valley-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/simi-valley-ca>
+- [Mortgage-Free Homes in Simpson County, KY: 39.4% Have No Mortgage](mortgage-free-homes-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/simpson-county-ky>
+- [Mortgage-Free Homes in Simpson County, MS: 59.7% Have No Mortgage](mortgage-free-homes-simpson-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/simpson-county-ms>
+- [Mortgage-Free Homes in Simpsonville, SC: 27.3% Have No Mortgage](mortgage-free-homes-simpsonville-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/simpsonville-sc>
+- [Mortgage-Free Homes in Singac, NJ: 17.7% Have No Mortgage](mortgage-free-homes-singac-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/singac-nj>
+- [Mortgage-Free Homes in Sioux Center, IA: 36.4% Have No Mortgage](mortgage-free-homes-sioux-center-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sioux-center-ia>
+- [Mortgage-Free Homes in Sioux City, IA: 41.4% Have No Mortgage](mortgage-free-homes-sioux-city-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sioux-city-ia>
+- [Mortgage-Free Homes in Sioux County, ND: 83.6% Have No Mortgage](mortgage-free-homes-sioux-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sioux-county-nd>
+- [Mortgage-Free Homes in Sitka City and Borough, AK: 45.1% Have No Mortgage](mortgage-free-homes-sitka-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sitka-city-and-borough-ak>
+- [Mortgage-Free Homes in Slidell, LA: 40.7% Have No Mortgage](mortgage-free-homes-slidell-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/slidell-la>
+- [Mortgage-Free Homes in Smith County, KS: 63.2% Have No Mortgage](mortgage-free-homes-smith-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/smith-county-ks>
+- [Mortgage-Free Homes in Smith County, TX: 46.6% Have No Mortgage](mortgage-free-homes-smith-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/smith-county-tx>
+- [Mortgage-Free Homes in Smyrna, TN: 27.4% Have No Mortgage](mortgage-free-homes-smyrna-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/smyrna-tn>
+- [Mortgage-Free Homes in Socastee, SC: 41.5% Have No Mortgage](mortgage-free-homes-socastee-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/socastee-sc>
+- [Mortgage-Free Homes in Somerset, NJ: 34.4% Have No Mortgage](mortgage-free-homes-somerset-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/somerset-nj>
+- [Mortgage-Free Homes in Sonterra, TX: 11.8% Have No Mortgage](mortgage-free-homes-sonterra-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sonterra-tx>
+- [Mortgage-Free Homes in South Bend, IN: 43.2% Have No Mortgage](mortgage-free-homes-south-bend-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/south-bend-in>
+- [Mortgage-Free Homes in South Boston, VA: 59.3% Have No Mortgage](mortgage-free-homes-south-boston-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/south-boston-va>
+- [Mortgage-Free Homes in South Fulton, GA: 21.0% Have No Mortgage](mortgage-free-homes-south-fulton-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/south-fulton-ga>
+- [Mortgage-Free Homes in South Lockport, NY: 65.0% Have No Mortgage](mortgage-free-homes-south-lockport-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/south-lockport-ny>
+- [Mortgage-Free Homes in South Ogden, UT: 29.0% Have No Mortgage](mortgage-free-homes-south-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/south-ogden-ut>
+- [Mortgage-Free Homes in Southaven, MS: 24.8% Have No Mortgage](mortgage-free-homes-southaven-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/southaven-ms>
+- [Mortgage-Free Homes in Spalding County, GA: 38.3% Have No Mortgage](mortgage-free-homes-spalding-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spalding-county-ga>
+- [Mortgage-Free Homes in Spanish Fork, UT: 23.3% Have No Mortgage](mortgage-free-homes-spanish-fork-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spanish-fork-ut>
+- [Mortgage-Free Homes in Sparks, NV: 29.8% Have No Mortgage](mortgage-free-homes-sparks-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sparks-nv>
+- [Mortgage-Free Homes in Sparta, TN: 55.6% Have No Mortgage](mortgage-free-homes-sparta-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sparta-tn>
+- [Mortgage-Free Homes in Spartanburg County, SC: 40.0% Have No Mortgage](mortgage-free-homes-spartanburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spartanburg-county-sc>
+- [Mortgage-Free Homes in Spencer County, IN: 41.4% Have No Mortgage](mortgage-free-homes-spencer-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spencer-county-in>
+- [Mortgage-Free Homes in Spencer, OK: 54.7% Have No Mortgage](mortgage-free-homes-spencer-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spencer-ok>
+- [Mortgage-Free Homes in Spotsylvania County, VA: 23.6% Have No Mortgage](mortgage-free-homes-spotsylvania-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spotsylvania-county-va>
+- [Mortgage-Free Homes in Spring Creek, NV: 30.8% Have No Mortgage](mortgage-free-homes-spring-creek-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spring-creek-nv>
+- [Mortgage-Free Homes in Spring Grove, IL: 20.6% Have No Mortgage](mortgage-free-homes-spring-grove-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spring-grove-il>
+- [Mortgage-Free Homes in Spring Hill, FL: 37.2% Have No Mortgage](mortgage-free-homes-spring-hill-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spring-hill-fl>
+- [Mortgage-Free Homes in Spring Ridge, MD: 14.8% Have No Mortgage](mortgage-free-homes-spring-ridge-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spring-ridge-md>
+- [Mortgage-Free Homes in Spring Valley, NY: 32.1% Have No Mortgage](mortgage-free-homes-spring-valley-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/spring-valley-ny>
+- [Mortgage-Free Homes in Springfield, VA: 31.9% Have No Mortgage](mortgage-free-homes-springfield-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/springfield-va>
+- [Mortgage-Free Homes in St. Charles County, MO: 29.5% Have No Mortgage](mortgage-free-homes-st-charles-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-charles-county-mo>
+- [Mortgage-Free Homes in St. Clair County, AL: 41.9% Have No Mortgage](mortgage-free-homes-st-clair-county-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-clair-county-al>
+- [Mortgage-Free Homes in St. Cloud, MN: 40.8% Have No Mortgage](mortgage-free-homes-st-cloud-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-cloud-mn>
+- [Mortgage-Free Homes in St. Croix County, WI: 29.8% Have No Mortgage](mortgage-free-homes-st-croix-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-croix-county-wi>
+- [Mortgage-Free Homes in St. Gabriel, LA: 24.8% Have No Mortgage](mortgage-free-homes-st-gabriel-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-gabriel-la>
+- [Mortgage-Free Homes in St. Helen, MI: 64.6% Have No Mortgage](mortgage-free-homes-st-helen-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-helen-mi>
+- [Mortgage-Free Homes in St. James Parish, LA: 58.1% Have No Mortgage](mortgage-free-homes-st-james-parish-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-james-parish-la>
+- [Mortgage-Free Homes in St. Johns County, FL: 33.7% Have No Mortgage](mortgage-free-homes-st-johns-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-johns-county-fl>
+- [Mortgage-Free Homes in St. Mary's County, MD: 29.5% Have No Mortgage](mortgage-free-homes-st-marys-county-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-marys-county-md>
+- [Mortgage-Free Homes in St. Marys, PA: 59.9% Have No Mortgage](mortgage-free-homes-st-marys-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/st-marys-pa>
+- [Mortgage-Free Homes in Stafford County, KS: 58.4% Have No Mortgage](mortgage-free-homes-stafford-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stafford-county-ks>
+- [Mortgage-Free Homes in Stafford County, VA: 21.9% Have No Mortgage](mortgage-free-homes-stafford-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stafford-county-va>
+- [Mortgage-Free Homes in Stamford, CT: 33.6% Have No Mortgage](mortgage-free-homes-stamford-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stamford-ct>
+- [Mortgage-Free Homes in Stanislaus County, CA: 34.3% Have No Mortgage](mortgage-free-homes-stanislaus-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stanislaus-county-ca>
+- [Mortgage-Free Homes in Stanly County, NC: 46.0% Have No Mortgage](mortgage-free-homes-stanly-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stanly-county-nc>
+- [Mortgage-Free Homes in Stansbury Park, UT: 12.6% Have No Mortgage](mortgage-free-homes-stansbury-park-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stansbury-park-ut>
+- [Mortgage-Free Homes in Stanton County, KS: 70.5% Have No Mortgage](mortgage-free-homes-stanton-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stanton-county-ks>
+- [Mortgage-Free Homes in Stanton County, NE: 50.3% Have No Mortgage](mortgage-free-homes-stanton-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stanton-county-ne>
+- [Mortgage-Free Homes in Stark County, ND: 39.7% Have No Mortgage](mortgage-free-homes-stark-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stark-county-nd>
+- [Mortgage-Free Homes in Starkville, MS: 45.6% Have No Mortgage](mortgage-free-homes-starkville-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/starkville-ms>
+- [Mortgage-Free Homes in Staunton city, VA: 32.5% Have No Mortgage](mortgage-free-homes-staunton-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/staunton-city-va>
+- [Mortgage-Free Homes in Staunton, VA: 32.5% Have No Mortgage](mortgage-free-homes-staunton-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/staunton-va>
+- [Mortgage-Free Homes in Steele County, MN: 38.8% Have No Mortgage](mortgage-free-homes-steele-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/steele-county-mn>
+- [Mortgage-Free Homes in Steele Creek, AK: 38.8% Have No Mortgage](mortgage-free-homes-steele-creek-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/steele-creek-ak>
+- [Mortgage-Free Homes in Stepney, CT: 28.3% Have No Mortgage](mortgage-free-homes-stepney-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stepney-ct>
+- [Mortgage-Free Homes in Sterling, CO: 46.5% Have No Mortgage](mortgage-free-homes-sterling-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sterling-co>
+- [Mortgage-Free Homes in Sterling Heights, MI: 39.5% Have No Mortgage](mortgage-free-homes-sterling-heights-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sterling-heights-mi>
+- [Mortgage-Free Homes in Steuben County, IN: 42.3% Have No Mortgage](mortgage-free-homes-steuben-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/steuben-county-in>
+- [Mortgage-Free Homes in Stevens County, WA: 49.8% Have No Mortgage](mortgage-free-homes-stevens-county-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stevens-county-wa>
+- [Mortgage-Free Homes in Stockbridge, GA: 25.6% Have No Mortgage](mortgage-free-homes-stockbridge-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stockbridge-ga>
+- [Mortgage-Free Homes in Stone County, AR: 63.2% Have No Mortgage](mortgage-free-homes-stone-county-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stone-county-ar>
+- [Mortgage-Free Homes in Stone County, MO: 52.4% Have No Mortgage](mortgage-free-homes-stone-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stone-county-mo>
+- [Mortgage-Free Homes in Stonecrest, GA: 23.5% Have No Mortgage](mortgage-free-homes-stonecrest-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stonecrest-ga>
+- [Mortgage-Free Homes in Stow, OH: 32.5% Have No Mortgage](mortgage-free-homes-stow-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stow-oh>
+- [Mortgage-Free Homes in Streamwood, IL: 31.6% Have No Mortgage](mortgage-free-homes-streamwood-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/streamwood-il>
+- [Mortgage-Free Homes in Sturgeon Bay, WI: 51.3% Have No Mortgage](mortgage-free-homes-sturgeon-bay-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sturgeon-bay-wi>
+- [Mortgage-Free Homes in Sturgis, SD: 36.0% Have No Mortgage](mortgage-free-homes-sturgis-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sturgis-sd>
+- [Mortgage-Free Homes in Stutsman County, ND: 51.2% Have No Mortgage](mortgage-free-homes-stutsman-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/stutsman-county-nd>
+- [Mortgage-Free Homes in Suffolk city, VA: 25.1% Have No Mortgage](mortgage-free-homes-suffolk-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/suffolk-city-va>
+- [Mortgage-Free Homes in Suffolk County, MA: 30.4% Have No Mortgage](mortgage-free-homes-suffolk-county-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/suffolk-county-ma>
+- [Mortgage-Free Homes in Suffolk County, NY: 37.6% Have No Mortgage](mortgage-free-homes-suffolk-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/suffolk-county-ny>
+- [Mortgage-Free Homes in Suffolk, VA: 25.1% Have No Mortgage](mortgage-free-homes-suffolk-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/suffolk-va>
+- [Mortgage-Free Homes in Sullivan City, TX: 83.5% Have No Mortgage](mortgage-free-homes-sullivan-city-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sullivan-city-tx>
+- [Mortgage-Free Homes in Sullivan County, NH: 46.1% Have No Mortgage](mortgage-free-homes-sullivan-county-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sullivan-county-nh>
+- [Mortgage-Free Homes in Sullivan County, NY: 54.2% Have No Mortgage](mortgage-free-homes-sullivan-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sullivan-county-ny>
+- [Mortgage-Free Homes in Sumner County, TN: 32.7% Have No Mortgage](mortgage-free-homes-sumner-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sumner-county-tn>
+- [Mortgage-Free Homes in Sumter County, GA: 46.5% Have No Mortgage](mortgage-free-homes-sumter-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sumter-county-ga>
+- [Mortgage-Free Homes in Sumter County, SC: 48.6% Have No Mortgage](mortgage-free-homes-sumter-county-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sumter-county-sc>
+- [Mortgage-Free Homes in Suncook, NH: 36.3% Have No Mortgage](mortgage-free-homes-suncook-nh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/suncook-nh>
+- [Mortgage-Free Homes in Sunrise, FL: 37.2% Have No Mortgage](mortgage-free-homes-sunrise-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sunrise-fl>
+- [Mortgage-Free Homes in Superior, CO: 28.5% Have No Mortgage](mortgage-free-homes-superior-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/superior-co>
+- [Mortgage-Free Homes in Surry County, NC: 51.2% Have No Mortgage](mortgage-free-homes-surry-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/surry-county-nc>
+- [Mortgage-Free Homes in Sussex County, NJ: 31.6% Have No Mortgage](mortgage-free-homes-sussex-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sussex-county-nj>
+- [Mortgage-Free Homes in Suwanee, GA: 27.7% Have No Mortgage](mortgage-free-homes-suwanee-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/suwanee-ga>
+- [Mortgage-Free Homes in Swift County, MN: 57.3% Have No Mortgage](mortgage-free-homes-swift-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/swift-county-mn>
+- [Mortgage-Free Homes in Sylacauga, AL: 38.2% Have No Mortgage](mortgage-free-homes-sylacauga-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/sylacauga-al>
+- [Mortgage-Free Homes in Syracuse, UT: 20.2% Have No Mortgage](mortgage-free-homes-syracuse-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/syracuse-ut>
+- [Mortgage-Free Homes in Talbot County, GA: 53.0% Have No Mortgage](mortgage-free-homes-talbot-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/talbot-county-ga>
+- [Mortgage-Free Homes in Talladega County, AL: 52.2% Have No Mortgage](mortgage-free-homes-talladega-county-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/talladega-county-al>
+- [Mortgage-Free Homes in Tama County, IA: 44.6% Have No Mortgage](mortgage-free-homes-tama-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tama-county-ia>
+- [Mortgage-Free Homes in Tanaina, AK: 22.8% Have No Mortgage](mortgage-free-homes-tanaina-ak.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tanaina-ak>
+- [Mortgage-Free Homes in Tanque Verde, AZ: 44.4% Have No Mortgage](mortgage-free-homes-tanque-verde-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tanque-verde-az>
+- [Mortgage-Free Homes in Tarrant County, TX: 37.6% Have No Mortgage](mortgage-free-homes-tarrant-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tarrant-county-tx>
+- [Mortgage-Free Homes in Taylor County, FL: 68.7% Have No Mortgage](mortgage-free-homes-taylor-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/taylor-county-fl>
+- [Mortgage-Free Homes in Taylor County, TX: 44.0% Have No Mortgage](mortgage-free-homes-taylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/taylor-county-tx>
+- [Mortgage-Free Homes in Taylor County, WI: 47.0% Have No Mortgage](mortgage-free-homes-taylor-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/taylor-county-wi>
+- [Mortgage-Free Homes in Tea, SD: 15.8% Have No Mortgage](mortgage-free-homes-tea-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tea-sd>
+- [Mortgage-Free Homes in Tega Cay, SC: 22.7% Have No Mortgage](mortgage-free-homes-tega-cay-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tega-cay-sc>
+- [Mortgage-Free Homes in Telfair County, GA: 65.0% Have No Mortgage](mortgage-free-homes-telfair-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/telfair-county-ga>
+- [Mortgage-Free Homes in Tempe, AZ: 36.6% Have No Mortgage](mortgage-free-homes-tempe-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tempe-az>
+- [Mortgage-Free Homes in Temple, TX: 38.8% Have No Mortgage](mortgage-free-homes-temple-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/temple-tx>
+- [Mortgage-Free Homes in The Hideout, PA: 67.9% Have No Mortgage](mortgage-free-homes-the-hideout-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/the-hideout-pa>
+- [Mortgage-Free Homes in The Pinehills, MA: 51.6% Have No Mortgage](mortgage-free-homes-the-pinehills-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/the-pinehills-ma>
+- [Mortgage-Free Homes in Thibodaux, LA: 51.5% Have No Mortgage](mortgage-free-homes-thibodaux-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/thibodaux-la>
+- [Mortgage-Free Homes in Thompson's Station, TN: 25.4% Have No Mortgage](mortgage-free-homes-thompsons-station-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/thompsons-station-tn>
+- [Mortgage-Free Homes in Three Oaks, FL: 18.3% Have No Mortgage](mortgage-free-homes-three-oaks-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/three-oaks-fl>
+- [Mortgage-Free Homes in Tillamook County, OR: 45.0% Have No Mortgage](mortgage-free-homes-tillamook-county-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tillamook-county-or>
+- [Mortgage-Free Homes in Tioga County, PA: 56.4% Have No Mortgage](mortgage-free-homes-tioga-county-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tioga-county-pa>
+- [Mortgage-Free Homes in Tippecanoe County, IN: 35.3% Have No Mortgage](mortgage-free-homes-tippecanoe-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tippecanoe-county-in>
+- [Mortgage-Free Homes in Tipton County, IN: 38.0% Have No Mortgage](mortgage-free-homes-tipton-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tipton-county-in>
+- [Mortgage-Free Homes in Tishomingo County, MS: 62.8% Have No Mortgage](mortgage-free-homes-tishomingo-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tishomingo-county-ms>
+- [Mortgage-Free Homes in Tiverton, RI: 43.7% Have No Mortgage](mortgage-free-homes-tiverton-ri.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tiverton-ri>
+- [Mortgage-Free Homes in Todd County, SD: 86.3% Have No Mortgage](mortgage-free-homes-todd-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/todd-county-sd>
+- [Mortgage-Free Homes in Tom Green County, TX: 51.4% Have No Mortgage](mortgage-free-homes-tom-green-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tom-green-county-tx>
+- [Mortgage-Free Homes in Tomah, WI: 47.9% Have No Mortgage](mortgage-free-homes-tomah-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tomah-wi>
+- [Mortgage-Free Homes in Tompkins County, NY: 47.6% Have No Mortgage](mortgage-free-homes-tompkins-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tompkins-county-ny>
+- [Mortgage-Free Homes in Tonawanda Town, NY: 40.2% Have No Mortgage](mortgage-free-homes-tonawanda-town-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tonawanda-town-ny>
+- [Mortgage-Free Homes in Toombs County, GA: 50.1% Have No Mortgage](mortgage-free-homes-toombs-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/toombs-county-ga>
+- [Mortgage-Free Homes in Topsham, ME: 38.3% Have No Mortgage](mortgage-free-homes-topsham-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/topsham-me>
+- [Mortgage-Free Homes in Torrance, CA: 35.8% Have No Mortgage](mortgage-free-homes-torrance-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/torrance-ca>
+- [Mortgage-Free Homes in Torrington, WY: 44.2% Have No Mortgage](mortgage-free-homes-torrington-wy.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/torrington-wy>
+- [Mortgage-Free Homes in Towns County, GA: 51.5% Have No Mortgage](mortgage-free-homes-towns-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/towns-county-ga>
+- [Mortgage-Free Homes in Travis County, TX: 33.5% Have No Mortgage](mortgage-free-homes-travis-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/travis-county-tx>
+- [Mortgage-Free Homes in Trenton, MO: 60.6% Have No Mortgage](mortgage-free-homes-trenton-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/trenton-mo>
+- [Mortgage-Free Homes in Triana, AL: 18.9% Have No Mortgage](mortgage-free-homes-triana-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/triana-al>
+- [Mortgage-Free Homes in Trimble County, KY: 55.9% Have No Mortgage](mortgage-free-homes-trimble-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/trimble-county-ky>
+- [Mortgage-Free Homes in Tripp County, SD: 65.6% Have No Mortgage](mortgage-free-homes-tripp-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tripp-county-sd>
+- [Mortgage-Free Homes in Troy, AL: 42.2% Have No Mortgage](mortgage-free-homes-troy-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/troy-al>
+- [Mortgage-Free Homes in Troy, OH: 29.8% Have No Mortgage](mortgage-free-homes-troy-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/troy-oh>
+- [Mortgage-Free Homes in Tuba City, AZ: 95.3% Have No Mortgage](mortgage-free-homes-tuba-city-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tuba-city-az>
+- [Mortgage-Free Homes in Tucker, GA: 38.0% Have No Mortgage](mortgage-free-homes-tucker-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tucker-ga>
+- [Mortgage-Free Homes in Tucson, AZ: 38.3% Have No Mortgage](mortgage-free-homes-tucson-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tucson-az>
+- [Mortgage-Free Homes in Tulsa County, OK: 40.4% Have No Mortgage](mortgage-free-homes-tulsa-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tulsa-county-ok>
+- [Mortgage-Free Homes in Tuolumne County, CA: 41.7% Have No Mortgage](mortgage-free-homes-tuolumne-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tuolumne-county-ca>
+- [Mortgage-Free Homes in Turner County, SD: 46.8% Have No Mortgage](mortgage-free-homes-turner-county-sd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/turner-county-sd>
+- [Mortgage-Free Homes in Tuscaloosa, AL: 38.0% Have No Mortgage](mortgage-free-homes-tuscaloosa-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tuscaloosa-al>
+- [Mortgage-Free Homes in Tuscola County, MI: 49.8% Have No Mortgage](mortgage-free-homes-tuscola-county-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tuscola-county-mi>
+- [Mortgage-Free Homes in Tuskegee, AL: 62.9% Have No Mortgage](mortgage-free-homes-tuskegee-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/tuskegee-al>
+- [Mortgage-Free Homes in Twiggs County, GA: 68.3% Have No Mortgage](mortgage-free-homes-twiggs-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/twiggs-county-ga>
+- [Mortgage-Free Homes in Twin Falls, ID: 34.3% Have No Mortgage](mortgage-free-homes-twin-falls-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/twin-falls-id>
+- [Mortgage-Free Homes in Two Rivers, WI: 53.6% Have No Mortgage](mortgage-free-homes-two-rivers-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/two-rivers-wi>
+- [Mortgage-Free Homes in Unicoi County, TN: 54.7% Have No Mortgage](mortgage-free-homes-unicoi-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/unicoi-county-tn>
+- [Mortgage-Free Homes in Union County, GA: 51.5% Have No Mortgage](mortgage-free-homes-union-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-county-ga>
+- [Mortgage-Free Homes in Union County, IL: 58.5% Have No Mortgage](mortgage-free-homes-union-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-county-il>
+- [Mortgage-Free Homes in Union County, NJ: 32.6% Have No Mortgage](mortgage-free-homes-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-county-nj>
+- [Mortgage-Free Homes in Union County, NM: 63.1% Have No Mortgage](mortgage-free-homes-union-county-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-county-nm>
+- [Mortgage-Free Homes in Union County, OR: 47.4% Have No Mortgage](mortgage-free-homes-union-county-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-county-or>
+- [Mortgage-Free Homes in Union County, SC: 66.9% Have No Mortgage](mortgage-free-homes-union-county-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-county-sc>
+- [Mortgage-Free Homes in Union Gap, WA: 51.0% Have No Mortgage](mortgage-free-homes-union-gap-wa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-gap-wa>
+- [Mortgage-Free Homes in Union, KY: 31.9% Have No Mortgage](mortgage-free-homes-union-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-ky>
+- [Mortgage-Free Homes in Union Parish, LA: 64.2% Have No Mortgage](mortgage-free-homes-union-parish-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-parish-la>
+- [Mortgage-Free Homes in Union, SC: 66.5% Have No Mortgage](mortgage-free-homes-union-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/union-sc>
+- [Mortgage-Free Homes in Upshur County, TX: 55.4% Have No Mortgage](mortgage-free-homes-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/upshur-county-tx>
+- [Mortgage-Free Homes in Upson County, GA: 52.5% Have No Mortgage](mortgage-free-homes-upson-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/upson-county-ga>
+- [Mortgage-Free Homes in Urbana, IL: 45.9% Have No Mortgage](mortgage-free-homes-urbana-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/urbana-il>
+- [Mortgage-Free Homes in Utah County, UT: 26.8% Have No Mortgage](mortgage-free-homes-utah-county-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/utah-county-ut>
+- [Mortgage-Free Homes in Valdese, NC: 53.7% Have No Mortgage](mortgage-free-homes-valdese-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/valdese-nc>
+- [Mortgage-Free Homes in Valdosta, GA: 43.3% Have No Mortgage](mortgage-free-homes-valdosta-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/valdosta-ga>
+- [Mortgage-Free Homes in Valencia County, NM: 47.9% Have No Mortgage](mortgage-free-homes-valencia-county-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/valencia-county-nm>
+- [Mortgage-Free Homes in Valencia West, AZ: 25.2% Have No Mortgage](mortgage-free-homes-valencia-west-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/valencia-west-az>
+- [Mortgage-Free Homes in Valley Falls, RI: 31.1% Have No Mortgage](mortgage-free-homes-valley-falls-ri.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/valley-falls-ri>
+- [Mortgage-Free Homes in Valley Stream, NY: 29.0% Have No Mortgage](mortgage-free-homes-valley-stream-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/valley-stream-ny>
+- [Mortgage-Free Homes in Valparaiso, IN: 34.0% Have No Mortgage](mortgage-free-homes-valparaiso-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/valparaiso-in>
+- [Mortgage-Free Homes in Van Buren, AR: 45.7% Have No Mortgage](mortgage-free-homes-van-buren-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/van-buren-ar>
+- [Mortgage-Free Homes in Van Zandt County, TX: 54.0% Have No Mortgage](mortgage-free-homes-van-zandt-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/van-zandt-county-tx>
+- [Mortgage-Free Homes in Vance County, NC: 54.3% Have No Mortgage](mortgage-free-homes-vance-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/vance-county-nc>
+- [Mortgage-Free Homes in Vermilion County, IL: 58.6% Have No Mortgage](mortgage-free-homes-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/vermilion-county-il>
+- [Mortgage-Free Homes in Vicksburg, MI: 24.4% Have No Mortgage](mortgage-free-homes-vicksburg-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/vicksburg-mi>
+- [Mortgage-Free Homes in Vienna, WV: 47.0% Have No Mortgage](mortgage-free-homes-vienna-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/vienna-wv>
+- [Mortgage-Free Homes in Vilonia, AR: 27.3% Have No Mortgage](mortgage-free-homes-vilonia-ar.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/vilonia-ar>
+- [Mortgage-Free Homes in Vineland, NJ: 38.7% Have No Mortgage](mortgage-free-homes-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/vineland-nj>
+- [Mortgage-Free Homes in Virginia Beach city, VA: 26.4% Have No Mortgage](mortgage-free-homes-virginia-beach-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/virginia-beach-city-va>
+- [Mortgage-Free Homes in Volo, IL: 21.1% Have No Mortgage](mortgage-free-homes-volo-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/volo-il>
+- [Mortgage-Free Homes in Wabaunsee County, KS: 48.7% Have No Mortgage](mortgage-free-homes-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wabaunsee-county-ks>
+- [Mortgage-Free Homes in Wadena County, MN: 40.8% Have No Mortgage](mortgage-free-homes-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wadena-county-mn>
+- [Mortgage-Free Homes in Waggaman, LA: 39.5% Have No Mortgage](mortgage-free-homes-waggaman-la.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waggaman-la>
+- [Mortgage-Free Homes in Wahiawa, HI: 36.4% Have No Mortgage](mortgage-free-homes-wahiawa-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wahiawa-hi>
+- [Mortgage-Free Homes in Wahoo, NE: 37.0% Have No Mortgage](mortgage-free-homes-wahoo-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wahoo-ne>
+- [Mortgage-Free Homes in Wahpeton, ND: 49.6% Have No Mortgage](mortgage-free-homes-wahpeton-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wahpeton-nd>
+- [Mortgage-Free Homes in Waikoloa Village, HI: 34.7% Have No Mortgage](mortgage-free-homes-waikoloa-village-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waikoloa-village-hi>
+- [Mortgage-Free Homes in Wailea, HI: 47.5% Have No Mortgage](mortgage-free-homes-wailea-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wailea-hi>
+- [Mortgage-Free Homes in Wailua Homesteads, HI: 33.4% Have No Mortgage](mortgage-free-homes-wailua-homesteads-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wailua-homesteads-hi>
+- [Mortgage-Free Homes in Wailuku, HI: 33.5% Have No Mortgage](mortgage-free-homes-wailuku-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wailuku-hi>
+- [Mortgage-Free Homes in Waipio Acres, HI: 29.1% Have No Mortgage](mortgage-free-homes-waipio-acres-hi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waipio-acres-hi>
+- [Mortgage-Free Homes in Waite Park, MN: 48.1% Have No Mortgage](mortgage-free-homes-waite-park-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waite-park-mn>
+- [Mortgage-Free Homes in Waldorf, MD: 13.7% Have No Mortgage](mortgage-free-homes-waldorf-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waldorf-md>
+- [Mortgage-Free Homes in Wallingford Center, CT: 34.7% Have No Mortgage](mortgage-free-homes-wallingford-center-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wallingford-center-ct>
+- [Mortgage-Free Homes in Wallowa County, OR: 54.6% Have No Mortgage](mortgage-free-homes-wallowa-county-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wallowa-county-or>
+- [Mortgage-Free Homes in Waltham, MA: 37.7% Have No Mortgage](mortgage-free-homes-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waltham-ma>
+- [Mortgage-Free Homes in Walton Park, NY: 24.3% Have No Mortgage](mortgage-free-homes-walton-park-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/walton-park-ny>
+- [Mortgage-Free Homes in Ward County, ND: 43.5% Have No Mortgage](mortgage-free-homes-ward-county-nd.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/ward-county-nd>
+- [Mortgage-Free Homes in Warren County, IA: 34.9% Have No Mortgage](mortgage-free-homes-warren-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/warren-county-ia>
+- [Mortgage-Free Homes in Warren County, NY: 41.2% Have No Mortgage](mortgage-free-homes-warren-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/warren-county-ny>
+- [Mortgage-Free Homes in Warren, MI: 41.2% Have No Mortgage](mortgage-free-homes-warren-mi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/warren-mi>
+- [Mortgage-Free Homes in Warren, OH: 51.6% Have No Mortgage](mortgage-free-homes-warren-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/warren-oh>
+- [Mortgage-Free Homes in Warsaw, IN: 33.8% Have No Mortgage](mortgage-free-homes-warsaw-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/warsaw-in>
+- [Mortgage-Free Homes in Wasco County, OR: 46.8% Have No Mortgage](mortgage-free-homes-wasco-county-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wasco-county-or>
+- [Mortgage-Free Homes in Waseca County, MN: 39.6% Have No Mortgage](mortgage-free-homes-waseca-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waseca-county-mn>
+- [Mortgage-Free Homes in Washington County, FL: 64.3% Have No Mortgage](mortgage-free-homes-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-fl>
+- [Mortgage-Free Homes in Washington County, GA: 60.2% Have No Mortgage](mortgage-free-homes-washington-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ga>
+- [Mortgage-Free Homes in Washington County, IA: 39.9% Have No Mortgage](mortgage-free-homes-washington-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ia>
+- [Mortgage-Free Homes in Washington County, ID: 50.6% Have No Mortgage](mortgage-free-homes-washington-county-id.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-id>
+- [Mortgage-Free Homes in Washington County, KS: 63.3% Have No Mortgage](mortgage-free-homes-washington-county-ks.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ks>
+- [Mortgage-Free Homes in Washington County, MS: 59.8% Have No Mortgage](mortgage-free-homes-washington-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ms>
+- [Mortgage-Free Homes in Washington County, NE: 34.9% Have No Mortgage](mortgage-free-homes-washington-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ne>
+- [Mortgage-Free Homes in Washington County, OK: 46.7% Have No Mortgage](mortgage-free-homes-washington-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ok>
+- [Mortgage-Free Homes in Washington County, RI: 35.1% Have No Mortgage](mortgage-free-homes-washington-county-ri.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ri>
+- [Mortgage-Free Homes in Washington County, TN: 45.9% Have No Mortgage](mortgage-free-homes-washington-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-tn>
+- [Mortgage-Free Homes in Washington County, UT: 39.7% Have No Mortgage](mortgage-free-homes-washington-county-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-ut>
+- [Mortgage-Free Homes in Washington County, VT: 39.6% Have No Mortgage](mortgage-free-homes-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-county-vt>
+- [Mortgage-Free Homes in Washington, DC: 24.3% Have No Mortgage](mortgage-free-homes-washington-dc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-dc>
+- [Mortgage-Free Homes in Washington, UT: 36.5% Have No Mortgage](mortgage-free-homes-washington-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washington-ut>
+- [Mortgage-Free Homes in Washita County, OK: 58.3% Have No Mortgage](mortgage-free-homes-washita-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/washita-county-ok>
+- [Mortgage-Free Homes in Water Mill, NY: 59.1% Have No Mortgage](mortgage-free-homes-water-mill-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/water-mill-ny>
+- [Mortgage-Free Homes in Waterford, CT: 47.6% Have No Mortgage](mortgage-free-homes-waterford-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waterford-ct>
+- [Mortgage-Free Homes in Watertown, MA: 33.2% Have No Mortgage](mortgage-free-homes-watertown-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/watertown-ma>
+- [Mortgage-Free Homes in Waukee, IA: 22.8% Have No Mortgage](mortgage-free-homes-waukee-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waukee-ia>
+- [Mortgage-Free Homes in Waukegan, IL: 44.3% Have No Mortgage](mortgage-free-homes-waukegan-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waukegan-il>
+- [Mortgage-Free Homes in Waukesha County, WI: 35.0% Have No Mortgage](mortgage-free-homes-waukesha-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waukesha-county-wi>
+- [Mortgage-Free Homes in Waushara County, WI: 46.1% Have No Mortgage](mortgage-free-homes-waushara-county-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waushara-county-wi>
+- [Mortgage-Free Homes in Wauwatosa, WI: 32.8% Have No Mortgage](mortgage-free-homes-wauwatosa-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wauwatosa-wi>
+- [Mortgage-Free Homes in Waverly, IA: 39.8% Have No Mortgage](mortgage-free-homes-waverly-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waverly-ia>
+- [Mortgage-Free Homes in Waverly, TN: 57.0% Have No Mortgage](mortgage-free-homes-waverly-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/waverly-tn>
+- [Mortgage-Free Homes in Wayne County, IN: 36.6% Have No Mortgage](mortgage-free-homes-wayne-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wayne-county-in>
+- [Mortgage-Free Homes in Wayne County, KY: 61.8% Have No Mortgage](mortgage-free-homes-wayne-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wayne-county-ky>
+- [Mortgage-Free Homes in Wayne County, NC: 43.7% Have No Mortgage](mortgage-free-homes-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wayne-county-nc>
+- [Mortgage-Free Homes in Wayne County, WV: 62.8% Have No Mortgage](mortgage-free-homes-wayne-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wayne-county-wv>
+- [Mortgage-Free Homes in Webster County, GA: 71.6% Have No Mortgage](mortgage-free-homes-webster-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/webster-county-ga>
+- [Mortgage-Free Homes in Webster County, IA: 48.1% Have No Mortgage](mortgage-free-homes-webster-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/webster-county-ia>
+- [Mortgage-Free Homes in Webster County, KY: 58.9% Have No Mortgage](mortgage-free-homes-webster-county-ky.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/webster-county-ky>
+- [Mortgage-Free Homes in Webster County, MO: 41.3% Have No Mortgage](mortgage-free-homes-webster-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/webster-county-mo>
+- [Mortgage-Free Homes in Webster County, NE: 63.3% Have No Mortgage](mortgage-free-homes-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/webster-county-ne>
+- [Mortgage-Free Homes in Webster Groves, MO: 27.5% Have No Mortgage](mortgage-free-homes-webster-groves-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/webster-groves-mo>
+- [Mortgage-Free Homes in Weigelstown, PA: 39.7% Have No Mortgage](mortgage-free-homes-weigelstown-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/weigelstown-pa>
+- [Mortgage-Free Homes in Weirton, WV: 52.2% Have No Mortgage](mortgage-free-homes-weirton-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/weirton-wv>
+- [Mortgage-Free Homes in Weld County, CO: 26.1% Have No Mortgage](mortgage-free-homes-weld-county-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/weld-county-co>
+- [Mortgage-Free Homes in Wellesley, MA: 34.4% Have No Mortgage](mortgage-free-homes-wellesley-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wellesley-ma>
+- [Mortgage-Free Homes in West Allis, WI: 31.2% Have No Mortgage](mortgage-free-homes-west-allis-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-allis-wi>
+- [Mortgage-Free Homes in West Babylon, NY: 35.6% Have No Mortgage](mortgage-free-homes-west-babylon-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-babylon-ny>
+- [Mortgage-Free Homes in West Bend, WI: 36.2% Have No Mortgage](mortgage-free-homes-west-bend-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-bend-wi>
+- [Mortgage-Free Homes in West Concord, MA: 50.3% Have No Mortgage](mortgage-free-homes-west-concord-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-concord-ma>
+- [Mortgage-Free Homes in West Jordan, UT: 23.1% Have No Mortgage](mortgage-free-homes-west-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-jordan-ut>
+- [Mortgage-Free Homes in West Milton, OH: 53.4% Have No Mortgage](mortgage-free-homes-west-milton-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-milton-oh>
+- [Mortgage-Free Homes in West Orange, TX: 82.6% Have No Mortgage](mortgage-free-homes-west-orange-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-orange-tx>
+- [Mortgage-Free Homes in West Point, MS: 54.8% Have No Mortgage](mortgage-free-homes-west-point-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-point-ms>
+- [Mortgage-Free Homes in West Springfield Town, MA: 35.5% Have No Mortgage](mortgage-free-homes-west-springfield-town-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/west-springfield-town-ma>
+- [Mortgage-Free Homes in Westchester County, NY: 39.2% Have No Mortgage](mortgage-free-homes-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/westchester-county-ny>
+- [Mortgage-Free Homes in Westerville, OH: 31.8% Have No Mortgage](mortgage-free-homes-westerville-oh.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/westerville-oh>
+- [Mortgage-Free Homes in Westfield, MA: 40.9% Have No Mortgage](mortgage-free-homes-westfield-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/westfield-ma>
+- [Mortgage-Free Homes in Weston County, WY: 51.4% Have No Mortgage](mortgage-free-homes-weston-county-wy.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/weston-county-wy>
+- [Mortgage-Free Homes in Weston, WI: 43.8% Have No Mortgage](mortgage-free-homes-weston-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/weston-wi>
+- [Mortgage-Free Homes in Wethersfield, CT: 35.2% Have No Mortgage](mortgage-free-homes-wethersfield-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wethersfield-ct>
+- [Mortgage-Free Homes in Weymouth Town, MA: 29.8% Have No Mortgage](mortgage-free-homes-weymouth-town-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/weymouth-town-ma>
+- [Mortgage-Free Homes in Wharton County, TX: 58.9% Have No Mortgage](mortgage-free-homes-wharton-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wharton-county-tx>
+- [Mortgage-Free Homes in Wheat Ridge, CO: 25.9% Have No Mortgage](mortgage-free-homes-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wheat-ridge-co>
+- [Mortgage-Free Homes in Wheeler County, TX: 70.4% Have No Mortgage](mortgage-free-homes-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wheeler-county-tx>
+- [Mortgage-Free Homes in White Bear Lake, MN: 33.1% Have No Mortgage](mortgage-free-homes-white-bear-lake-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/white-bear-lake-mn>
+- [Mortgage-Free Homes in White County, IL: 65.2% Have No Mortgage](mortgage-free-homes-white-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/white-county-il>
+- [Mortgage-Free Homes in White County, IN: 38.0% Have No Mortgage](mortgage-free-homes-white-county-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/white-county-in>
+- [Mortgage-Free Homes in White County, TN: 54.7% Have No Mortgage](mortgage-free-homes-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/white-county-tn>
+- [Mortgage-Free Homes in Whitewater, WI: 40.1% Have No Mortgage](mortgage-free-homes-whitewater-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/whitewater-wi>
+- [Mortgage-Free Homes in Whitney, NV: 32.4% Have No Mortgage](mortgage-free-homes-whitney-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/whitney-nv>
+- [Mortgage-Free Homes in Whittingham, NJ: 70.5% Have No Mortgage](mortgage-free-homes-whittingham-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/whittingham-nj>
+- [Mortgage-Free Homes in Wichita County, TX: 50.6% Have No Mortgage](mortgage-free-homes-wichita-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wichita-county-tx>
+- [Mortgage-Free Homes in Wichita Falls, TX: 50.1% Have No Mortgage](mortgage-free-homes-wichita-falls-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wichita-falls-tx>
+- [Mortgage-Free Homes in Wicomico County, MD: 35.0% Have No Mortgage](mortgage-free-homes-wicomico-county-md.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wicomico-county-md>
+- [Mortgage-Free Homes in Wilcox County, AL: 69.9% Have No Mortgage](mortgage-free-homes-wilcox-county-al.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilcox-county-al>
+- [Mortgage-Free Homes in Wilcox County, GA: 73.6% Have No Mortgage](mortgage-free-homes-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilcox-county-ga>
+- [Mortgage-Free Homes in Wilkes County, GA: 66.8% Have No Mortgage](mortgage-free-homes-wilkes-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilkes-county-ga>
+- [Mortgage-Free Homes in Wilkin County, MN: 43.2% Have No Mortgage](mortgage-free-homes-wilkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilkin-county-mn>
+- [Mortgage-Free Homes in Wilkinson County, GA: 69.6% Have No Mortgage](mortgage-free-homes-wilkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilkinson-county-ga>
+- [Mortgage-Free Homes in Wilkinson County, MS: 69.4% Have No Mortgage](mortgage-free-homes-wilkinson-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilkinson-county-ms>
+- [Mortgage-Free Homes in Will County, IL: 31.4% Have No Mortgage](mortgage-free-homes-will-county-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/will-county-il>
+- [Mortgage-Free Homes in Williamsburg city, VA: 43.9% Have No Mortgage](mortgage-free-homes-williamsburg-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/williamsburg-city-va>
+- [Mortgage-Free Homes in Williamsport, PA: 32.8% Have No Mortgage](mortgage-free-homes-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/williamsport-pa>
+- [Mortgage-Free Homes in Williamston, SC: 57.3% Have No Mortgage](mortgage-free-homes-williamston-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/williamston-sc>
+- [Mortgage-Free Homes in Williamstown, WV: 49.4% Have No Mortgage](mortgage-free-homes-williamstown-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/williamstown-wv>
+- [Mortgage-Free Homes in Willimantic, CT: 33.0% Have No Mortgage](mortgage-free-homes-willimantic-ct.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/willimantic-ct>
+- [Mortgage-Free Homes in Willow Grove, PA: 29.6% Have No Mortgage](mortgage-free-homes-willow-grove-pa.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/willow-grove-pa>
+- [Mortgage-Free Homes in Wilson County, TX: 43.6% Have No Mortgage](mortgage-free-homes-wilson-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilson-county-tx>
+- [Mortgage-Free Homes in Wilson, NC: 34.4% Have No Mortgage](mortgage-free-homes-wilson-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilson-nc>
+- [Mortgage-Free Homes in Wilsonville, OR: 28.0% Have No Mortgage](mortgage-free-homes-wilsonville-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wilsonville-or>
+- [Mortgage-Free Homes in Winchester city, VA: 36.3% Have No Mortgage](mortgage-free-homes-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/winchester-city-va>
+- [Mortgage-Free Homes in Winder, GA: 28.3% Have No Mortgage](mortgage-free-homes-winder-ga.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/winder-ga>
+- [Mortgage-Free Homes in Windham County, VT: 40.9% Have No Mortgage](mortgage-free-homes-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/windham-county-vt>
+- [Mortgage-Free Homes in Windsor County, VT: 48.0% Have No Mortgage](mortgage-free-homes-windsor-county-vt.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/windsor-county-vt>
+- [Mortgage-Free Homes in Winfield, IN: 19.0% Have No Mortgage](mortgage-free-homes-winfield-in.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/winfield-in>
+- [Mortgage-Free Homes in Winnemucca, NV: 33.2% Have No Mortgage](mortgage-free-homes-winnemucca-nv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/winnemucca-nv>
+- [Mortgage-Free Homes in Winslow, ME: 37.4% Have No Mortgage](mortgage-free-homes-winslow-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/winslow-me>
+- [Mortgage-Free Homes in Wisconsin Rapids, WI: 43.7% Have No Mortgage](mortgage-free-homes-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wisconsin-rapids-wi>
+- [Mortgage-Free Homes in Woburn, MA: 31.4% Have No Mortgage](mortgage-free-homes-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woburn-ma>
+- [Mortgage-Free Homes in Wood County, TX: 60.2% Have No Mortgage](mortgage-free-homes-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wood-county-tx>
+- [Mortgage-Free Homes in Woodbridge, NJ: 34.6% Have No Mortgage](mortgage-free-homes-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woodbridge-nj>
+- [Mortgage-Free Homes in Woodburn, OR: 33.4% Have No Mortgage](mortgage-free-homes-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woodburn-or>
+- [Mortgage-Free Homes in Woodbury County, IA: 42.8% Have No Mortgage](mortgage-free-homes-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woodbury-county-ia>
+- [Mortgage-Free Homes in Woodbury, MN: 27.5% Have No Mortgage](mortgage-free-homes-woodbury-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woodbury-mn>
+- [Mortgage-Free Homes in Woodlawn CDP (Fairfax County), VA](mortgage-free-homes-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woodlawn-cdp-fairfax-county-va>
+- [Mortgage-Free Homes in Woodridge, IL: 29.9% Have No Mortgage](mortgage-free-homes-woodridge-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woodridge-il>
+- [Mortgage-Free Homes in Woods County, OK: 53.6% Have No Mortgage](mortgage-free-homes-woods-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woods-county-ok>
+- [Mortgage-Free Homes in Woodward County, OK: 54.3% Have No Mortgage](mortgage-free-homes-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/woodward-county-ok>
+- [Mortgage-Free Homes in Worth County, IA: 47.1% Have No Mortgage](mortgage-free-homes-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/worth-county-ia>
+- [Mortgage-Free Homes in Worth County, MO: 73.8% Have No Mortgage](mortgage-free-homes-worth-county-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/worth-county-mo>
+- [Mortgage-Free Homes in Wright City, MO: 23.4% Have No Mortgage](mortgage-free-homes-wright-city-mo.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wright-city-mo>
+- [Mortgage-Free Homes in Wright County, IA: 49.3% Have No Mortgage](mortgage-free-homes-wright-county-ia.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wright-county-ia>
+- [Mortgage-Free Homes in Wright County, MN: 28.9% Have No Mortgage](mortgage-free-homes-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wright-county-mn>
+- [Mortgage-Free Homes in Wrightstown, WI: 22.9% Have No Mortgage](mortgage-free-homes-wrightstown-wi.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wrightstown-wi>
+- [Mortgage-Free Homes in Wrightsville Beach, NC: 55.8% Have No Mortgage](mortgage-free-homes-wrightsville-beach-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wrightsville-beach-nc>
+- [Mortgage-Free Homes in Wyboo, SC: 62.0% Have No Mortgage](mortgage-free-homes-wyboo-sc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wyboo-sc>
+- [Mortgage-Free Homes in Wyoming County, WV: 78.3% Have No Mortgage](mortgage-free-homes-wyoming-county-wv.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wyoming-county-wv>
+- [Mortgage-Free Homes in Wythe County, VA: 58.8% Have No Mortgage](mortgage-free-homes-wythe-county-va.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/wythe-county-va>
+- [Mortgage-Free Homes in Yalobusha County, MS: 56.3% Have No Mortgage](mortgage-free-homes-yalobusha-county-ms.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yalobusha-county-ms>
+- [Mortgage-Free Homes in Yamhill County, OR: 33.2% Have No Mortgage](mortgage-free-homes-yamhill-county-or.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yamhill-county-or>
+- [Mortgage-Free Homes in Yarmouth, ME: 16.9% Have No Mortgage](mortgage-free-homes-yarmouth-me.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yarmouth-me>
+- [Mortgage-Free Homes in Yarmouth Port, MA: 48.7% Have No Mortgage](mortgage-free-homes-yarmouth-port-ma.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yarmouth-port-ma>
+- [Mortgage-Free Homes in Yellow Medicine County, MN: 54.1% Have No Mortgage](mortgage-free-homes-yellow-medicine-county-mn.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yellow-medicine-county-mn>
+- [Mortgage-Free Homes in Yolo County, CA: 34.4% Have No Mortgage](mortgage-free-homes-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yolo-county-ca>
+- [Mortgage-Free Homes in Yorkville, IL: 22.0% Have No Mortgage](mortgage-free-homes-yorkville-il.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yorkville-il>
+- [Mortgage-Free Homes in Youngtown, AZ: 24.7% Have No Mortgage](mortgage-free-homes-youngtown-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/youngtown-az>
+- [Mortgage-Free Homes in Yuma, AZ: 44.0% Have No Mortgage](mortgage-free-homes-yuma-az.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/yuma-az>
+- [Mortgage-Free Homes in Zebulon, NC: 13.4% Have No Mortgage](mortgage-free-homes-zebulon-nc.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/zebulon-nc>
+- [Mortgage-Free Homes in Zuni Pueblo, NM: 90.8% Have No Mortgage](mortgage-free-homes-zuni-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/mortgage-free-homes/zuni-pueblo-nm>
+- [What People Do for Work in ZIP Code 01453 (Leominster, MA)](occupations-01453.md) — source: <https://www.aptologia.com/us/studies/occupations/01453>
+- [What People Do for Work in ZIP Code 01545 (Shrewsbury, MA)](occupations-01545.md) — source: <https://www.aptologia.com/us/studies/occupations/01545>
+- [What People Do for Work in ZIP Code 01605 (Worcester, MA)](occupations-01605.md) — source: <https://www.aptologia.com/us/studies/occupations/01605>
+- [What People Do for Work in ZIP Code 01821 (Billerica, MA)](occupations-01821.md) — source: <https://www.aptologia.com/us/studies/occupations/01821>
+- [What People Do for Work in ZIP Code 01876 (Tewksbury, MA)](occupations-01876.md) — source: <https://www.aptologia.com/us/studies/occupations/01876>
+- [What People Do for Work in ZIP Code 01902 (Lynn, MA)](occupations-01902.md) — source: <https://www.aptologia.com/us/studies/occupations/01902>
+- [What People Do for Work in ZIP Code 01923 (Danvers, MA)](occupations-01923.md) — source: <https://www.aptologia.com/us/studies/occupations/01923>
+- [What People Do for Work in ZIP Code 02062 (Norwood, MA)](occupations-02062.md) — source: <https://www.aptologia.com/us/studies/occupations/02062>
+- [What People Do for Work in ZIP Code 02072 (Stoughton, MA)](occupations-02072.md) — source: <https://www.aptologia.com/us/studies/occupations/02072>
+- [What People Do for Work in ZIP Code 02119 (Roxbury, MA)](occupations-02119.md) — source: <https://www.aptologia.com/us/studies/occupations/02119>
+- [What People Do for Work in ZIP Code 02121 (Dorchester, MA)](occupations-02121.md) — source: <https://www.aptologia.com/us/studies/occupations/02121>
+- [What People Do for Work in ZIP Code 02128 (Boston, MA)](occupations-02128.md) — source: <https://www.aptologia.com/us/studies/occupations/02128>
+- [What People Do for Work in ZIP Code 02135 (Brighton, MA)](occupations-02135.md) — source: <https://www.aptologia.com/us/studies/occupations/02135>
+- [What People Do for Work in ZIP Code 02139 (Cambridge, MA)](occupations-02139.md) — source: <https://www.aptologia.com/us/studies/occupations/02139>
+- [What People Do for Work in ZIP Code 02149 (Everett, MA)](occupations-02149.md) — source: <https://www.aptologia.com/us/studies/occupations/02149>
+- [What People Do for Work in ZIP Code 02150 (Chelsea, MA)](occupations-02150.md) — source: <https://www.aptologia.com/us/studies/occupations/02150>
+- [What People Do for Work in ZIP Code 02151 (Revere, MA)](occupations-02151.md) — source: <https://www.aptologia.com/us/studies/occupations/02151>
+- [What People Do for Work in ZIP Code 02169 (Quincy, MA)](occupations-02169.md) — source: <https://www.aptologia.com/us/studies/occupations/02169>
+- [What People Do for Work in ZIP Code 02184 (Braintree, MA)](occupations-02184.md) — source: <https://www.aptologia.com/us/studies/occupations/02184>
+- [What People Do for Work in ZIP Code 02302 (Brockton, MA)](occupations-02302.md) — source: <https://www.aptologia.com/us/studies/occupations/02302>
+- [What People Do for Work in ZIP Code 02360 (Plymouth, MA)](occupations-02360.md) — source: <https://www.aptologia.com/us/studies/occupations/02360>
+- [What People Do for Work in ZIP Code 02453 (Waltham, MA)](occupations-02453.md) — source: <https://www.aptologia.com/us/studies/occupations/02453>
+- [What People Do for Work in ZIP Code 02703 (Attleboro, MA)](occupations-02703.md) — source: <https://www.aptologia.com/us/studies/occupations/02703>
+- [What People Do for Work in ZIP Code 02808 (Bradford, RI)](occupations-02808.md) — source: <https://www.aptologia.com/us/studies/occupations/02808>
+- [What People Do for Work in ZIP Code 02813 (Charlestown, RI)](occupations-02813.md) — source: <https://www.aptologia.com/us/studies/occupations/02813>
+- [What People Do for Work in ZIP Code 02817 (West Greenwich, RI)](occupations-02817.md) — source: <https://www.aptologia.com/us/studies/occupations/02817>
+- [What People Do for Work in ZIP Code 02825 (Foster, RI)](occupations-02825.md) — source: <https://www.aptologia.com/us/studies/occupations/02825>
+- [What People Do for Work in ZIP Code 02827 (Greene, RI)](occupations-02827.md) — source: <https://www.aptologia.com/us/studies/occupations/02827>
+- [What People Do for Work in ZIP Code 02831 (Hope, RI)](occupations-02831.md) — source: <https://www.aptologia.com/us/studies/occupations/02831>
+- [What People Do for Work in ZIP Code 02832 (Hope Valley, RI)](occupations-02832.md) — source: <https://www.aptologia.com/us/studies/occupations/02832>
+- [What People Do for Work in ZIP Code 02837 (Little Compton, RI)](occupations-02837.md) — source: <https://www.aptologia.com/us/studies/occupations/02837>
+- [What People Do for Work in ZIP Code 02838 (Manville, RI)](occupations-02838.md) — source: <https://www.aptologia.com/us/studies/occupations/02838>
+- [What People Do for Work in ZIP Code 02852 (North Kingstown, RI)](occupations-02852.md) — source: <https://www.aptologia.com/us/studies/occupations/02852>
+- [What People Do for Work in ZIP Code 02857 (North Scituate, RI)](occupations-02857.md) — source: <https://www.aptologia.com/us/studies/occupations/02857>
+- [What People Do for Work in ZIP Code 02863 (Central Falls, RI)](occupations-02863.md) — source: <https://www.aptologia.com/us/studies/occupations/02863>
+- [What People Do for Work in ZIP Code 02864 (Cumberland, RI)](occupations-02864.md) — source: <https://www.aptologia.com/us/studies/occupations/02864>
+- [What People Do for Work in ZIP Code 02871 (Portsmouth, RI)](occupations-02871.md) — source: <https://www.aptologia.com/us/studies/occupations/02871>
+- [What People Do for Work in ZIP Code 02878 (Tiverton, RI)](occupations-02878.md) — source: <https://www.aptologia.com/us/studies/occupations/02878>
+- [What People Do for Work in ZIP Code 02881 (Kingston, RI)](occupations-02881.md) — source: <https://www.aptologia.com/us/studies/occupations/02881>
+- [What People Do for Work in ZIP Code 02891 (Westerly, RI)](occupations-02891.md) — source: <https://www.aptologia.com/us/studies/occupations/02891>
+- [What People Do for Work in ZIP Code 02894 (Wood River Junction, RI)](occupations-02894.md) — source: <https://www.aptologia.com/us/studies/occupations/02894>
+- [What People Do for Work in ZIP Code 02895 (Woonsocket, RI)](occupations-02895.md) — source: <https://www.aptologia.com/us/studies/occupations/02895>
+- [What People Do for Work in ZIP Code 02904 (Providence, RI)](occupations-02904.md) — source: <https://www.aptologia.com/us/studies/occupations/02904>
+- [What People Do for Work in ZIP Code 02905 (Providence, RI)](occupations-02905.md) — source: <https://www.aptologia.com/us/studies/occupations/02905>
+- [What People Do for Work in ZIP Code 02907 (Providence, RI)](occupations-02907.md) — source: <https://www.aptologia.com/us/studies/occupations/02907>
+- [What People Do for Work in ZIP Code 02908 (Providence, RI)](occupations-02908.md) — source: <https://www.aptologia.com/us/studies/occupations/02908>
+- [What People Do for Work in ZIP Code 02909 (Providence, RI)](occupations-02909.md) — source: <https://www.aptologia.com/us/studies/occupations/02909>
+- [What People Do for Work in ZIP Code 02911 (North Providence, RI)](occupations-02911.md) — source: <https://www.aptologia.com/us/studies/occupations/02911>
+- [What People Do for Work in ZIP Code 02916 (Rumford, RI)](occupations-02916.md) — source: <https://www.aptologia.com/us/studies/occupations/02916>
+- [What People Do for Work in ZIP Code 03032 (Auburn, NH)](occupations-03032.md) — source: <https://www.aptologia.com/us/studies/occupations/03032>
+- [What People Do for Work in ZIP Code 03033 (Brookline, NH)](occupations-03033.md) — source: <https://www.aptologia.com/us/studies/occupations/03033>
+- [What People Do for Work in ZIP Code 03036 (Chester, NH)](occupations-03036.md) — source: <https://www.aptologia.com/us/studies/occupations/03036>
+- [What People Do for Work in ZIP Code 03045 (Goffstown, NH)](occupations-03045.md) — source: <https://www.aptologia.com/us/studies/occupations/03045>
+- [What People Do for Work in ZIP Code 03049 (Hollis, NH)](occupations-03049.md) — source: <https://www.aptologia.com/us/studies/occupations/03049>
+- [What People Do for Work in ZIP Code 03053 (Londonderry, NH)](occupations-03053.md) — source: <https://www.aptologia.com/us/studies/occupations/03053>
+- [What People Do for Work in ZIP Code 03054 (Merrimack, NH)](occupations-03054.md) — source: <https://www.aptologia.com/us/studies/occupations/03054>
+- [What People Do for Work in ZIP Code 03060 (Nashua, NH)](occupations-03060.md) — source: <https://www.aptologia.com/us/studies/occupations/03060>
+- [What People Do for Work in ZIP Code 03071 (New Ipswich, NH)](occupations-03071.md) — source: <https://www.aptologia.com/us/studies/occupations/03071>
+- [What People Do for Work in ZIP Code 03077 (Raymond, NH)](occupations-03077.md) — source: <https://www.aptologia.com/us/studies/occupations/03077>
+- [What People Do for Work in ZIP Code 03087 (Windham, NH)](occupations-03087.md) — source: <https://www.aptologia.com/us/studies/occupations/03087>
+- [What People Do for Work in ZIP Code 03106 (Hooksett, NH)](occupations-03106.md) — source: <https://www.aptologia.com/us/studies/occupations/03106>
+- [What People Do for Work in ZIP Code 03220 (Belmont, NH)](occupations-03220.md) — source: <https://www.aptologia.com/us/studies/occupations/03220>
+- [What People Do for Work in ZIP Code 03229 (Contoocook, NH)](occupations-03229.md) — source: <https://www.aptologia.com/us/studies/occupations/03229>
+- [What People Do for Work in ZIP Code 03244 (Hillsborough, NH)](occupations-03244.md) — source: <https://www.aptologia.com/us/studies/occupations/03244>
+- [What People Do for Work in ZIP Code 03253 (Meredith, NH)](occupations-03253.md) — source: <https://www.aptologia.com/us/studies/occupations/03253>
+- [What People Do for Work in ZIP Code 03254 (Moultonborough, NH)](occupations-03254.md) — source: <https://www.aptologia.com/us/studies/occupations/03254>
+- [What People Do for Work in ZIP Code 03301 (Concord, NH)](occupations-03301.md) — source: <https://www.aptologia.com/us/studies/occupations/03301>
+- [What People Do for Work in ZIP Code 03307 (Loudon, NH)](occupations-03307.md) — source: <https://www.aptologia.com/us/studies/occupations/03307>
+- [What People Do for Work in ZIP Code 03431 (Keene, NH)](occupations-03431.md) — source: <https://www.aptologia.com/us/studies/occupations/03431>
+- [What People Do for Work in ZIP Code 03561 (Littleton, NH)](occupations-03561.md) — source: <https://www.aptologia.com/us/studies/occupations/03561>
+- [What People Do for Work in ZIP Code 03603 (Charlestown, NH)](occupations-03603.md) — source: <https://www.aptologia.com/us/studies/occupations/03603>
+- [What People Do for Work in ZIP Code 03743 (Claremont, NH)](occupations-03743.md) — source: <https://www.aptologia.com/us/studies/occupations/03743>
+- [What People Do for Work in ZIP Code 03755 (Hanover, NH)](occupations-03755.md) — source: <https://www.aptologia.com/us/studies/occupations/03755>
+- [What People Do for Work in ZIP Code 03766 (Lebanon, NH)](occupations-03766.md) — source: <https://www.aptologia.com/us/studies/occupations/03766>
+- [What People Do for Work in ZIP Code 03773 (Newport, NH)](occupations-03773.md) — source: <https://www.aptologia.com/us/studies/occupations/03773>
+- [What People Do for Work in ZIP Code 03801 (Portsmouth, NH)](occupations-03801.md) — source: <https://www.aptologia.com/us/studies/occupations/03801>
+- [What People Do for Work in ZIP Code 03811 (Atkinson, NH)](occupations-03811.md) — source: <https://www.aptologia.com/us/studies/occupations/03811>
+- [What People Do for Work in ZIP Code 03835 (Farmington, NH)](occupations-03835.md) — source: <https://www.aptologia.com/us/studies/occupations/03835>
+- [What People Do for Work in ZIP Code 03841 (Hampstead, NH)](occupations-03841.md) — source: <https://www.aptologia.com/us/studies/occupations/03841>
+- [What People Do for Work in ZIP Code 03842 (Hampton, NH)](occupations-03842.md) — source: <https://www.aptologia.com/us/studies/occupations/03842>
+- [What People Do for Work in ZIP Code 03865 (Plaistow, NH)](occupations-03865.md) — source: <https://www.aptologia.com/us/studies/occupations/03865>
+- [What People Do for Work in ZIP Code 03868 (Rochester, NH)](occupations-03868.md) — source: <https://www.aptologia.com/us/studies/occupations/03868>
+- [What People Do for Work in ZIP Code 03870 (Rye, NH)](occupations-03870.md) — source: <https://www.aptologia.com/us/studies/occupations/03870>
+- [What People Do for Work in ZIP Code 03906 (North Berwick, ME)](occupations-03906.md) — source: <https://www.aptologia.com/us/studies/occupations/03906>
+- [What People Do for Work in ZIP Code 03908 (South Berwick, ME)](occupations-03908.md) — source: <https://www.aptologia.com/us/studies/occupations/03908>
+- [What People Do for Work in ZIP Code 04032 (Freeport, ME)](occupations-04032.md) — source: <https://www.aptologia.com/us/studies/occupations/04032>
+- [What People Do for Work in ZIP Code 04038 (Gorham, ME)](occupations-04038.md) — source: <https://www.aptologia.com/us/studies/occupations/04038>
+- [What People Do for Work in ZIP Code 04042 (Hollis Center, ME)](occupations-04042.md) — source: <https://www.aptologia.com/us/studies/occupations/04042>
+- [What People Do for Work in ZIP Code 04073 (Sanford, ME)](occupations-04073.md) — source: <https://www.aptologia.com/us/studies/occupations/04073>
+- [What People Do for Work in ZIP Code 04074 (Scarborough, ME)](occupations-04074.md) — source: <https://www.aptologia.com/us/studies/occupations/04074>
+- [What People Do for Work in ZIP Code 04092 (Westbrook, ME)](occupations-04092.md) — source: <https://www.aptologia.com/us/studies/occupations/04092>
+- [What People Do for Work in ZIP Code 04101 (Portland, ME)](occupations-04101.md) — source: <https://www.aptologia.com/us/studies/occupations/04101>
+- [What People Do for Work in ZIP Code 04102 (Portland, ME)](occupations-04102.md) — source: <https://www.aptologia.com/us/studies/occupations/04102>
+- [What People Do for Work in ZIP Code 04105 (Falmouth, ME)](occupations-04105.md) — source: <https://www.aptologia.com/us/studies/occupations/04105>
+- [What People Do for Work in ZIP Code 04107 (Cape Elizabeth, ME)](occupations-04107.md) — source: <https://www.aptologia.com/us/studies/occupations/04107>
+- [What People Do for Work in ZIP Code 04250 (Lisbon, ME)](occupations-04250.md) — source: <https://www.aptologia.com/us/studies/occupations/04250>
+- [What People Do for Work in ZIP Code 04252 (Lisbon Falls, ME)](occupations-04252.md) — source: <https://www.aptologia.com/us/studies/occupations/04252>
+- [What People Do for Work in ZIP Code 04274 (Poland, ME)](occupations-04274.md) — source: <https://www.aptologia.com/us/studies/occupations/04274>
+- [What People Do for Work in ZIP Code 04280 (Sabattus, ME)](occupations-04280.md) — source: <https://www.aptologia.com/us/studies/occupations/04280>
+- [What People Do for Work in ZIP Code 04345 (Gardiner, ME)](occupations-04345.md) — source: <https://www.aptologia.com/us/studies/occupations/04345>
+- [What People Do for Work in ZIP Code 04429 (Holden, ME)](occupations-04429.md) — source: <https://www.aptologia.com/us/studies/occupations/04429>
+- [What People Do for Work in ZIP Code 04473 (Orono, ME)](occupations-04473.md) — source: <https://www.aptologia.com/us/studies/occupations/04473>
+- [What People Do for Work in ZIP Code 04572 (Waldoboro, ME)](occupations-04572.md) — source: <https://www.aptologia.com/us/studies/occupations/04572>
+- [What People Do for Work in ZIP Code 04578 (Wiscasset, ME)](occupations-04578.md) — source: <https://www.aptologia.com/us/studies/occupations/04578>
+- [What People Do for Work in ZIP Code 04605 (Ellsworth, ME)](occupations-04605.md) — source: <https://www.aptologia.com/us/studies/occupations/04605>
+- [What People Do for Work in ZIP Code 04609 (Bar Harbor, ME)](occupations-04609.md) — source: <https://www.aptologia.com/us/studies/occupations/04609>
+- [What People Do for Work in ZIP Code 04864 (Warren, ME)](occupations-04864.md) — source: <https://www.aptologia.com/us/studies/occupations/04864>
+- [What People Do for Work in ZIP Code 04938 (Farmington, ME)](occupations-04938.md) — source: <https://www.aptologia.com/us/studies/occupations/04938>
+- [What People Do for Work in ZIP Code 04950 (Madison, ME)](occupations-04950.md) — source: <https://www.aptologia.com/us/studies/occupations/04950>
+- [What People Do for Work in ZIP Code 04976 (Skowhegan, ME)](occupations-04976.md) — source: <https://www.aptologia.com/us/studies/occupations/04976>
+- [What People Do for Work in ZIP Code 05001 (White River Junction, VT)](occupations-05001.md) — source: <https://www.aptologia.com/us/studies/occupations/05001>
+- [What People Do for Work in ZIP Code 05032 (Bethel, VT)](occupations-05032.md) — source: <https://www.aptologia.com/us/studies/occupations/05032>
+- [What People Do for Work in ZIP Code 05048 (Hartland, VT)](occupations-05048.md) — source: <https://www.aptologia.com/us/studies/occupations/05048>
+- [What People Do for Work in ZIP Code 05055 (Norwich, VT)](occupations-05055.md) — source: <https://www.aptologia.com/us/studies/occupations/05055>
+- [What People Do for Work in ZIP Code 05255 (Manchester Center, VT)](occupations-05255.md) — source: <https://www.aptologia.com/us/studies/occupations/05255>
+- [What People Do for Work in ZIP Code 05354 (Vernon, VT)](occupations-05354.md) — source: <https://www.aptologia.com/us/studies/occupations/05354>
+- [What People Do for Work in ZIP Code 05401 (Burlington, VT)](occupations-05401.md) — source: <https://www.aptologia.com/us/studies/occupations/05401>
+- [What People Do for Work in ZIP Code 05404 (Winooski, VT)](occupations-05404.md) — source: <https://www.aptologia.com/us/studies/occupations/05404>
+- [What People Do for Work in ZIP Code 05452 (Essex Junction, VT)](occupations-05452.md) — source: <https://www.aptologia.com/us/studies/occupations/05452>
+- [What People Do for Work in ZIP Code 05454 (Fairfax, VT)](occupations-05454.md) — source: <https://www.aptologia.com/us/studies/occupations/05454>
+- [What People Do for Work in ZIP Code 05464 (Jeffersonville, VT)](occupations-05464.md) — source: <https://www.aptologia.com/us/studies/occupations/05464>
+- [What People Do for Work in ZIP Code 05468 (Milton, VT)](occupations-05468.md) — source: <https://www.aptologia.com/us/studies/occupations/05468>
+- [What People Do for Work in ZIP Code 05472 (New Haven, VT)](occupations-05472.md) — source: <https://www.aptologia.com/us/studies/occupations/05472>
+- [What People Do for Work in ZIP Code 05478 (Saint Albans, VT)](occupations-05478.md) — source: <https://www.aptologia.com/us/studies/occupations/05478>
+- [What People Do for Work in ZIP Code 05672 (Stowe, VT)](occupations-05672.md) — source: <https://www.aptologia.com/us/studies/occupations/05672>
+- [What People Do for Work in ZIP Code 05701 (Rutland, VT)](occupations-05701.md) — source: <https://www.aptologia.com/us/studies/occupations/05701>
+- [What People Do for Work in ZIP Code 05753 (Middlebury, VT)](occupations-05753.md) — source: <https://www.aptologia.com/us/studies/occupations/05753>
+- [What People Do for Work in ZIP Code 05763 (Pittsford, VT)](occupations-05763.md) — source: <https://www.aptologia.com/us/studies/occupations/05763>
+- [What People Do for Work in ZIP Code 05843 (Hardwick, VT)](occupations-05843.md) — source: <https://www.aptologia.com/us/studies/occupations/05843>
+- [What People Do for Work in ZIP Code 05851 (Lyndonville, VT)](occupations-05851.md) — source: <https://www.aptologia.com/us/studies/occupations/05851>
+- [What People Do for Work in ZIP Code 05860 (Orleans, VT)](occupations-05860.md) — source: <https://www.aptologia.com/us/studies/occupations/05860>
+- [What People Do for Work in ZIP Code 06037 (Berlin, CT)](occupations-06037.md) — source: <https://www.aptologia.com/us/studies/occupations/06037>
+- [What People Do for Work in ZIP Code 06062 (Plainville, CT)](occupations-06062.md) — source: <https://www.aptologia.com/us/studies/occupations/06062>
+- [What People Do for Work in ZIP Code 06066 (Vernon Rockville, CT)](occupations-06066.md) — source: <https://www.aptologia.com/us/studies/occupations/06066>
+- [What People Do for Work in ZIP Code 06105 (Hartford, CT)](occupations-06105.md) — source: <https://www.aptologia.com/us/studies/occupations/06105>
+- [What People Do for Work in ZIP Code 06107 (West Hartford, CT)](occupations-06107.md) — source: <https://www.aptologia.com/us/studies/occupations/06107>
+- [What People Do for Work in ZIP Code 06114 (Hartford, CT)](occupations-06114.md) — source: <https://www.aptologia.com/us/studies/occupations/06114>
+- [What People Do for Work in ZIP Code 06405 (Branford, CT)](occupations-06405.md) — source: <https://www.aptologia.com/us/studies/occupations/06405>
+- [What People Do for Work in ZIP Code 06437 (Guilford, CT)](occupations-06437.md) — source: <https://www.aptologia.com/us/studies/occupations/06437>
+- [What People Do for Work in ZIP Code 06450 (Meriden, CT)](occupations-06450.md) — source: <https://www.aptologia.com/us/studies/occupations/06450>
+- [What People Do for Work in ZIP Code 06457 (Middletown, CT)](occupations-06457.md) — source: <https://www.aptologia.com/us/studies/occupations/06457>
+- [What People Do for Work in ZIP Code 06468 (Monroe, CT)](occupations-06468.md) — source: <https://www.aptologia.com/us/studies/occupations/06468>
+- [What People Do for Work in ZIP Code 06488 (Southbury, CT)](occupations-06488.md) — source: <https://www.aptologia.com/us/studies/occupations/06488>
+- [What People Do for Work in ZIP Code 06515 (New Haven, CT)](occupations-06515.md) — source: <https://www.aptologia.com/us/studies/occupations/06515>
+- [What People Do for Work in ZIP Code 06518 (Hamden, CT)](occupations-06518.md) — source: <https://www.aptologia.com/us/studies/occupations/06518>
+- [What People Do for Work in ZIP Code 06604 (Bridgeport, CT)](occupations-06604.md) — source: <https://www.aptologia.com/us/studies/occupations/06604>
+- [What People Do for Work in ZIP Code 06614 (Stratford, CT)](occupations-06614.md) — source: <https://www.aptologia.com/us/studies/occupations/06614>
+- [What People Do for Work in ZIP Code 06776 (New Milford, CT)](occupations-06776.md) — source: <https://www.aptologia.com/us/studies/occupations/06776>
+- [What People Do for Work in ZIP Code 06790 (Torrington, CT)](occupations-06790.md) — source: <https://www.aptologia.com/us/studies/occupations/06790>
+- [What People Do for Work in ZIP Code 06801 (Bethel, CT)](occupations-06801.md) — source: <https://www.aptologia.com/us/studies/occupations/06801>
+- [What People Do for Work in ZIP Code 06804 (Brookfield, CT)](occupations-06804.md) — source: <https://www.aptologia.com/us/studies/occupations/06804>
+- [What People Do for Work in ZIP Code 06820 (Darien, CT)](occupations-06820.md) — source: <https://www.aptologia.com/us/studies/occupations/06820>
+- [What People Do for Work in ZIP Code 06830 (Greenwich, CT)](occupations-06830.md) — source: <https://www.aptologia.com/us/studies/occupations/06830>
+- [What People Do for Work in ZIP Code 06851 (Norwalk, CT)](occupations-06851.md) — source: <https://www.aptologia.com/us/studies/occupations/06851>
+- [What People Do for Work in ZIP Code 06897 (Wilton, CT)](occupations-06897.md) — source: <https://www.aptologia.com/us/studies/occupations/06897>
+- [What People Do for Work in ZIP Code 07026 (Garfield, NJ)](occupations-07026.md) — source: <https://www.aptologia.com/us/studies/occupations/07026>
+- [What People Do for Work in ZIP Code 07030 (Hoboken, NJ)](occupations-07030.md) — source: <https://www.aptologia.com/us/studies/occupations/07030>
+- [What People Do for Work in ZIP Code 07032 (Kearny, NJ)](occupations-07032.md) — source: <https://www.aptologia.com/us/studies/occupations/07032>
+- [What People Do for Work in ZIP Code 07052 (West Orange, NJ)](occupations-07052.md) — source: <https://www.aptologia.com/us/studies/occupations/07052>
+- [What People Do for Work in ZIP Code 07083 (Union, NJ)](occupations-07083.md) — source: <https://www.aptologia.com/us/studies/occupations/07083>
+- [What People Do for Work in ZIP Code 07202 (Elizabeth, NJ)](occupations-07202.md) — source: <https://www.aptologia.com/us/studies/occupations/07202>
+- [What People Do for Work in ZIP Code 07305 (Jersey City, NJ)](occupations-07305.md) — source: <https://www.aptologia.com/us/studies/occupations/07305>
+- [What People Do for Work in ZIP Code 07410 (Fair Lawn, NJ)](occupations-07410.md) — source: <https://www.aptologia.com/us/studies/occupations/07410>
+- [What People Do for Work in ZIP Code 07731 (Howell, NJ)](occupations-07731.md) — source: <https://www.aptologia.com/us/studies/occupations/07731>
+- [What People Do for Work in ZIP Code 07740 (Long Branch, NJ)](occupations-07740.md) — source: <https://www.aptologia.com/us/studies/occupations/07740>
+- [What People Do for Work in ZIP Code 08016 (Burlington, NJ)](occupations-08016.md) — source: <https://www.aptologia.com/us/studies/occupations/08016>
+- [What People Do for Work in ZIP Code 08618 (Trenton, NJ)](occupations-08618.md) — source: <https://www.aptologia.com/us/studies/occupations/08618>
+- [What People Do for Work in ZIP Code 08701 (Lakewood, NJ)](occupations-08701.md) — source: <https://www.aptologia.com/us/studies/occupations/08701>
+- [What People Do for Work in ZIP Code 08817 (Edison, NJ)](occupations-08817.md) — source: <https://www.aptologia.com/us/studies/occupations/08817>
+- [What People Do for Work in ZIP Code 08831 (Monroe Township, NJ)](occupations-08831.md) — source: <https://www.aptologia.com/us/studies/occupations/08831>
+- [What People Do for Work in ZIP Code 08873 (Somerset, NJ)](occupations-08873.md) — source: <https://www.aptologia.com/us/studies/occupations/08873>
+- [What People Do for Work in ZIP Code 08901 (New Brunswick, NJ)](occupations-08901.md) — source: <https://www.aptologia.com/us/studies/occupations/08901>
+- [What People Do for Work in ZIP Code 08902 (North Brunswick, NJ)](occupations-08902.md) — source: <https://www.aptologia.com/us/studies/occupations/08902>
+- [What People Do for Work in ZIP Code 10002 (New York, NY)](occupations-10002.md) — source: <https://www.aptologia.com/us/studies/occupations/10002>
+- [What People Do for Work in ZIP Code 10009 (New York, NY)](occupations-10009.md) — source: <https://www.aptologia.com/us/studies/occupations/10009>
+- [What People Do for Work in ZIP Code 10031 (New York, NY)](occupations-10031.md) — source: <https://www.aptologia.com/us/studies/occupations/10031>
+- [What People Do for Work in ZIP Code 10033 (New York, NY)](occupations-10033.md) — source: <https://www.aptologia.com/us/studies/occupations/10033>
+- [What People Do for Work in ZIP Code 10312 (Staten Island, NY)](occupations-10312.md) — source: <https://www.aptologia.com/us/studies/occupations/10312>
+- [What People Do for Work in ZIP Code 10456 (Bronx, NY)](occupations-10456.md) — source: <https://www.aptologia.com/us/studies/occupations/10456>
+- [What People Do for Work in ZIP Code 10460 (Bronx, NY)](occupations-10460.md) — source: <https://www.aptologia.com/us/studies/occupations/10460>
+- [What People Do for Work in ZIP Code 10469 (Bronx, NY)](occupations-10469.md) — source: <https://www.aptologia.com/us/studies/occupations/10469>
+- [What People Do for Work in ZIP Code 10472 (Bronx, NY)](occupations-10472.md) — source: <https://www.aptologia.com/us/studies/occupations/10472>
+- [What People Do for Work in ZIP Code 11201 (Brooklyn, NY)](occupations-11201.md) — source: <https://www.aptologia.com/us/studies/occupations/11201>
+- [What People Do for Work in ZIP Code 11203 (Brooklyn, NY)](occupations-11203.md) — source: <https://www.aptologia.com/us/studies/occupations/11203>
+- [What People Do for Work in ZIP Code 11213 (Brooklyn, NY)](occupations-11213.md) — source: <https://www.aptologia.com/us/studies/occupations/11213>
+- [What People Do for Work in ZIP Code 11218 (Brooklyn, NY)](occupations-11218.md) — source: <https://www.aptologia.com/us/studies/occupations/11218>
+- [What People Do for Work in ZIP Code 11219 (Brooklyn, NY)](occupations-11219.md) — source: <https://www.aptologia.com/us/studies/occupations/11219>
+- [What People Do for Work in ZIP Code 11220 (Brooklyn, NY)](occupations-11220.md) — source: <https://www.aptologia.com/us/studies/occupations/11220>
+- [What People Do for Work in ZIP Code 11230 (Brooklyn, NY)](occupations-11230.md) — source: <https://www.aptologia.com/us/studies/occupations/11230>
+- [What People Do for Work in ZIP Code 11233 (Brooklyn, NY)](occupations-11233.md) — source: <https://www.aptologia.com/us/studies/occupations/11233>
+- [What People Do for Work in ZIP Code 11373 (Elmhurst, NY)](occupations-11373.md) — source: <https://www.aptologia.com/us/studies/occupations/11373>
+- [What People Do for Work in ZIP Code 11434 (Jamaica, NY)](occupations-11434.md) — source: <https://www.aptologia.com/us/studies/occupations/11434>
+- [What People Do for Work in ZIP Code 11435 (Jamaica, NY)](occupations-11435.md) — source: <https://www.aptologia.com/us/studies/occupations/11435>
+- [What People Do for Work in ZIP Code 11746 (Huntington Station, NY)](occupations-11746.md) — source: <https://www.aptologia.com/us/studies/occupations/11746>
+- [What People Do for Work in ZIP Code 14850 (Ithaca, NY)](occupations-14850.md) — source: <https://www.aptologia.com/us/studies/occupations/14850>
+- [What People Do for Work in ZIP Code 15235 (Pittsburgh, PA)](occupations-15235.md) — source: <https://www.aptologia.com/us/studies/occupations/15235>
+- [What People Do for Work in ZIP Code 15601 (Greensburg, PA)](occupations-15601.md) — source: <https://www.aptologia.com/us/studies/occupations/15601>
+- [What People Do for Work in ZIP Code 15642 (Irwin, PA)](occupations-15642.md) — source: <https://www.aptologia.com/us/studies/occupations/15642>
+- [What People Do for Work in ZIP Code 16001 (Butler, PA)](occupations-16001.md) — source: <https://www.aptologia.com/us/studies/occupations/16001>
+- [What People Do for Work in ZIP Code 17013 (Carlisle, PA)](occupations-17013.md) — source: <https://www.aptologia.com/us/studies/occupations/17013>
+- [What People Do for Work in ZIP Code 17050 (Mechanicsburg, PA)](occupations-17050.md) — source: <https://www.aptologia.com/us/studies/occupations/17050>
+- [What People Do for Work in ZIP Code 17601 (Lancaster, PA)](occupations-17601.md) — source: <https://www.aptologia.com/us/studies/occupations/17601>
+- [What People Do for Work in ZIP Code 17603 (Lancaster, PA)](occupations-17603.md) — source: <https://www.aptologia.com/us/studies/occupations/17603>
+- [What People Do for Work in ZIP Code 18017 (Bethlehem, PA)](occupations-18017.md) — source: <https://www.aptologia.com/us/studies/occupations/18017>
+- [What People Do for Work in ZIP Code 18103 (Allentown, PA)](occupations-18103.md) — source: <https://www.aptologia.com/us/studies/occupations/18103>
+- [What People Do for Work in ZIP Code 18702 (Wilkes Barre, PA)](occupations-18702.md) — source: <https://www.aptologia.com/us/studies/occupations/18702>
+- [What People Do for Work in ZIP Code 18974 (Warminster, PA)](occupations-18974.md) — source: <https://www.aptologia.com/us/studies/occupations/18974>
+- [What People Do for Work in ZIP Code 19013 (Chester, PA)](occupations-19013.md) — source: <https://www.aptologia.com/us/studies/occupations/19013>
+- [What People Do for Work in ZIP Code 19020 (Bensalem, PA)](occupations-19020.md) — source: <https://www.aptologia.com/us/studies/occupations/19020>
+- [What People Do for Work in ZIP Code 19047 (Langhorne, PA)](occupations-19047.md) — source: <https://www.aptologia.com/us/studies/occupations/19047>
+- [What People Do for Work in ZIP Code 19063 (Media, PA)](occupations-19063.md) — source: <https://www.aptologia.com/us/studies/occupations/19063>
+- [What People Do for Work in ZIP Code 19104 (Philadelphia, PA)](occupations-19104.md) — source: <https://www.aptologia.com/us/studies/occupations/19104>
+- [What People Do for Work in ZIP Code 19111 (Philadelphia, PA)](occupations-19111.md) — source: <https://www.aptologia.com/us/studies/occupations/19111>
+- [What People Do for Work in ZIP Code 19120 (Philadelphia, PA)](occupations-19120.md) — source: <https://www.aptologia.com/us/studies/occupations/19120>
+- [What People Do for Work in ZIP Code 19121 (Philadelphia, PA)](occupations-19121.md) — source: <https://www.aptologia.com/us/studies/occupations/19121>
+- [What People Do for Work in ZIP Code 19136 (Philadelphia, PA)](occupations-19136.md) — source: <https://www.aptologia.com/us/studies/occupations/19136>
+- [What People Do for Work in ZIP Code 19143 (Philadelphia, PA)](occupations-19143.md) — source: <https://www.aptologia.com/us/studies/occupations/19143>
+- [What People Do for Work in ZIP Code 19144 (Philadelphia, PA)](occupations-19144.md) — source: <https://www.aptologia.com/us/studies/occupations/19144>
+- [What People Do for Work in ZIP Code 19145 (Philadelphia, PA)](occupations-19145.md) — source: <https://www.aptologia.com/us/studies/occupations/19145>
