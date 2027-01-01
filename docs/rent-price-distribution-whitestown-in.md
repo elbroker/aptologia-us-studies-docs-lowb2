@@ -1,0 +1,92 @@
+---
+title: "Rent Price Distribution in Whitestown, IN: 37.5% Pay $2,000 or More"
+description: "In Whitestown, IN, 37.5% of renters pay $2,000 or more a month. That is 13.2 percentage points above the U.S. share (24.3%). Whitestown has the highes"
+---
+
+# Rent Price Distribution in Whitestown, IN: 37.5% Pay $2,000 or More
+
+In Whitestown, IN, 37.5% of renters pay $2,000 or more a month. That is 13.2 percentage points above the U.S. share (24.3%). Whitestown has the highest sha
+
+In Whitestown, IN, 37.5% of renters pay $2,000 or more a month. That is 13.2 percentage points above the U.S. share (24.3%). Whitestown has the highest share…
+
+## Rent Price Distribution in Whitestown, IN
+
+In Whitestown, IN, 37.5% of renters pay $2,000 or more a month. That is 13.2 percentage points above the U.S. share (24.3%).
+
+Whitestown has the highest share of 130 Indiana cities and towns.
+
+It also stands out on “$500–$999”: 1.8%, against 20.2% nationwide.
+
+## How it compares
+
+Whitestown 37.5% Boone County 19.9% Indiana 5.5% United States 24.3%
+
+## The full picture in Whitestown
+
+The dark line marks the U.S. share.
+
+Under $500 1.8% $500–$999 1.8% $1,000–$1,499 19.4% $1,500–$1,999 39.4% $2,000–$2,499 22.0% $2,500–$2,999 12.2% $3,000 or more 3.4% Group Renter homes Share Indiana U.S.
+
+Under $500 26 1.8% 7.1% 6.3%
+
+$500–$999 26 1.8% 36.9% 20.2%
+
+$1,000–$1,499 276 19.4% 38.5% 28.1%
+
+$1,500–$1,999 559 39.4% 12.0% 21.1%
+
+$2,000–$2,499 312 22.0% 3.6% 12.0%
+
+$2,500–$2,999 173 12.2% 1.0% 5.5%
+
+$3,000 or more 48 3.4% 0.9% 6.8%
+
+## Where Whitestown falls among Indiana cities and towns
+
+Each bar counts Indiana cities and towns. The purple bar is where Whitestown falls. The ends group the lowest and highest 1%.
+
+## Whitestown breaks a Indiana pattern
+
+Across 291 Indiana cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of renters paying $2,000 or more (correlation 0.61). Whitestown's share of adults with a bachelor's degree is 62.7%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 16.7%. It is 37.5%, much higher than expected.
+
+↑ Share of renters paying $2,000 or more (0.0% to 37.5%) Share of adults with a bachelor's degree (6.0% to 73.3%) → Each dot is one of the Indiana cities and towns; 146 of 291 are drawn. The purple dot is Whitestown. Two things moving together does not mean one causes the other.
+
+## Whitestown's statistical twins
+
+We compared Whitestown with 352 other Indiana cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Westfield.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Whitestown 12,466 37.5%
+
+Westfield 54,677 21.7%
+
+Huntertown 11,379 19.5%
+
+Avon 23,437 23.0%
+
+McCordsville 10,329 14.4%
+
+Fishers 102,337 26.6%
+
+## What else is unusual about Whitestown
+
+Measure Whitestown Against U.S. cities and towns
+
+Share of homes built since 2010 70.0% higher than about 99%
+
+Share of homeowners with no mortgage 12.4% lower than about 99%
+
+Share of households that moved in since 2020 41.9% higher than about 98%
+
+Share of households with only a smartphone 0.9% lower than about 97%
+
+Share of residents 65 or older 8.2% lower than about 95%
+
+Share of remote workers aged 25 to 44 63.4% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/whitestown-in](https://www.aptologia.com/us/studies/rent-price-distribution/whitestown-in)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
