@@ -1,0 +1,94 @@
+---
+title: "The Owner–Renter Income Gap in ZIP Code 02904 (Providence, RI): 2.57 times"
+description: "In ZIP Code 02904 (Providence, RI), the typical homeowner earns 2.57 times what the typical renter earns. That is 36% above the U.S. figure (1.89 time"
+---
+
+# The Owner–Renter Income Gap in ZIP Code 02904 (Providence, RI): 2.57 times
+
+In ZIP Code 02904 (Providence, RI), the typical homeowner earns 2.57 times what the typical renter earns. That is 36% above the U.S. figure (1.89 times)…
+
+## The Owner–Renter Income Gap in ZIP Code 02904 (Providence, RI)
+
+In ZIP Code 02904 (Providence, RI), the typical homeowner earns 2.57 times what the typical renter earns. That is 36% above the U.S. figure (1.89 times).
+
+Homeowners there have a median household income of $104,753; renters, $40,732.
+
+ZIP 02904 has the 15th highest income gap between owners and renters of 52 Rhode Island ZIP codes.
+
+## How it compares
+
+ZIP 02904 2.57 times Providence County 2.23 times Rhode Island 2.29 times United States 1.89 times
+
+## Owners and renters
+
+Group ZIP 02904 Rhode Island U.S.
+
+Homeowners $104,753 $115,286 $100,009
+
+Renters $40,732 $50,251 $52,966
+
+## Where ZIP 02904 falls among Rhode Island ZIP codes
+
+Each bar counts Rhode Island ZIP codes. The purple bar is where ZIP 02904 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 48 Rhode Island ZIP codes with 1,000 or more residents, those with a higher share of renters spending 30% or more on rent tend to have a higher income gap between owners and renters (correlation 0.65). ZIP 02904's share of renters spending 30% or more on rent is 44.8%. Going by that alone, you would expect its income gap between owners and renters to be about 2.19 times. It is 2.57 times.
+
+↑ Income gap between owners and renters (1.04 times to 5.33 times) Share of renters spending 30% or more on rent (31.4% to 90.1%) → Each dot is one of the Rhode Island ZIP codes. The purple dot is ZIP 02904. Two things moving together does not mean one causes the other.
+
+## ZIP 02904's statistical twins
+
+We compared ZIP 02904 with 65 other Rhode Island ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02860.
+
+ZIP code Residents Income gap between owners and renters
+
+ZIP 02904 32,531 2.57 times
+
+ZIP 02860 47,818 2.03 times
+
+ZIP 02920 37,155 2.07 times
+
+ZIP 02908 39,500 1.54 times
+
+ZIP 02905 25,012 2.33 times
+
+ZIP 02914 21,834 3.18 times
+
+## What else is unusual about ZIP 02904
+
+Measure ZIP 02904 Against U.S. ZIP codes
+
+Share of households without a car 15.6% higher than about 94%
+
+## Highest and lowest in Providence County
+
+ZIP code Income gap between owners and renters
+
+ZIP 02917 4.12 times
+
+ZIP 02828 3.69 times
+
+ZIP 02914 3.18 times
+
+ZIP 02916 2.91 times
+
+ZIP 02864 2.74 times
+
+ZIP 02863 1.66 times
+
+ZIP 02909 1.65 times
+
+ZIP 02908 1.54 times
+
+ZIP 02911 1.53 times
+
+ZIP 02831 0.55 times
+
+26 ZIP codes in Providence County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/owner-renter-income-gap/02904](https://www.aptologia.com/us/studies/owner-renter-income-gap/02904)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
