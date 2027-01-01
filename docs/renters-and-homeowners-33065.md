@@ -1,0 +1,102 @@
+---
+title: "Renters and Homeowners in ZIP Code 33065 (Pompano Beach, FL): 50.7% Rent"
+description: "In ZIP Code 33065 (Pompano Beach, FL), 50.7% of households rent their home. That is 15.8 percentage points above the U.S. share (34.8%). It is higher "
+---
+
+# Renters and Homeowners in ZIP Code 33065 (Pompano Beach, FL): 50.7% Rent
+
+In ZIP Code 33065 (Pompano Beach, FL), 50.7% of households rent their home. That is 15.8 percentage points above the U.S. share (34.8%). It is higher than
+
+In ZIP Code 33065 (Pompano Beach, FL), 50.7% of households rent their home. That is 15.8 percentage points above the U.S. share (34.8%). It is higher than in…
+
+## Renters and Homeowners in ZIP Code 33065 (Pompano Beach, FL)
+
+In ZIP Code 33065 (Pompano Beach, FL), 50.7% of households rent their home. That is 15.8 percentage points above the U.S. share (34.8%).
+
+It is higher than in about 91% of U.S. ZIP codes.
+
+It also stands out on “Own”: 49.3%, against 65.2% nationwide.
+
+ZIP 33065 has the 101st highest share of 896 Florida ZIP codes.
+
+## How it compares
+
+ZIP 33065 50.7% Broward County 36.4% Florida 32.4% United States 34.8%
+
+## The full picture in ZIP 33065
+
+The dark line marks the U.S. share.
+
+Own 49.3% Rent 50.7% Group Occupied homes Share Florida U.S.
+
+Own 10,035 49.3% 67.6% 65.2%
+
+Rent 10,309 50.7% 32.4% 34.8%
+
+## Where ZIP 33065 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 33065 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 906 Florida ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of households that rent (correlation 0.64). ZIP 33065's share of households that moved in since 2020 is 27.9%. Going by that alone, you would expect its share of households that rent to be about 30.4%. It is 50.7%.
+
+↑ Share of households that rent (4.0% to 96.3%) Share of households that moved in since 2020 (11.1% to 62.4%) → Each dot is one of the Florida ZIP codes; 227 of 906 are drawn. The purple dot is ZIP 33065. Two things moving together does not mean one causes the other.
+
+## ZIP 33065's statistical twins
+
+We compared ZIP 33065 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 33015.
+
+ZIP code Residents Share of households that rent
+
+ZIP 33065 58,916 50.7%
+
+ZIP 33015 68,891 46.4%
+
+ZIP 33024 76,585 36.0%
+
+ZIP 33014 41,598 58.3%
+
+ZIP 33351 36,364 44.4%
+
+ZIP 33193 47,494 41.3%
+
+## What else is unusual about ZIP 33065
+
+Measure ZIP 33065 Against U.S. ZIP codes
+
+Share of homes heated with electricity 92.3% higher than about 98%
+
+Share of homeowners spending 30% or more on housing 36.1% higher than about 96%
+
+## Highest and lowest in Broward County
+
+ZIP code Share of households that rent
+
+ZIP 33020 63.5%
+
+ZIP 33301 62.8%
+
+ZIP 33004 61.3%
+
+ZIP 33314 61.3%
+
+ZIP 33304 60.5%
+
+ZIP 33066 16.6%
+
+ZIP 33076 15.8%
+
+ZIP 33332 13.3%
+
+ZIP 33029 10.2%
+
+ZIP 33330 4.4%
+
+53 ZIP codes in Broward County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/33065](https://www.aptologia.com/us/studies/renters-and-homeowners/33065)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

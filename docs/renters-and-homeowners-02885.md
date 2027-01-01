@@ -1,0 +1,62 @@
+---
+title: "Renters and Homeowners in ZIP Code 02885 (Warren, RI): 38.7% Rent"
+description: "In ZIP Code 02885 (Warren, RI), 38.7% of households rent their home. That is 3.9 percentage points above the U.S. share (34.8%). ZIP 02885 has the 16t"
+---
+
+# Renters and Homeowners in ZIP Code 02885 (Warren, RI): 38.7% Rent
+
+In ZIP Code 02885 (Warren, RI), 38.7% of households rent their home. That is 3.9 percentage points above the U.S. share (34.8%). ZIP 02885 has the 16th…
+
+## Renters and Homeowners in ZIP Code 02885 (Warren, RI)
+
+In ZIP Code 02885 (Warren, RI), 38.7% of households rent their home. That is 3.9 percentage points above the U.S. share (34.8%).
+
+ZIP 02885 has the 16th highest share of 62 Rhode Island ZIP codes.
+
+## How it compares
+
+ZIP 02885 38.7% Bristol County 28.2% Rhode Island 36.4% United States 34.8%
+
+## The full picture in ZIP 02885
+
+The dark line marks the U.S. share.
+
+Own 61.3% Rent 38.7% Group Occupied homes Share Rhode Island U.S.
+
+Own 3,154 61.3% 63.6% 65.2%
+
+Rent 1,991 38.7% 36.4% 34.8%
+
+## Where ZIP 02885 falls among Rhode Island ZIP codes
+
+Each bar counts Rhode Island ZIP codes. The purple bar is where ZIP 02885 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 63 Rhode Island ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of households that rent (correlation 0.84). ZIP 02885's share of households without a car is 11.6%. Going by that alone, you would expect its share of households that rent to be about 38.5%. It is 38.7%, close to what you would expect.
+
+↑ Share of households that rent (0.0% to 75.2%) Share of households without a car (0.0% to 36.7%) → Each dot is one of the Rhode Island ZIP codes. The purple dot is ZIP 02885. Two things moving together does not mean one causes the other.
+
+## ZIP 02885's statistical twins
+
+We compared ZIP 02885 with 65 other Rhode Island ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 02865.
+
+ZIP code Residents Share of households that rent
+
+ZIP 02885 11,144 38.7%
+
+ZIP 02865 18,447 27.1%
+
+ZIP 02878 16,189 19.3%
+
+ZIP 02886 31,293 35.4%
+
+ZIP 02864 36,820 23.7%
+
+ZIP 02916 8,695 28.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/02885](https://www.aptologia.com/us/studies/renters-and-homeowners/02885)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

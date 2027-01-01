@@ -1,0 +1,70 @@
+---
+title: "Renters and Homeowners in ZIP Code 69101 (North Platte, NE): 36.8% Rent"
+description: "In ZIP Code 69101 (North Platte, NE), 36.8% of households rent their home. That is 1.9 percentage points above the U.S. share (34.8%). ZIP 69101 has t"
+---
+
+# Renters and Homeowners in ZIP Code 69101 (North Platte, NE): 36.8% Rent
+
+In ZIP Code 69101 (North Platte, NE), 36.8% of households rent their home. That is 1.9 percentage points above the U.S. share (34.8%). ZIP 69101 has the 42
+
+In ZIP Code 69101 (North Platte, NE), 36.8% of households rent their home. That is 1.9 percentage points above the U.S. share (34.8%). ZIP 69101 has the 42nd…
+
+## Renters and Homeowners in ZIP Code 69101 (North Platte, NE)
+
+In ZIP Code 69101 (North Platte, NE), 36.8% of households rent their home. That is 1.9 percentage points above the U.S. share (34.8%).
+
+ZIP 69101 has the 42nd highest share of 206 Nebraska ZIP codes.
+
+## How it compares
+
+ZIP 69101 36.8% Lincoln County 34.4% Nebraska 33.5% United States 34.8%
+
+## The full picture in ZIP 69101
+
+The dark line marks the U.S. share.
+
+Own 63.2% Rent 36.8% Group Occupied homes Share Nebraska U.S.
+
+Own 7,796 63.2% 66.5% 65.2%
+
+Rent 4,531 36.8% 33.5% 34.8%
+
+## Where ZIP 69101 falls among Nebraska ZIP codes
+
+Each bar counts Nebraska ZIP codes. The purple bar is where ZIP 69101 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 235 Nebraska ZIP codes with 1,000 or more residents, those with a higher share of households that moved in since 2020 tend to have a higher share of households that rent (correlation 0.72). ZIP 69101's share of households that moved in since 2020 is 25.2%. Going by that alone, you would expect its share of households that rent to be about 30.8%. It is 36.8%.
+
+↑ Share of households that rent (3.1% to 84.2%) Share of households that moved in since 2020 (7.1% to 58.1%) → Each dot is one of the Nebraska ZIP codes. The purple dot is ZIP 69101. Two things moving together does not mean one causes the other.
+
+## ZIP 69101's statistical twins
+
+We compared ZIP 69101 with 235 other Nebraska ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 69361.
+
+ZIP code Residents Share of households that rent
+
+ZIP 69101 27,198 36.8%
+
+ZIP 69361 17,187 36.6%
+
+ZIP 68901 26,264 33.4%
+
+ZIP 68701 31,417 35.5%
+
+ZIP 68025 31,658 34.8%
+
+ZIP 69162 7,274 38.8%
+
+## What else is unusual about ZIP 69101
+
+Measure ZIP 69101 Against U.S. ZIP codes
+
+Share of workers who work from home 3.1% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/69101](https://www.aptologia.com/us/studies/renters-and-homeowners/69101)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
