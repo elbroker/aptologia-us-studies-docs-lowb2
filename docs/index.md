@@ -3001,3 +3001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Rent by Number of Bedrooms in ZIP Code 90044 (Los Angeles, CA): $1,477](median-rent-by-bedrooms-90044.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90044>
 - [Median Rent by Number of Bedrooms in ZIP Code 90201 (Bell Gardens, CA): $1,658](median-rent-by-bedrooms-90201.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90201>
 - [Median Rent by Number of Bedrooms in ZIP Code 90255 (Huntington Park, CA)](median-rent-by-bedrooms-90255.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90255>
+- [Median Rent by Number of Bedrooms in ZIP Code 90631 (La Habra, CA): $2,121](median-rent-by-bedrooms-90631.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90631>
+- [Median Rent by Number of Bedrooms in ZIP Code 90650 (Norwalk, CA): $2,090](median-rent-by-bedrooms-90650.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90650>
+- [Median Rent by Number of Bedrooms in ZIP Code 91331 (Pacoima, CA): $1,844](median-rent-by-bedrooms-91331.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91331>
+- [Median Rent by Number of Bedrooms in ZIP Code 91706 (Baldwin Park, CA): $1,866](median-rent-by-bedrooms-91706.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91706>
+- [Median Rent by Number of Bedrooms in ZIP Code 91709 (Chino Hills, CA): $2,894](median-rent-by-bedrooms-91709.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91709>
+- [Median Rent by Number of Bedrooms in ZIP Code 91710 (Chino, CA): $2,113](median-rent-by-bedrooms-91710.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91710>
+- [Median Rent by Number of Bedrooms in ZIP Code 91730 (Rancho Cucamonga, CA)](median-rent-by-bedrooms-91730.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91730>
+- [Median Rent by Number of Bedrooms in ZIP Code 91744 (La Puente, CA): $1,903](median-rent-by-bedrooms-91744.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91744>
+- [Median Rent by Number of Bedrooms in ZIP Code 91910 (Chula Vista, CA): $2,022](median-rent-by-bedrooms-91910.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91910>
+- [Median Rent by Number of Bedrooms in ZIP Code 91911 (Chula Vista, CA): $2,078](median-rent-by-bedrooms-91911.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/91911>
+- [Median Rent by Number of Bedrooms in ZIP Code 92021 (El Cajon, CA): $1,893](median-rent-by-bedrooms-92021.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/92021>
+- [Median Rent by Number of Bedrooms in ZIP Code 92115 (San Diego, CA): $1,979](median-rent-by-bedrooms-92115.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/92115>
+- [Median Rent by Number of Bedrooms in ZIP Code 92503 (Riverside, CA): $1,884](median-rent-by-bedrooms-92503.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/92503>
+- [Median Rent by Number of Bedrooms in ZIP Code 92563 (Murrieta, CA): $2,625](median-rent-by-bedrooms-92563.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/92563>
+- [Median Rent by Number of Bedrooms in ZIP Code 92880 (Corona, CA): $2,653](median-rent-by-bedrooms-92880.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/92880>
+- [Median Rent by Number of Bedrooms in ZIP Code 93230 (Hanford, CA): $1,305](median-rent-by-bedrooms-93230.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/93230>
+- [Median Rent by Number of Bedrooms in ZIP Code 93274 (Tulare, CA): $1,407](median-rent-by-bedrooms-93274.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/93274>
+- [Median Rent by Number of Bedrooms in ZIP Code 93535 (Lancaster, CA): $1,739](median-rent-by-bedrooms-93535.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/93535>
+- [Median Rent by Number of Bedrooms in ZIP Code 93727 (Fresno, CA): $1,364](median-rent-by-bedrooms-93727.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/93727>
+- [Median Rent by Number of Bedrooms in ZIP Code 94536 (Fremont, CA): $2,853](median-rent-by-bedrooms-94536.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/94536>
+- [Median Rent by Number of Bedrooms in ZIP Code 95624 (Elk Grove, CA): $2,039](median-rent-by-bedrooms-95624.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/95624>
+- [Median Rent by Number of Bedrooms in ZIP Code 95630 (Folsom, CA): $2,355](median-rent-by-bedrooms-95630.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/95630>
+- [Median Rent by Number of Bedrooms in ZIP Code 95687 (Vacaville, CA): $2,355](median-rent-by-bedrooms-95687.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/95687>
+- [Median Rent by Number of Bedrooms in ZIP Code 95823 (Sacramento, CA): $1,621](median-rent-by-bedrooms-95823.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/95823>
+- [Median Rent by Number of Bedrooms in ZIP Code 96704 (Captain Cook, HI): $2,053](median-rent-by-bedrooms-96704.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96704>
+- [Median Rent by Number of Bedrooms in ZIP Code 96706 (Ewa Beach, HI): $2,779](median-rent-by-bedrooms-96706.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96706>
+- [Median Rent by Number of Bedrooms in ZIP Code 96720 (Hilo, HI): $1,428](median-rent-by-bedrooms-96720.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96720>
+- [Median Rent by Number of Bedrooms in ZIP Code 96734 (Kailua, HI): $3,316](median-rent-by-bedrooms-96734.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96734>
+- [Median Rent by Number of Bedrooms in ZIP Code 96740 (Kailua Kona, HI): $1,673](median-rent-by-bedrooms-96740.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96740>
+- [Median Rent by Number of Bedrooms in ZIP Code 96746 (Kapaa, HI): $2,063](median-rent-by-bedrooms-96746.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96746>
+- [Median Rent by Number of Bedrooms in ZIP Code 96753 (Kihei, HI): $2,112](median-rent-by-bedrooms-96753.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96753>
+- [Median Rent by Number of Bedrooms in ZIP Code 96761 (Lahaina, HI): $2,200](median-rent-by-bedrooms-96761.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96761>
+- [Median Rent by Number of Bedrooms in ZIP Code 96766 (Lihue, HI): $1,942](median-rent-by-bedrooms-96766.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96766>
+- [Median Rent by Number of Bedrooms in ZIP Code 96782 (Pearl City, HI): $2,266](median-rent-by-bedrooms-96782.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96782>
+- [Median Rent by Number of Bedrooms in ZIP Code 96786 (Wahiawa, HI): $2,787](median-rent-by-bedrooms-96786.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96786>
+- [Median Rent by Number of Bedrooms in ZIP Code 96790 (Kula, HI): $2,126](median-rent-by-bedrooms-96790.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96790>
+- [Median Rent by Number of Bedrooms in ZIP Code 96817 (Honolulu, HI): $1,445](median-rent-by-bedrooms-96817.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96817>
+- [Median Rent by Number of Bedrooms in ZIP Code 96819 (Honolulu, HI): $1,900](median-rent-by-bedrooms-96819.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96819>
+- [Median Rent by Number of Bedrooms in ZIP Code 96822 (Honolulu, HI): $1,764](median-rent-by-bedrooms-96822.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96822>
+- [Median Rent by Number of Bedrooms in ZIP Code 96826 (Honolulu, HI): $1,606](median-rent-by-bedrooms-96826.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/96826>
+- [Median Rent by Number of Bedrooms in ZIP Code 97008 (Beaverton, OR): $1,763](median-rent-by-bedrooms-97008.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97008>
+- [Median Rent by Number of Bedrooms in ZIP Code 97013 (Canby, OR): $1,601](median-rent-by-bedrooms-97013.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97013>
+- [Median Rent by Number of Bedrooms in ZIP Code 97068 (West Linn, OR): $2,102](median-rent-by-bedrooms-97068.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97068>
+- [Median Rent by Number of Bedrooms in ZIP Code 97209 (Portland, OR): $1,690](median-rent-by-bedrooms-97209.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97209>
+- [Median Rent by Number of Bedrooms in ZIP Code 97213 (Portland, OR): $1,614](median-rent-by-bedrooms-97213.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97213>
+- [Median Rent by Number of Bedrooms in ZIP Code 97217 (Portland, OR): $1,829](median-rent-by-bedrooms-97217.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97217>
+- [Median Rent by Number of Bedrooms in ZIP Code 97219 (Portland, OR): $1,707](median-rent-by-bedrooms-97219.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97219>
+- [Median Rent by Number of Bedrooms in ZIP Code 97222 (Portland, OR): $1,641](median-rent-by-bedrooms-97222.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97222>
+- [Median Rent by Number of Bedrooms in ZIP Code 97224 (Portland, OR): $1,742](median-rent-by-bedrooms-97224.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97224>
+- [Median Rent by Number of Bedrooms in ZIP Code 97229 (Portland, OR): $2,024](median-rent-by-bedrooms-97229.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97229>
+- [Median Rent by Number of Bedrooms in ZIP Code 97233 (Portland, OR): $1,400](median-rent-by-bedrooms-97233.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97233>
+- [Median Rent by Number of Bedrooms in ZIP Code 97266 (Portland, OR): $1,595](median-rent-by-bedrooms-97266.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97266>
+- [Median Rent by Number of Bedrooms in ZIP Code 97305 (Salem, OR): $1,453](median-rent-by-bedrooms-97305.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97305>
+- [Median Rent by Number of Bedrooms in ZIP Code 97322 (Albany, OR): $1,386](median-rent-by-bedrooms-97322.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97322>
+- [Median Rent by Number of Bedrooms in ZIP Code 97333 (Corvallis, OR): $1,370](median-rent-by-bedrooms-97333.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97333>
+- [Median Rent by Number of Bedrooms in ZIP Code 97338 (Dallas, OR): $1,226](median-rent-by-bedrooms-97338.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97338>
+- [Median Rent by Number of Bedrooms in ZIP Code 97355 (Lebanon, OR): $1,292](median-rent-by-bedrooms-97355.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97355>
+- [Median Rent by Number of Bedrooms in ZIP Code 97401 (Eugene, OR): $1,366](median-rent-by-bedrooms-97401.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97401>
+- [Median Rent by Number of Bedrooms in ZIP Code 97402 (Eugene, OR): $1,357](median-rent-by-bedrooms-97402.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97402>
+- [Median Rent by Number of Bedrooms in ZIP Code 97404 (Eugene, OR): $1,585](median-rent-by-bedrooms-97404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97404>
+- [Median Rent by Number of Bedrooms in ZIP Code 97501 (Medford, OR): $1,326](median-rent-by-bedrooms-97501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97501>
+- [Median Rent by Number of Bedrooms in ZIP Code 97504 (Medford, OR): $1,414](median-rent-by-bedrooms-97504.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97504>
+- [Median Rent by Number of Bedrooms in ZIP Code 97702 (Bend, OR): $1,994](median-rent-by-bedrooms-97702.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97702>
+- [Median Rent by Number of Bedrooms in ZIP Code 97703 (Bend, OR): $1,919](median-rent-by-bedrooms-97703.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97703>
+- [Median Rent by Number of Bedrooms in ZIP Code 97754 (Prineville, OR): $1,268](median-rent-by-bedrooms-97754.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97754>
+- [Median Rent by Number of Bedrooms in ZIP Code 97838 (Hermiston, OR): $1,107](median-rent-by-bedrooms-97838.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/97838>
+- [Median Rent by Number of Bedrooms in ZIP Code 98003 (Federal Way, WA): $1,723](median-rent-by-bedrooms-98003.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98003>
+- [Median Rent by Number of Bedrooms in ZIP Code 98006 (Bellevue, WA): $2,836](median-rent-by-bedrooms-98006.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98006>
+- [Median Rent by Number of Bedrooms in ZIP Code 98012 (Bothell, WA): $2,373](median-rent-by-bedrooms-98012.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98012>
+- [Median Rent by Number of Bedrooms in ZIP Code 98036 (Lynnwood, WA): $1,779](median-rent-by-bedrooms-98036.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98036>
+- [Median Rent by Number of Bedrooms in ZIP Code 98038 (Maple Valley, WA): $2,316](median-rent-by-bedrooms-98038.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98038>
+- [Median Rent by Number of Bedrooms in ZIP Code 98087 (Lynnwood, WA): $2,127](median-rent-by-bedrooms-98087.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98087>
+- [Median Rent by Number of Bedrooms in ZIP Code 98103 (Seattle, WA): $2,032](median-rent-by-bedrooms-98103.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98103>
+- [Median Rent by Number of Bedrooms in ZIP Code 98117 (Seattle, WA): $2,178](median-rent-by-bedrooms-98117.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98117>
+- [Median Rent by Number of Bedrooms in ZIP Code 98198 (Seattle, WA): $1,814](median-rent-by-bedrooms-98198.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98198>
+- [Median Rent by Number of Bedrooms in ZIP Code 98204 (Everett, WA): $1,794](median-rent-by-bedrooms-98204.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98204>
+- [Median Rent by Number of Bedrooms in ZIP Code 98258 (Lake Stevens, WA): $2,199](median-rent-by-bedrooms-98258.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98258>
+- [Median Rent by Number of Bedrooms in ZIP Code 98277 (Oak Harbor, WA): $1,672](median-rent-by-bedrooms-98277.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98277>
+- [Median Rent by Number of Bedrooms in ZIP Code 98387 (Spanaway, WA): $1,869](median-rent-by-bedrooms-98387.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98387>
+- [Median Rent by Number of Bedrooms in ZIP Code 98404 (Tacoma, WA): $1,483](median-rent-by-bedrooms-98404.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98404>
+- [Median Rent by Number of Bedrooms in ZIP Code 98444 (Tacoma, WA): $1,647](median-rent-by-bedrooms-98444.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98444>
+- [Median Rent by Number of Bedrooms in ZIP Code 98445 (Tacoma, WA): $1,778](median-rent-by-bedrooms-98445.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98445>
+- [Median Rent by Number of Bedrooms in ZIP Code 98661 (Vancouver, WA): $1,512](median-rent-by-bedrooms-98661.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98661>
+- [Median Rent by Number of Bedrooms in ZIP Code 98684 (Vancouver, WA): $1,918](median-rent-by-bedrooms-98684.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98684>
+- [Median Rent by Number of Bedrooms in ZIP Code 98801 (Wenatchee, WA): $1,265](median-rent-by-bedrooms-98801.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/98801>
+- [Median Rent by Number of Bedrooms in ZIP Code 99163 (Pullman, WA): $1,062](median-rent-by-bedrooms-99163.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99163>
+- [Median Rent by Number of Bedrooms in ZIP Code 99205 (Spokane, WA): $1,316](median-rent-by-bedrooms-99205.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99205>
+- [Median Rent by Number of Bedrooms in ZIP Code 99501 (Anchorage, AK): $1,254](median-rent-by-bedrooms-99501.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99501>
+- [Median Rent by Number of Bedrooms in ZIP Code 99504 (Anchorage, AK): $1,573](median-rent-by-bedrooms-99504.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99504>
+- [Median Rent by Number of Bedrooms in ZIP Code 99518 (Anchorage, AK): $1,649](median-rent-by-bedrooms-99518.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99518>
+- [Median Rent by Number of Bedrooms in ZIP Code 99611 (Kenai, AK): $1,141](median-rent-by-bedrooms-99611.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99611>
+- [Median Rent by Number of Bedrooms in ZIP Code 99623 (Wasilla, AK): $1,601](median-rent-by-bedrooms-99623.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99623>
+- [Median Rent by Number of Bedrooms in ZIP Code 99701 (Fairbanks, AK): $1,335](median-rent-by-bedrooms-99701.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99701>
+- [Median Rent by Number of Bedrooms in ZIP Code 99702 (Eielson Afb, AK): $2,089](median-rent-by-bedrooms-99702.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99702>
+- [Median Rent by Number of Bedrooms in ZIP Code 99703 (Fort Wainwright, AK)](median-rent-by-bedrooms-99703.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99703>
+- [Median Rent by Number of Bedrooms in ZIP Code 99723 (Barrow, AK): $1,360](median-rent-by-bedrooms-99723.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99723>
+- [Median Rent by Number of Bedrooms in ZIP Code 99762 (Nome, AK): $1,634](median-rent-by-bedrooms-99762.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/99762>
+- [Median Rent by Number of Bedrooms in Abbeville County, SC: $799](median-rent-by-bedrooms-abbeville-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/abbeville-county-sc>
+- [Median Rent by Number of Bedrooms in Aberdeen, WA: $1,049](median-rent-by-bedrooms-aberdeen-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/aberdeen-wa>
+- [Median Rent by Number of Bedrooms in Adair County, KY: $771](median-rent-by-bedrooms-adair-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/adair-county-ky>
+- [Median Rent by Number of Bedrooms in Adair County, OK: $667](median-rent-by-bedrooms-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/adair-county-ok>
+- [Median Rent by Number of Bedrooms in Adams County, CO: $1,781](median-rent-by-bedrooms-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/adams-county-co>
+- [Median Rent by Number of Bedrooms in Adams County, IN: $833](median-rent-by-bedrooms-adams-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/adams-county-in>
+- [Median Rent by Number of Bedrooms in Adams County, WA: $877](median-rent-by-bedrooms-adams-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/adams-county-wa>
+- [Median Rent by Number of Bedrooms in Agawam Town, MA: $1,256](median-rent-by-bedrooms-agawam-town-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/agawam-town-ma>
+- [Median Rent by Number of Bedrooms in Ahoskie, NC: $809](median-rent-by-bedrooms-ahoskie-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ahoskie-nc>
+- [Median Rent by Number of Bedrooms in Alachua County, FL: $1,339](median-rent-by-bedrooms-alachua-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alachua-county-fl>
+- [Median Rent by Number of Bedrooms in Alamo, TX: $811](median-rent-by-bedrooms-alamo-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alamo-tx>
+- [Median Rent by Number of Bedrooms in Alamogordo, NM: $902](median-rent-by-bedrooms-alamogordo-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alamogordo-nm>
+- [Median Rent by Number of Bedrooms in Albany County, NY: $1,313](median-rent-by-bedrooms-albany-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/albany-county-ny>
+- [Median Rent by Number of Bedrooms in Albany, OR: $1,372](median-rent-by-bedrooms-albany-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/albany-or>
+- [Median Rent by Number of Bedrooms in Albemarle County, VA: $1,692](median-rent-by-bedrooms-albemarle-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/albemarle-county-va>
+- [Median Rent by Number of Bedrooms in Alcona County, MI: $867](median-rent-by-bedrooms-alcona-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alcona-county-mi>
+- [Median Rent by Number of Bedrooms in Alexander County, NC: $764](median-rent-by-bedrooms-alexander-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alexander-county-nc>
+- [Median Rent by Number of Bedrooms in Alexandria city, VA: $2,089](median-rent-by-bedrooms-alexandria-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alexandria-city-va>
+- [Median Rent by Number of Bedrooms in Alexandria, LA: $931](median-rent-by-bedrooms-alexandria-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alexandria-la>
+- [Median Rent by Number of Bedrooms in Allegany County, MD: $805](median-rent-by-bedrooms-allegany-county-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/allegany-county-md>
+- [Median Rent by Number of Bedrooms in Allen Park, MI: $1,246](median-rent-by-bedrooms-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/allen-park-mi>
+- [Median Rent by Number of Bedrooms in Allendale County, SC: $662](median-rent-by-bedrooms-allendale-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/allendale-county-sc>
+- [Median Rent by Number of Bedrooms in Allison Park, PA: $1,222](median-rent-by-bedrooms-allison-park-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/allison-park-pa>
+- [Median Rent by Number of Bedrooms in Alma, MI: $836](median-rent-by-bedrooms-alma-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alma-mi>
+- [Median Rent by Number of Bedrooms in Aloha, OR: $1,896](median-rent-by-bedrooms-aloha-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/aloha-or>
+- [Median Rent by Number of Bedrooms in Alpharetta, GA: $1,948](median-rent-by-bedrooms-alpharetta-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/alpharetta-ga>
+- [Median Rent by Number of Bedrooms in Altamont, OR: $1,015](median-rent-by-bedrooms-altamont-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/altamont-or>
+- [Median Rent by Number of Bedrooms in American Fork, UT: $1,697](median-rent-by-bedrooms-american-fork-ut.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/american-fork-ut>
+- [Median Rent by Number of Bedrooms in Amherst County, VA: $871](median-rent-by-bedrooms-amherst-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/amherst-county-va>
+- [Median Rent by Number of Bedrooms in Amory, MS: $834](median-rent-by-bedrooms-amory-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/amory-ms>
+- [Median Rent by Number of Bedrooms in Annapolis, MD: $1,860](median-rent-by-bedrooms-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/annapolis-md>
+- [Median Rent by Number of Bedrooms in Ansonia, CT: $1,476](median-rent-by-bedrooms-ansonia-ct.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ansonia-ct>
+- [Median Rent by Number of Bedrooms in Antigo, WI: $683](median-rent-by-bedrooms-antigo-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/antigo-wi>
+- [Median Rent by Number of Bedrooms in Appleton, WI: $1,030](median-rent-by-bedrooms-appleton-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/appleton-wi>
+- [Median Rent by Number of Bedrooms in Arab, AL: $718](median-rent-by-bedrooms-arab-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/arab-al>
+- [Median Rent by Number of Bedrooms in Aransas County, TX: $1,128](median-rent-by-bedrooms-aransas-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/aransas-county-tx>
+- [Median Rent by Number of Bedrooms in Arapahoe County, CO: $1,891](median-rent-by-bedrooms-arapahoe-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/arapahoe-county-co>
+- [Median Rent by Number of Bedrooms in Ardmore, PA: $1,763](median-rent-by-bedrooms-ardmore-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ardmore-pa>
+- [Median Rent by Number of Bedrooms in Arlington Heights, IL: $1,760](median-rent-by-bedrooms-arlington-heights-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/arlington-heights-il>
+- [Median Rent by Number of Bedrooms in Armstrong County, PA: $785](median-rent-by-bedrooms-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/armstrong-county-pa>
+- [Median Rent by Number of Bedrooms in Arnold, MD: $2,158](median-rent-by-bedrooms-arnold-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/arnold-md>
+- [Median Rent by Number of Bedrooms in Arnold, MO: $1,112](median-rent-by-bedrooms-arnold-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/arnold-mo>
+- [Median Rent by Number of Bedrooms in Ashburn, VA: $2,455](median-rent-by-bedrooms-ashburn-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ashburn-va>
+- [Median Rent by Number of Bedrooms in Asheville, NC: $1,402](median-rent-by-bedrooms-asheville-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/asheville-nc>
+- [Median Rent by Number of Bedrooms in Ashland, KY: $872](median-rent-by-bedrooms-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ashland-ky>
+- [Median Rent by Number of Bedrooms in Ashwaubenon, WI: $964](median-rent-by-bedrooms-ashwaubenon-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ashwaubenon-wi>
+- [Median Rent by Number of Bedrooms in Assumption Parish, LA: $810](median-rent-by-bedrooms-assumption-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/assumption-parish-la>
+- [Median Rent by Number of Bedrooms in Atascocita, TX: $1,849](median-rent-by-bedrooms-atascocita-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/atascocita-tx>
+- [Median Rent by Number of Bedrooms in Atascosa County, TX: $1,061](median-rent-by-bedrooms-atascosa-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/atascosa-county-tx>
+- [Median Rent by Number of Bedrooms in Athens, AL: $899](median-rent-by-bedrooms-athens-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/athens-al>
+- [Median Rent by Number of Bedrooms in Athens County, OH: $939](median-rent-by-bedrooms-athens-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/athens-county-oh>
+- [Median Rent by Number of Bedrooms in Athol, MA: $1,120](median-rent-by-bedrooms-athol-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/athol-ma>
+- [Median Rent by Number of Bedrooms in Atlantic City, NJ: $1,136](median-rent-by-bedrooms-atlantic-city-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/atlantic-city-nj>
+- [Median Rent by Number of Bedrooms in Atoka County, OK: $708](median-rent-by-bedrooms-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/atoka-county-ok>
+- [Median Rent by Number of Bedrooms in Augusta-Richmond County, GA: $1,142](median-rent-by-bedrooms-augusta-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/augusta-richmond-county-ga>
+- [Median Rent by Number of Bedrooms in Aurora, CO: $1,835](median-rent-by-bedrooms-aurora-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/aurora-co>
+- [Median Rent by Number of Bedrooms in Aurora, OH: $1,799](median-rent-by-bedrooms-aurora-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/aurora-oh>
+- [Median Rent by Number of Bedrooms in Austin, TX: $1,729](median-rent-by-bedrooms-austin-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/austin-tx>
+- [Median Rent by Number of Bedrooms in Autauga County, AL: $1,263](median-rent-by-bedrooms-autauga-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/autauga-county-al>
+- [Median Rent by Number of Bedrooms in Avery County, NC: $773](median-rent-by-bedrooms-avery-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/avery-county-nc>
+- [Median Rent by Number of Bedrooms in Avondale, AZ: $1,832](median-rent-by-bedrooms-avondale-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/avondale-az>
+- [Median Rent by Number of Bedrooms in Avoyelles Parish, LA: $757](median-rent-by-bedrooms-avoyelles-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/avoyelles-parish-la>
+- [Median Rent by Number of Bedrooms in Badger, AK: $1,629](median-rent-by-bedrooms-badger-ak.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/badger-ak>
+- [Median Rent by Number of Bedrooms in Bainbridge, GA: $791](median-rent-by-bedrooms-bainbridge-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bainbridge-ga>
+- [Median Rent by Number of Bedrooms in Bainbridge Island, WA: $2,194](median-rent-by-bedrooms-bainbridge-island-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bainbridge-island-wa>
+- [Median Rent by Number of Bedrooms in Baker County, FL: $1,302](median-rent-by-bedrooms-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/baker-county-fl>
+- [Median Rent by Number of Bedrooms in Baldwin, NY: $1,890](median-rent-by-bedrooms-baldwin-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/baldwin-ny>
+- [Median Rent by Number of Bedrooms in Ballwin, MO: $1,418](median-rent-by-bedrooms-ballwin-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ballwin-mo>
+- [Median Rent by Number of Bedrooms in Bangor, ME: $1,055](median-rent-by-bedrooms-bangor-me.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bangor-me>
+- [Median Rent by Number of Bedrooms in Bardstown, KY: $977](median-rent-by-bedrooms-bardstown-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bardstown-ky>
+- [Median Rent by Number of Bedrooms in Barnwell County, SC: $740](median-rent-by-bedrooms-barnwell-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/barnwell-county-sc>
+- [Median Rent by Number of Bedrooms in Barron County, WI: $879](median-rent-by-bedrooms-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/barron-county-wi>
+- [Median Rent by Number of Bedrooms in Barton County, KS: $761](median-rent-by-bedrooms-barton-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/barton-county-ks>
+- [Median Rent by Number of Bedrooms in Batesville, AR: $882](median-rent-by-bedrooms-batesville-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/batesville-ar>
+- [Median Rent by Number of Bedrooms in Batesville, MS: $895](median-rent-by-bedrooms-batesville-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/batesville-ms>
+- [Median Rent by Number of Bedrooms in Baton Rouge, LA: $1,067](median-rent-by-bedrooms-baton-rouge-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/baton-rouge-la>
+- [Median Rent by Number of Bedrooms in Battle Creek, MI: $957](median-rent-by-bedrooms-battle-creek-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/battle-creek-mi>
+- [Median Rent by Number of Bedrooms in Baxter County, AR: $846](median-rent-by-bedrooms-baxter-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/baxter-county-ar>
+- [Median Rent by Number of Bedrooms in Bay St. Louis, MS: $1,179](median-rent-by-bedrooms-bay-st-louis-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bay-st-louis-ms>
+- [Median Rent by Number of Bedrooms in Bayfield County, WI: $812](median-rent-by-bedrooms-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bayfield-county-wi>
+- [Median Rent by Number of Bedrooms in Bayonne, NJ: $1,682](median-rent-by-bedrooms-bayonne-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bayonne-nj>
+- [Median Rent by Number of Bedrooms in Beachwood, OH: $2,047](median-rent-by-bedrooms-beachwood-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/beachwood-oh>
+- [Median Rent by Number of Bedrooms in Beatrice, NE: $758](median-rent-by-bedrooms-beatrice-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/beatrice-ne>
+- [Median Rent by Number of Bedrooms in Beaufort County, SC: $1,653](median-rent-by-bedrooms-beaufort-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/beaufort-county-sc>
+- [Median Rent by Number of Bedrooms in Beaver Falls, PA: $727](median-rent-by-bedrooms-beaver-falls-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/beaver-falls-pa>
+- [Median Rent by Number of Bedrooms in Beavercreek, OH: $1,457](median-rent-by-bedrooms-beavercreek-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/beavercreek-oh>
+- [Median Rent by Number of Bedrooms in Beckley, WV: $869](median-rent-by-bedrooms-beckley-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/beckley-wv>
+- [Median Rent by Number of Bedrooms in Bedford County, VA: $952](median-rent-by-bedrooms-bedford-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bedford-county-va>
+- [Median Rent by Number of Bedrooms in Bell County, TX: $1,224](median-rent-by-bedrooms-bell-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bell-county-tx>
+- [Median Rent by Number of Bedrooms in Bella Vista, AR: $1,395](median-rent-by-bedrooms-bella-vista-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bella-vista-ar>
+- [Median Rent by Number of Bedrooms in Bellevue, NE: $1,226](median-rent-by-bedrooms-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bellevue-ne>
+- [Median Rent by Number of Bedrooms in Bellevue, OH: $744](median-rent-by-bedrooms-bellevue-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bellevue-oh>
+- [Median Rent by Number of Bedrooms in Bellevue, WA: $2,572](median-rent-by-bedrooms-bellevue-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bellevue-wa>
+- [Median Rent by Number of Bedrooms in Beltrami County, MN: $1,053](median-rent-by-bedrooms-beltrami-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/beltrami-county-mn>
+- [Median Rent by Number of Bedrooms in Benton County, IN: $774](median-rent-by-bedrooms-benton-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/benton-county-in>
+- [Median Rent by Number of Bedrooms in Berkley, CO: $1,777](median-rent-by-bedrooms-berkley-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/berkley-co>
+- [Median Rent by Number of Bedrooms in Berlin, NH: $815](median-rent-by-bedrooms-berlin-nh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/berlin-nh>
+- [Median Rent by Number of Bedrooms in Bessemer, AL: $961](median-rent-by-bedrooms-bessemer-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bessemer-al>
+- [Median Rent by Number of Bedrooms in Bethel, AK: $1,678](median-rent-by-bedrooms-bethel-ak.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bethel-ak>
+- [Median Rent by Number of Bedrooms in Bethel Census Area, AK: $1,474](median-rent-by-bedrooms-bethel-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bethel-census-area-ak>
+- [Median Rent by Number of Bedrooms in Bethesda, MD: $2,469](median-rent-by-bedrooms-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bethesda-md>
+- [Median Rent by Number of Bedrooms in Bethlehem, PA: $1,382](median-rent-by-bedrooms-bethlehem-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bethlehem-pa>
+- [Median Rent by Number of Bedrooms in Bibb County, GA: $1,066](median-rent-by-bedrooms-bibb-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bibb-county-ga>
+- [Median Rent by Number of Bedrooms in Biddeford, ME: $1,292](median-rent-by-bedrooms-biddeford-me.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/biddeford-me>
+- [Median Rent by Number of Bedrooms in Billings, MT: $1,138](median-rent-by-bedrooms-billings-mt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/billings-mt>
+- [Median Rent by Number of Bedrooms in Bingham County, ID: $874](median-rent-by-bedrooms-bingham-county-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bingham-county-id>
+- [Median Rent by Number of Bedrooms in Bladen County, NC: $773](median-rent-by-bedrooms-bladen-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bladen-county-nc>
+- [Median Rent by Number of Bedrooms in Blaine County, ID: $1,338](median-rent-by-bedrooms-blaine-county-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/blaine-county-id>
+- [Median Rent by Number of Bedrooms in Blanco County, TX: $1,017](median-rent-by-bedrooms-blanco-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/blanco-county-tx>
+- [Median Rent by Number of Bedrooms in Bleckley County, GA: $799](median-rent-by-bedrooms-bleckley-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bleckley-county-ga>
+- [Median Rent by Number of Bedrooms in Bloomington, IN: $1,200](median-rent-by-bedrooms-bloomington-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bloomington-in>
+- [Median Rent by Number of Bedrooms in Bloomington, MN: $1,561](median-rent-by-bedrooms-bloomington-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bloomington-mn>
+- [Median Rent by Number of Bedrooms in Blount County, TN: $1,090](median-rent-by-bedrooms-blount-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/blount-county-tn>
+- [Median Rent by Number of Bedrooms in Boca Raton, FL: $2,508](median-rent-by-bedrooms-boca-raton-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boca-raton-fl>
+- [Median Rent by Number of Bedrooms in Bogalusa, LA: $767](median-rent-by-bedrooms-bogalusa-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bogalusa-la>
+- [Median Rent by Number of Bedrooms in Bolingbrook, IL: $1,749](median-rent-by-bedrooms-bolingbrook-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bolingbrook-il>
+- [Median Rent by Number of Bedrooms in Bolivar County, MS: $685](median-rent-by-bedrooms-bolivar-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bolivar-county-ms>
+- [Median Rent by Number of Bedrooms in Bollinger County, MO: $694](median-rent-by-bedrooms-bollinger-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bollinger-county-mo>
+- [Median Rent by Number of Bedrooms in Bonner County, ID: $1,122](median-rent-by-bedrooms-bonner-county-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bonner-county-id>
+- [Median Rent by Number of Bedrooms in Boone County, IA: $845](median-rent-by-bedrooms-boone-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boone-county-ia>
+- [Median Rent by Number of Bedrooms in Boone County, IL: $1,041](median-rent-by-bedrooms-boone-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boone-county-il>
+- [Median Rent by Number of Bedrooms in Boone County, MO: $1,088](median-rent-by-bedrooms-boone-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boone-county-mo>
+- [Median Rent by Number of Bedrooms in Boone, NC: $1,111](median-rent-by-bedrooms-boone-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boone-nc>
+- [Median Rent by Number of Bedrooms in Bosque County, TX: $928](median-rent-by-bedrooms-bosque-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bosque-county-tx>
+- [Median Rent by Number of Bedrooms in Bothell West, WA: $2,511](median-rent-by-bedrooms-bothell-west-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bothell-west-wa>
+- [Median Rent by Number of Bedrooms in Boulder City, NV: $1,427](median-rent-by-bedrooms-boulder-city-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boulder-city-nv>
+- [Median Rent by Number of Bedrooms in Boulder County, CO: $1,966](median-rent-by-bedrooms-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boulder-county-co>
+- [Median Rent by Number of Bedrooms in Bourbon County, KY: $822](median-rent-by-bedrooms-bourbon-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bourbon-county-ky>
+- [Median Rent by Number of Bedrooms in Bowie County, TX: $988](median-rent-by-bedrooms-bowie-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bowie-county-tx>
+- [Median Rent by Number of Bedrooms in Bowling Green, KY: $998](median-rent-by-bedrooms-bowling-green-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bowling-green-ky>
+- [Median Rent by Number of Bedrooms in Boyle County, KY: $778](median-rent-by-bedrooms-boyle-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boyle-county-ky>
+- [Median Rent by Number of Bedrooms in Boynton Beach, FL: $2,041](median-rent-by-bedrooms-boynton-beach-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/boynton-beach-fl>
+- [Median Rent by Number of Bedrooms in Bradford County, PA: $901](median-rent-by-bedrooms-bradford-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bradford-county-pa>
+- [Median Rent by Number of Bedrooms in Bradley County, AR: $689](median-rent-by-bedrooms-bradley-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bradley-county-ar>
+- [Median Rent by Number of Bedrooms in Brainerd, MN: $827](median-rent-by-bedrooms-brainerd-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brainerd-mn>
+- [Median Rent by Number of Bedrooms in Branch County, MI: $959](median-rent-by-bedrooms-branch-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/branch-county-mi>
+- [Median Rent by Number of Bedrooms in Brandon, FL: $1,784](median-rent-by-bedrooms-brandon-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brandon-fl>
+- [Median Rent by Number of Bedrooms in Braselton, GA: $2,082](median-rent-by-bedrooms-braselton-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/braselton-ga>
+- [Median Rent by Number of Bedrooms in Brattleboro, VT: $1,113](median-rent-by-bedrooms-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brattleboro-vt>
+- [Median Rent by Number of Bedrooms in Brewer, ME: $1,086](median-rent-by-bedrooms-brewer-me.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brewer-me>
+- [Median Rent by Number of Bedrooms in Brighton, NY: $1,350](median-rent-by-bedrooms-brighton-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brighton-ny>
+- [Median Rent by Number of Bedrooms in Bristol County, RI: $1,528](median-rent-by-bedrooms-bristol-county-ri.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bristol-county-ri>
+- [Median Rent by Number of Bedrooms in Bristol, CT: $1,338](median-rent-by-bedrooms-bristol-ct.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bristol-ct>
+- [Median Rent by Number of Bedrooms in Brook Highland, AL: $1,460](median-rent-by-bedrooms-brook-highland-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brook-highland-al>
+- [Median Rent by Number of Bedrooms in Brookfield, WI: $1,886](median-rent-by-bedrooms-brookfield-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brookfield-wi>
+- [Median Rent by Number of Bedrooms in Brookhaven, GA: $1,882](median-rent-by-bedrooms-brookhaven-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brookhaven-ga>
+- [Median Rent by Number of Bedrooms in Brooks County, GA: $809](median-rent-by-bedrooms-brooks-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brooks-county-ga>
+- [Median Rent by Number of Bedrooms in Brooks County, TX: $719](median-rent-by-bedrooms-brooks-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brooks-county-tx>
+- [Median Rent by Number of Bedrooms in Broome County, NY: $941](median-rent-by-bedrooms-broome-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/broome-county-ny>
+- [Median Rent by Number of Bedrooms in Broomfield County, CO: $2,126](median-rent-by-bedrooms-broomfield-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/broomfield-county-co>
+- [Median Rent by Number of Bedrooms in Brown County, IL: $698](median-rent-by-bedrooms-brown-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brown-county-il>
+- [Median Rent by Number of Bedrooms in Brown County, OH: $817](median-rent-by-bedrooms-brown-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brown-county-oh>
+- [Median Rent by Number of Bedrooms in Brownfield, TX: $811](median-rent-by-bedrooms-brownfield-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brownfield-tx>
+- [Median Rent by Number of Bedrooms in Brunswick County, VA: $834](median-rent-by-bedrooms-brunswick-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/brunswick-county-va>
+- [Median Rent by Number of Bedrooms in Buchanan County, MO: $902](median-rent-by-bedrooms-buchanan-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/buchanan-county-mo>
+- [Median Rent by Number of Bedrooms in Bucyrus, OH: $765](median-rent-by-bedrooms-bucyrus-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bucyrus-oh>
+- [Median Rent by Number of Bedrooms in Buffalo County, NE: $936](median-rent-by-bedrooms-buffalo-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/buffalo-county-ne>
+- [Median Rent by Number of Bedrooms in Buffalo, NY: $1,046](median-rent-by-bedrooms-buffalo-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/buffalo-ny>
+- [Median Rent by Number of Bedrooms in Bureau County, IL: $832](median-rent-by-bedrooms-bureau-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/bureau-county-il>
+- [Median Rent by Number of Bedrooms in Burke County, NC: $884](median-rent-by-bedrooms-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burke-county-nc>
+- [Median Rent by Number of Bedrooms in Burke, VA: $2,894](median-rent-by-bedrooms-burke-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burke-va>
+- [Median Rent by Number of Bedrooms in Burleigh County, ND: $998](median-rent-by-bedrooms-burleigh-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burleigh-county-nd>
+- [Median Rent by Number of Bedrooms in Burlington, NC: $1,051](median-rent-by-bedrooms-burlington-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burlington-nc>
+- [Median Rent by Number of Bedrooms in Burnsville, MN: $1,513](median-rent-by-bedrooms-burnsville-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burnsville-mn>
+- [Median Rent by Number of Bedrooms in Burt County, NE: $708](median-rent-by-bedrooms-burt-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burt-county-ne>
+- [Median Rent by Number of Bedrooms in Burton, MI: $1,009](median-rent-by-bedrooms-burton-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/burton-mi>
+- [Median Rent by Number of Bedrooms in Butler County, AL: $725](median-rent-by-bedrooms-butler-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/butler-county-al>
+- [Median Rent by Number of Bedrooms in Butler County, IA: $812](median-rent-by-bedrooms-butler-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/butler-county-ia>
+- [Median Rent by Number of Bedrooms in Butler County, KY: $679](median-rent-by-bedrooms-butler-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/butler-county-ky>
+- [Median Rent by Number of Bedrooms in Cabarrus County, NC: $1,414](median-rent-by-bedrooms-cabarrus-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cabarrus-county-nc>
+- [Median Rent by Number of Bedrooms in Cabell County, WV: $923](median-rent-by-bedrooms-cabell-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cabell-county-wv>
+- [Median Rent by Number of Bedrooms in Calaveras County, CA: $1,625](median-rent-by-bedrooms-calaveras-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/calaveras-county-ca>
+- [Median Rent by Number of Bedrooms in Caldwell County, KY: $767](median-rent-by-bedrooms-caldwell-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/caldwell-county-ky>
+- [Median Rent by Number of Bedrooms in Caldwell County, MO: $640](median-rent-by-bedrooms-caldwell-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/caldwell-county-mo>
+- [Median Rent by Number of Bedrooms in Caldwell, ID: $1,264](median-rent-by-bedrooms-caldwell-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/caldwell-id>
+- [Median Rent by Number of Bedrooms in Caldwell Parish, LA: $830](median-rent-by-bedrooms-caldwell-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/caldwell-parish-la>
+- [Median Rent by Number of Bedrooms in Calhoun County, AL: $826](median-rent-by-bedrooms-calhoun-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/calhoun-county-al>
+- [Median Rent by Number of Bedrooms in Callaway County, MO: $887](median-rent-by-bedrooms-callaway-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/callaway-county-mo>
+- [Median Rent by Number of Bedrooms in Cambridge, MD: $1,058](median-rent-by-bedrooms-cambridge-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cambridge-md>
+- [Median Rent by Number of Bedrooms in Camden County, NJ: $1,402](median-rent-by-bedrooms-camden-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/camden-county-nj>
+- [Median Rent by Number of Bedrooms in Campbell County, TN: $716](median-rent-by-bedrooms-campbell-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/campbell-county-tn>
+- [Median Rent by Number of Bedrooms in Campbellsville, KY: $685](median-rent-by-bedrooms-campbellsville-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/campbellsville-ky>
+- [Median Rent by Number of Bedrooms in Cañon City, CO: $997](median-rent-by-bedrooms-canon-city-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/canon-city-co>
+- [Median Rent by Number of Bedrooms in Cape Girardeau, MO: $876](median-rent-by-bedrooms-cape-girardeau-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cape-girardeau-mo>
+- [Median Rent by Number of Bedrooms in Capitol Planning Region, CT: $1,411](median-rent-by-bedrooms-capitol-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/capitol-planning-region-ct>
+- [Median Rent by Number of Bedrooms in Carbon County, PA: $994](median-rent-by-bedrooms-carbon-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carbon-county-pa>
+- [Median Rent by Number of Bedrooms in Carbon County, WY: $842](median-rent-by-bedrooms-carbon-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carbon-county-wy>
+- [Median Rent by Number of Bedrooms in Carbondale, CO: $2,167](median-rent-by-bedrooms-carbondale-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carbondale-co>
+- [Median Rent by Number of Bedrooms in Carbondale, IL: $771](median-rent-by-bedrooms-carbondale-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carbondale-il>
+- [Median Rent by Number of Bedrooms in Carlton County, MN: $1,009](median-rent-by-bedrooms-carlton-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carlton-county-mn>
+- [Median Rent by Number of Bedrooms in Carney, MD: $1,793](median-rent-by-bedrooms-carney-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carney-md>
+- [Median Rent by Number of Bedrooms in Carolina Forest, SC: $1,668](median-rent-by-bedrooms-carolina-forest-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carolina-forest-sc>
+- [Median Rent by Number of Bedrooms in Caroline County, MD: $1,105](median-rent-by-bedrooms-caroline-county-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/caroline-county-md>
+- [Median Rent by Number of Bedrooms in Carpentersville, IL: $1,414](median-rent-by-bedrooms-carpentersville-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carpentersville-il>
+- [Median Rent by Number of Bedrooms in Carrboro, NC: $1,470](median-rent-by-bedrooms-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carrboro-nc>
+- [Median Rent by Number of Bedrooms in Carroll County, GA: $1,153](median-rent-by-bedrooms-carroll-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carroll-county-ga>
+- [Median Rent by Number of Bedrooms in Carroll County, MD: $1,427](median-rent-by-bedrooms-carroll-county-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carroll-county-md>
+- [Median Rent by Number of Bedrooms in Carroll County, NH: $1,195](median-rent-by-bedrooms-carroll-county-nh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carroll-county-nh>
+- [Median Rent by Number of Bedrooms in Carroll County, TN: $755](median-rent-by-bedrooms-carroll-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carroll-county-tn>
+- [Median Rent by Number of Bedrooms in Carroll County, VA: $738](median-rent-by-bedrooms-carroll-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carroll-county-va>
+- [Median Rent by Number of Bedrooms in Carson, NV: $1,248](median-rent-by-bedrooms-carson-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carson-nv>
+- [Median Rent by Number of Bedrooms in Carteret County, NC: $1,108](median-rent-by-bedrooms-carteret-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carteret-county-nc>
+- [Median Rent by Number of Bedrooms in Carteret, NJ: $2,032](median-rent-by-bedrooms-carteret-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/carteret-nj>
+- [Median Rent by Number of Bedrooms in Cartersville, GA: $1,229](median-rent-by-bedrooms-cartersville-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cartersville-ga>
+- [Median Rent by Number of Bedrooms in Casa Grande, AZ: $1,386](median-rent-by-bedrooms-casa-grande-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/casa-grande-az>
+- [Median Rent by Number of Bedrooms in Casas Adobes, AZ: $1,650](median-rent-by-bedrooms-casas-adobes-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/casas-adobes-az>
+- [Median Rent by Number of Bedrooms in Cass County, ND: $958](median-rent-by-bedrooms-cass-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cass-county-nd>
+- [Median Rent by Number of Bedrooms in Catahoula Parish, LA: $821](median-rent-by-bedrooms-catahoula-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/catahoula-parish-la>
+- [Median Rent by Number of Bedrooms in Cedar Falls, IA: $1,203](median-rent-by-bedrooms-cedar-falls-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cedar-falls-ia>
+- [Median Rent by Number of Bedrooms in Celina, OH: $760](median-rent-by-bedrooms-celina-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/celina-oh>
+- [Median Rent by Number of Bedrooms in Centerville, IA: $755](median-rent-by-bedrooms-centerville-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/centerville-ia>
+- [Median Rent by Number of Bedrooms in Central Falls, RI: $1,200](median-rent-by-bedrooms-central-falls-ri.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/central-falls-ri>
+- [Median Rent by Number of Bedrooms in Central Islip, NY: $2,071](median-rent-by-bedrooms-central-islip-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/central-islip-ny>
+- [Median Rent by Number of Bedrooms in Central, LA: $1,309](median-rent-by-bedrooms-central-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/central-la>
+- [Median Rent by Number of Bedrooms in Cerro Gordo County, IA: $850](median-rent-by-bedrooms-cerro-gordo-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cerro-gordo-county-ia>
+- [Median Rent by Number of Bedrooms in Chalmette, LA: $1,110](median-rent-by-bedrooms-chalmette-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chalmette-la>
+- [Median Rent by Number of Bedrooms in Chambers County, TX: $1,609](median-rent-by-bedrooms-chambers-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chambers-county-tx>
+- [Median Rent by Number of Bedrooms in Champaign, IL: $1,123](median-rent-by-bedrooms-champaign-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/champaign-il>
+- [Median Rent by Number of Bedrooms in Chanute, KS: $717](median-rent-by-bedrooms-chanute-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chanute-ks>
+- [Median Rent by Number of Bedrooms in Charles City, IA: $735](median-rent-by-bedrooms-charles-city-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/charles-city-ia>
+- [Median Rent by Number of Bedrooms in Cheboygan County, MI: $773](median-rent-by-bedrooms-cheboygan-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cheboygan-county-mi>
+- [Median Rent by Number of Bedrooms in Cheektowaga, NY: $1,055](median-rent-by-bedrooms-cheektowaga-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cheektowaga-ny>
+- [Median Rent by Number of Bedrooms in Chehalis, WA: $1,102](median-rent-by-bedrooms-chehalis-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chehalis-wa>
+- [Median Rent by Number of Bedrooms in Chelsea, MA: $1,956](median-rent-by-bedrooms-chelsea-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chelsea-ma>
+- [Median Rent by Number of Bedrooms in Cherokee County, OK: $831](median-rent-by-bedrooms-cherokee-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cherokee-county-ok>
+- [Median Rent by Number of Bedrooms in Cherry County, NE: $916](median-rent-by-bedrooms-cherry-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cherry-county-ne>
+- [Median Rent by Number of Bedrooms in Chester County, TN: $756](median-rent-by-bedrooms-chester-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chester-county-tn>
+- [Median Rent by Number of Bedrooms in Cheyenne, WY: $1,118](median-rent-by-bedrooms-cheyenne-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cheyenne-wy>
+- [Median Rent by Number of Bedrooms in Chicago, IL: $1,440](median-rent-by-bedrooms-chicago-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chicago-il>
+- [Median Rent by Number of Bedrooms in Chicot County, AR: $574](median-rent-by-bedrooms-chicot-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chicot-county-ar>
+- [Median Rent by Number of Bedrooms in Chippewa County, MI: $797](median-rent-by-bedrooms-chippewa-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chippewa-county-mi>
+- [Median Rent by Number of Bedrooms in Chippewa County, MN: $869](median-rent-by-bedrooms-chippewa-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chippewa-county-mn>
+- [Median Rent by Number of Bedrooms in Chippewa County, WI: $963](median-rent-by-bedrooms-chippewa-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chippewa-county-wi>
+- [Median Rent by Number of Bedrooms in Chittenden County, VT: $1,646](median-rent-by-bedrooms-chittenden-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chittenden-county-vt>
+- [Median Rent by Number of Bedrooms in Christian County, MO: $1,058](median-rent-by-bedrooms-christian-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/christian-county-mo>
+- [Median Rent by Number of Bedrooms in Christiansburg, VA: $1,181](median-rent-by-bedrooms-christiansburg-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/christiansburg-va>
+- [Median Rent by Number of Bedrooms in Chula Vista, CA: $2,229](median-rent-by-bedrooms-chula-vista-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/chula-vista-ca>
+- [Median Rent by Number of Bedrooms in Churchill County, NV: $1,319](median-rent-by-bedrooms-churchill-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/churchill-county-nv>
+- [Median Rent by Number of Bedrooms in Cibola County, NM: $759](median-rent-by-bedrooms-cibola-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cibola-county-nm>
+- [Median Rent by Number of Bedrooms in Cincinnati, OH: $1,001](median-rent-by-bedrooms-cincinnati-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cincinnati-oh>
+- [Median Rent by Number of Bedrooms in Claiborne, LA: $1,206](median-rent-by-bedrooms-claiborne-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/claiborne-la>
+- [Median Rent by Number of Bedrooms in Claiborne Parish, LA: $674](median-rent-by-bedrooms-claiborne-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/claiborne-parish-la>
+- [Median Rent by Number of Bedrooms in Claremore, OK: $1,009](median-rent-by-bedrooms-claremore-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/claremore-ok>
+- [Median Rent by Number of Bedrooms in Clarendon County, SC: $763](median-rent-by-bedrooms-clarendon-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clarendon-county-sc>
+- [Median Rent by Number of Bedrooms in Clarion County, PA: $798](median-rent-by-bedrooms-clarion-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clarion-county-pa>
+- [Median Rent by Number of Bedrooms in Clark County, AR: $793](median-rent-by-bedrooms-clark-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clark-county-ar>
+- [Median Rent by Number of Bedrooms in Clark County, NV: $1,626](median-rent-by-bedrooms-clark-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clark-county-nv>
+- [Median Rent by Number of Bedrooms in Clark County, OH: $872](median-rent-by-bedrooms-clark-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clark-county-oh>
+- [Median Rent by Number of Bedrooms in Clarke County, IA: $931](median-rent-by-bedrooms-clarke-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clarke-county-ia>
+- [Median Rent by Number of Bedrooms in Clarke County, VA: $1,371](median-rent-by-bedrooms-clarke-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clarke-county-va>
+- [Median Rent by Number of Bedrooms in Clarksville, AR: $760](median-rent-by-bedrooms-clarksville-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clarksville-ar>
+- [Median Rent by Number of Bedrooms in Clarksville, IN: $1,110](median-rent-by-bedrooms-clarksville-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clarksville-in>
+- [Median Rent by Number of Bedrooms in Clarksville, TN: $1,307](median-rent-by-bedrooms-clarksville-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clarksville-tn>
+- [Median Rent by Number of Bedrooms in Clay County, AR: $707](median-rent-by-bedrooms-clay-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clay-county-ar>
+- [Median Rent by Number of Bedrooms in Clay County, FL: $1,551](median-rent-by-bedrooms-clay-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clay-county-fl>
+- [Median Rent by Number of Bedrooms in Clay County, KS: $937](median-rent-by-bedrooms-clay-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clay-county-ks>
+- [Median Rent by Number of Bedrooms in Clay County, KY: $724](median-rent-by-bedrooms-clay-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clay-county-ky>
+- [Median Rent by Number of Bedrooms in Clay County, NC: $804](median-rent-by-bedrooms-clay-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clay-county-nc>
+- [Median Rent by Number of Bedrooms in Clay County, WV: $651](median-rent-by-bedrooms-clay-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clay-county-wv>
+- [Median Rent by Number of Bedrooms in Clayton County, GA: $1,433](median-rent-by-bedrooms-clayton-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clayton-county-ga>
+- [Median Rent by Number of Bedrooms in Clayton, NC: $1,661](median-rent-by-bedrooms-clayton-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clayton-nc>
+- [Median Rent by Number of Bedrooms in Clearwater County, MN: $742](median-rent-by-bedrooms-clearwater-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clearwater-county-mn>
+- [Median Rent by Number of Bedrooms in Clemmons, NC: $1,269](median-rent-by-bedrooms-clemmons-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clemmons-nc>
+- [Median Rent by Number of Bedrooms in Cleveland Heights, OH: $1,216](median-rent-by-bedrooms-cleveland-heights-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cleveland-heights-oh>
+- [Median Rent by Number of Bedrooms in Clifton, CO: $1,107](median-rent-by-bedrooms-clifton-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clifton-co>
+- [Median Rent by Number of Bedrooms in Clinton County, KY: $617](median-rent-by-bedrooms-clinton-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clinton-county-ky>
+- [Median Rent by Number of Bedrooms in Clinton County, NY: $1,003](median-rent-by-bedrooms-clinton-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clinton-county-ny>
+- [Median Rent by Number of Bedrooms in Clinton, IA: $791](median-rent-by-bedrooms-clinton-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clinton-ia>
+- [Median Rent by Number of Bedrooms in Clinton, MS: $1,118](median-rent-by-bedrooms-clinton-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/clinton-ms>
+- [Median Rent by Number of Bedrooms in Cole County, MO: $834](median-rent-by-bedrooms-cole-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cole-county-mo>
+- [Median Rent by Number of Bedrooms in Colfax County, NM: $729](median-rent-by-bedrooms-colfax-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/colfax-county-nm>
+- [Median Rent by Number of Bedrooms in College Park, MD: $1,912](median-rent-by-bedrooms-college-park-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/college-park-md>
+- [Median Rent by Number of Bedrooms in Collier County, FL: $1,862](median-rent-by-bedrooms-collier-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/collier-county-fl>
+- [Median Rent by Number of Bedrooms in Colorado Springs, CO: $1,648](median-rent-by-bedrooms-colorado-springs-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/colorado-springs-co>
+- [Median Rent by Number of Bedrooms in Colquitt County, GA: $818](median-rent-by-bedrooms-colquitt-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/colquitt-county-ga>
+- [Median Rent by Number of Bedrooms in Columbia County, WI: $978](median-rent-by-bedrooms-columbia-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/columbia-county-wi>
+- [Median Rent by Number of Bedrooms in Columbia Heights, MN: $1,295](median-rent-by-bedrooms-columbia-heights-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/columbia-heights-mn>
+- [Median Rent by Number of Bedrooms in Columbia, TN: $1,197](median-rent-by-bedrooms-columbia-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/columbia-tn>
+- [Median Rent by Number of Bedrooms in Columbine, CO: $2,448](median-rent-by-bedrooms-columbine-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/columbine-co>
+- [Median Rent by Number of Bedrooms in Comal County, TX: $1,603](median-rent-by-bedrooms-comal-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/comal-county-tx>
+- [Median Rent by Number of Bedrooms in Concord, NH: $1,441](median-rent-by-bedrooms-concord-nh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/concord-nh>
+- [Median Rent by Number of Bedrooms in Conshohocken, PA: $2,147](median-rent-by-bedrooms-conshohocken-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/conshohocken-pa>
+- [Median Rent by Number of Bedrooms in Cook County, GA: $956](median-rent-by-bedrooms-cook-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cook-county-ga>
+- [Median Rent by Number of Bedrooms in Cooper County, MO: $782](median-rent-by-bedrooms-cooper-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cooper-county-mo>
+- [Median Rent by Number of Bedrooms in Coos Bay, OR: $1,034](median-rent-by-bedrooms-coos-bay-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/coos-bay-or>
+- [Median Rent by Number of Bedrooms in Coosa County, AL: $665](median-rent-by-bedrooms-coosa-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/coosa-county-al>
+- [Median Rent by Number of Bedrooms in Copiah County, MS: $766](median-rent-by-bedrooms-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/copiah-county-ms>
+- [Median Rent by Number of Bedrooms in Corinth, MS: $601](median-rent-by-bedrooms-corinth-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/corinth-ms>
+- [Median Rent by Number of Bedrooms in Corning, CA: $961](median-rent-by-bedrooms-corning-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/corning-ca>
+- [Median Rent by Number of Bedrooms in Corpus Christi, TX: $1,292](median-rent-by-bedrooms-corpus-christi-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/corpus-christi-tx>
+- [Median Rent by Number of Bedrooms in Cottage Grove, OR: $1,254](median-rent-by-bedrooms-cottage-grove-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cottage-grove-or>
+- [Median Rent by Number of Bedrooms in Cottage Grove, WI: $1,531](median-rent-by-bedrooms-cottage-grove-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cottage-grove-wi>
+- [Median Rent by Number of Bedrooms in Cottonwood County, MN: $817](median-rent-by-bedrooms-cottonwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cottonwood-county-mn>
+- [Median Rent by Number of Bedrooms in Coweta County, GA: $1,488](median-rent-by-bedrooms-coweta-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/coweta-county-ga>
+- [Median Rent by Number of Bedrooms in Cowley County, KS: $809](median-rent-by-bedrooms-cowley-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cowley-county-ks>
+- [Median Rent by Number of Bedrooms in Cowlitz County, WA: $1,206](median-rent-by-bedrooms-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cowlitz-county-wa>
+- [Median Rent by Number of Bedrooms in Craighead County, AR: $958](median-rent-by-bedrooms-craighead-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/craighead-county-ar>
+- [Median Rent by Number of Bedrooms in Cranston, RI: $1,375](median-rent-by-bedrooms-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cranston-ri>
+- [Median Rent by Number of Bedrooms in Crawford County, AR: $851](median-rent-by-bedrooms-crawford-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/crawford-county-ar>
+- [Median Rent by Number of Bedrooms in Crawford County, PA: $802](median-rent-by-bedrooms-crawford-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/crawford-county-pa>
+- [Median Rent by Number of Bedrooms in Creston, IA: $703](median-rent-by-bedrooms-creston-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/creston-ia>
+- [Median Rent by Number of Bedrooms in Creve Coeur, MO: $1,622](median-rent-by-bedrooms-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/creve-coeur-mo>
+- [Median Rent by Number of Bedrooms in Crittenden County, AR: $911](median-rent-by-bedrooms-crittenden-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/crittenden-county-ar>
+- [Median Rent by Number of Bedrooms in Crittenden County, KY: $714](median-rent-by-bedrooms-crittenden-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/crittenden-county-ky>
+- [Median Rent by Number of Bedrooms in Crook County, OR: $1,283](median-rent-by-bedrooms-crook-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/crook-county-or>
+- [Median Rent by Number of Bedrooms in Cross Lanes, WV: $949](median-rent-by-bedrooms-cross-lanes-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cross-lanes-wv>
+- [Median Rent by Number of Bedrooms in Crow Wing County, MN: $971](median-rent-by-bedrooms-crow-wing-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/crow-wing-county-mn>
+- [Median Rent by Number of Bedrooms in Cudahy, WI: $1,028](median-rent-by-bedrooms-cudahy-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cudahy-wi>
+- [Median Rent by Number of Bedrooms in Cullman County, AL: $908](median-rent-by-bedrooms-cullman-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cullman-county-al>
+- [Median Rent by Number of Bedrooms in Culpeper County, VA: $1,423](median-rent-by-bedrooms-culpeper-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/culpeper-county-va>
+- [Median Rent by Number of Bedrooms in Cumberland County, PA: $1,249](median-rent-by-bedrooms-cumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cumberland-county-pa>
+- [Median Rent by Number of Bedrooms in Cupertino, CA: over $3,500](median-rent-by-bedrooms-cupertino-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/cupertino-ca>
+- [Median Rent by Number of Bedrooms in Curry County, NM: $1,024](median-rent-by-bedrooms-curry-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/curry-county-nm>
+- [Median Rent by Number of Bedrooms in Dade County, MO: $683](median-rent-by-bedrooms-dade-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dade-county-mo>
+- [Median Rent by Number of Bedrooms in Dakota County, NE: $1,069](median-rent-by-bedrooms-dakota-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dakota-county-ne>
+- [Median Rent by Number of Bedrooms in Dale City, VA: $1,876](median-rent-by-bedrooms-dale-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dale-city-va>
+- [Median Rent by Number of Bedrooms in Dale County, AL: $889](median-rent-by-bedrooms-dale-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dale-county-al>
+- [Median Rent by Number of Bedrooms in Dallas County, AR: $627](median-rent-by-bedrooms-dallas-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dallas-county-ar>
+- [Median Rent by Number of Bedrooms in Dallas County, IA: $1,311](median-rent-by-bedrooms-dallas-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dallas-county-ia>
+- [Median Rent by Number of Bedrooms in Dallas, OR: $1,209](median-rent-by-bedrooms-dallas-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dallas-or>
+- [Median Rent by Number of Bedrooms in Danbury, CT: $1,846](median-rent-by-bedrooms-danbury-ct.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/danbury-ct>
+- [Median Rent by Number of Bedrooms in Danville, CA: over $3,500](median-rent-by-bedrooms-danville-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/danville-ca>
+- [Median Rent by Number of Bedrooms in Davie County, NC: $867](median-rent-by-bedrooms-davie-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/davie-county-nc>
+- [Median Rent by Number of Bedrooms in Davie, FL: $2,066](median-rent-by-bedrooms-davie-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/davie-fl>
+- [Median Rent by Number of Bedrooms in Davis County, IA: $868](median-rent-by-bedrooms-davis-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/davis-county-ia>
+- [Median Rent by Number of Bedrooms in Davis County, UT: $1,621](median-rent-by-bedrooms-davis-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/davis-county-ut>
+- [Median Rent by Number of Bedrooms in Davison County, SD: $847](median-rent-by-bedrooms-davison-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/davison-county-sd>
+- [Median Rent by Number of Bedrooms in Dawes County, NE: $900](median-rent-by-bedrooms-dawes-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dawes-county-ne>
+- [Median Rent by Number of Bedrooms in Dawson County, NE: $925](median-rent-by-bedrooms-dawson-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dawson-county-ne>
+- [Median Rent by Number of Bedrooms in Dawson County, TX: $777](median-rent-by-bedrooms-dawson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dawson-county-tx>
+- [Median Rent by Number of Bedrooms in Dayton, KY: $1,137](median-rent-by-bedrooms-dayton-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dayton-ky>
+- [Median Rent by Number of Bedrooms in Daytona Beach, FL: $1,328](median-rent-by-bedrooms-daytona-beach-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/daytona-beach-fl>
+- [Median Rent by Number of Bedrooms in Dearborn Heights, MI: $1,331](median-rent-by-bedrooms-dearborn-heights-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dearborn-heights-mi>
+- [Median Rent by Number of Bedrooms in Dearborn, MI: $1,327](median-rent-by-bedrooms-dearborn-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dearborn-mi>
+- [Median Rent by Number of Bedrooms in Decatur County, TN: $757](median-rent-by-bedrooms-decatur-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/decatur-county-tn>
+- [Median Rent by Number of Bedrooms in Decorah, IA: $853](median-rent-by-bedrooms-decorah-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/decorah-ia>
+- [Median Rent by Number of Bedrooms in DeKalb County, IN: $861](median-rent-by-bedrooms-dekalb-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dekalb-county-in>
+- [Median Rent by Number of Bedrooms in Delaware County, IN: $906](median-rent-by-bedrooms-delaware-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/delaware-county-in>
+- [Median Rent by Number of Bedrooms in Delaware County, NY: $880](median-rent-by-bedrooms-delaware-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/delaware-county-ny>
+- [Median Rent by Number of Bedrooms in Delaware, OH: $1,286](median-rent-by-bedrooms-delaware-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/delaware-oh>
+- [Median Rent by Number of Bedrooms in Delta, CO: $990](median-rent-by-bedrooms-delta-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/delta-co>
+- [Median Rent by Number of Bedrooms in Deming, NM: $586](median-rent-by-bedrooms-deming-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/deming-nm>
+- [Median Rent by Number of Bedrooms in Dent County, MO: $660](median-rent-by-bedrooms-dent-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dent-county-mo>
+- [Median Rent by Number of Bedrooms in Denton, TX: $1,420](median-rent-by-bedrooms-denton-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/denton-tx>
+- [Median Rent by Number of Bedrooms in Dentsville, SC: $1,250](median-rent-by-bedrooms-dentsville-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dentsville-sc>
+- [Median Rent by Number of Bedrooms in Denver, CO: $1,831](median-rent-by-bedrooms-denver-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/denver-co>
+- [Median Rent by Number of Bedrooms in Derby, KS: $1,136](median-rent-by-bedrooms-derby-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/derby-ks>
+- [Median Rent by Number of Bedrooms in Des Moines, IA: $1,090](median-rent-by-bedrooms-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/des-moines-ia>
+- [Median Rent by Number of Bedrooms in Des Moines, WA: $1,799](median-rent-by-bedrooms-des-moines-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/des-moines-wa>
+- [Median Rent by Number of Bedrooms in Destrehan, LA: $1,257](median-rent-by-bedrooms-destrehan-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/destrehan-la>
+- [Median Rent by Number of Bedrooms in Detroit, MI: $1,074](median-rent-by-bedrooms-detroit-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/detroit-mi>
+- [Median Rent by Number of Bedrooms in Dickinson, ND: $957](median-rent-by-bedrooms-dickinson-nd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dickinson-nd>
+- [Median Rent by Number of Bedrooms in Dickson, TN: $1,063](median-rent-by-bedrooms-dickson-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dickson-tn>
+- [Median Rent by Number of Bedrooms in Dillon County, SC: $679](median-rent-by-bedrooms-dillon-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dillon-county-sc>
+- [Median Rent by Number of Bedrooms in Dimmit County, TX: $823](median-rent-by-bedrooms-dimmit-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dimmit-county-tx>
+- [Median Rent by Number of Bedrooms in Dinwiddie County, VA: $1,224](median-rent-by-bedrooms-dinwiddie-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dinwiddie-county-va>
+- [Median Rent by Number of Bedrooms in District of Columbia, DC: $1,954](median-rent-by-bedrooms-district-of-columbia-dc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/district-of-columbia-dc>
+- [Median Rent by Number of Bedrooms in Dixon County, NE: $689](median-rent-by-bedrooms-dixon-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dixon-county-ne>
+- [Median Rent by Number of Bedrooms in Doctor Phillips, FL: $2,393](median-rent-by-bedrooms-doctor-phillips-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/doctor-phillips-fl>
+- [Median Rent by Number of Bedrooms in Dodge County, GA: $723](median-rent-by-bedrooms-dodge-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dodge-county-ga>
+- [Median Rent by Number of Bedrooms in Dodge County, MN: $1,020](median-rent-by-bedrooms-dodge-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dodge-county-mn>
+- [Median Rent by Number of Bedrooms in Dodge County, NE: $1,060](median-rent-by-bedrooms-dodge-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dodge-county-ne>
+- [Median Rent by Number of Bedrooms in Doña Ana County, NM: $934](median-rent-by-bedrooms-dona-ana-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dona-ana-county-nm>
+- [Median Rent by Number of Bedrooms in Donaldsonville, LA: $827](median-rent-by-bedrooms-donaldsonville-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/donaldsonville-la>
+- [Median Rent by Number of Bedrooms in Dougherty County, GA: $935](median-rent-by-bedrooms-dougherty-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dougherty-county-ga>
+- [Median Rent by Number of Bedrooms in Douglas County, CO: $2,193](median-rent-by-bedrooms-douglas-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/douglas-county-co>
+- [Median Rent by Number of Bedrooms in Douglas County, IL: $848](median-rent-by-bedrooms-douglas-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/douglas-county-il>
+- [Median Rent by Number of Bedrooms in Douglas County, MO: $700](median-rent-by-bedrooms-douglas-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/douglas-county-mo>
+- [Median Rent by Number of Bedrooms in Douglas County, OR: $1,055](median-rent-by-bedrooms-douglas-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/douglas-county-or>
+- [Median Rent by Number of Bedrooms in Douglas County, WA: $1,305](median-rent-by-bedrooms-douglas-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/douglas-county-wa>
+- [Median Rent by Number of Bedrooms in Douglas County, WI: $909](median-rent-by-bedrooms-douglas-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/douglas-county-wi>
+- [Median Rent by Number of Bedrooms in Downers Grove, IL: $1,656](median-rent-by-bedrooms-downers-grove-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/downers-grove-il>
+- [Median Rent by Number of Bedrooms in Doylestown, PA: $1,791](median-rent-by-bedrooms-doylestown-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/doylestown-pa>
+- [Median Rent by Number of Bedrooms in Dunbar, WV: $935](median-rent-by-bedrooms-dunbar-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dunbar-wv>
+- [Median Rent by Number of Bedrooms in Dunmore, PA: $928](median-rent-by-bedrooms-dunmore-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dunmore-pa>
+- [Median Rent by Number of Bedrooms in DuPage County, IL: $1,688](median-rent-by-bedrooms-dupage-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dupage-county-il>
+- [Median Rent by Number of Bedrooms in Duquesne, PA: $739](median-rent-by-bedrooms-duquesne-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/duquesne-pa>
+- [Median Rent by Number of Bedrooms in Durango, CO: $1,636](median-rent-by-bedrooms-durango-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/durango-co>
+- [Median Rent by Number of Bedrooms in Durant, OK: $953](median-rent-by-bedrooms-durant-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/durant-ok>
+- [Median Rent by Number of Bedrooms in Durham, NC: $1,508](median-rent-by-bedrooms-durham-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/durham-nc>
+- [Median Rent by Number of Bedrooms in Dyersburg, TN: $782](median-rent-by-bedrooms-dyersburg-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/dyersburg-tn>
+- [Median Rent by Number of Bedrooms in Eagle Mountain, UT: $2,020](median-rent-by-bedrooms-eagle-mountain-ut.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/eagle-mountain-ut>
+- [Median Rent by Number of Bedrooms in East Feliciana Parish, LA: $911](median-rent-by-bedrooms-east-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/east-feliciana-parish-la>
+- [Median Rent by Number of Bedrooms in East Grand Forks, MN: $888](median-rent-by-bedrooms-east-grand-forks-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/east-grand-forks-mn>
+- [Median Rent by Number of Bedrooms in East Hartford, CT: $1,225](median-rent-by-bedrooms-east-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/east-hartford-ct>
+- [Median Rent by Number of Bedrooms in East Los Angeles, CA: $1,494](median-rent-by-bedrooms-east-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/east-los-angeles-ca>
+- [Median Rent by Number of Bedrooms in East Providence, RI: $1,288](median-rent-by-bedrooms-east-providence-ri.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/east-providence-ri>
+- [Median Rent by Number of Bedrooms in Eastland County, TX: $866](median-rent-by-bedrooms-eastland-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/eastland-county-tx>
+- [Median Rent by Number of Bedrooms in Eastman, GA: $770](median-rent-by-bedrooms-eastman-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/eastman-ga>
+- [Median Rent by Number of Bedrooms in Easton, MD: $1,197](median-rent-by-bedrooms-easton-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/easton-md>
+- [Median Rent by Number of Bedrooms in Eastpointe, MI: $1,325](median-rent-by-bedrooms-eastpointe-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/eastpointe-mi>
+- [Median Rent by Number of Bedrooms in Eaton County, MI: $1,092](median-rent-by-bedrooms-eaton-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/eaton-county-mi>
+- [Median Rent by Number of Bedrooms in Ecorse, MI: $840](median-rent-by-bedrooms-ecorse-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ecorse-mi>
+- [Median Rent by Number of Bedrooms in Eddy County, NM: $1,245](median-rent-by-bedrooms-eddy-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/eddy-county-nm>
+- [Median Rent by Number of Bedrooms in Edgewood, MD: $1,375](median-rent-by-bedrooms-edgewood-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/edgewood-md>
+- [Median Rent by Number of Bedrooms in Edina, MN: $1,844](median-rent-by-bedrooms-edina-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/edina-mn>
+- [Median Rent by Number of Bedrooms in Edmonson County, KY: $778](median-rent-by-bedrooms-edmonson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/edmonson-county-ky>
+- [Median Rent by Number of Bedrooms in Effingham County, GA: $1,147](median-rent-by-bedrooms-effingham-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/effingham-county-ga>
+- [Median Rent by Number of Bedrooms in El Centro, CA: $1,052](median-rent-by-bedrooms-el-centro-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/el-centro-ca>
+- [Median Rent by Number of Bedrooms in El Paso County, TX: $1,079](median-rent-by-bedrooms-el-paso-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/el-paso-county-tx>
+- [Median Rent by Number of Bedrooms in El Paso, TX: $1,073](median-rent-by-bedrooms-el-paso-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/el-paso-tx>
+- [Median Rent by Number of Bedrooms in Elbert County, GA: $844](median-rent-by-bedrooms-elbert-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elbert-county-ga>
+- [Median Rent by Number of Bedrooms in Eldersburg, MD: $1,705](median-rent-by-bedrooms-eldersburg-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/eldersburg-md>
+- [Median Rent by Number of Bedrooms in Elizabeth, NJ: $1,523](median-rent-by-bedrooms-elizabeth-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elizabeth-nj>
+- [Median Rent by Number of Bedrooms in Elk County, PA: $719](median-rent-by-bedrooms-elk-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elk-county-pa>
+- [Median Rent by Number of Bedrooms in Elkhart, IN: $998](median-rent-by-bedrooms-elkhart-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elkhart-in>
+- [Median Rent by Number of Bedrooms in Elkins, WV: $903](median-rent-by-bedrooms-elkins-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elkins-wv>
+- [Median Rent by Number of Bedrooms in Elkridge, MD: $2,295](median-rent-by-bedrooms-elkridge-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elkridge-md>
+- [Median Rent by Number of Bedrooms in Elmont, NY: $2,209](median-rent-by-bedrooms-elmont-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elmont-ny>
+- [Median Rent by Number of Bedrooms in Elmore County, AL: $1,071](median-rent-by-bedrooms-elmore-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elmore-county-al>
+- [Median Rent by Number of Bedrooms in Elmwood Park, NJ: $2,074](median-rent-by-bedrooms-elmwood-park-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elmwood-park-nj>
+- [Median Rent by Number of Bedrooms in Elyria, OH: $906](median-rent-by-bedrooms-elyria-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/elyria-oh>
+- [Median Rent by Number of Bedrooms in Emmett, ID: $1,042](median-rent-by-bedrooms-emmett-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/emmett-id>
+- [Median Rent by Number of Bedrooms in Englewood, NJ: $1,977](median-rent-by-bedrooms-englewood-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/englewood-nj>
+- [Median Rent by Number of Bedrooms in Ephrata, WA: $1,106](median-rent-by-bedrooms-ephrata-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ephrata-wa>
+- [Median Rent by Number of Bedrooms in Escambia County, FL: $1,321](median-rent-by-bedrooms-escambia-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/escambia-county-fl>
+- [Median Rent by Number of Bedrooms in Essex Junction, VT: $1,544](median-rent-by-bedrooms-essex-junction-vt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/essex-junction-vt>
+- [Median Rent by Number of Bedrooms in Evans, CO: $1,582](median-rent-by-bedrooms-evans-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/evans-co>
+- [Median Rent by Number of Bedrooms in Evans, GA: $1,617](median-rent-by-bedrooms-evans-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/evans-ga>
+- [Median Rent by Number of Bedrooms in Evanston, WY: $805](median-rent-by-bedrooms-evanston-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/evanston-wy>
+- [Median Rent by Number of Bedrooms in Fair Lawn, NJ: $1,917](median-rent-by-bedrooms-fair-lawn-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fair-lawn-nj>
+- [Median Rent by Number of Bedrooms in Fair Oaks, VA: $2,275](median-rent-by-bedrooms-fair-oaks-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fair-oaks-va>
+- [Median Rent by Number of Bedrooms in Fairbanks, AK: $1,496](median-rent-by-bedrooms-fairbanks-ak.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fairbanks-ak>
+- [Median Rent by Number of Bedrooms in Fairland, MD: $1,894](median-rent-by-bedrooms-fairland-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fairland-md>
+- [Median Rent by Number of Bedrooms in Fairmont, MN: $738](median-rent-by-bedrooms-fairmont-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fairmont-mn>
+- [Median Rent by Number of Bedrooms in Fairmont, WV: $916](median-rent-by-bedrooms-fairmont-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fairmont-wv>
+- [Median Rent by Number of Bedrooms in Fall River, MA: $1,155](median-rent-by-bedrooms-fall-river-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fall-river-ma>
+- [Median Rent by Number of Bedrooms in Fallon, NV: $1,230](median-rent-by-bedrooms-fallon-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fallon-nv>
+- [Median Rent by Number of Bedrooms in Faribault County, MN: $799](median-rent-by-bedrooms-faribault-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/faribault-county-mn>
+- [Median Rent by Number of Bedrooms in Farmington, ME: $871](median-rent-by-bedrooms-farmington-me.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/farmington-me>
+- [Median Rent by Number of Bedrooms in Farmington, MO: $855](median-rent-by-bedrooms-farmington-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/farmington-mo>
+- [Median Rent by Number of Bedrooms in Farmington, UT: $1,769](median-rent-by-bedrooms-farmington-ut.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/farmington-ut>
+- [Median Rent by Number of Bedrooms in Farragut, TN: $1,966](median-rent-by-bedrooms-farragut-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/farragut-tn>
+- [Median Rent by Number of Bedrooms in Faulkner County, AR: $1,005](median-rent-by-bedrooms-faulkner-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/faulkner-county-ar>
+- [Median Rent by Number of Bedrooms in Fayette County, IA: $881](median-rent-by-bedrooms-fayette-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fayette-county-ia>
+- [Median Rent by Number of Bedrooms in Fayette County, IN: $791](median-rent-by-bedrooms-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fayette-county-in>
+- [Median Rent by Number of Bedrooms in Fayette County, TN: $902](median-rent-by-bedrooms-fayette-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fayette-county-tn>
+- [Median Rent by Number of Bedrooms in Fayetteville, GA: $1,720](median-rent-by-bedrooms-fayetteville-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fayetteville-ga>
+- [Median Rent by Number of Bedrooms in Fayetteville, NC: $1,250](median-rent-by-bedrooms-fayetteville-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fayetteville-nc>
+- [Median Rent by Number of Bedrooms in Fentress County, TN: $709](median-rent-by-bedrooms-fentress-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fentress-county-tn>
+- [Median Rent by Number of Bedrooms in Fergus Falls, MN: $911](median-rent-by-bedrooms-fergus-falls-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fergus-falls-mn>
+- [Median Rent by Number of Bedrooms in Ferguson, MO: $1,119](median-rent-by-bedrooms-ferguson-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ferguson-mo>
+- [Median Rent by Number of Bedrooms in Findlay, OH: $975](median-rent-by-bedrooms-findlay-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/findlay-oh>
+- [Median Rent by Number of Bedrooms in Finney County, KS: $1,048](median-rent-by-bedrooms-finney-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/finney-county-ks>
+- [Median Rent by Number of Bedrooms in Firestone, CO: $2,009](median-rent-by-bedrooms-firestone-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/firestone-co>
+- [Median Rent by Number of Bedrooms in Fitchburg, WI: $1,373](median-rent-by-bedrooms-fitchburg-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fitchburg-wi>
+- [Median Rent by Number of Bedrooms in Fleming County, KY: $715](median-rent-by-bedrooms-fleming-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fleming-county-ky>
+- [Median Rent by Number of Bedrooms in Florence County, SC: $954](median-rent-by-bedrooms-florence-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/florence-county-sc>
+- [Median Rent by Number of Bedrooms in Florence, KY: $1,329](median-rent-by-bedrooms-florence-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/florence-ky>
+- [Median Rent by Number of Bedrooms in Florissant, MO: $1,288](median-rent-by-bedrooms-florissant-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/florissant-mo>
+- [Median Rent by Number of Bedrooms in Flower Mound, TX: $2,231](median-rent-by-bedrooms-flower-mound-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/flower-mound-tx>
+- [Median Rent by Number of Bedrooms in Floyd County, IN: $1,036](median-rent-by-bedrooms-floyd-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/floyd-county-in>
+- [Median Rent by Number of Bedrooms in Foley, AL: $1,242](median-rent-by-bedrooms-foley-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/foley-al>
+- [Median Rent by Number of Bedrooms in Forest City, NC: $813](median-rent-by-bedrooms-forest-city-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/forest-city-nc>
+- [Median Rent by Number of Bedrooms in Forest Grove, OR: $1,460](median-rent-by-bedrooms-forest-grove-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/forest-grove-or>
+- [Median Rent by Number of Bedrooms in Forest Lake, MN: $1,421](median-rent-by-bedrooms-forest-lake-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/forest-lake-mn>
+- [Median Rent by Number of Bedrooms in Fort Collins, CO: $1,690](median-rent-by-bedrooms-fort-collins-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-collins-co>
+- [Median Rent by Number of Bedrooms in Fort Meade, MD: $2,435](median-rent-by-bedrooms-fort-meade-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-meade-md>
+- [Median Rent by Number of Bedrooms in Fort Mill, SC: $1,503](median-rent-by-bedrooms-fort-mill-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-mill-sc>
+- [Median Rent by Number of Bedrooms in Fort Mitchell, KY: $1,039](median-rent-by-bedrooms-fort-mitchell-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-mitchell-ky>
+- [Median Rent by Number of Bedrooms in Fort Payne, AL: $679](median-rent-by-bedrooms-fort-payne-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-payne-al>
+- [Median Rent by Number of Bedrooms in Fort Pierce North, FL: $921](median-rent-by-bedrooms-fort-pierce-north-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-pierce-north-fl>
+- [Median Rent by Number of Bedrooms in Fort Thomas, KY: $1,126](median-rent-by-bedrooms-fort-thomas-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-thomas-ky>
+- [Median Rent by Number of Bedrooms in Fort Worth, TX: $1,509](median-rent-by-bedrooms-fort-worth-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fort-worth-tx>
+- [Median Rent by Number of Bedrooms in Four Corners, OR: $1,416](median-rent-by-bedrooms-four-corners-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/four-corners-or>
+- [Median Rent by Number of Bedrooms in Four Square Mile, CO: $1,833](median-rent-by-bedrooms-four-square-mile-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/four-square-mile-co>
+- [Median Rent by Number of Bedrooms in Franconia, VA: $2,605](median-rent-by-bedrooms-franconia-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franconia-va>
+- [Median Rent by Number of Bedrooms in Franklin city, VA: $988](median-rent-by-bedrooms-franklin-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-city-va>
+- [Median Rent by Number of Bedrooms in Franklin County, AL: $676](median-rent-by-bedrooms-franklin-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-county-al>
+- [Median Rent by Number of Bedrooms in Franklin County, MO: $893](median-rent-by-bedrooms-franklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-county-mo>
+- [Median Rent by Number of Bedrooms in Franklin County, NC: $1,083](median-rent-by-bedrooms-franklin-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-county-nc>
+- [Median Rent by Number of Bedrooms in Franklin County, OH: $1,302](median-rent-by-bedrooms-franklin-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-county-oh>
+- [Median Rent by Number of Bedrooms in Franklin, IN: $1,186](median-rent-by-bedrooms-franklin-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-in>
+- [Median Rent by Number of Bedrooms in Franklin Parish, LA: $721](median-rent-by-bedrooms-franklin-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-parish-la>
+- [Median Rent by Number of Bedrooms in Franklin, WI: $1,458](median-rent-by-bedrooms-franklin-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/franklin-wi>
+- [Median Rent by Number of Bedrooms in Frederick County, VA: $1,507](median-rent-by-bedrooms-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/frederick-county-va>
+- [Median Rent by Number of Bedrooms in Frederick, MD: $1,764](median-rent-by-bedrooms-frederick-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/frederick-md>
+- [Median Rent by Number of Bedrooms in Fredericksburg city, VA: $1,619](median-rent-by-bedrooms-fredericksburg-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fredericksburg-city-va>
+- [Median Rent by Number of Bedrooms in Freeborn County, MN: $849](median-rent-by-bedrooms-freeborn-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/freeborn-county-mn>
+- [Median Rent by Number of Bedrooms in Fremont, NE: $1,080](median-rent-by-bedrooms-fremont-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fremont-ne>
+- [Median Rent by Number of Bedrooms in Fresno, TX: $2,028](median-rent-by-bedrooms-fresno-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fresno-tx>
+- [Median Rent by Number of Bedrooms in Friendship Heights Village, MD: $2,289](median-rent-by-bedrooms-friendship-heights-village-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/friendship-heights-village-md>
+- [Median Rent by Number of Bedrooms in Frio County, TX: $1,016](median-rent-by-bedrooms-frio-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/frio-county-tx>
+- [Median Rent by Number of Bedrooms in Fruita, CO: $1,472](median-rent-by-bedrooms-fruita-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fruita-co>
+- [Median Rent by Number of Bedrooms in Fulton County, GA: $1,732](median-rent-by-bedrooms-fulton-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fulton-county-ga>
+- [Median Rent by Number of Bedrooms in Fulton County, IN: $839](median-rent-by-bedrooms-fulton-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fulton-county-in>
+- [Median Rent by Number of Bedrooms in Fulton County, KY: $570](median-rent-by-bedrooms-fulton-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fulton-county-ky>
+- [Median Rent by Number of Bedrooms in Fulton County, NY: $912](median-rent-by-bedrooms-fulton-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fulton-county-ny>
+- [Median Rent by Number of Bedrooms in Fuquay-Varina, NC: $1,720](median-rent-by-bedrooms-fuquay-varina-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/fuquay-varina-nc>
+- [Median Rent by Number of Bedrooms in Gadsden County, FL: $851](median-rent-by-bedrooms-gadsden-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gadsden-county-fl>
+- [Median Rent by Number of Bedrooms in Gahanna, OH: $1,466](median-rent-by-bedrooms-gahanna-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gahanna-oh>
+- [Median Rent by Number of Bedrooms in Gaines County, TX: $789](median-rent-by-bedrooms-gaines-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gaines-county-tx>
+- [Median Rent by Number of Bedrooms in Gainesville, GA: $1,299](median-rent-by-bedrooms-gainesville-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gainesville-ga>
+- [Median Rent by Number of Bedrooms in Galax city, VA: $743](median-rent-by-bedrooms-galax-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/galax-city-va>
+- [Median Rent by Number of Bedrooms in Gallatin County, KY: $832](median-rent-by-bedrooms-gallatin-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gallatin-county-ky>
+- [Median Rent by Number of Bedrooms in Gallup, NM: $927](median-rent-by-bedrooms-gallup-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gallup-nm>
+- [Median Rent by Number of Bedrooms in Gardendale, AL: $1,299](median-rent-by-bedrooms-gardendale-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gardendale-al>
+- [Median Rent by Number of Bedrooms in Gardner, MA: $1,109](median-rent-by-bedrooms-gardner-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gardner-ma>
+- [Median Rent by Number of Bedrooms in Garland, TX: $1,641](median-rent-by-bedrooms-garland-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/garland-tx>
+- [Median Rent by Number of Bedrooms in Gastonia, NC: $1,204](median-rent-by-bedrooms-gastonia-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gastonia-nc>
+- [Median Rent by Number of Bedrooms in Gentry County, MO: $636](median-rent-by-bedrooms-gentry-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gentry-county-mo>
+- [Median Rent by Number of Bedrooms in Germantown, MD: $2,040](median-rent-by-bedrooms-germantown-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/germantown-md>
+- [Median Rent by Number of Bedrooms in Germantown, TN: $1,816](median-rent-by-bedrooms-germantown-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/germantown-tn>
+- [Median Rent by Number of Bedrooms in Gibson County, TN: $819](median-rent-by-bedrooms-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gibson-county-tn>
+- [Median Rent by Number of Bedrooms in Gila County, AZ: $1,030](median-rent-by-bedrooms-gila-county-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gila-county-az>
+- [Median Rent by Number of Bedrooms in Gilbert, AZ: $2,110](median-rent-by-bedrooms-gilbert-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gilbert-az>
+- [Median Rent by Number of Bedrooms in Giles County, TN: $862](median-rent-by-bedrooms-giles-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/giles-county-tn>
+- [Median Rent by Number of Bedrooms in Gilmer County, WV: $750](median-rent-by-bedrooms-gilmer-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gilmer-county-wv>
+- [Median Rent by Number of Bedrooms in Glades County, FL: $886](median-rent-by-bedrooms-glades-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/glades-county-fl>
+- [Median Rent by Number of Bedrooms in Glassboro, NJ: $1,687](median-rent-by-bedrooms-glassboro-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/glassboro-nj>
+- [Median Rent by Number of Bedrooms in Glendale, AZ: $1,528](median-rent-by-bedrooms-glendale-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/glendale-az>
+- [Median Rent by Number of Bedrooms in Gloucester County, VA: $1,096](median-rent-by-bedrooms-gloucester-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gloucester-county-va>
+- [Median Rent by Number of Bedrooms in Gloucester, MA: $1,411](median-rent-by-bedrooms-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gloucester-ma>
+- [Median Rent by Number of Bedrooms in Golden, CO: $1,953](median-rent-by-bedrooms-golden-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/golden-co>
+- [Median Rent by Number of Bedrooms in Gonzales County, TX: $840](median-rent-by-bedrooms-gonzales-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gonzales-county-tx>
+- [Median Rent by Number of Bedrooms in Gonzales, TX: $751](median-rent-by-bedrooms-gonzales-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gonzales-tx>
+- [Median Rent by Number of Bedrooms in Gooding County, ID: $880](median-rent-by-bedrooms-gooding-county-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gooding-county-id>
+- [Median Rent by Number of Bedrooms in Goose Creek, SC: $1,690](median-rent-by-bedrooms-goose-creek-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/goose-creek-sc>
+- [Median Rent by Number of Bedrooms in Goshen, IN: $1,093](median-rent-by-bedrooms-goshen-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/goshen-in>
+- [Median Rent by Number of Bedrooms in Grady County, OK: $883](median-rent-by-bedrooms-grady-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grady-county-ok>
+- [Median Rent by Number of Bedrooms in Grafton County, NH: $1,301](median-rent-by-bedrooms-grafton-county-nh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grafton-county-nh>
+- [Median Rent by Number of Bedrooms in Grain Valley, MO: $1,398](median-rent-by-bedrooms-grain-valley-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grain-valley-mo>
+- [Median Rent by Number of Bedrooms in Grand Prairie, TX: $1,629](median-rent-by-bedrooms-grand-prairie-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grand-prairie-tx>
+- [Median Rent by Number of Bedrooms in Grand Traverse County, MI: $1,288](median-rent-by-bedrooms-grand-traverse-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grand-traverse-county-mi>
+- [Median Rent by Number of Bedrooms in Grandview Heights, OH: $1,750](median-rent-by-bedrooms-grandview-heights-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grandview-heights-oh>
+- [Median Rent by Number of Bedrooms in Grandview, WA: $1,107](median-rent-by-bedrooms-grandview-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grandview-wa>
+- [Median Rent by Number of Bedrooms in Grant County, KS: $718](median-rent-by-bedrooms-grant-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grant-county-ks>
+- [Median Rent by Number of Bedrooms in Grant County, MN: $797](median-rent-by-bedrooms-grant-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grant-county-mn>
+- [Median Rent by Number of Bedrooms in Grants, NM: $783](median-rent-by-bedrooms-grants-nm.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grants-nm>
+- [Median Rent by Number of Bedrooms in Grants Pass, OR: $1,217](median-rent-by-bedrooms-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grants-pass-or>
+- [Median Rent by Number of Bedrooms in Gratiot County, MI: $834](median-rent-by-bedrooms-gratiot-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gratiot-county-mi>
+- [Median Rent by Number of Bedrooms in Graves County, KY: $775](median-rent-by-bedrooms-graves-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/graves-county-ky>
+- [Median Rent by Number of Bedrooms in Grayson County, TX: $1,310](median-rent-by-bedrooms-grayson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grayson-county-tx>
+- [Median Rent by Number of Bedrooms in Green Bay, WI: $932](median-rent-by-bedrooms-green-bay-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/green-bay-wi>
+- [Median Rent by Number of Bedrooms in Green, OH: $1,228](median-rent-by-bedrooms-green-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/green-oh>
+- [Median Rent by Number of Bedrooms in Green Valley, AZ: $1,171](median-rent-by-bedrooms-green-valley-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/green-valley-az>
+- [Median Rent by Number of Bedrooms in Greenbelt, MD: $1,848](median-rent-by-bedrooms-greenbelt-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greenbelt-md>
+- [Median Rent by Number of Bedrooms in Greene County, AR: $904](median-rent-by-bedrooms-greene-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greene-county-ar>
+- [Median Rent by Number of Bedrooms in Greene County, GA: $924](median-rent-by-bedrooms-greene-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greene-county-ga>
+- [Median Rent by Number of Bedrooms in Greene County, IL: $754](median-rent-by-bedrooms-greene-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greene-county-il>
+- [Median Rent by Number of Bedrooms in Greene County, MO: $989](median-rent-by-bedrooms-greene-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greene-county-mo>
+- [Median Rent by Number of Bedrooms in Greene County, TN: $737](median-rent-by-bedrooms-greene-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greene-county-tn>
+- [Median Rent by Number of Bedrooms in Greeneville, TN: $650](median-rent-by-bedrooms-greeneville-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greeneville-tn>
+- [Median Rent by Number of Bedrooms in Greenfield, MA: $1,107](median-rent-by-bedrooms-greenfield-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greenfield-ma>
+- [Median Rent by Number of Bedrooms in Greenville, AL: $730](median-rent-by-bedrooms-greenville-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greenville-al>
+- [Median Rent by Number of Bedrooms in Greenville, MS: $872](median-rent-by-bedrooms-greenville-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greenville-ms>
+- [Median Rent by Number of Bedrooms in Greenwood County, KS: $715](median-rent-by-bedrooms-greenwood-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greenwood-county-ks>
+- [Median Rent by Number of Bedrooms in Greenwood County, SC: $898](median-rent-by-bedrooms-greenwood-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/greenwood-county-sc>
+- [Median Rent by Number of Bedrooms in Gregg County, TX: $1,102](median-rent-by-bedrooms-gregg-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gregg-county-tx>
+- [Median Rent by Number of Bedrooms in Grenada County, MS: $807](median-rent-by-bedrooms-grenada-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grenada-county-ms>
+- [Median Rent by Number of Bedrooms in Gretna, LA: $1,060](median-rent-by-bedrooms-gretna-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gretna-la>
+- [Median Rent by Number of Bedrooms in Griffith, IN: $1,235](median-rent-by-bedrooms-griffith-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/griffith-in>
+- [Median Rent by Number of Bedrooms in Grosse Pointe Park, MI: $1,379](median-rent-by-bedrooms-grosse-pointe-park-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grosse-pointe-park-mi>
+- [Median Rent by Number of Bedrooms in Grove City, OH: $1,331](median-rent-by-bedrooms-grove-city-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grove-city-oh>
+- [Median Rent by Number of Bedrooms in Grundy County, IL: $1,177](median-rent-by-bedrooms-grundy-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grundy-county-il>
+- [Median Rent by Number of Bedrooms in Grundy County, TN: $636](median-rent-by-bedrooms-grundy-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/grundy-county-tn>
+- [Median Rent by Number of Bedrooms in Gulfport, MS: $1,086](median-rent-by-bedrooms-gulfport-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gulfport-ms>
+- [Median Rent by Number of Bedrooms in Gunnison County, CO: $1,252](median-rent-by-bedrooms-gunnison-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gunnison-county-co>
+- [Median Rent by Number of Bedrooms in Gwinnett County, GA: $1,810](median-rent-by-bedrooms-gwinnett-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/gwinnett-county-ga>
+- [Median Rent by Number of Bedrooms in Halifax County, NC: $813](median-rent-by-bedrooms-halifax-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/halifax-county-nc>
+- [Median Rent by Number of Bedrooms in Halifax County, VA: $790](median-rent-by-bedrooms-halifax-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/halifax-county-va>
+- [Median Rent by Number of Bedrooms in Hall County, GA: $1,341](median-rent-by-bedrooms-hall-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hall-county-ga>
+- [Median Rent by Number of Bedrooms in Hamblen County, TN: $857](median-rent-by-bedrooms-hamblen-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hamblen-county-tn>
+- [Median Rent by Number of Bedrooms in Hamilton County, IL: $568](median-rent-by-bedrooms-hamilton-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hamilton-county-il>
+- [Median Rent by Number of Bedrooms in Hamilton County, NE: $794](median-rent-by-bedrooms-hamilton-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hamilton-county-ne>
+- [Median Rent by Number of Bedrooms in Hamilton County, TN: $1,253](median-rent-by-bedrooms-hamilton-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hamilton-county-tn>
+- [Median Rent by Number of Bedrooms in Hamilton, MT: $947](median-rent-by-bedrooms-hamilton-mt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hamilton-mt>
+- [Median Rent by Number of Bedrooms in Hamlet, NC: $640](median-rent-by-bedrooms-hamlet-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hamlet-nc>
+- [Median Rent by Number of Bedrooms in Hammond, LA: $1,061](median-rent-by-bedrooms-hammond-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hammond-la>
+- [Median Rent by Number of Bedrooms in Hampshire County, MA: $1,388](median-rent-by-bedrooms-hampshire-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hampshire-county-ma>
+- [Median Rent by Number of Bedrooms in Hampshire County, WV: $720](median-rent-by-bedrooms-hampshire-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hampshire-county-wv>
+- [Median Rent by Number of Bedrooms in Hanahan, SC: $1,412](median-rent-by-bedrooms-hanahan-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hanahan-sc>
+- [Median Rent by Number of Bedrooms in Hancock County, KY: $740](median-rent-by-bedrooms-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hancock-county-ky>
+- [Median Rent by Number of Bedrooms in Hancock County, TN: $622](median-rent-by-bedrooms-hancock-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hancock-county-tn>
+- [Median Rent by Number of Bedrooms in Harahan, LA: $1,082](median-rent-by-bedrooms-harahan-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harahan-la>
+- [Median Rent by Number of Bedrooms in Hardee County, FL: $962](median-rent-by-bedrooms-hardee-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hardee-county-fl>
+- [Median Rent by Number of Bedrooms in Hardeman County, TN: $812](median-rent-by-bedrooms-hardeman-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hardeman-county-tn>
+- [Median Rent by Number of Bedrooms in Hardin County, KY: $971](median-rent-by-bedrooms-hardin-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hardin-county-ky>
+- [Median Rent by Number of Bedrooms in Harford County, MD: $1,586](median-rent-by-bedrooms-harford-county-md.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harford-county-md>
+- [Median Rent by Number of Bedrooms in Harlan County, KY: $678](median-rent-by-bedrooms-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harlan-county-ky>
+- [Median Rent by Number of Bedrooms in Harris County, GA: $1,048](median-rent-by-bedrooms-harris-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harris-county-ga>
+- [Median Rent by Number of Bedrooms in Harrison County, IN: $836](median-rent-by-bedrooms-harrison-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harrison-county-in>
+- [Median Rent by Number of Bedrooms in Harrison, NY: $2,616](median-rent-by-bedrooms-harrison-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harrison-ny>
+- [Median Rent by Number of Bedrooms in Harrisonburg city, VA: $1,184](median-rent-by-bedrooms-harrisonburg-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harrisonburg-city-va>
+- [Median Rent by Number of Bedrooms in Harrisonburg, VA: $1,184](median-rent-by-bedrooms-harrisonburg-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harrisonburg-va>
+- [Median Rent by Number of Bedrooms in Hart County, GA: $844](median-rent-by-bedrooms-hart-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hart-county-ga>
+- [Median Rent by Number of Bedrooms in Hartford, CT: $1,269](median-rent-by-bedrooms-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hartford-ct>
+- [Median Rent by Number of Bedrooms in Harvey County, KS: $900](median-rent-by-bedrooms-harvey-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harvey-county-ks>
+- [Median Rent by Number of Bedrooms in Harvey, LA: $1,190](median-rent-by-bedrooms-harvey-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/harvey-la>
+- [Median Rent by Number of Bedrooms in Haskell County, TX: $782](median-rent-by-bedrooms-haskell-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/haskell-county-tx>
+- [Median Rent by Number of Bedrooms in Hastings, NE: $858](median-rent-by-bedrooms-hastings-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hastings-ne>
+- [Median Rent by Number of Bedrooms in Haverhill, MA: $1,668](median-rent-by-bedrooms-haverhill-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/haverhill-ma>
+- [Median Rent by Number of Bedrooms in Havre, MT: $844](median-rent-by-bedrooms-havre-mt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/havre-mt>
+- [Median Rent by Number of Bedrooms in Hayesville, OR: $1,435](median-rent-by-bedrooms-hayesville-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hayesville-or>
+- [Median Rent by Number of Bedrooms in Hays County, TX: $1,495](median-rent-by-bedrooms-hays-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hays-county-tx>
+- [Median Rent by Number of Bedrooms in Haywood County, NC: $1,067](median-rent-by-bedrooms-haywood-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/haywood-county-nc>
+- [Median Rent by Number of Bedrooms in Hazelwood, MO: $996](median-rent-by-bedrooms-hazelwood-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hazelwood-mo>
+- [Median Rent by Number of Bedrooms in Heard County, GA: $917](median-rent-by-bedrooms-heard-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/heard-county-ga>
+- [Median Rent by Number of Bedrooms in Heber, UT: $1,870](median-rent-by-bedrooms-heber-ut.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/heber-ut>
+- [Median Rent by Number of Bedrooms in Helemano, HI: $3,094](median-rent-by-bedrooms-helemano-hi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/helemano-hi>
+- [Median Rent by Number of Bedrooms in Helena-West Helena, AR: $771](median-rent-by-bedrooms-helena-west-helena-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/helena-west-helena-ar>
+- [Median Rent by Number of Bedrooms in Henderson County, KY: $777](median-rent-by-bedrooms-henderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henderson-county-ky>
+- [Median Rent by Number of Bedrooms in Henderson, KY: $771](median-rent-by-bedrooms-henderson-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henderson-ky>
+- [Median Rent by Number of Bedrooms in Henderson, NV: $1,824](median-rent-by-bedrooms-henderson-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henderson-nv>
+- [Median Rent by Number of Bedrooms in Henrico County, VA: $1,541](median-rent-by-bedrooms-henrico-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henrico-county-va>
+- [Median Rent by Number of Bedrooms in Henry County, GA: $1,674](median-rent-by-bedrooms-henry-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henry-county-ga>
+- [Median Rent by Number of Bedrooms in Henry County, OH: $849](median-rent-by-bedrooms-henry-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henry-county-oh>
+- [Median Rent by Number of Bedrooms in Henry County, VA: $728](median-rent-by-bedrooms-henry-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/henry-county-va>
+- [Median Rent by Number of Bedrooms in Hermiston, OR: $1,088](median-rent-by-bedrooms-hermiston-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hermiston-or>
+- [Median Rent by Number of Bedrooms in Hertford County, NC: $844](median-rent-by-bedrooms-hertford-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hertford-county-nc>
+- [Median Rent by Number of Bedrooms in Hickman County, KY: $718](median-rent-by-bedrooms-hickman-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hickman-county-ky>
+- [Median Rent by Number of Bedrooms in Hickman County, TN: $893](median-rent-by-bedrooms-hickman-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hickman-county-tn>
+- [Median Rent by Number of Bedrooms in Highland County, OH: $780](median-rent-by-bedrooms-highland-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/highland-county-oh>
+- [Median Rent by Number of Bedrooms in Highland Park, IL: $1,925](median-rent-by-bedrooms-highland-park-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/highland-park-il>
+- [Median Rent by Number of Bedrooms in Highlands Ranch, CO: $2,531](median-rent-by-bedrooms-highlands-ranch-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/highlands-ranch-co>
+- [Median Rent by Number of Bedrooms in Hill County, MT: $776](median-rent-by-bedrooms-hill-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hill-county-mt>
+- [Median Rent by Number of Bedrooms in Hilliard, OH: $1,632](median-rent-by-bedrooms-hilliard-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hilliard-oh>
+- [Median Rent by Number of Bedrooms in Hillsboro, OR: $1,978](median-rent-by-bedrooms-hillsboro-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hillsboro-or>
+- [Median Rent by Number of Bedrooms in Hillsborough County, FL: $1,667](median-rent-by-bedrooms-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hillsborough-county-fl>
+- [Median Rent by Number of Bedrooms in Hillsborough County, NH: $1,623](median-rent-by-bedrooms-hillsborough-county-nh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hillsborough-county-nh>
+- [Median Rent by Number of Bedrooms in Hillsdale County, MI: $832](median-rent-by-bedrooms-hillsdale-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hillsdale-county-mi>
+- [Median Rent by Number of Bedrooms in Hilo, HI: $1,427](median-rent-by-bedrooms-hilo-hi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hilo-hi>
+- [Median Rent by Number of Bedrooms in Hinds County, MS: $1,061](median-rent-by-bedrooms-hinds-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hinds-county-ms>
+- [Median Rent by Number of Bedrooms in Hinesville, GA: $1,212](median-rent-by-bedrooms-hinesville-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hinesville-ga>
+- [Median Rent by Number of Bedrooms in Hoffman Estates, IL: $1,734](median-rent-by-bedrooms-hoffman-estates-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hoffman-estates-il>
+- [Median Rent by Number of Bedrooms in Hoke County, NC: $1,089](median-rent-by-bedrooms-hoke-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hoke-county-nc>
+- [Median Rent by Number of Bedrooms in Holly Springs, NC: $2,021](median-rent-by-bedrooms-holly-springs-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/holly-springs-nc>
+- [Median Rent by Number of Bedrooms in Hood River County, OR: $1,417](median-rent-by-bedrooms-hood-river-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hood-river-county-or>
+- [Median Rent by Number of Bedrooms in Hope, AR: $823](median-rent-by-bedrooms-hope-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hope-ar>
+- [Median Rent by Number of Bedrooms in Hope Mills, NC: $1,141](median-rent-by-bedrooms-hope-mills-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hope-mills-nc>
+- [Median Rent by Number of Bedrooms in Hopewell, VA: $1,106](median-rent-by-bedrooms-hopewell-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hopewell-va>
+- [Median Rent by Number of Bedrooms in Hopkins, MN: $1,468](median-rent-by-bedrooms-hopkins-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hopkins-mn>
+- [Median Rent by Number of Bedrooms in Hornsby Bend, TX: $2,147](median-rent-by-bedrooms-hornsby-bend-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hornsby-bend-tx>
+- [Median Rent by Number of Bedrooms in Hot Springs County, WY: $887](median-rent-by-bedrooms-hot-springs-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hot-springs-county-wy>
+- [Median Rent by Number of Bedrooms in Hot Springs Village, AR: $1,209](median-rent-by-bedrooms-hot-springs-village-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hot-springs-village-ar>
+- [Median Rent by Number of Bedrooms in Howard County, MO: $832](median-rent-by-bedrooms-howard-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/howard-county-mo>
+- [Median Rent by Number of Bedrooms in Howard, WI: $1,102](median-rent-by-bedrooms-howard-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/howard-wi>
+- [Median Rent by Number of Bedrooms in Huber Heights, OH: $1,258](median-rent-by-bedrooms-huber-heights-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/huber-heights-oh>
+- [Median Rent by Number of Bedrooms in Huerfano County, CO: $838](median-rent-by-bedrooms-huerfano-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/huerfano-county-co>
+- [Median Rent by Number of Bedrooms in Hughes County, OK: $660](median-rent-by-bedrooms-hughes-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hughes-county-ok>
+- [Median Rent by Number of Bedrooms in Hughes County, SD: $990](median-rent-by-bedrooms-hughes-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hughes-county-sd>
+- [Median Rent by Number of Bedrooms in Humboldt County, NV: $994](median-rent-by-bedrooms-humboldt-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/humboldt-county-nv>
+- [Median Rent by Number of Bedrooms in Huntington County, IN: $879](median-rent-by-bedrooms-huntington-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/huntington-county-in>
+- [Median Rent by Number of Bedrooms in Huntington, IN: $879](median-rent-by-bedrooms-huntington-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/huntington-in>
+- [Median Rent by Number of Bedrooms in Huron County, OH: $848](median-rent-by-bedrooms-huron-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/huron-county-oh>
+- [Median Rent by Number of Bedrooms in Hutchinson County, TX: $932](median-rent-by-bedrooms-hutchinson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/hutchinson-county-tx>
+- [Median Rent by Number of Bedrooms in Idabel, OK: $702](median-rent-by-bedrooms-idabel-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/idabel-ok>
+- [Median Rent by Number of Bedrooms in Independence, KS: $789](median-rent-by-bedrooms-independence-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/independence-ks>
+- [Median Rent by Number of Bedrooms in Indiana County, PA: $800](median-rent-by-bedrooms-indiana-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/indiana-county-pa>
+- [Median Rent by Number of Bedrooms in Indiana, PA: $849](median-rent-by-bedrooms-indiana-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/indiana-pa>
+- [Median Rent by Number of Bedrooms in Indianapolis, IN: $1,156](median-rent-by-bedrooms-indianapolis-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/indianapolis-in>
+- [Median Rent by Number of Bedrooms in Ingham County, MI: $1,084](median-rent-by-bedrooms-ingham-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ingham-county-mi>
+- [Median Rent by Number of Bedrooms in Inkster, MI: $1,170](median-rent-by-bedrooms-inkster-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/inkster-mi>
+- [Median Rent by Number of Bedrooms in Inver Grove Heights, MN: $1,465](median-rent-by-bedrooms-inver-grove-heights-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/inver-grove-heights-mn>
+- [Median Rent by Number of Bedrooms in Inverness, FL: $975](median-rent-by-bedrooms-inverness-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/inverness-fl>
+- [Median Rent by Number of Bedrooms in Ionia County, MI: $884](median-rent-by-bedrooms-ionia-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ionia-county-mi>
+- [Median Rent by Number of Bedrooms in Iowa City, IA: $1,094](median-rent-by-bedrooms-iowa-city-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/iowa-city-ia>
+- [Median Rent by Number of Bedrooms in Iroquois County, IL: $799](median-rent-by-bedrooms-iroquois-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/iroquois-county-il>
+- [Median Rent by Number of Bedrooms in Irvine, CA: $2,997](median-rent-by-bedrooms-irvine-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/irvine-ca>
+- [Median Rent by Number of Bedrooms in Isabella County, MI: $913](median-rent-by-bedrooms-isabella-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/isabella-county-mi>
+- [Median Rent by Number of Bedrooms in Itasca, IL: $1,892](median-rent-by-bedrooms-itasca-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/itasca-il>
+- [Median Rent by Number of Bedrooms in Jack County, TX: $960](median-rent-by-bedrooms-jack-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jack-county-tx>
+- [Median Rent by Number of Bedrooms in Jackson County, AL: $780](median-rent-by-bedrooms-jackson-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-al>
+- [Median Rent by Number of Bedrooms in Jackson County, KY: $665](median-rent-by-bedrooms-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-ky>
+- [Median Rent by Number of Bedrooms in Jackson County, MN: $787](median-rent-by-bedrooms-jackson-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-mn>
+- [Median Rent by Number of Bedrooms in Jackson County, NC: $904](median-rent-by-bedrooms-jackson-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-nc>
+- [Median Rent by Number of Bedrooms in Jackson County, OH: $769](median-rent-by-bedrooms-jackson-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-oh>
+- [Median Rent by Number of Bedrooms in Jackson County, OR: $1,358](median-rent-by-bedrooms-jackson-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-or>
+- [Median Rent by Number of Bedrooms in Jackson County, TX: $1,065](median-rent-by-bedrooms-jackson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-tx>
+- [Median Rent by Number of Bedrooms in Jackson County, WV: $716](median-rent-by-bedrooms-jackson-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-county-wv>
+- [Median Rent by Number of Bedrooms in Jackson, MS: $1,055](median-rent-by-bedrooms-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jackson-ms>
+- [Median Rent by Number of Bedrooms in Jacksonville, AL: $820](median-rent-by-bedrooms-jacksonville-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jacksonville-al>
+- [Median Rent by Number of Bedrooms in Jacksonville, AR: $930](median-rent-by-bedrooms-jacksonville-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jacksonville-ar>
+- [Median Rent by Number of Bedrooms in Jamestown, ND: $773](median-rent-by-bedrooms-jamestown-nd.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jamestown-nd>
+- [Median Rent by Number of Bedrooms in Jamestown, NY: $759](median-rent-by-bedrooms-jamestown-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jamestown-ny>
+- [Median Rent by Number of Bedrooms in Jasper County, MO: $973](median-rent-by-bedrooms-jasper-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jasper-county-mo>
+- [Median Rent by Number of Bedrooms in Jasper County, MS: $724](median-rent-by-bedrooms-jasper-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jasper-county-ms>
+- [Median Rent by Number of Bedrooms in Jasper County, SC: $1,328](median-rent-by-bedrooms-jasper-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jasper-county-sc>
+- [Median Rent by Number of Bedrooms in Jasper, IN: $810](median-rent-by-bedrooms-jasper-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jasper-in>
+- [Median Rent by Number of Bedrooms in Jeff Davis County, GA: $650](median-rent-by-bedrooms-jeff-davis-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jeff-davis-county-ga>
+- [Median Rent by Number of Bedrooms in Jefferson County, FL: $898](median-rent-by-bedrooms-jefferson-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-fl>
+- [Median Rent by Number of Bedrooms in Jefferson County, IN: $890](median-rent-by-bedrooms-jefferson-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-in>
+- [Median Rent by Number of Bedrooms in Jefferson County, KS: $835](median-rent-by-bedrooms-jefferson-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-ks>
+- [Median Rent by Number of Bedrooms in Jefferson County, OR: $941](median-rent-by-bedrooms-jefferson-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-or>
+- [Median Rent by Number of Bedrooms in Jefferson County, TX: $1,117](median-rent-by-bedrooms-jefferson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-tx>
+- [Median Rent by Number of Bedrooms in Jefferson County, WI: $1,035](median-rent-by-bedrooms-jefferson-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-wi>
+- [Median Rent by Number of Bedrooms in Jefferson County, WV: $1,108](median-rent-by-bedrooms-jefferson-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-county-wv>
+- [Median Rent by Number of Bedrooms in Jefferson Davis Parish, LA: $848](median-rent-by-bedrooms-jefferson-davis-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-davis-parish-la>
+- [Median Rent by Number of Bedrooms in Jefferson, LA: $1,097](median-rent-by-bedrooms-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jefferson-la>
+- [Median Rent by Number of Bedrooms in Jeffersonville, IN: $1,148](median-rent-by-bedrooms-jeffersonville-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jeffersonville-in>
+- [Median Rent by Number of Bedrooms in Jerome County, ID: $966](median-rent-by-bedrooms-jerome-county-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jerome-county-id>
+- [Median Rent by Number of Bedrooms in Jersey County, IL: $846](median-rent-by-bedrooms-jersey-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jersey-county-il>
+- [Median Rent by Number of Bedrooms in Jim Wells County, TX: $938](median-rent-by-bedrooms-jim-wells-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jim-wells-county-tx>
+- [Median Rent by Number of Bedrooms in Johnson County, GA: $647](median-rent-by-bedrooms-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/johnson-county-ga>
+- [Median Rent by Number of Bedrooms in Johnson County, KY: $708](median-rent-by-bedrooms-johnson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/johnson-county-ky>
+- [Median Rent by Number of Bedrooms in Johnson County, NE: $779](median-rent-by-bedrooms-johnson-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/johnson-county-ne>
+- [Median Rent by Number of Bedrooms in Johnson County, WY: $1,029](median-rent-by-bedrooms-johnson-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/johnson-county-wy>
+- [Median Rent by Number of Bedrooms in Johnstown, PA: $644](median-rent-by-bedrooms-johnstown-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/johnstown-pa>
+- [Median Rent by Number of Bedrooms in Jones County, IA: $784](median-rent-by-bedrooms-jones-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jones-county-ia>
+- [Median Rent by Number of Bedrooms in Jones County, MS: $869](median-rent-by-bedrooms-jones-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/jones-county-ms>
+- [Median Rent by Number of Bedrooms in Juneau, AK: $1,444](median-rent-by-bedrooms-juneau-ak.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/juneau-ak>
+- [Median Rent by Number of Bedrooms in Kailua CDP (Hawaii County), HI: $1,754](median-rent-by-bedrooms-kailua-cdp-hawaii-county-hi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kailua-cdp-hawaii-county-hi>
+- [Median Rent by Number of Bedrooms in Kalkaska County, MI: $853](median-rent-by-bedrooms-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kalkaska-county-mi>
+- [Median Rent by Number of Bedrooms in Kanabec County, MN: $962](median-rent-by-bedrooms-kanabec-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kanabec-county-mn>
+- [Median Rent by Number of Bedrooms in Kane County, IL: $1,453](median-rent-by-bedrooms-kane-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kane-county-il>
+- [Median Rent by Number of Bedrooms in Kaneohe Base, HI: $3,410](median-rent-by-bedrooms-kaneohe-base-hi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kaneohe-base-hi>
+- [Median Rent by Number of Bedrooms in Kaneohe, HI: $2,269](median-rent-by-bedrooms-kaneohe-hi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kaneohe-hi>
+- [Median Rent by Number of Bedrooms in Kannapolis, NC: $1,319](median-rent-by-bedrooms-kannapolis-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kannapolis-nc>
+- [Median Rent by Number of Bedrooms in Karnes County, TX: $957](median-rent-by-bedrooms-karnes-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/karnes-county-tx>
+- [Median Rent by Number of Bedrooms in Kaysville, UT: $1,538](median-rent-by-bedrooms-kaysville-ut.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kaysville-ut>
+- [Median Rent by Number of Bedrooms in Kearney County, NE: $857](median-rent-by-bedrooms-kearney-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kearney-county-ne>
+- [Median Rent by Number of Bedrooms in Kearny, NJ: $1,720](median-rent-by-bedrooms-kearny-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kearny-nj>
+- [Median Rent by Number of Bedrooms in Kendall County, IL: $1,781](median-rent-by-bedrooms-kendall-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kendall-county-il>
+- [Median Rent by Number of Bedrooms in Kendall County, TX: $1,606](median-rent-by-bedrooms-kendall-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kendall-county-tx>
+- [Median Rent by Number of Bedrooms in Kenmore, WA: $1,949](median-rent-by-bedrooms-kenmore-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kenmore-wa>
+- [Median Rent by Number of Bedrooms in Kenosha County, WI: $1,219](median-rent-by-bedrooms-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kenosha-county-wi>
+- [Median Rent by Number of Bedrooms in Kent, OH: $991](median-rent-by-bedrooms-kent-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kent-oh>
+- [Median Rent by Number of Bedrooms in Kenton County, KY: $1,069](median-rent-by-bedrooms-kenton-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kenton-county-ky>
+- [Median Rent by Number of Bedrooms in Kentwood, MI: $1,260](median-rent-by-bedrooms-kentwood-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kentwood-mi>
+- [Median Rent by Number of Bedrooms in Kern County, CA: $1,300](median-rent-by-bedrooms-kern-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kern-county-ca>
+- [Median Rent by Number of Bedrooms in Kerr County, TX: $1,109](median-rent-by-bedrooms-kerr-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kerr-county-tx>
+- [Median Rent by Number of Bedrooms in Kershaw County, SC: $971](median-rent-by-bedrooms-kershaw-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kershaw-county-sc>
+- [Median Rent by Number of Bedrooms in Kettering, OH: $1,051](median-rent-by-bedrooms-kettering-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kettering-oh>
+- [Median Rent by Number of Bedrooms in Kingman County, KS: $846](median-rent-by-bedrooms-kingman-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kingman-county-ks>
+- [Median Rent by Number of Bedrooms in Kingsland, GA: $1,275](median-rent-by-bedrooms-kingsland-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kingsland-ga>
+- [Median Rent by Number of Bedrooms in Kingston, PA: $1,038](median-rent-by-bedrooms-kingston-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kingston-pa>
+- [Median Rent by Number of Bedrooms in Kirksville, MO: $775](median-rent-by-bedrooms-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kirksville-mo>
+- [Median Rent by Number of Bedrooms in Kit Carson County, CO: $973](median-rent-by-bedrooms-kit-carson-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kit-carson-county-co>
+- [Median Rent by Number of Bedrooms in Kitsap County, WA: $1,822](median-rent-by-bedrooms-kitsap-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kitsap-county-wa>
+- [Median Rent by Number of Bedrooms in Klamath Falls, OR: $986](median-rent-by-bedrooms-klamath-falls-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/klamath-falls-or>
+- [Median Rent by Number of Bedrooms in Klickitat County, WA: $1,105](median-rent-by-bedrooms-klickitat-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/klickitat-county-wa>
+- [Median Rent by Number of Bedrooms in Knightdale, NC: $1,674](median-rent-by-bedrooms-knightdale-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/knightdale-nc>
+- [Median Rent by Number of Bedrooms in Knik-Fairview, AK: $1,588](median-rent-by-bedrooms-knik-fairview-ak.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/knik-fairview-ak>
+- [Median Rent by Number of Bedrooms in Knox County, IL: $788](median-rent-by-bedrooms-knox-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/knox-county-il>
+- [Median Rent by Number of Bedrooms in Knox County, IN: $796](median-rent-by-bedrooms-knox-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/knox-county-in>
+- [Median Rent by Number of Bedrooms in Knox County, NE: $647](median-rent-by-bedrooms-knox-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/knox-county-ne>
+- [Median Rent by Number of Bedrooms in Knoxville, TN: $1,191](median-rent-by-bedrooms-knoxville-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/knoxville-tn>
+- [Median Rent by Number of Bedrooms in Kosciusko County, IN: $1,043](median-rent-by-bedrooms-kosciusko-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kosciusko-county-in>
+- [Median Rent by Number of Bedrooms in Kosciusko, MS: $814](median-rent-by-bedrooms-kosciusko-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kosciusko-ms>
+- [Median Rent by Number of Bedrooms in Kossuth County, IA: $859](median-rent-by-bedrooms-kossuth-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kossuth-county-ia>
+- [Median Rent by Number of Bedrooms in Kuna, ID: $1,774](median-rent-by-bedrooms-kuna-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kuna-id>
+- [Median Rent by Number of Bedrooms in Kusilvak Census Area, AK: $833](median-rent-by-bedrooms-kusilvak-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/kusilvak-census-area-ak>
+- [Median Rent by Number of Bedrooms in La Crosse County, WI: $1,059](median-rent-by-bedrooms-la-crosse-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/la-crosse-county-wi>
+- [Median Rent by Number of Bedrooms in La Paz County, AZ: $802](median-rent-by-bedrooms-la-paz-county-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/la-paz-county-az>
+- [Median Rent by Number of Bedrooms in La Plata County, CO: $1,504](median-rent-by-bedrooms-la-plata-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/la-plata-county-co>
+- [Median Rent by Number of Bedrooms in Lacey, WA: $1,870](median-rent-by-bedrooms-lacey-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lacey-wa>
+- [Median Rent by Number of Bedrooms in Ladson, SC: $1,785](median-rent-by-bedrooms-ladson-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/ladson-sc>
+- [Median Rent by Number of Bedrooms in Lafayette County, MS: $1,085](median-rent-by-bedrooms-lafayette-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lafayette-county-ms>
+- [Median Rent by Number of Bedrooms in LaGrange County, IN: $839](median-rent-by-bedrooms-lagrange-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lagrange-county-in>
+- [Median Rent by Number of Bedrooms in Lake County, CA: $1,368](median-rent-by-bedrooms-lake-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-county-ca>
+- [Median Rent by Number of Bedrooms in Lake County, CO: $1,397](median-rent-by-bedrooms-lake-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-county-co>
+- [Median Rent by Number of Bedrooms in Lake County, IN: $1,131](median-rent-by-bedrooms-lake-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-county-in>
+- [Median Rent by Number of Bedrooms in Lake County, MT: $901](median-rent-by-bedrooms-lake-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-county-mt>
+- [Median Rent by Number of Bedrooms in Lake County, OR: $878](median-rent-by-bedrooms-lake-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-county-or>
+- [Median Rent by Number of Bedrooms in Lake County, TN: $532](median-rent-by-bedrooms-lake-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-county-tn>
+- [Median Rent by Number of Bedrooms in Lake Stevens, WA: $2,224](median-rent-by-bedrooms-lake-stevens-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-stevens-wa>
+- [Median Rent by Number of Bedrooms in Lake Wylie, SC: $1,710](median-rent-by-bedrooms-lake-wylie-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lake-wylie-sc>
+- [Median Rent by Number of Bedrooms in Lakewood, NJ: $1,718](median-rent-by-bedrooms-lakewood-nj.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lakewood-nj>
+- [Median Rent by Number of Bedrooms in Lakewood, WA: $1,525](median-rent-by-bedrooms-lakewood-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lakewood-wa>
+- [Median Rent by Number of Bedrooms in Lamar County, GA: $878](median-rent-by-bedrooms-lamar-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lamar-county-ga>
+- [Median Rent by Number of Bedrooms in Lane County, OR: $1,355](median-rent-by-bedrooms-lane-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lane-county-or>
+- [Median Rent by Number of Bedrooms in Laramie County, WY: $1,160](median-rent-by-bedrooms-laramie-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/laramie-county-wy>
+- [Median Rent by Number of Bedrooms in Largo, FL: $1,618](median-rent-by-bedrooms-largo-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/largo-fl>
+- [Median Rent by Number of Bedrooms in Las Animas County, CO: $891](median-rent-by-bedrooms-las-animas-county-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/las-animas-county-co>
+- [Median Rent by Number of Bedrooms in LaSalle County, IL: $928](median-rent-by-bedrooms-lasalle-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lasalle-county-il>
+- [Median Rent by Number of Bedrooms in Latimer County, OK: $646](median-rent-by-bedrooms-latimer-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/latimer-county-ok>
+- [Median Rent by Number of Bedrooms in Lauderdale County, AL: $838](median-rent-by-bedrooms-lauderdale-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lauderdale-county-al>
+- [Median Rent by Number of Bedrooms in Lauderhill, FL: $1,684](median-rent-by-bedrooms-lauderhill-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lauderhill-fl>
+- [Median Rent by Number of Bedrooms in Laurel County, KY: $813](median-rent-by-bedrooms-laurel-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/laurel-county-ky>
+- [Median Rent by Number of Bedrooms in Laurel, MT: $974](median-rent-by-bedrooms-laurel-mt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/laurel-mt>
+- [Median Rent by Number of Bedrooms in Laurens County, GA: $863](median-rent-by-bedrooms-laurens-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/laurens-county-ga>
+- [Median Rent by Number of Bedrooms in Laurens, SC: $833](median-rent-by-bedrooms-laurens-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/laurens-sc>
+- [Median Rent by Number of Bedrooms in Lawrence County, AR: $697](median-rent-by-bedrooms-lawrence-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lawrence-county-ar>
+- [Median Rent by Number of Bedrooms in Lawrence County, MO: $800](median-rent-by-bedrooms-lawrence-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lawrence-county-mo>
+- [Median Rent by Number of Bedrooms in Lawrence County, MS: $753](median-rent-by-bedrooms-lawrence-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lawrence-county-ms>
+- [Median Rent by Number of Bedrooms in Lawrence County, PA: $831](median-rent-by-bedrooms-lawrence-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lawrence-county-pa>
+- [Median Rent by Number of Bedrooms in Lawrence, IN: $1,178](median-rent-by-bedrooms-lawrence-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lawrence-in>
+- [Median Rent by Number of Bedrooms in Lawrence, MA: $1,662](median-rent-by-bedrooms-lawrence-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lawrence-ma>
+- [Median Rent by Number of Bedrooms in Lawton, OK: $967](median-rent-by-bedrooms-lawton-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lawton-ok>
+- [Median Rent by Number of Bedrooms in Layton, UT: $1,538](median-rent-by-bedrooms-layton-ut.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/layton-ut>
+- [Median Rent by Number of Bedrooms in Le Flore County, OK: $798](median-rent-by-bedrooms-le-flore-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/le-flore-county-ok>
+- [Median Rent by Number of Bedrooms in Le Mars, IA: $929](median-rent-by-bedrooms-le-mars-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/le-mars-ia>
+- [Median Rent by Number of Bedrooms in Leander, TX: $1,939](median-rent-by-bedrooms-leander-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/leander-tx>
+- [Median Rent by Number of Bedrooms in Leavenworth, KS: $1,229](median-rent-by-bedrooms-leavenworth-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/leavenworth-ks>
+- [Median Rent by Number of Bedrooms in Lebanon, NH: $1,744](median-rent-by-bedrooms-lebanon-nh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lebanon-nh>
+- [Median Rent by Number of Bedrooms in Lee County, FL: $1,712](median-rent-by-bedrooms-lee-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lee-county-fl>
+- [Median Rent by Number of Bedrooms in Lee County, MS: $957](median-rent-by-bedrooms-lee-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lee-county-ms>
+- [Median Rent by Number of Bedrooms in Lee County, SC: $823](median-rent-by-bedrooms-lee-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lee-county-sc>
+- [Median Rent by Number of Bedrooms in Lee County, TX: $1,067](median-rent-by-bedrooms-lee-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lee-county-tx>
+- [Median Rent by Number of Bedrooms in Leesylvania, VA: $2,289](median-rent-by-bedrooms-leesylvania-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/leesylvania-va>
+- [Median Rent by Number of Bedrooms in Leflore County, MS: $689](median-rent-by-bedrooms-leflore-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/leflore-county-ms>
+- [Median Rent by Number of Bedrooms in Lehigh Acres, FL: $1,657](median-rent-by-bedrooms-lehigh-acres-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lehigh-acres-fl>
+- [Median Rent by Number of Bedrooms in Lehigh County, PA: $1,383](median-rent-by-bedrooms-lehigh-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lehigh-county-pa>
+- [Median Rent by Number of Bedrooms in Lemay, MO: $881](median-rent-by-bedrooms-lemay-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lemay-mo>
+- [Median Rent by Number of Bedrooms in Lemhi County, ID: $754](median-rent-by-bedrooms-lemhi-county-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lemhi-county-id>
+- [Median Rent by Number of Bedrooms in Lenoir, NC: $664](median-rent-by-bedrooms-lenoir-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lenoir-nc>
+- [Median Rent by Number of Bedrooms in Leominster, MA: $1,354](median-rent-by-bedrooms-leominster-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/leominster-ma>
+- [Median Rent by Number of Bedrooms in Leon County, FL: $1,291](median-rent-by-bedrooms-leon-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/leon-county-fl>
+- [Median Rent by Number of Bedrooms in Levy County, FL: $850](median-rent-by-bedrooms-levy-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/levy-county-fl>
+- [Median Rent by Number of Bedrooms in Lewis County, NY: $837](median-rent-by-bedrooms-lewis-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lewis-county-ny>
+- [Median Rent by Number of Bedrooms in Lewis County, WA: $1,097](median-rent-by-bedrooms-lewis-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lewis-county-wa>
+- [Median Rent by Number of Bedrooms in Lewis County, WV: $730](median-rent-by-bedrooms-lewis-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lewis-county-wv>
+- [Median Rent by Number of Bedrooms in Lexington County, SC: $1,178](median-rent-by-bedrooms-lexington-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lexington-county-sc>
+- [Median Rent by Number of Bedrooms in Lexington, NC: $893](median-rent-by-bedrooms-lexington-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lexington-nc>
+- [Median Rent by Number of Bedrooms in Lexington, TN: $720](median-rent-by-bedrooms-lexington-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lexington-tn>
+- [Median Rent by Number of Bedrooms in Liberal, KS: $900](median-rent-by-bedrooms-liberal-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/liberal-ks>
+- [Median Rent by Number of Bedrooms in Liberty County, GA: $1,246](median-rent-by-bedrooms-liberty-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/liberty-county-ga>
+- [Median Rent by Number of Bedrooms in Lincoln County, AR: $744](median-rent-by-bedrooms-lincoln-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lincoln-county-ar>
+- [Median Rent by Number of Bedrooms in Lincoln County, MS: $760](median-rent-by-bedrooms-lincoln-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lincoln-county-ms>
+- [Median Rent by Number of Bedrooms in Lincoln County, NE: $900](median-rent-by-bedrooms-lincoln-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lincoln-county-ne>
+- [Median Rent by Number of Bedrooms in Lincoln County, OK: $794](median-rent-by-bedrooms-lincoln-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lincoln-county-ok>
+- [Median Rent by Number of Bedrooms in Lincoln County, WA: $883](median-rent-by-bedrooms-lincoln-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lincoln-county-wa>
+- [Median Rent by Number of Bedrooms in Lincoln County, WV: $771](median-rent-by-bedrooms-lincoln-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lincoln-county-wv>
+- [Median Rent by Number of Bedrooms in Lindenhurst, NY: $1,885](median-rent-by-bedrooms-lindenhurst-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lindenhurst-ny>
+- [Median Rent by Number of Bedrooms in Linn County, MO: $620](median-rent-by-bedrooms-linn-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/linn-county-mo>
+- [Median Rent by Number of Bedrooms in Linn County, OR: $1,320](median-rent-by-bedrooms-linn-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/linn-county-or>
+- [Median Rent by Number of Bedrooms in Little Falls, MN: $747](median-rent-by-bedrooms-little-falls-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/little-falls-mn>
+- [Median Rent by Number of Bedrooms in Littleton, CO: $1,819](median-rent-by-bedrooms-littleton-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/littleton-co>
+- [Median Rent by Number of Bedrooms in Llano County, TX: $998](median-rent-by-bedrooms-llano-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/llano-county-tx>
+- [Median Rent by Number of Bedrooms in Logan County, AR: $745](median-rent-by-bedrooms-logan-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/logan-county-ar>
+- [Median Rent by Number of Bedrooms in Logan County, KY: $751](median-rent-by-bedrooms-logan-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/logan-county-ky>
+- [Median Rent by Number of Bedrooms in Loganville, GA: $2,018](median-rent-by-bedrooms-loganville-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/loganville-ga>
+- [Median Rent by Number of Bedrooms in Lombard, IL: $1,948](median-rent-by-bedrooms-lombard-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lombard-il>
+- [Median Rent by Number of Bedrooms in Lone Tree, CO: $2,139](median-rent-by-bedrooms-lone-tree-co.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lone-tree-co>
+- [Median Rent by Number of Bedrooms in Long Beach, CA: $1,871](median-rent-by-bedrooms-long-beach-ca.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/long-beach-ca>
+- [Median Rent by Number of Bedrooms in Long Beach, NY: $2,515](median-rent-by-bedrooms-long-beach-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/long-beach-ny>
+- [Median Rent by Number of Bedrooms in Long View, NC: $794](median-rent-by-bedrooms-long-view-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/long-view-nc>
+- [Median Rent by Number of Bedrooms in Longview, TX: $1,101](median-rent-by-bedrooms-longview-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/longview-tx>
+- [Median Rent by Number of Bedrooms in Lorain County, OH: $966](median-rent-by-bedrooms-lorain-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lorain-county-oh>
+- [Median Rent by Number of Bedrooms in Lorton, VA: $2,548](median-rent-by-bedrooms-lorton-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lorton-va>
+- [Median Rent by Number of Bedrooms in Loudon County, TN: $1,062](median-rent-by-bedrooms-loudon-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/loudon-county-tn>
+- [Median Rent by Number of Bedrooms in Loudoun County, VA: $2,386](median-rent-by-bedrooms-loudoun-county-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/loudoun-county-va>
+- [Median Rent by Number of Bedrooms in Lowndes County, GA: $1,052](median-rent-by-bedrooms-lowndes-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lowndes-county-ga>
+- [Median Rent by Number of Bedrooms in Lubbock County, TX: $1,178](median-rent-by-bedrooms-lubbock-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lubbock-county-tx>
+- [Median Rent by Number of Bedrooms in Lubbock, TX: $1,182](median-rent-by-bedrooms-lubbock-tx.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lubbock-tx>
+- [Median Rent by Number of Bedrooms in Lumpkin County, GA: $1,142](median-rent-by-bedrooms-lumpkin-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lumpkin-county-ga>
+- [Median Rent by Number of Bedrooms in Luzerne County, PA: $1,004](median-rent-by-bedrooms-luzerne-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/luzerne-county-pa>
+- [Median Rent by Number of Bedrooms in Lynchburg, VA: $1,073](median-rent-by-bedrooms-lynchburg-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lynchburg-va>
+- [Median Rent by Number of Bedrooms in Lyndon, KY: $1,246](median-rent-by-bedrooms-lyndon-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lyndon-ky>
+- [Median Rent by Number of Bedrooms in Lynnwood, WA: $1,742](median-rent-by-bedrooms-lynnwood-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lynnwood-wa>
+- [Median Rent by Number of Bedrooms in Lyon County, IA: $843](median-rent-by-bedrooms-lyon-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lyon-county-ia>
+- [Median Rent by Number of Bedrooms in Lyon County, KY: $747](median-rent-by-bedrooms-lyon-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lyon-county-ky>
+- [Median Rent by Number of Bedrooms in Lyon County, NV: $1,326](median-rent-by-bedrooms-lyon-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/lyon-county-nv>
+- [Median Rent by Number of Bedrooms in Mableton, GA: $1,472](median-rent-by-bedrooms-mableton-ga.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mableton-ga>
+- [Median Rent by Number of Bedrooms in Macon County, IL: $847](median-rent-by-bedrooms-macon-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/macon-county-il>
+- [Median Rent by Number of Bedrooms in Macon County, TN: $846](median-rent-by-bedrooms-macon-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/macon-county-tn>
+- [Median Rent by Number of Bedrooms in Madison, AL: $1,453](median-rent-by-bedrooms-madison-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-al>
+- [Median Rent by Number of Bedrooms in Madison County, AL: $1,209](median-rent-by-bedrooms-madison-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-al>
+- [Median Rent by Number of Bedrooms in Madison County, IA: $1,036](median-rent-by-bedrooms-madison-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-ia>
+- [Median Rent by Number of Bedrooms in Madison County, ID: $1,014](median-rent-by-bedrooms-madison-county-id.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-id>
+- [Median Rent by Number of Bedrooms in Madison County, KY: $889](median-rent-by-bedrooms-madison-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-ky>
+- [Median Rent by Number of Bedrooms in Madison County, MO: $808](median-rent-by-bedrooms-madison-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-mo>
+- [Median Rent by Number of Bedrooms in Madison County, NC: $780](median-rent-by-bedrooms-madison-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-nc>
+- [Median Rent by Number of Bedrooms in Madison County, NY: $928](median-rent-by-bedrooms-madison-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-ny>
+- [Median Rent by Number of Bedrooms in Madison County, TN: $1,123](median-rent-by-bedrooms-madison-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-county-tn>
+- [Median Rent by Number of Bedrooms in Madison, IN: $820](median-rent-by-bedrooms-madison-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-in>
+- [Median Rent by Number of Bedrooms in Madison Parish, LA: $649](median-rent-by-bedrooms-madison-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-parish-la>
+- [Median Rent by Number of Bedrooms in Madison, WI: $1,413](median-rent-by-bedrooms-madison-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/madison-wi>
+- [Median Rent by Number of Bedrooms in Mahaska County, IA: $793](median-rent-by-bedrooms-mahaska-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mahaska-county-ia>
+- [Median Rent by Number of Bedrooms in Maize, KS: $1,399](median-rent-by-bedrooms-maize-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maize-ks>
+- [Median Rent by Number of Bedrooms in Malden, MA: $2,204](median-rent-by-bedrooms-malden-ma.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/malden-ma>
+- [Median Rent by Number of Bedrooms in Malheur County, OR: $821](median-rent-by-bedrooms-malheur-county-or.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/malheur-county-or>
+- [Median Rent by Number of Bedrooms in Malmstrom AFB, MT: $1,220](median-rent-by-bedrooms-malmstrom-afb-mt.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/malmstrom-afb-mt>
+- [Median Rent by Number of Bedrooms in Malvern, AR: $764](median-rent-by-bedrooms-malvern-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/malvern-ar>
+- [Median Rent by Number of Bedrooms in Manchester, MO: $1,322](median-rent-by-bedrooms-manchester-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/manchester-mo>
+- [Median Rent by Number of Bedrooms in Manchester, TN: $978](median-rent-by-bedrooms-manchester-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/manchester-tn>
+- [Median Rent by Number of Bedrooms in Mandeville, LA: $1,422](median-rent-by-bedrooms-mandeville-la.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mandeville-la>
+- [Median Rent by Number of Bedrooms in Manhattan, KS: $1,003](median-rent-by-bedrooms-manhattan-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/manhattan-ks>
+- [Median Rent by Number of Bedrooms in Manistee County, MI: $842](median-rent-by-bedrooms-manistee-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/manistee-county-mi>
+- [Median Rent by Number of Bedrooms in Mankato, MN: $1,132](median-rent-by-bedrooms-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mankato-mn>
+- [Median Rent by Number of Bedrooms in Maple Valley, WA: $2,304](median-rent-by-bedrooms-maple-valley-wa.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maple-valley-wa>
+- [Median Rent by Number of Bedrooms in Maplewood, MN: $1,406](median-rent-by-bedrooms-maplewood-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maplewood-mn>
+- [Median Rent by Number of Bedrooms in Marathon County, WI: $999](median-rent-by-bedrooms-marathon-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marathon-county-wi>
+- [Median Rent by Number of Bedrooms in Marengo County, AL: $716](median-rent-by-bedrooms-marengo-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marengo-county-al>
+- [Median Rent by Number of Bedrooms in Maricopa County, AZ: $1,708](median-rent-by-bedrooms-maricopa-county-az.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maricopa-county-az>
+- [Median Rent by Number of Bedrooms in Maries County, MO: $590](median-rent-by-bedrooms-maries-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maries-county-mo>
+- [Median Rent by Number of Bedrooms in Marinette County, WI: $795](median-rent-by-bedrooms-marinette-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marinette-county-wi>
+- [Median Rent by Number of Bedrooms in Marinette, WI: $807](median-rent-by-bedrooms-marinette-wi.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marinette-wi>
+- [Median Rent by Number of Bedrooms in Marion County, AL: $630](median-rent-by-bedrooms-marion-county-al.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-county-al>
+- [Median Rent by Number of Bedrooms in Marion County, AR: $795](median-rent-by-bedrooms-marion-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-county-ar>
+- [Median Rent by Number of Bedrooms in Marion County, FL: $1,277](median-rent-by-bedrooms-marion-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-county-fl>
+- [Median Rent by Number of Bedrooms in Marion County, IN: $1,153](median-rent-by-bedrooms-marion-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-county-in>
+- [Median Rent by Number of Bedrooms in Marion County, KS: $727](median-rent-by-bedrooms-marion-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-county-ks>
+- [Median Rent by Number of Bedrooms in Marion County, MO: $808](median-rent-by-bedrooms-marion-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-county-mo>
+- [Median Rent by Number of Bedrooms in Marion County, MS: $818](median-rent-by-bedrooms-marion-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-county-ms>
+- [Median Rent by Number of Bedrooms in Marion, SC: $651](median-rent-by-bedrooms-marion-sc.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-sc>
+- [Median Rent by Number of Bedrooms in Marion, VA: $714](median-rent-by-bedrooms-marion-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marion-va>
+- [Median Rent by Number of Bedrooms in Marshall County, IA: $885](median-rent-by-bedrooms-marshall-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshall-county-ia>
+- [Median Rent by Number of Bedrooms in Marshall County, IL: $782](median-rent-by-bedrooms-marshall-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshall-county-il>
+- [Median Rent by Number of Bedrooms in Marshall County, IN: $938](median-rent-by-bedrooms-marshall-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshall-county-in>
+- [Median Rent by Number of Bedrooms in Marshall County, KS: $690](median-rent-by-bedrooms-marshall-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshall-county-ks>
+- [Median Rent by Number of Bedrooms in Marshall County, MN: $690](median-rent-by-bedrooms-marshall-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshall-county-mn>
+- [Median Rent by Number of Bedrooms in Marshall County, OK: $824](median-rent-by-bedrooms-marshall-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshall-county-ok>
+- [Median Rent by Number of Bedrooms in Marshalltown, IA: $891](median-rent-by-bedrooms-marshalltown-ia.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshalltown-ia>
+- [Median Rent by Number of Bedrooms in Marshfield, MO: $710](median-rent-by-bedrooms-marshfield-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marshfield-mo>
+- [Median Rent by Number of Bedrooms in Martin County, IN: $697](median-rent-by-bedrooms-martin-county-in.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/martin-county-in>
+- [Median Rent by Number of Bedrooms in Martin County, MN: $761](median-rent-by-bedrooms-martin-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/martin-county-mn>
+- [Median Rent by Number of Bedrooms in Martinsville city, VA: $808](median-rent-by-bedrooms-martinsville-city-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/martinsville-city-va>
+- [Median Rent by Number of Bedrooms in Martinsville, VA: $808](median-rent-by-bedrooms-martinsville-va.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/martinsville-va>
+- [Median Rent by Number of Bedrooms in Maryland Heights, MO: $1,312](median-rent-by-bedrooms-maryland-heights-mo.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maryland-heights-mo>
+- [Median Rent by Number of Bedrooms in Marysville, OH: $1,223](median-rent-by-bedrooms-marysville-oh.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/marysville-oh>
+- [Median Rent by Number of Bedrooms in Maryville, TN: $1,157](median-rent-by-bedrooms-maryville-tn.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/maryville-tn>
+- [Median Rent by Number of Bedrooms in Mason County, IL: $802](median-rent-by-bedrooms-mason-county-il.md) — source: <https://www.aptologia.com/us/studies/median-rent-by-bedrooms/mason-county-il>

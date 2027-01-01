@@ -1,0 +1,102 @@
+---
+title: "Median Rent by Number of Bedrooms in ZIP Code 90650 (Norwalk, CA): $2,090"
+description: "The median rent in ZIP Code 90650 (Norwalk, CA) is $2,090. That is 48% above the U.S. figure ($1,413). It is higher than in about 90% of U.S. ZIP code"
+---
+
+# Median Rent by Number of Bedrooms in ZIP Code 90650 (Norwalk, CA): $2,090
+
+The median rent in ZIP Code 90650 (Norwalk, CA) is $2,090. That is 48% above the U.S. figure ($1,413). It is higher than in about 90% of U.S. ZIP codes.
+
+## Median Rent by Number of Bedrooms in ZIP Code 90650 (Norwalk, CA)
+
+The median rent in ZIP Code 90650 (Norwalk, CA) is $2,090. That is 48% above the U.S. figure ($1,413).
+
+It is higher than in about 90% of U.S. ZIP codes.
+
+Going from one bedroom to three adds $1,027 a month at the median.
+
+## How it compares
+
+ZIP 90650 $2,090 Los Angeles County $1,954 California $2,036 United States $1,413
+
+## Rent by bedrooms
+
+Group ZIP 90650 California U.S.
+
+Studio $1,551 $1,598 $1,248
+
+1 bedroom $1,647 $1,780 $1,235
+
+2 bedrooms $2,127 $2,103 $1,407
+
+3 bedrooms $2,674 $2,351 $1,584
+
+4 bedrooms $2,696 $2,809 $1,957
+
+5 or more $1,886 $3,121 $2,074
+
+## Where ZIP 90650 falls among California ZIP codes
+
+Each bar counts California ZIP codes. The purple bar is where ZIP 90650 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,319 California ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher median rent (correlation 0.84). ZIP 90650's median household income is $100,085. Going by that alone, you would expect its median rent to be about $1,988. It is $2,090, close to what you would expect.
+
+↑ Median rent ($867 to over $3,500) Median household income ($37,222 to $242,006) → Each dot is one of the California ZIP codes; 220 of 1,319 are drawn. The purple dot is ZIP 90650. Two things moving together does not mean one causes the other.
+
+## ZIP 90650's statistical twins
+
+We compared ZIP 90650 with 1,418 other California ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 90605.
+
+ZIP code Residents Median rent
+
+ZIP 90650 99,900 $2,090
+
+ZIP 90605 39,387 $1,897
+
+ZIP 91722 35,099 $2,063
+
+ZIP 90606 32,057 $1,871
+
+ZIP 90745 57,397 $1,845
+
+ZIP 91706 71,082 $1,866
+
+## What else is unusual about ZIP 90650
+
+Measure ZIP 90650 Against U.S. ZIP codes
+
+Share of one-person households 15.1% lower than about 94%
+
+## Highest and lowest in Los Angeles County
+
+ZIP code Median rent
+
+ZIP 90067 over $3,500
+
+ZIP 90094 over $3,500
+
+ZIP 90265 over $3,500
+
+ZIP 90272 over $3,500
+
+ZIP 90275 over $3,500
+
+ZIP 90059 $1,433
+
+ZIP 90057 $1,424
+
+ZIP 90013 $1,240
+
+ZIP 90021 $1,089
+
+ZIP 90058 $1,088
+
+267 ZIP codes in Los Angeles County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90650](https://www.aptologia.com/us/studies/median-rent-by-bedrooms/90650)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
