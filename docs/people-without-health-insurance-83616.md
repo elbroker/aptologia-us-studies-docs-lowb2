@@ -1,0 +1,118 @@
+---
+title: "People Without Health Insurance in ZIP Code 83616 (Eagle, ID)"
+description: "In ZIP Code 83616 (Eagle, ID), 3.7% of residents have no health insurance. That is less than half the U.S. share (8.4%). It is the lowest of the 14 ZI"
+---
+
+# People Without Health Insurance in ZIP Code 83616 (Eagle, ID)
+
+In ZIP Code 83616 (Eagle, ID), 3.7% of residents have no health insurance. That is less than half the U.S. share (8.4%). It is the lowest of the 14 ZIP cod
+
+In ZIP Code 83616 (Eagle, ID), 3.7% of residents have no health insurance. That is less than half the U.S. share (8.4%). It is the lowest of the 14 ZIP codes…
+
+In ZIP Code 83616 (Eagle, ID), 3.7% of residents have no health insurance. That is less than half the U.S. share (8.4%).
+
+It is the lowest of the 14 ZIP codes measured in Ada County.
+
+It also stands out on “Insured”: 96.3%, against 91.6% nationwide.
+
+ZIP 83616 has the 15th lowest share of 199 Idaho ZIP codes.
+
+## How it compares
+
+ZIP 83616 3.7% Ada County 6.4% Idaho 9.1% United States 8.4%
+
+## The full picture in ZIP 83616
+
+The dark line marks the U.S. share.
+
+Insured 96.3% Uninsured, under 19 0.7% Uninsured, 19–25 0.2% Uninsured, 26–34 0.6% Uninsured, 35–44 1.1% Uninsured, 45–54 0.8% Uninsured, 55–64 0.3% Uninsured, 65 and older under 0.1% Group Civilian residents Share Idaho U.S.
+
+Insured 33,917 96.3% 90.9% 91.6%
+
+Uninsured, under 19 249 0.7% 1.8% 1.3%
+
+Uninsured, 19–25 84 0.2% 1.4% 1.2%
+
+Uninsured, 26–34 195 0.6% 1.7% 1.8%
+
+Uninsured, 35–44 390 1.1% 1.6% 1.6%
+
+Uninsured, 45–54 268 0.8% 1.3% 1.3%
+
+Uninsured, 55–64 108 0.3% 1.1% 1.0%
+
+Uninsured, 65 and older 13 under 0.1% 0.1% 0.1%
+
+## Where ZIP 83616 falls among Idaho ZIP codes
+
+Each bar counts Idaho ZIP codes. The purple bar is where ZIP 83616 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 158 Idaho ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of residents without health insurance (correlation -0.44). ZIP 83616's share of adults with a bachelor's degree is 56.4%. Going by that alone, you would expect its share of residents without health insurance to be about 4.7%. It is 3.7%, close to what you would expect.
+
+↑ Share of residents without health insurance (1.7% to 31.4%) Share of adults with a bachelor's degree (7.7% to 64.6%) → Each dot is one of the Idaho ZIP codes. The purple dot is ZIP 83616. Two things moving together does not mean one causes the other.
+
+## ZIP 83616's statistical twins
+
+We compared ZIP 83616 with 158 other Idaho ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 83716.
+
+ZIP code Residents Share of residents without health insurance
+
+ZIP 83616 35,413 3.7%
+
+ZIP 83716 21,402 5.1%
+
+ZIP 83646 76,023 6.4%
+
+ZIP 83642 62,279 7.0%
+
+ZIP 83712 9,071 4.0%
+
+ZIP 83714 27,564 7.3%
+
+## What else is unusual about ZIP 83616
+
+Measure ZIP 83616 Against U.S. ZIP codes
+
+Share of homes built since 2010 39.2% higher than about 99%
+
+Share of homes with nine or more rooms 33.7% higher than about 97%
+
+Share of residents who came from another state 8.0% higher than about 97%
+
+Share of workers who work from home 28.6% higher than about 95%
+
+Median home value $798,800 higher than about 95%
+
+## Highest and lowest in Ada County
+
+ZIP code Share of residents without health insurance
+
+ZIP 83705 10.7%
+
+ZIP 83704 8.8%
+
+ZIP 83706 7.3%
+
+ZIP 83714 7.3%
+
+ZIP 83642 7.0%
+
+ZIP 83703 5.0%
+
+ZIP 83634 5.0%
+
+ZIP 83702 5.0%
+
+ZIP 83712 4.0%
+
+ZIP 83616 3.7%
+
+14 ZIP codes in Ada County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/83616](https://www.aptologia.com/us/studies/people-without-health-insurance/83616)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
