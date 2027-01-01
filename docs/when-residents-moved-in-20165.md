@@ -1,0 +1,114 @@
+---
+title: "When Residents Moved In in ZIP Code 20165 (Sterling, VA)"
+description: "In ZIP Code 20165 (Sterling, VA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%). It also stands "
+---
+
+# When Residents Moved In in ZIP Code 20165 (Sterling, VA)
+
+In ZIP Code 20165 (Sterling, VA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%). It also stands out o
+
+In ZIP Code 20165 (Sterling, VA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%). It also stands out on…
+
+In ZIP Code 20165 (Sterling, VA), 22.3% of households moved in since 2020. That is 2.5 percentage points below the U.S. share (24.8%).
+
+It also stands out on “1989 or earlier”: 3.1%, against 9.5% nationwide.
+
+ZIP 20165 has the 246th highest share of 605 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 20165 22.3% Loudoun County 24.4% Virginia 25.8% United States 24.8%
+
+## The full picture in ZIP 20165
+
+The dark line marks the U.S. share.
+
+2023 or later 3.6% 2020–2022 18.7% 2010–2019 42.2% 2000–2009 22.9% 1990–1999 9.4% 1989 or earlier 3.1% Group Occupied homes Share Virginia U.S.
+
+2023 or later 432 3.6% 4.7% 4.6%
+
+2020–2022 2,236 18.7% 21.0% 20.2%
+
+2010–2019 5,038 42.2% 38.5% 39.6%
+
+2000–2009 2,736 22.9% 16.6% 16.4%
+
+1990–1999 1,123 9.4% 9.5% 9.6%
+
+1989 or earlier 374 3.1% 9.6% 9.5%
+
+## Where ZIP 20165 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 20165 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 635 Virginia ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.73). ZIP 20165's share of households that rent is 22.4%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 19.7%. It is 22.3%, close to what you would expect.
+
+↑ Share of households that moved in since 2020 (4.0% to 59.0%) Share of households that rent (2.2% to 90.7%) → Each dot is one of the Virginia ZIP codes; 212 of 635 are drawn. The purple dot is ZIP 20165. Two things moving together does not mean one causes the other.
+
+## ZIP 20165's statistical twins
+
+We compared ZIP 20165 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 20176.
+
+ZIP code Residents Share of households that moved in since 2020
+
+ZIP 20165 34,088 22.3%
+
+ZIP 20176 51,471 21.0%
+
+ZIP 20120 42,896 23.2%
+
+ZIP 22310 28,136 25.5%
+
+ZIP 22152 28,814 19.7%
+
+ZIP 22079 35,284 23.6%
+
+## What else is unusual about ZIP 20165
+
+Measure ZIP 20165 Against U.S. ZIP codes
+
+Share of households with only a smartphone 0.9% lower than about 99%
+
+Share of homeowners with no mortgage 19.9% lower than about 99%
+
+Share of households earning $200,000 or more 44.6% higher than about 99%
+
+Share of homes with nine or more rooms 34.7% higher than about 98%
+
+Share of workers who work from home 31.8% higher than about 98%
+
+Share of renters paying $2,000 or more 75.1% higher than about 97%
+
+## Highest and lowest in Loudoun County
+
+ZIP code Share of households that moved in since 2020
+
+ZIP 20166 47.1%
+
+ZIP 20147 27.0%
+
+ZIP 20175 26.6%
+
+ZIP 20148 26.1%
+
+ZIP 20117 24.9%
+
+ZIP 20141 18.9%
+
+ZIP 20132 18.5%
+
+ZIP 20180 17.6%
+
+ZIP 20158 16.0%
+
+ZIP 20197 12.7%
+
+15 ZIP codes in Loudoun County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/20165](https://www.aptologia.com/us/studies/when-residents-moved-in/20165)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

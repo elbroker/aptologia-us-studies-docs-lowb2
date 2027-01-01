@@ -1,0 +1,92 @@
+---
+title: "When Residents Moved In in ZIP Code 54601 (La Crosse, WI)"
+description: "In ZIP Code 54601 (La Crosse, WI), 29.5% of households moved in since 2020. That is 4.7 percentage points above the U.S. share (24.8%). It is the high"
+---
+
+# When Residents Moved In in ZIP Code 54601 (La Crosse, WI)
+
+In ZIP Code 54601 (La Crosse, WI), 29.5% of households moved in since 2020. That is 4.7 percentage points above the U.S. share (24.8%). It is the highest o
+
+In ZIP Code 54601 (La Crosse, WI), 29.5% of households moved in since 2020. That is 4.7 percentage points above the U.S. share (24.8%). It is the highest of…
+
+In ZIP Code 54601 (La Crosse, WI), 29.5% of households moved in since 2020. That is 4.7 percentage points above the U.S. share (24.8%).
+
+It is the highest of the 7 ZIP codes measured in La Crosse County.
+
+ZIP 54601 has the 33rd highest share of 593 Wisconsin ZIP codes.
+
+## How it compares
+
+ZIP 54601 29.5% La Crosse County 25.5% Wisconsin 23.1% United States 24.8%
+
+## The full picture in ZIP 54601
+
+The dark line marks the U.S. share.
+
+2023 or later 8.1% 2020–2022 21.4% 2010–2019 40.3% 2000–2009 15.1% 1990–1999 6.5% 1989 or earlier 8.6% Group Occupied homes Share Wisconsin U.S.
+
+2023 or later 1,740 8.1% 4.1% 4.6%
+
+2020–2022 4,595 21.4% 19.0% 20.2%
+
+2010–2019 8,646 40.3% 38.0% 39.6%
+
+2000–2009 3,240 15.1% 17.1% 16.4%
+
+1990–1999 1,406 6.5% 10.7% 9.6%
+
+1989 or earlier 1,845 8.6% 11.1% 9.5%
+
+## Where ZIP 54601 falls among Wisconsin ZIP codes
+
+Each bar counts Wisconsin ZIP codes. The purple bar is where ZIP 54601 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 626 Wisconsin ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of households that moved in since 2020 (correlation 0.81). ZIP 54601's share of homes in buildings with 10 or more units is 21.7%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 27.8%. It is 29.5%, close to what you would expect.
+
+↑ Share of households that moved in since 2020 (8.0% to 42.0%) Share of homes in buildings with 10 or more units (0.0% to 43.3%) → Each dot is one of the Wisconsin ZIP codes; 209 of 626 are drawn. The purple dot is ZIP 54601. Two things moving together does not mean one causes the other.
+
+## ZIP 54601's statistical twins
+
+We compared ZIP 54601 with 627 other Wisconsin ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 54751.
+
+ZIP code Residents Share of households that moved in since 2020
+
+ZIP 54601 50,397 29.5%
+
+ZIP 54751 26,193 29.0%
+
+ZIP 54701 43,014 31.1%
+
+ZIP 53186 33,374 26.3%
+
+ZIP 53818 16,024 29.5%
+
+ZIP 54481 28,242 31.9%
+
+## Highest and lowest in La Crosse County
+
+ZIP code Share of households that moved in since 2020
+
+ZIP 54601 29.5%
+
+ZIP 54603 26.3%
+
+ZIP 54650 24.8%
+
+ZIP 54636 20.5%
+
+ZIP 54614 18.4%
+
+ZIP 54669 15.7%
+
+ZIP 54623 13.1%
+
+7 ZIP codes in La Crosse County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/54601](https://www.aptologia.com/us/studies/when-residents-moved-in/54601)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
