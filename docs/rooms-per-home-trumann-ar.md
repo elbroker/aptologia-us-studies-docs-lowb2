@@ -1,0 +1,102 @@
+---
+title: "Rooms per Home in Trumann, AR: 4.6% Have 9 or More Rooms"
+description: "In Trumann, AR, 4.6% of homes have nine or more rooms. That is less than half the U.S. share (12.5%). It also stands out on “6 rooms”: 25.2%, against "
+---
+
+# Rooms per Home in Trumann, AR: 4.6% Have 9 or More Rooms
+
+In Trumann, AR, 4.6% of homes have nine or more rooms. That is less than half the U.S. share (12.5%). It also stands out on “6 rooms”: 25.2%, against 17.4%
+
+## Rooms per Home in Trumann, AR
+
+In Trumann, AR, 4.6% of homes have nine or more rooms. That is less than half the U.S. share (12.5%).
+
+It also stands out on “6 rooms”: 25.2%, against 17.4% nationwide.
+
+Trumann has the 55th lowest share of 207 Arkansas cities and towns.
+
+## How it compares
+
+Trumann 4.6% Poinsett County 7.9% Arkansas 9.4% United States 12.5%
+
+## The full picture in Trumann
+
+The dark line marks the U.S. share.
+
+1–2 rooms 3.4% 3 rooms 11.7% 4 rooms 19.8% 5 rooms 20.3% 6 rooms 25.2% 7 rooms 7.6% 8 rooms 7.5% 9 or more 4.6% Group Homes Share Arkansas U.S.
+
+1–2 rooms 121 3.4% 4.2% 5.8%
+
+3 rooms 421 11.7% 7.5% 9.2%
+
+4 rooms 715 19.8% 15.4% 15.8%
+
+5 rooms 733 20.3% 23.4% 18.4%
+
+6 rooms 911 25.2% 19.8% 17.4%
+
+7 rooms 273 7.6% 12.4% 11.9%
+
+8 rooms 269 7.5% 8.0% 9.0%
+
+9 or more 166 4.6% 9.4% 12.5%
+
+## Where Trumann falls among Arkansas cities and towns
+
+Each bar counts Arkansas cities and towns. The purple bar is where Trumann falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 218 Arkansas cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes with nine or more rooms (correlation 0.62). Trumann's share of households earning $200,000 or more is 1.3%. Going by that alone, you would expect its share of homes with nine or more rooms to be about 6.1%. It is 4.6%, close to what you would expect.
+
+↑ Share of homes with nine or more rooms (0.0% to 36.2%) Share of households earning $200,000 or more (0.0% to 32.6%) → Each dot is one of the Arkansas cities and towns. The purple dot is Trumann. Two things moving together does not mean one causes the other.
+
+## Trumann's statistical twins
+
+We compared Trumann with 217 other Arkansas cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Newport.
+
+City or town Residents Share of homes with nine or more rooms
+
+Trumann 7,410 4.6%
+
+Newport 8,024 11.4%
+
+McGehee 3,666 5.3%
+
+Forrest City 12,646 5.3%
+
+Blytheville 12,790 6.1%
+
+Hope 8,671 5.4%
+
+## What else is unusual about Trumann
+
+Measure Trumann Against U.S. cities and towns
+
+Median rent $586 lower than about 99%
+
+Share of households with only a smartphone 27.5% higher than about 97%
+
+Share of households without a car 18.6% higher than about 97%
+
+Median household income $38,881 lower than about 95%
+
+## Highest and lowest in Poinsett County
+
+City or town Share of homes with nine or more rooms
+
+Harrisburg 8.3%
+
+Marked Tree 7.1%
+
+Lepanto 5.8%
+
+Trumann 4.6%
+
+4 cities and towns in Poinsett County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/trumann-ar](https://www.aptologia.com/us/studies/rooms-per-home/trumann-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

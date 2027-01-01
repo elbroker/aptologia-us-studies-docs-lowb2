@@ -1,0 +1,114 @@
+---
+title: "Rooms per Home in Spanish Fork, UT: 35.3% Have 9 or More Rooms"
+description: "In Spanish Fork, UT, 35.3% of homes have nine or more rooms. That is 2.8 times the U.S. share (12.5%). It is higher than in about 96% of U.S. cities a"
+---
+
+# Rooms per Home in Spanish Fork, UT: 35.3% Have 9 or More Rooms
+
+In Spanish Fork, UT, 35.3% of homes have nine or more rooms. That is 2.8 times the U.S. share (12.5%). It is higher than in about 96% of U.S. cities and…
+
+## Rooms per Home in Spanish Fork, UT
+
+In Spanish Fork, UT, 35.3% of homes have nine or more rooms. That is 2.8 times the U.S. share (12.5%).
+
+It is higher than in about 96% of U.S. cities and towns.
+
+It also stands out on “3 rooms”: 2.4%, against 9.2% nationwide.
+
+Spanish Fork has the 44th highest share of 160 Utah cities and towns.
+
+## How it compares
+
+Spanish Fork 35.3% Utah County 31.4% Utah 25.6% United States 12.5%
+
+## The full picture in Spanish Fork
+
+The dark line marks the U.S. share.
+
+1–2 rooms 0.8% 3 rooms 2.4% 4 rooms 7.2% 5 rooms 14.4% 6 rooms 13.9% 7 rooms 13.2% 8 rooms 12.8% 9 or more 35.3% Group Homes Share Utah U.S.
+
+1–2 rooms 105 0.8% 4.6% 5.8%
+
+3 rooms 303 2.4% 7.1% 9.2%
+
+4 rooms 914 7.2% 13.2% 15.8%
+
+5 rooms 1,813 14.4% 13.6% 18.4%
+
+6 rooms 1,759 13.9% 13.1% 17.4%
+
+7 rooms 1,664 13.2% 11.2% 11.9%
+
+8 rooms 1,614 12.8% 11.6% 9.0%
+
+9 or more 4,458 35.3% 25.6% 12.5%
+
+## Where Spanish Fork falls among Utah cities and towns
+
+Each bar counts Utah cities and towns. The purple bar is where Spanish Fork falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 175 Utah cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.73). Spanish Fork's median household income is $104,844. Going by that alone, you would expect its share of homes with nine or more rooms to be about 30.6%. It is 35.3%, close to what you would expect.
+
+↑ Share of homes with nine or more rooms (2.4% to 70.2%) Median household income ($44,173 to $190,833) → Each dot is one of the Utah cities and towns. The purple dot is Spanish Fork. Two things moving together does not mean one causes the other.
+
+## Spanish Fork's statistical twins
+
+We compared Spanish Fork with 174 other Utah cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Smithfield.
+
+City or town Residents Share of homes with nine or more rooms
+
+Spanish Fork 44,946 35.3%
+
+Smithfield 14,408 34.1%
+
+West Jordan 116,692 31.6%
+
+Nibley 7,952 34.5%
+
+American Fork 37,109 32.4%
+
+Woods Cross 11,531 27.9%
+
+## What else is unusual about Spanish Fork
+
+Measure Spanish Fork Against U.S. cities and towns
+
+Share of one-person households 11.2% lower than about 97%
+
+Median age 28.3 years lower than about 96%
+
+Share of homeowners with no mortgage 23.3% lower than about 94%
+
+## Highest and lowest in Utah County
+
+City or town Share of homes with nine or more rooms
+
+Alpine 75.8%
+
+Highland 67.6%
+
+Elk Ridge 60.6%
+
+Cedar Hills 59.2%
+
+Mapleton 53.8%
+
+Orem 27.7%
+
+Springville 27.4%
+
+Payson 26.2%
+
+Provo 16.6%
+
+Vineyard 16.4%
+
+19 cities and towns in Utah County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/spanish-fork-ut](https://www.aptologia.com/us/studies/rooms-per-home/spanish-fork-ut)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
