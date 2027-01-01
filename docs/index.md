@@ -28001,3 +28001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Rooms per Home in Eugene, OR: 7.9% Have 9 or More Rooms](rooms-per-home-eugene-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/eugene-or>
 - [Rooms per Home in Evans County, GA: 9.4% Have 9 or More Rooms](rooms-per-home-evans-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/evans-county-ga>
 - [Rooms per Home in Evansville, WY: 7.9% Have 9 or More Rooms](rooms-per-home-evansville-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/evansville-wy>
+- [Rooms per Home in Ewa Villages, HI: 11.2% Have 9 or More Rooms](rooms-per-home-ewa-villages-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ewa-villages-hi>
+- [Rooms per Home in Fairbanks Ranch, CA: 45.9% Have 9 or More Rooms](rooms-per-home-fairbanks-ranch-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fairbanks-ranch-ca>
+- [Rooms per Home in Fairbury, NE: 16.6% Have 9 or More Rooms](rooms-per-home-fairbury-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fairbury-ne>
+- [Rooms per Home in Fairfield, OH: 13.4% Have 9 or More Rooms](rooms-per-home-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fairfield-oh>
+- [Rooms per Home in Fairhope, AL: 21.9% Have 9 or More Rooms](rooms-per-home-fairhope-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fairhope-al>
+- [Rooms per Home in Fairland, MD: 17.0% Have 9 or More Rooms](rooms-per-home-fairland-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fairland-md>
+- [Rooms per Home in Fairway, KS: 30.2% Have 9 or More Rooms](rooms-per-home-fairway-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fairway-ks>
+- [Rooms per Home in Fairwood, MD: 63.4% Have 9 or More Rooms](rooms-per-home-fairwood-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fairwood-md>
+- [Rooms per Home in Fannin County, GA: 10.5% Have 9 or More Rooms](rooms-per-home-fannin-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fannin-county-ga>
+- [Rooms per Home in Faribault, MN: 13.6% Have 9 or More Rooms](rooms-per-home-faribault-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/faribault-mn>
+- [Rooms per Home in Farm Loop, AK: 17.2% Have 9 or More Rooms](rooms-per-home-farm-loop-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/farm-loop-ak>
+- [Rooms per Home in Farmers Loop, AK: 9.0% Have 9 or More Rooms](rooms-per-home-farmers-loop-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/farmers-loop-ak>
+- [Rooms per Home in Farmington, MO: 9.7% Have 9 or More Rooms](rooms-per-home-farmington-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/farmington-mo>
+- [Rooms per Home in Farrell, PA: 3.5% Have 9 or More Rooms](rooms-per-home-farrell-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/farrell-pa>
+- [Rooms per Home in Faulk County, SD: 20.0% Have 9 or More Rooms](rooms-per-home-faulk-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/faulk-county-sd>
+- [Rooms per Home in Fayette County, GA: 34.2% Have 9 or More Rooms](rooms-per-home-fayette-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fayette-county-ga>
+- [Rooms per Home in Fayette County, IA: 19.9% Have 9 or More Rooms](rooms-per-home-fayette-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fayette-county-ia>
+- [Rooms per Home in Fayette County, IN: 12.6% Have 9 or More Rooms](rooms-per-home-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fayette-county-in>
+- [Rooms per Home in Fayette County, OH: 12.8% Have 9 or More Rooms](rooms-per-home-fayette-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fayette-county-oh>
+- [Rooms per Home in Fayette County, PA: 11.7% Have 9 or More Rooms](rooms-per-home-fayette-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fayette-county-pa>
+- [Rooms per Home in Fayette County, TN: 20.6% Have 9 or More Rooms](rooms-per-home-fayette-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fayette-county-tn>
+- [Rooms per Home in Fayetteville, WV: 21.0% Have 9 or More Rooms](rooms-per-home-fayetteville-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fayetteville-wv>
+- [Rooms per Home in Fearrington Village, NC: 1.9% Have 9 or More Rooms](rooms-per-home-fearrington-village-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fearrington-village-nc>
+- [Rooms per Home in Federal Heights, CO: 2.6% Have 9 or More Rooms](rooms-per-home-federal-heights-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/federal-heights-co>
+- [Rooms per Home in Federalsburg, MD: 6.1% Have 9 or More Rooms](rooms-per-home-federalsburg-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/federalsburg-md>
+- [Rooms per Home in Felida, WA: 36.9% Have 9 or More Rooms](rooms-per-home-felida-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/felida-wa>
+- [Rooms per Home in Fentress County, TN: 9.5% Have 9 or More Rooms](rooms-per-home-fentress-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fentress-county-tn>
+- [Rooms per Home in Filer, ID: 11.1% Have 9 or More Rooms](rooms-per-home-filer-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/filer-id>
+- [Rooms per Home in Findlay, OH: 16.0% Have 9 or More Rooms](rooms-per-home-findlay-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/findlay-oh>
+- [Rooms per Home in Fishers, IN: 33.6% Have 9 or More Rooms](rooms-per-home-fishers-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fishers-in>
+- [Rooms per Home in Fishkill, NY: 3.5% Have 9 or More Rooms](rooms-per-home-fishkill-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fishkill-ny>
+- [Rooms per Home in Fitchburg, WI: 14.1% Have 9 or More Rooms](rooms-per-home-fitchburg-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fitchburg-wi>
+- [Rooms per Home in Flandreau, SD: 18.9% Have 9 or More Rooms](rooms-per-home-flandreau-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/flandreau-sd>
+- [Rooms per Home in Flathead County, MT: 12.4% Have 9 or More Rooms](rooms-per-home-flathead-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/flathead-county-mt>
+- [Rooms per Home in Flint, MI: 4.5% Have 9 or More Rooms](rooms-per-home-flint-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/flint-mi>
+- [Rooms per Home in Florence, AZ: 3.2% Have 9 or More Rooms](rooms-per-home-florence-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/florence-az>
+- [Rooms per Home in Florence, KY: 9.1% Have 9 or More Rooms](rooms-per-home-florence-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/florence-ky>
+- [Rooms per Home in Floyd County, GA: 12.4% Have 9 or More Rooms](rooms-per-home-floyd-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/floyd-county-ga>
+- [Rooms per Home in Floyd County, IN: 15.4% Have 9 or More Rooms](rooms-per-home-floyd-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/floyd-county-in>
+- [Rooms per Home in Floyd County, KY: 8.5% Have 9 or More Rooms](rooms-per-home-floyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/floyd-county-ky>
+- [Rooms per Home in Foard County, TX: 7.7% Have 9 or More Rooms](rooms-per-home-foard-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/foard-county-tx>
+- [Rooms per Home in Folkston, GA: 3.1% Have 9 or More Rooms](rooms-per-home-folkston-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/folkston-ga>
+- [Rooms per Home in Folly Beach, SC: 1.1% Have 9 or More Rooms](rooms-per-home-folly-beach-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/folly-beach-sc>
+- [Rooms per Home in Fond du Lac County, WI: 12.8% Have 9 or More Rooms](rooms-per-home-fond-du-lac-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fond-du-lac-county-wi>
+- [Rooms per Home in Fond du Lac, WI: 8.9% Have 9 or More Rooms](rooms-per-home-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fond-du-lac-wi>
+- [Rooms per Home in Ford County, KS: 13.6% Have 9 or More Rooms](rooms-per-home-ford-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ford-county-ks>
+- [Rooms per Home in Forest Hills, MI: 52.3% Have 9 or More Rooms](rooms-per-home-forest-hills-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/forest-hills-mi>
+- [Rooms per Home in Forest Park, GA: 5.0% Have 9 or More Rooms](rooms-per-home-forest-park-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/forest-park-ga>
+- [Rooms per Home in Forks, WA: 1.9% Have 9 or More Rooms](rooms-per-home-forks-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/forks-wa>
+- [Rooms per Home in Fort Knox, KY: 6.9% Have 9 or More Rooms](rooms-per-home-fort-knox-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fort-knox-ky>
+- [Rooms per Home in Fort Mill, SC: 30.3% Have 9 or More Rooms](rooms-per-home-fort-mill-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fort-mill-sc>
+- [Rooms per Home in Fort Payne, AL: 10.3% Have 9 or More Rooms](rooms-per-home-fort-payne-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fort-payne-al>
+- [Rooms per Home in Fort Worth, TX: 8.6% Have 9 or More Rooms](rooms-per-home-fort-worth-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fort-worth-tx>
+- [Rooms per Home in Fountain Hills, AZ: 10.3% Have 9 or More Rooms](rooms-per-home-fountain-hills-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fountain-hills-az>
+- [Rooms per Home in Four Corners, MT: 18.9% Have 9 or More Rooms](rooms-per-home-four-corners-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/four-corners-mt>
+- [Rooms per Home in Fox Crossing, WI: 12.1% Have 9 or More Rooms](rooms-per-home-fox-crossing-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fox-crossing-wi>
+- [Rooms per Home in Franklin County, AL: 13.8% Have 9 or More Rooms](rooms-per-home-franklin-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/franklin-county-al>
+- [Rooms per Home in Franklin County, IL: 9.6% Have 9 or More Rooms](rooms-per-home-franklin-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/franklin-county-il>
+- [Rooms per Home in Franklin County, KS: 11.8% Have 9 or More Rooms](rooms-per-home-franklin-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/franklin-county-ks>
+- [Rooms per Home in Franklin County, NE: 23.3% Have 9 or More Rooms](rooms-per-home-franklin-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/franklin-county-ne>
+- [Rooms per Home in Franklin County, VT: 13.1% Have 9 or More Rooms](rooms-per-home-franklin-county-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/franklin-county-vt>
+- [Rooms per Home in Franklin County, WA: 12.6% Have 9 or More Rooms](rooms-per-home-franklin-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/franklin-county-wa>
+- [Rooms per Home in Franklin, NH: 7.5% Have 9 or More Rooms](rooms-per-home-franklin-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/franklin-nh>
+- [Rooms per Home in Fraser, CO: 0.7% Have 9 or More Rooms](rooms-per-home-fraser-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fraser-co>
+- [Rooms per Home in Frazier Park, CA: 0.0% Have 9 or More Rooms](rooms-per-home-frazier-park-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/frazier-park-ca>
+- [Rooms per Home in Frederick County, VA: 24.1% Have 9 or More Rooms](rooms-per-home-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/frederick-county-va>
+- [Rooms per Home in Fredericksburg city, VA: 13.9% Have 9 or More Rooms](rooms-per-home-fredericksburg-city-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fredericksburg-city-va>
+- [Rooms per Home in Freeborn County, MN: 17.3% Have 9 or More Rooms](rooms-per-home-freeborn-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/freeborn-county-mn>
+- [Rooms per Home in Freeport, NY: 13.6% Have 9 or More Rooms](rooms-per-home-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/freeport-ny>
+- [Rooms per Home in Fremont, CA: 6.1% Have 9 or More Rooms](rooms-per-home-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fremont-ca>
+- [Rooms per Home in Fremont County, IA: 16.7% Have 9 or More Rooms](rooms-per-home-fremont-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fremont-county-ia>
+- [Rooms per Home in Fremont County, ID: 15.1% Have 9 or More Rooms](rooms-per-home-fremont-county-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fremont-county-id>
+- [Rooms per Home in Fresno, CA: 4.9% Have 9 or More Rooms](rooms-per-home-fresno-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fresno-ca>
+- [Rooms per Home in Friendship Heights Village, MD: 0.5% Have 9 or More Rooms](rooms-per-home-friendship-heights-village-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/friendship-heights-village-md>
+- [Rooms per Home in Frontier County, NE: 24.3% Have 9 or More Rooms](rooms-per-home-frontier-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/frontier-county-ne>
+- [Rooms per Home in Fulton County, GA: 18.3% Have 9 or More Rooms](rooms-per-home-fulton-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fulton-county-ga>
+- [Rooms per Home in Fulton County, IN: 13.5% Have 9 or More Rooms](rooms-per-home-fulton-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fulton-county-in>
+- [Rooms per Home in Fulton County, OH: 17.6% Have 9 or More Rooms](rooms-per-home-fulton-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/fulton-county-oh>
+- [Rooms per Home in Furnas County, NE: 23.2% Have 9 or More Rooms](rooms-per-home-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/furnas-county-ne>
+- [Rooms per Home in Gage County, NE: 20.6% Have 9 or More Rooms](rooms-per-home-gage-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gage-county-ne>
+- [Rooms per Home in Gahanna, OH: 24.2% Have 9 or More Rooms](rooms-per-home-gahanna-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gahanna-oh>
+- [Rooms per Home in Galax city, VA: 8.5% Have 9 or More Rooms](rooms-per-home-galax-city-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/galax-city-va>
+- [Rooms per Home in Gallatin County, IL: 8.5% Have 9 or More Rooms](rooms-per-home-gallatin-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gallatin-county-il>
+- [Rooms per Home in Gallia County, OH: 10.1% Have 9 or More Rooms](rooms-per-home-gallia-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gallia-county-oh>
+- [Rooms per Home in Gallup, NM: 4.2% Have 9 or More Rooms](rooms-per-home-gallup-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gallup-nm>
+- [Rooms per Home in Galveston County, TX: 13.4% Have 9 or More Rooms](rooms-per-home-galveston-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/galveston-county-tx>
+- [Rooms per Home in Garden City, MI: 5.7% Have 9 or More Rooms](rooms-per-home-garden-city-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/garden-city-mi>
+- [Rooms per Home in Gardendale, AL: 13.6% Have 9 or More Rooms](rooms-per-home-gardendale-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gardendale-al>
+- [Rooms per Home in Gardnerville Ranchos, NV: 5.3% Have 9 or More Rooms](rooms-per-home-gardnerville-ranchos-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gardnerville-ranchos-nv>
+- [Rooms per Home in Garfield County, WA: 16.1% Have 9 or More Rooms](rooms-per-home-garfield-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/garfield-county-wa>
+- [Rooms per Home in Garner, NC: 13.3% Have 9 or More Rooms](rooms-per-home-garner-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/garner-nc>
+- [Rooms per Home in Garrett County, MD: 15.7% Have 9 or More Rooms](rooms-per-home-garrett-county-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/garrett-county-md>
+- [Rooms per Home in Gateway, AK: 21.5% Have 9 or More Rooms](rooms-per-home-gateway-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gateway-ak>
+- [Rooms per Home in Gem County, ID: 10.0% Have 9 or More Rooms](rooms-per-home-gem-county-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gem-county-id>
+- [Rooms per Home in Geneva, AL: 4.4% Have 9 or More Rooms](rooms-per-home-geneva-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/geneva-al>
+- [Rooms per Home in Geneva, NE: 29.5% Have 9 or More Rooms](rooms-per-home-geneva-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/geneva-ne>
+- [Rooms per Home in Gentry County, MO: 9.3% Have 9 or More Rooms](rooms-per-home-gentry-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gentry-county-mo>
+- [Rooms per Home in Georgetown, IL: 1.9% Have 9 or More Rooms](rooms-per-home-georgetown-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/georgetown-il>
+- [Rooms per Home in Georgetown, TX: 12.6% Have 9 or More Rooms](rooms-per-home-georgetown-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/georgetown-tx>
+- [Rooms per Home in Germantown, MD: 17.0% Have 9 or More Rooms](rooms-per-home-germantown-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/germantown-md>
+- [Rooms per Home in Germantown, WI: 15.1% Have 9 or More Rooms](rooms-per-home-germantown-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/germantown-wi>
+- [Rooms per Home in Gilbert, AZ: 16.2% Have 9 or More Rooms](rooms-per-home-gilbert-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gilbert-az>
+- [Rooms per Home in Gilchrist County, FL: 7.7% Have 9 or More Rooms](rooms-per-home-gilchrist-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gilchrist-county-fl>
+- [Rooms per Home in Gilmer County, GA: 12.3% Have 9 or More Rooms](rooms-per-home-gilmer-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gilmer-county-ga>
+- [Rooms per Home in Girard, KS: 6.2% Have 9 or More Rooms](rooms-per-home-girard-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/girard-ks>
+- [Rooms per Home in Glacier County, MT: 5.8% Have 9 or More Rooms](rooms-per-home-glacier-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/glacier-county-mt>
+- [Rooms per Home in Glades County, FL: 2.5% Have 9 or More Rooms](rooms-per-home-glades-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/glades-county-fl>
+- [Rooms per Home in Gladstone, MO: 14.6% Have 9 or More Rooms](rooms-per-home-gladstone-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gladstone-mo>
+- [Rooms per Home in Gladwin County, MI: 11.2% Have 9 or More Rooms](rooms-per-home-gladwin-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gladwin-county-mi>
+- [Rooms per Home in Glastonbury Center, CT: 12.2% Have 9 or More Rooms](rooms-per-home-glastonbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/glastonbury-center-ct>
+- [Rooms per Home in Glendale, MO: 33.0% Have 9 or More Rooms](rooms-per-home-glendale-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/glendale-mo>
+- [Rooms per Home in Gleneagle, CO: 43.1% Have 9 or More Rooms](rooms-per-home-gleneagle-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gleneagle-co>
+- [Rooms per Home in Glenpool, OK: 6.7% Have 9 or More Rooms](rooms-per-home-glenpool-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/glenpool-ok>
+- [Rooms per Home in Gloucester County, NJ: 21.9% Have 9 or More Rooms](rooms-per-home-gloucester-county-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gloucester-county-nj>
+- [Rooms per Home in Gloucester, MA: 12.3% Have 9 or More Rooms](rooms-per-home-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gloucester-ma>
+- [Rooms per Home in Goddard, KS: 25.8% Have 9 or More Rooms](rooms-per-home-goddard-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/goddard-ks>
+- [Rooms per Home in Gogebic County, MI: 10.4% Have 9 or More Rooms](rooms-per-home-gogebic-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gogebic-county-mi>
+- [Rooms per Home in Goldsboro, NC: 9.1% Have 9 or More Rooms](rooms-per-home-goldsboro-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/goldsboro-nc>
+- [Rooms per Home in Goldstream, AK: 4.4% Have 9 or More Rooms](rooms-per-home-goldstream-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/goldstream-ak>
+- [Rooms per Home in Goliad County, TX: 5.0% Have 9 or More Rooms](rooms-per-home-goliad-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/goliad-county-tx>
+- [Rooms per Home in Gooding County, ID: 11.1% Have 9 or More Rooms](rooms-per-home-gooding-county-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gooding-county-id>
+- [Rooms per Home in Gooding, ID: 7.3% Have 9 or More Rooms](rooms-per-home-gooding-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gooding-id>
+- [Rooms per Home in Goose Creek, SC: 11.0% Have 9 or More Rooms](rooms-per-home-goose-creek-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/goose-creek-sc>
+- [Rooms per Home in Gordon County, GA: 11.1% Have 9 or More Rooms](rooms-per-home-gordon-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gordon-county-ga>
+- [Rooms per Home in Goshen County, WY: 21.9% Have 9 or More Rooms](rooms-per-home-goshen-county-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/goshen-county-wy>
+- [Rooms per Home in Goshen, IN: 10.3% Have 9 or More Rooms](rooms-per-home-goshen-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/goshen-in>
+- [Rooms per Home in Gosper County, NE: 17.4% Have 9 or More Rooms](rooms-per-home-gosper-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gosper-county-ne>
+- [Rooms per Home in Gothenburg, NE: 30.8% Have 9 or More Rooms](rooms-per-home-gothenburg-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gothenburg-ne>
+- [Rooms per Home in Grady County, OK: 7.9% Have 9 or More Rooms](rooms-per-home-grady-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grady-county-ok>
+- [Rooms per Home in Grafton, ND: 13.1% Have 9 or More Rooms](rooms-per-home-grafton-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grafton-nd>
+- [Rooms per Home in Graham, NC: 6.0% Have 9 or More Rooms](rooms-per-home-graham-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/graham-nc>
+- [Rooms per Home in Grand Forks County, ND: 17.3% Have 9 or More Rooms](rooms-per-home-grand-forks-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grand-forks-county-nd>
+- [Rooms per Home in Grand Isle, LA: 0.0% Have 9 or More Rooms](rooms-per-home-grand-isle-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grand-isle-la>
+- [Rooms per Home in Grant County, KS: 21.2% Have 9 or More Rooms](rooms-per-home-grant-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grant-county-ks>
+- [Rooms per Home in Grant County, WI: 14.5% Have 9 or More Rooms](rooms-per-home-grant-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grant-county-wi>
+- [Rooms per Home in Grant, MN: 41.7% Have 9 or More Rooms](rooms-per-home-grant-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grant-mn>
+- [Rooms per Home in Grants Pass, OR: 6.0% Have 9 or More Rooms](rooms-per-home-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grants-pass-or>
+- [Rooms per Home in Grantsville, UT: 28.7% Have 9 or More Rooms](rooms-per-home-grantsville-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grantsville-ut>
+- [Rooms per Home in Gray County, TX: 6.1% Have 9 or More Rooms](rooms-per-home-gray-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gray-county-tx>
+- [Rooms per Home in Grays Harbor County, WA: 9.3% Have 9 or More Rooms](rooms-per-home-grays-harbor-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grays-harbor-county-wa>
+- [Rooms per Home in Grayson County, VA: 9.0% Have 9 or More Rooms](rooms-per-home-grayson-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grayson-county-va>
+- [Rooms per Home in Greeley County, KS: 24.6% Have 9 or More Rooms](rooms-per-home-greeley-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greeley-county-ks>
+- [Rooms per Home in Green River, WY: 24.2% Have 9 or More Rooms](rooms-per-home-green-river-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/green-river-wy>
+- [Rooms per Home in Green Valley, MD: 57.0% Have 9 or More Rooms](rooms-per-home-green-valley-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/green-valley-md>
+- [Rooms per Home in Greenbelt, MD: 8.0% Have 9 or More Rooms](rooms-per-home-greenbelt-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greenbelt-md>
+- [Rooms per Home in Greenbrier County, WV: 11.5% Have 9 or More Rooms](rooms-per-home-greenbrier-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greenbrier-county-wv>
+- [Rooms per Home in Greene County, AL: 5.5% Have 9 or More Rooms](rooms-per-home-greene-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greene-county-al>
+- [Rooms per Home in Greene County, MS: 7.9% Have 9 or More Rooms](rooms-per-home-greene-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greene-county-ms>
+- [Rooms per Home in Greene County, TN: 11.5% Have 9 or More Rooms](rooms-per-home-greene-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greene-county-tn>
+- [Rooms per Home in Greene County, VA: 22.2% Have 9 or More Rooms](rooms-per-home-greene-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greene-county-va>
+- [Rooms per Home in Greensburg, PA: 14.0% Have 9 or More Rooms](rooms-per-home-greensburg-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greensburg-pa>
+- [Rooms per Home in Greentown, OH: 46.3% Have 9 or More Rooms](rooms-per-home-greentown-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greentown-oh>
+- [Rooms per Home in Greenville, MS: 6.0% Have 9 or More Rooms](rooms-per-home-greenville-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greenville-ms>
+- [Rooms per Home in Greenwood, LA: 17.9% Have 9 or More Rooms](rooms-per-home-greenwood-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greenwood-la>
+- [Rooms per Home in Greenwood, MS: 6.2% Have 9 or More Rooms](rooms-per-home-greenwood-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greenwood-ms>
+- [Rooms per Home in Greenwood Village, CO: 37.4% Have 9 or More Rooms](rooms-per-home-greenwood-village-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greenwood-village-co>
+- [Rooms per Home in Greer County, OK: 7.3% Have 9 or More Rooms](rooms-per-home-greer-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/greer-county-ok>
+- [Rooms per Home in Grenada, MS: 10.2% Have 9 or More Rooms](rooms-per-home-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/grenada-ms>
+- [Rooms per Home in Gresham, OR: 8.7% Have 9 or More Rooms](rooms-per-home-gresham-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gresham-or>
+- [Rooms per Home in Griffin, GA: 5.2% Have 9 or More Rooms](rooms-per-home-griffin-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/griffin-ga>
+- [Rooms per Home in Griggs County, ND: 22.0% Have 9 or More Rooms](rooms-per-home-griggs-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/griggs-county-nd>
+- [Rooms per Home in Gulf Hills, MS: 16.3% Have 9 or More Rooms](rooms-per-home-gulf-hills-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/gulf-hills-ms>
+- [Rooms per Home in Guthrie, OK: 10.2% Have 9 or More Rooms](rooms-per-home-guthrie-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/guthrie-ok>
+- [Rooms per Home in Haiku-Pauwela, HI: 3.9% Have 9 or More Rooms](rooms-per-home-haiku-pauwela-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/haiku-pauwela-hi>
+- [Rooms per Home in Hale County, TX: 5.5% Have 9 or More Rooms](rooms-per-home-hale-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hale-county-tx>
+- [Rooms per Home in Haleiwa, HI: 12.4% Have 9 or More Rooms](rooms-per-home-haleiwa-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/haleiwa-hi>
+- [Rooms per Home in Hallowell, ME: 9.8% Have 9 or More Rooms](rooms-per-home-hallowell-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hallowell-me>
+- [Rooms per Home in Hamilton County, IA: 18.2% Have 9 or More Rooms](rooms-per-home-hamilton-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hamilton-county-ia>
+- [Rooms per Home in Hamilton County, IN: 32.4% Have 9 or More Rooms](rooms-per-home-hamilton-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hamilton-county-in>
+- [Rooms per Home in Hamilton County, NE: 31.9% Have 9 or More Rooms](rooms-per-home-hamilton-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hamilton-county-ne>
+- [Rooms per Home in Hamilton County, NY: 6.8% Have 9 or More Rooms](rooms-per-home-hamilton-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hamilton-county-ny>
+- [Rooms per Home in Hamilton County, TX: 5.2% Have 9 or More Rooms](rooms-per-home-hamilton-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hamilton-county-tx>
+- [Rooms per Home in Hamilton, OH: 8.2% Have 9 or More Rooms](rooms-per-home-hamilton-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hamilton-oh>
+- [Rooms per Home in Hampden, ME: 12.4% Have 9 or More Rooms](rooms-per-home-hampden-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hampden-me>
+- [Rooms per Home in Hamtramck, MI: 7.3% Have 9 or More Rooms](rooms-per-home-hamtramck-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hamtramck-mi>
+- [Rooms per Home in Hanamaulu, HI: 1.4% Have 9 or More Rooms](rooms-per-home-hanamaulu-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hanamaulu-hi>
+- [Rooms per Home in Hancock County, IL: 17.2% Have 9 or More Rooms](rooms-per-home-hancock-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hancock-county-il>
+- [Rooms per Home in Hannibal, MO: 10.9% Have 9 or More Rooms](rooms-per-home-hannibal-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hannibal-mo>
+- [Rooms per Home in Hanover County, VA: 26.2% Have 9 or More Rooms](rooms-per-home-hanover-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hanover-county-va>
+- [Rooms per Home in Hanover, NH: 20.6% Have 9 or More Rooms](rooms-per-home-hanover-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hanover-nh>
+- [Rooms per Home in Hansford County, TX: 13.1% Have 9 or More Rooms](rooms-per-home-hansford-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hansford-county-tx>
+- [Rooms per Home in Hardee County, FL: 6.4% Have 9 or More Rooms](rooms-per-home-hardee-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hardee-county-fl>
+- [Rooms per Home in Hardeman County, TN: 9.2% Have 9 or More Rooms](rooms-per-home-hardeman-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hardeman-county-tn>
+- [Rooms per Home in Hardeman County, TX: 6.6% Have 9 or More Rooms](rooms-per-home-hardeman-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hardeman-county-tx>
+- [Rooms per Home in Hardin County, KY: 15.7% Have 9 or More Rooms](rooms-per-home-hardin-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hardin-county-ky>
+- [Rooms per Home in Hardin County, OH: 14.6% Have 9 or More Rooms](rooms-per-home-hardin-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hardin-county-oh>
+- [Rooms per Home in Harding County, SD: 23.1% Have 9 or More Rooms](rooms-per-home-harding-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harding-county-sd>
+- [Rooms per Home in Harlan County, KY: 11.7% Have 9 or More Rooms](rooms-per-home-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harlan-county-ky>
+- [Rooms per Home in Harper County, KS: 13.9% Have 9 or More Rooms](rooms-per-home-harper-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harper-county-ks>
+- [Rooms per Home in Harper County, OK: 11.7% Have 9 or More Rooms](rooms-per-home-harper-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harper-county-ok>
+- [Rooms per Home in Harris County, GA: 24.8% Have 9 or More Rooms](rooms-per-home-harris-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harris-county-ga>
+- [Rooms per Home in Harris County, TX: 10.9% Have 9 or More Rooms](rooms-per-home-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harris-county-tx>
+- [Rooms per Home in Harrison, AR: 12.8% Have 9 or More Rooms](rooms-per-home-harrison-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harrison-ar>
+- [Rooms per Home in Harrison County, IA: 16.4% Have 9 or More Rooms](rooms-per-home-harrison-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harrison-county-ia>
+- [Rooms per Home in Harrison County, MS: 9.6% Have 9 or More Rooms](rooms-per-home-harrison-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harrison-county-ms>
+- [Rooms per Home in Harrison County, TX: 9.8% Have 9 or More Rooms](rooms-per-home-harrison-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harrison-county-tx>
+- [Rooms per Home in Harrison, NJ: 2.1% Have 9 or More Rooms](rooms-per-home-harrison-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harrison-nj>
+- [Rooms per Home in Harrisonburg city, VA: 10.5% Have 9 or More Rooms](rooms-per-home-harrisonburg-city-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harrisonburg-city-va>
+- [Rooms per Home in Harrodsburg, KY: 9.6% Have 9 or More Rooms](rooms-per-home-harrodsburg-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harrodsburg-ky>
+- [Rooms per Home in Hart County, KY: 9.9% Have 9 or More Rooms](rooms-per-home-hart-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hart-county-ky>
+- [Rooms per Home in Hartford, WI: 9.6% Have 9 or More Rooms](rooms-per-home-hartford-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hartford-wi>
+- [Rooms per Home in Harvest, AL: 27.7% Have 9 or More Rooms](rooms-per-home-harvest-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harvest-al>
+- [Rooms per Home in Harvey County, KS: 21.2% Have 9 or More Rooms](rooms-per-home-harvey-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/harvey-county-ks>
+- [Rooms per Home in Haskell County, KS: 20.6% Have 9 or More Rooms](rooms-per-home-haskell-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/haskell-county-ks>
+- [Rooms per Home in Haskell County, TX: 7.0% Have 9 or More Rooms](rooms-per-home-haskell-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/haskell-county-tx>
+- [Rooms per Home in Hastings, NE: 16.7% Have 9 or More Rooms](rooms-per-home-hastings-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hastings-ne>
+- [Rooms per Home in Haverstraw, NY: 3.3% Have 9 or More Rooms](rooms-per-home-haverstraw-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/haverstraw-ny>
+- [Rooms per Home in Havre, MT: 16.2% Have 9 or More Rooms](rooms-per-home-havre-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/havre-mt>
+- [Rooms per Home in Hawaiian Acres, HI: 0.0% Have 9 or More Rooms](rooms-per-home-hawaiian-acres-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hawaiian-acres-hi>
+- [Rooms per Home in Hawaiian Beaches, HI: 2.1% Have 9 or More Rooms](rooms-per-home-hawaiian-beaches-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hawaiian-beaches-hi>
+- [Rooms per Home in Hawkins County, TN: 9.5% Have 9 or More Rooms](rooms-per-home-hawkins-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hawkins-county-tn>
+- [Rooms per Home in Hays County, TX: 11.4% Have 9 or More Rooms](rooms-per-home-hays-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hays-county-tx>
+- [Rooms per Home in Haywood County, TN: 6.8% Have 9 or More Rooms](rooms-per-home-haywood-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/haywood-county-tn>
+- [Rooms per Home in Hazel Green, AL: 24.6% Have 9 or More Rooms](rooms-per-home-hazel-green-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hazel-green-al>
+- [Rooms per Home in Healdton, OK: 3.2% Have 9 or More Rooms](rooms-per-home-healdton-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/healdton-ok>
+- [Rooms per Home in Heard County, GA: 10.9% Have 9 or More Rooms](rooms-per-home-heard-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/heard-county-ga>
+- [Rooms per Home in Heath, TX: 59.8% Have 9 or More Rooms](rooms-per-home-heath-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/heath-tx>
+- [Rooms per Home in Heber, UT: 27.5% Have 9 or More Rooms](rooms-per-home-heber-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/heber-ut>
+- [Rooms per Home in Helena Valley Northwest, MT: 21.8% Have 9 or More Rooms](rooms-per-home-helena-valley-northwest-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/helena-valley-northwest-mt>
+- [Rooms per Home in Helena Valley West Central, MT: 20.9% Have 9 or More Rooms](rooms-per-home-helena-valley-west-central-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/helena-valley-west-central-mt>
+- [Rooms per Home in Hemphill County, TX: 5.1% Have 9 or More Rooms](rooms-per-home-hemphill-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hemphill-county-tx>
+- [Rooms per Home in Henderson County, NC: 13.3% Have 9 or More Rooms](rooms-per-home-henderson-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/henderson-county-nc>
+- [Rooms per Home in Henderson County, TN: 10.8% Have 9 or More Rooms](rooms-per-home-henderson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/henderson-county-tn>
+- [Rooms per Home in Henniker, NH: 3.4% Have 9 or More Rooms](rooms-per-home-henniker-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/henniker-nh>
+- [Rooms per Home in Henrico County, VA: 19.7% Have 9 or More Rooms](rooms-per-home-henrico-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/henrico-county-va>
+- [Rooms per Home in Henry County, IL: 17.7% Have 9 or More Rooms](rooms-per-home-henry-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/henry-county-il>
+- [Rooms per Home in Henry County, IN: 12.7% Have 9 or More Rooms](rooms-per-home-henry-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/henry-county-in>
+- [Rooms per Home in Henry County, KY: 14.7% Have 9 or More Rooms](rooms-per-home-henry-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/henry-county-ky>
+- [Rooms per Home in Hermiston, OR: 6.4% Have 9 or More Rooms](rooms-per-home-hermiston-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hermiston-or>
+- [Rooms per Home in Hesston, KS: 26.4% Have 9 or More Rooms](rooms-per-home-hesston-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hesston-ks>
+- [Rooms per Home in Hiawatha, IA: 17.2% Have 9 or More Rooms](rooms-per-home-hiawatha-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hiawatha-ia>
+- [Rooms per Home in Hickman, NE: 24.5% Have 9 or More Rooms](rooms-per-home-hickman-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hickman-ne>
+- [Rooms per Home in Hidalgo County, TX: 3.7% Have 9 or More Rooms](rooms-per-home-hidalgo-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hidalgo-county-tx>
+- [Rooms per Home in Hidden Springs, ID: 30.0% Have 9 or More Rooms](rooms-per-home-hidden-springs-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hidden-springs-id>
+- [Rooms per Home in Highland Lakes, AL: 55.1% Have 9 or More Rooms](rooms-per-home-highland-lakes-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/highland-lakes-al>
+- [Rooms per Home in Hill County, TX: 6.7% Have 9 or More Rooms](rooms-per-home-hill-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hill-county-tx>
+- [Rooms per Home in Hillsborough, CA: 57.0% Have 9 or More Rooms](rooms-per-home-hillsborough-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hillsborough-ca>
+- [Rooms per Home in Hillview, KY: 10.2% Have 9 or More Rooms](rooms-per-home-hillview-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hillview-ky>
+- [Rooms per Home in Hilo, HI: 7.6% Have 9 or More Rooms](rooms-per-home-hilo-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hilo-hi>
+- [Rooms per Home in Hilton Head Island, SC: 12.5% Have 9 or More Rooms](rooms-per-home-hilton-head-island-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hilton-head-island-sc>
+- [Rooms per Home in Hinsdale County, CO: 2.8% Have 9 or More Rooms](rooms-per-home-hinsdale-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hinsdale-county-co>
+- [Rooms per Home in Hoboken, NJ: 2.0% Have 9 or More Rooms](rooms-per-home-hoboken-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hoboken-nj>
+- [Rooms per Home in Hocking County, OH: 11.6% Have 9 or More Rooms](rooms-per-home-hocking-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hocking-county-oh>
+- [Rooms per Home in Hockley County, TX: 6.9% Have 9 or More Rooms](rooms-per-home-hockley-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hockley-county-tx>
+- [Rooms per Home in Hoffman Estates, IL: 14.0% Have 9 or More Rooms](rooms-per-home-hoffman-estates-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hoffman-estates-il>
+- [Rooms per Home in Hoke County, NC: 10.1% Have 9 or More Rooms](rooms-per-home-hoke-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hoke-county-nc>
+- [Rooms per Home in Holbrook, NY: 15.6% Have 9 or More Rooms](rooms-per-home-holbrook-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/holbrook-ny>
+- [Rooms per Home in Holland, MI: 11.1% Have 9 or More Rooms](rooms-per-home-holland-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/holland-mi>
+- [Rooms per Home in Holly Springs, MS: 5.1% Have 9 or More Rooms](rooms-per-home-holly-springs-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/holly-springs-ms>
+- [Rooms per Home in Holmes County, FL: 4.7% Have 9 or More Rooms](rooms-per-home-holmes-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/holmes-county-fl>
+- [Rooms per Home in Holt County, NE: 26.2% Have 9 or More Rooms](rooms-per-home-holt-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/holt-county-ne>
+- [Rooms per Home in Holt, MI: 13.1% Have 9 or More Rooms](rooms-per-home-holt-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/holt-mi>
+- [Rooms per Home in Homeland Park, SC: 1.3% Have 9 or More Rooms](rooms-per-home-homeland-park-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/homeland-park-sc>
+- [Rooms per Home in Homestead, FL: 3.5% Have 9 or More Rooms](rooms-per-home-homestead-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/homestead-fl>
+- [Rooms per Home in Hometown, IL: 3.0% Have 9 or More Rooms](rooms-per-home-hometown-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hometown-il>
+- [Rooms per Home in Hood County, TX: 12.4% Have 9 or More Rooms](rooms-per-home-hood-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hood-county-tx>
+- [Rooms per Home in Hopewell, VA: 8.1% Have 9 or More Rooms](rooms-per-home-hopewell-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hopewell-va>
+- [Rooms per Home in Hot Springs County, WY: 12.8% Have 9 or More Rooms](rooms-per-home-hot-springs-county-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hot-springs-county-wy>
+- [Rooms per Home in Hot Springs Village, AR: 11.2% Have 9 or More Rooms](rooms-per-home-hot-springs-village-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hot-springs-village-ar>
+- [Rooms per Home in Houlton, ME: 15.2% Have 9 or More Rooms](rooms-per-home-houlton-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/houlton-me>
+- [Rooms per Home in Houston, AK: 2.0% Have 9 or More Rooms](rooms-per-home-houston-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/houston-ak>
+- [Rooms per Home in Houston County, AL: 10.2% Have 9 or More Rooms](rooms-per-home-houston-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/houston-county-al>
+- [Rooms per Home in Howard County, IA: 17.8% Have 9 or More Rooms](rooms-per-home-howard-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/howard-county-ia>
+- [Rooms per Home in Howard County, IN: 11.9% Have 9 or More Rooms](rooms-per-home-howard-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/howard-county-in>
+- [Rooms per Home in Howard County, TX: 5.8% Have 9 or More Rooms](rooms-per-home-howard-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/howard-county-tx>
+- [Rooms per Home in Howell County, MO: 13.7% Have 9 or More Rooms](rooms-per-home-howell-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/howell-county-mo>
+- [Rooms per Home in Humboldt County, CA: 5.7% Have 9 or More Rooms](rooms-per-home-humboldt-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/humboldt-county-ca>
+- [Rooms per Home in Humboldt County, IA: 19.7% Have 9 or More Rooms](rooms-per-home-humboldt-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/humboldt-county-ia>
+- [Rooms per Home in Huntersville, NC: 30.0% Have 9 or More Rooms](rooms-per-home-huntersville-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/huntersville-nc>
+- [Rooms per Home in Huntington Beach, CA: 6.5% Have 9 or More Rooms](rooms-per-home-huntington-beach-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/huntington-beach-ca>
+- [Rooms per Home in Huntington, IN: 10.4% Have 9 or More Rooms](rooms-per-home-huntington-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/huntington-in>
+- [Rooms per Home in Huron County, OH: 14.6% Have 9 or More Rooms](rooms-per-home-huron-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/huron-county-oh>
+- [Rooms per Home in Hurricane, WV: 9.0% Have 9 or More Rooms](rooms-per-home-hurricane-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hurricane-wv>
+- [Rooms per Home in Hyde County, SD: 25.9% Have 9 or More Rooms](rooms-per-home-hyde-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/hyde-county-sd>
+- [Rooms per Home in Ilchester, MD: 29.1% Have 9 or More Rooms](rooms-per-home-ilchester-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ilchester-md>
+- [Rooms per Home in Independence, KS: 10.2% Have 9 or More Rooms](rooms-per-home-independence-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/independence-ks>
+- [Rooms per Home in Independence, KY: 23.6% Have 9 or More Rooms](rooms-per-home-independence-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/independence-ky>
+- [Rooms per Home in Indian River County, FL: 6.9% Have 9 or More Rooms](rooms-per-home-indian-river-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/indian-river-county-fl>
+- [Rooms per Home in Indiana, PA: 5.1% Have 9 or More Rooms](rooms-per-home-indiana-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/indiana-pa>
+- [Rooms per Home in Inver Grove Heights, MN: 21.7% Have 9 or More Rooms](rooms-per-home-inver-grove-heights-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/inver-grove-heights-mn>
+- [Rooms per Home in Inverness Highlands North, FL: 0.0% Have 9 or More Rooms](rooms-per-home-inverness-highlands-north-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/inverness-highlands-north-fl>
+- [Rooms per Home in Inyo County, CA: 6.9% Have 9 or More Rooms](rooms-per-home-inyo-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/inyo-county-ca>
+- [Rooms per Home in Iowa County, IA: 24.0% Have 9 or More Rooms](rooms-per-home-iowa-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iowa-county-ia>
+- [Rooms per Home in Iowa County, WI: 18.2% Have 9 or More Rooms](rooms-per-home-iowa-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iowa-county-wi>
+- [Rooms per Home in Iredell County, NC: 18.6% Have 9 or More Rooms](rooms-per-home-iredell-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iredell-county-nc>
+- [Rooms per Home in Irion County, TX: 5.3% Have 9 or More Rooms](rooms-per-home-irion-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/irion-county-tx>
+- [Rooms per Home in Iron County, MO: 9.7% Have 9 or More Rooms](rooms-per-home-iron-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iron-county-mo>
+- [Rooms per Home in Iron County, UT: 18.5% Have 9 or More Rooms](rooms-per-home-iron-county-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iron-county-ut>
+- [Rooms per Home in Irondale, AL: 14.8% Have 9 or More Rooms](rooms-per-home-irondale-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/irondale-al>
+- [Rooms per Home in Iroquois County, IL: 13.4% Have 9 or More Rooms](rooms-per-home-iroquois-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iroquois-county-il>
+- [Rooms per Home in Isabella County, MI: 12.2% Have 9 or More Rooms](rooms-per-home-isabella-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/isabella-county-mi>
+- [Rooms per Home in Iselin, NJ: 8.0% Have 9 or More Rooms](rooms-per-home-iselin-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iselin-nj>
+- [Rooms per Home in Itasca County, MN: 12.2% Have 9 or More Rooms](rooms-per-home-itasca-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/itasca-county-mn>
+- [Rooms per Home in Ithaca, NY: 12.2% Have 9 or More Rooms](rooms-per-home-ithaca-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ithaca-ny>
+- [Rooms per Home in Iuka, MS: 3.3% Have 9 or More Rooms](rooms-per-home-iuka-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/iuka-ms>
+- [Rooms per Home in Izard County, AR: 8.4% Have 9 or More Rooms](rooms-per-home-izard-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/izard-county-ar>
+- [Rooms per Home in Jack County, TX: 6.9% Have 9 or More Rooms](rooms-per-home-jack-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jack-county-tx>
+- [Rooms per Home in Jackson County, GA: 21.6% Have 9 or More Rooms](rooms-per-home-jackson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jackson-county-ga>
+- [Rooms per Home in Jackson County, IL: 8.4% Have 9 or More Rooms](rooms-per-home-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jackson-county-il>
+- [Rooms per Home in Jackson County, MN: 22.3% Have 9 or More Rooms](rooms-per-home-jackson-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jackson-county-mn>
+- [Rooms per Home in Jackson County, NC: 7.7% Have 9 or More Rooms](rooms-per-home-jackson-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jackson-county-nc>
+- [Rooms per Home in Jackson County, SD: 7.8% Have 9 or More Rooms](rooms-per-home-jackson-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jackson-county-sd>
+- [Rooms per Home in Jackson, MO: 18.3% Have 9 or More Rooms](rooms-per-home-jackson-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jackson-mo>
+- [Rooms per Home in Jacksonville, AR: 5.0% Have 9 or More Rooms](rooms-per-home-jacksonville-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jacksonville-ar>
+- [Rooms per Home in Jacksonville, FL: 8.4% Have 9 or More Rooms](rooms-per-home-jacksonville-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jacksonville-fl>
+- [Rooms per Home in Jacksonville, NC: 7.6% Have 9 or More Rooms](rooms-per-home-jacksonville-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jacksonville-nc>
+- [Rooms per Home in Jal, NM: 0.0% Have 9 or More Rooms](rooms-per-home-jal-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jal-nm>
+- [Rooms per Home in Jamestown, ND: 17.4% Have 9 or More Rooms](rooms-per-home-jamestown-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jamestown-nd>
+- [Rooms per Home in Jamestown, NY: 10.0% Have 9 or More Rooms](rooms-per-home-jamestown-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jamestown-ny>
+- [Rooms per Home in Jasper, AL: 14.9% Have 9 or More Rooms](rooms-per-home-jasper-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jasper-al>
+- [Rooms per Home in Jasper County, IA: 15.2% Have 9 or More Rooms](rooms-per-home-jasper-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jasper-county-ia>
+- [Rooms per Home in Jasper County, IL: 17.8% Have 9 or More Rooms](rooms-per-home-jasper-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jasper-county-il>
+- [Rooms per Home in Jasper County, MO: 11.0% Have 9 or More Rooms](rooms-per-home-jasper-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jasper-county-mo>
+- [Rooms per Home in Jasper County, SC: 9.1% Have 9 or More Rooms](rooms-per-home-jasper-county-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jasper-county-sc>
+- [Rooms per Home in Jefferson County, AR: 7.1% Have 9 or More Rooms](rooms-per-home-jefferson-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-ar>
+- [Rooms per Home in Jefferson County, GA: 12.1% Have 9 or More Rooms](rooms-per-home-jefferson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-ga>
+- [Rooms per Home in Jefferson County, KS: 17.9% Have 9 or More Rooms](rooms-per-home-jefferson-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-ks>
+- [Rooms per Home in Jefferson County, MS: 3.1% Have 9 or More Rooms](rooms-per-home-jefferson-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-ms>
+- [Rooms per Home in Jefferson County, OR: 8.5% Have 9 or More Rooms](rooms-per-home-jefferson-county-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-or>
+- [Rooms per Home in Jefferson County, TN: 12.0% Have 9 or More Rooms](rooms-per-home-jefferson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-tn>
+- [Rooms per Home in Jefferson County, WI: 15.5% Have 9 or More Rooms](rooms-per-home-jefferson-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-wi>
+- [Rooms per Home in Jefferson County, WV: 23.3% Have 9 or More Rooms](rooms-per-home-jefferson-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-county-wv>
+- [Rooms per Home in Jefferson Parish, LA: 9.7% Have 9 or More Rooms](rooms-per-home-jefferson-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jefferson-parish-la>
+- [Rooms per Home in Jeffersontown, KY: 16.2% Have 9 or More Rooms](rooms-per-home-jeffersontown-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jeffersontown-ky>
+- [Rooms per Home in Jerome County, ID: 15.3% Have 9 or More Rooms](rooms-per-home-jerome-county-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jerome-county-id>
+- [Rooms per Home in Jo Daviess County, IL: 17.6% Have 9 or More Rooms](rooms-per-home-jo-daviess-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jo-daviess-county-il>
+- [Rooms per Home in Johnson City, TN: 12.4% Have 9 or More Rooms](rooms-per-home-johnson-city-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnson-city-tn>
+- [Rooms per Home in Johnson County, GA: 9.1% Have 9 or More Rooms](rooms-per-home-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnson-county-ga>
+- [Rooms per Home in Johnson County, KY: 11.0% Have 9 or More Rooms](rooms-per-home-johnson-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnson-county-ky>
+- [Rooms per Home in Johnson County, NE: 16.8% Have 9 or More Rooms](rooms-per-home-johnson-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnson-county-ne>
+- [Rooms per Home in Johnson County, TN: 7.7% Have 9 or More Rooms](rooms-per-home-johnson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnson-county-tn>
+- [Rooms per Home in Johnson Lane, NV: 9.3% Have 9 or More Rooms](rooms-per-home-johnson-lane-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnson-lane-nv>
+- [Rooms per Home in Johnston County, OK: 7.6% Have 9 or More Rooms](rooms-per-home-johnston-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnston-county-ok>
+- [Rooms per Home in Johnston, IA: 25.5% Have 9 or More Rooms](rooms-per-home-johnston-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/johnston-ia>
+- [Rooms per Home in Jones County, GA: 16.0% Have 9 or More Rooms](rooms-per-home-jones-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jones-county-ga>
+- [Rooms per Home in Jones County, IA: 22.3% Have 9 or More Rooms](rooms-per-home-jones-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jones-county-ia>
+- [Rooms per Home in Jonesboro, LA: 1.4% Have 9 or More Rooms](rooms-per-home-jonesboro-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/jonesboro-la>
+- [Rooms per Home in Juab County, UT: 28.7% Have 9 or More Rooms](rooms-per-home-juab-county-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/juab-county-ut>
+- [Rooms per Home in Juneau County, WI: 12.0% Have 9 or More Rooms](rooms-per-home-juneau-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/juneau-county-wi>
+- [Rooms per Home in Kahului, HI: 6.2% Have 9 or More Rooms](rooms-per-home-kahului-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kahului-hi>
+- [Rooms per Home in Kailua CDP (Honolulu County), HI: 13.8% Have 9 or More Rooms](rooms-per-home-kailua-cdp-honolulu-county-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kailua-cdp-honolulu-county-hi>
+- [Rooms per Home in Kaiminani, HI: 11.1% Have 9 or More Rooms](rooms-per-home-kaiminani-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kaiminani-hi>
+- [Rooms per Home in Kalifornsky, AK: 8.6% Have 9 or More Rooms](rooms-per-home-kalifornsky-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kalifornsky-ak>
+- [Rooms per Home in Kanabec County, MN: 13.7% Have 9 or More Rooms](rooms-per-home-kanabec-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kanabec-county-mn>
+- [Rooms per Home in Kankakee County, IL: 9.9% Have 9 or More Rooms](rooms-per-home-kankakee-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kankakee-county-il>
+- [Rooms per Home in Kapaa, HI: 7.8% Have 9 or More Rooms](rooms-per-home-kapaa-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kapaa-hi>
+- [Rooms per Home in Karnes County, TX: 5.0% Have 9 or More Rooms](rooms-per-home-karnes-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/karnes-county-tx>
+- [Rooms per Home in Kauai County, HI: 4.5% Have 9 or More Rooms](rooms-per-home-kauai-county-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kauai-county-hi>
+- [Rooms per Home in Kaukauna, WI: 13.4% Have 9 or More Rooms](rooms-per-home-kaukauna-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kaukauna-wi>
+- [Rooms per Home in Kearny County, KS: 24.0% Have 9 or More Rooms](rooms-per-home-kearny-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kearny-county-ks>
+- [Rooms per Home in Kenai, AK: 6.5% Have 9 or More Rooms](rooms-per-home-kenai-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kenai-ak>
+- [Rooms per Home in Kendall, FL: 6.4% Have 9 or More Rooms](rooms-per-home-kendall-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kendall-fl>
+- [Rooms per Home in Kennesaw, GA: 14.9% Have 9 or More Rooms](rooms-per-home-kennesaw-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kennesaw-ga>
+- [Rooms per Home in Kent, WA: 11.3% Have 9 or More Rooms](rooms-per-home-kent-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kent-wa>
+- [Rooms per Home in Kentwood, MI: 13.2% Have 9 or More Rooms](rooms-per-home-kentwood-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kentwood-mi>
+- [Rooms per Home in Keokuk, IA: 16.4% Have 9 or More Rooms](rooms-per-home-keokuk-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/keokuk-ia>
+- [Rooms per Home in Kernersville, NC: 11.6% Have 9 or More Rooms](rooms-per-home-kernersville-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kernersville-nc>
+- [Rooms per Home in Kerr County, TX: 8.9% Have 9 or More Rooms](rooms-per-home-kerr-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kerr-county-tx>
+- [Rooms per Home in Ketchikan, AK: 7.6% Have 9 or More Rooms](rooms-per-home-ketchikan-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ketchikan-ak>
+- [Rooms per Home in Keweenaw County, MI: 5.9% Have 9 or More Rooms](rooms-per-home-keweenaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/keweenaw-county-mi>
+- [Rooms per Home in Keyser, WV: 8.3% Have 9 or More Rooms](rooms-per-home-keyser-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/keyser-wv>
+- [Rooms per Home in Kihei, HI: 3.5% Have 9 or More Rooms](rooms-per-home-kihei-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kihei-hi>
+- [Rooms per Home in Killington Village, VT: 6.7% Have 9 or More Rooms](rooms-per-home-killington-village-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/killington-village-vt>
+- [Rooms per Home in King and Queen County, VA: 10.3% Have 9 or More Rooms](rooms-per-home-king-and-queen-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/king-and-queen-county-va>
+- [Rooms per Home in King County, WA: 13.6% Have 9 or More Rooms](rooms-per-home-king-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/king-county-wa>
+- [Rooms per Home in King of Prussia, PA: 9.1% Have 9 or More Rooms](rooms-per-home-king-of-prussia-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/king-of-prussia-pa>
+- [Rooms per Home in Kingfisher County, OK: 9.5% Have 9 or More Rooms](rooms-per-home-kingfisher-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kingfisher-county-ok>
+- [Rooms per Home in Kings County, NY: 4.0% Have 9 or More Rooms](rooms-per-home-kings-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kings-county-ny>
+- [Rooms per Home in Kingsbury County, SD: 19.5% Have 9 or More Rooms](rooms-per-home-kingsbury-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kingsbury-county-sd>
+- [Rooms per Home in Kingsbury, NV: 5.4% Have 9 or More Rooms](rooms-per-home-kingsbury-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kingsbury-nv>
+- [Rooms per Home in Kingsland, GA: 8.6% Have 9 or More Rooms](rooms-per-home-kingsland-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kingsland-ga>
+- [Rooms per Home in Kingsport, TN: 12.0% Have 9 or More Rooms](rooms-per-home-kingsport-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kingsport-tn>
+- [Rooms per Home in Kinston, NC: 8.6% Have 9 or More Rooms](rooms-per-home-kinston-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kinston-nc>
+- [Rooms per Home in Kiowa County, OK: 9.5% Have 9 or More Rooms](rooms-per-home-kiowa-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kiowa-county-ok>
+- [Rooms per Home in Kirksville, MO: 8.1% Have 9 or More Rooms](rooms-per-home-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kirksville-mo>
+- [Rooms per Home in Kiryas Joel, NY: 14.1% Have 9 or More Rooms](rooms-per-home-kiryas-joel-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kiryas-joel-ny>
+- [Rooms per Home in Kit Carson County, CO: 20.8% Have 9 or More Rooms](rooms-per-home-kit-carson-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kit-carson-county-co>
+- [Rooms per Home in Klamath County, OR: 7.2% Have 9 or More Rooms](rooms-per-home-klamath-county-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/klamath-county-or>
+- [Rooms per Home in Knightdale, NC: 14.7% Have 9 or More Rooms](rooms-per-home-knightdale-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/knightdale-nc>
+- [Rooms per Home in Knox County, MO: 15.1% Have 9 or More Rooms](rooms-per-home-knox-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/knox-county-mo>
+- [Rooms per Home in Kosciusko County, IN: 14.4% Have 9 or More Rooms](rooms-per-home-kosciusko-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kosciusko-county-in>
+- [Rooms per Home in Krebs, OK: 3.2% Have 9 or More Rooms](rooms-per-home-krebs-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/krebs-ok>
+- [Rooms per Home in Kula, HI: 6.8% Have 9 or More Rooms](rooms-per-home-kula-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/kula-hi>
+- [Rooms per Home in La Fayette, AL: 3.0% Have 9 or More Rooms](rooms-per-home-la-fayette-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/la-fayette-al>
+- [Rooms per Home in La Vergne, TN: 9.9% Have 9 or More Rooms](rooms-per-home-la-vergne-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/la-vergne-tn>
+- [Rooms per Home in Labette County, KS: 15.2% Have 9 or More Rooms](rooms-per-home-labette-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/labette-county-ks>
+- [Rooms per Home in Laclede County, MO: 14.1% Have 9 or More Rooms](rooms-per-home-laclede-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/laclede-county-mo>
+- [Rooms per Home in Lafayette, OR: 3.6% Have 9 or More Rooms](rooms-per-home-lafayette-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lafayette-or>
+- [Rooms per Home in Lafayette Parish, LA: 8.2% Have 9 or More Rooms](rooms-per-home-lafayette-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lafayette-parish-la>
+- [Rooms per Home in Lahaina, HI: 3.3% Have 9 or More Rooms](rooms-per-home-lahaina-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lahaina-hi>
+- [Rooms per Home in Lake Arrowhead, ME: 2.5% Have 9 or More Rooms](rooms-per-home-lake-arrowhead-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-arrowhead-me>
+- [Rooms per Home in Lake Bluff, IL: 50.6% Have 9 or More Rooms](rooms-per-home-lake-bluff-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-bluff-il>
+- [Rooms per Home in Lake County, CA: 5.3% Have 9 or More Rooms](rooms-per-home-lake-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-county-ca>
+- [Rooms per Home in Lake County, IN: 11.3% Have 9 or More Rooms](rooms-per-home-lake-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-county-in>
+- [Rooms per Home in Lake County, MI: 3.4% Have 9 or More Rooms](rooms-per-home-lake-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-county-mi>
+- [Rooms per Home in Lake Delton, WI: 5.7% Have 9 or More Rooms](rooms-per-home-lake-delton-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-delton-wi>
+- [Rooms per Home in Lake Havasu City, AZ: 3.3% Have 9 or More Rooms](rooms-per-home-lake-havasu-city-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-havasu-city-az>
+- [Rooms per Home in Lake of the Woods County, MN: 17.8% Have 9 or More Rooms](rooms-per-home-lake-of-the-woods-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-of-the-woods-county-mn>
+- [Rooms per Home in Lake Ridge, VA: 27.8% Have 9 or More Rooms](rooms-per-home-lake-ridge-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-ridge-va>
+- [Rooms per Home in Lake Wissota, WI: 28.2% Have 9 or More Rooms](rooms-per-home-lake-wissota-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lake-wissota-wi>
+- [Rooms per Home in Lakeland, GA: 1.6% Have 9 or More Rooms](rooms-per-home-lakeland-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lakeland-ga>
+- [Rooms per Home in Lakewood, NJ: 33.1% Have 9 or More Rooms](rooms-per-home-lakewood-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lakewood-nj>
+- [Rooms per Home in Lakewood, WA: 9.7% Have 9 or More Rooms](rooms-per-home-lakewood-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lakewood-wa>
+- [Rooms per Home in Lamar County, GA: 13.0% Have 9 or More Rooms](rooms-per-home-lamar-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lamar-county-ga>
+- [Rooms per Home in Lamb County, TX: 6.1% Have 9 or More Rooms](rooms-per-home-lamb-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lamb-county-tx>
+- [Rooms per Home in LaMoure County, ND: 21.8% Have 9 or More Rooms](rooms-per-home-lamoure-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lamoure-county-nd>
+- [Rooms per Home in Lancaster, OH: 9.8% Have 9 or More Rooms](rooms-per-home-lancaster-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lancaster-oh>
+- [Rooms per Home in Lander County, NV: 5.6% Have 9 or More Rooms](rooms-per-home-lander-county-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lander-county-nv>
+- [Rooms per Home in Landover, MD: 4.5% Have 9 or More Rooms](rooms-per-home-landover-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/landover-md>
+- [Rooms per Home in Langley Park, MD: 3.0% Have 9 or More Rooms](rooms-per-home-langley-park-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/langley-park-md>
+- [Rooms per Home in Lapeer County, MI: 15.2% Have 9 or More Rooms](rooms-per-home-lapeer-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lapeer-county-mi>
+- [Rooms per Home in LaPorte County, IN: 11.6% Have 9 or More Rooms](rooms-per-home-laporte-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/laporte-county-in>
+- [Rooms per Home in Laramie County, WY: 22.4% Have 9 or More Rooms](rooms-per-home-laramie-county-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/laramie-county-wy>
+- [Rooms per Home in Largo, FL: 4.6% Have 9 or More Rooms](rooms-per-home-largo-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/largo-fl>
+- [Rooms per Home in Larue County, KY: 14.4% Have 9 or More Rooms](rooms-per-home-larue-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/larue-county-ky>
+- [Rooms per Home in Las Cruces, NM: 6.1% Have 9 or More Rooms](rooms-per-home-las-cruces-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/las-cruces-nm>
+- [Rooms per Home in Las Vegas, NV: 8.0% Have 9 or More Rooms](rooms-per-home-las-vegas-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/las-vegas-nv>
+- [Rooms per Home in LaSalle Parish, LA: 6.1% Have 9 or More Rooms](rooms-per-home-lasalle-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lasalle-parish-la>
+- [Rooms per Home in Lassen County, CA: 6.3% Have 9 or More Rooms](rooms-per-home-lassen-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lassen-county-ca>
+- [Rooms per Home in Latimer County, OK: 5.1% Have 9 or More Rooms](rooms-per-home-latimer-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/latimer-county-ok>
+- [Rooms per Home in Lauderdale County, AL: 13.3% Have 9 or More Rooms](rooms-per-home-lauderdale-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lauderdale-county-al>
+- [Rooms per Home in Lauderdale County, TN: 8.5% Have 9 or More Rooms](rooms-per-home-lauderdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lauderdale-county-tn>
+- [Rooms per Home in Lauderhill, FL: 2.5% Have 9 or More Rooms](rooms-per-home-lauderhill-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lauderhill-fl>
+- [Rooms per Home in Laurel County, KY: 11.3% Have 9 or More Rooms](rooms-per-home-laurel-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/laurel-county-ky>
+- [Rooms per Home in Lawrence County, MS: 7.5% Have 9 or More Rooms](rooms-per-home-lawrence-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lawrence-county-ms>
+- [Rooms per Home in Lawrence County, PA: 12.5% Have 9 or More Rooms](rooms-per-home-lawrence-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lawrence-county-pa>
+- [Rooms per Home in Lawrence County, TN: 14.1% Have 9 or More Rooms](rooms-per-home-lawrence-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lawrence-county-tn>
+- [Rooms per Home in Lawrence, IN: 15.3% Have 9 or More Rooms](rooms-per-home-lawrence-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lawrence-in>
+- [Rooms per Home in Lawrenceburg, KY: 6.5% Have 9 or More Rooms](rooms-per-home-lawrenceburg-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lawrenceburg-ky>
+- [Rooms per Home in Lawrenceburg, TN: 12.3% Have 9 or More Rooms](rooms-per-home-lawrenceburg-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lawrenceburg-tn>
+- [Rooms per Home in Lawton, OK: 5.0% Have 9 or More Rooms](rooms-per-home-lawton-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lawton-ok>
+- [Rooms per Home in Leavenworth, KS: 13.4% Have 9 or More Rooms](rooms-per-home-leavenworth-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/leavenworth-ks>
+- [Rooms per Home in Lebanon, MO: 9.2% Have 9 or More Rooms](rooms-per-home-lebanon-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lebanon-mo>
+- [Rooms per Home in Lebanon, NH: 9.6% Have 9 or More Rooms](rooms-per-home-lebanon-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lebanon-nh>
+- [Rooms per Home in Lebanon, TN: 9.9% Have 9 or More Rooms](rooms-per-home-lebanon-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lebanon-tn>
+- [Rooms per Home in Lee County, AL: 13.4% Have 9 or More Rooms](rooms-per-home-lee-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lee-county-al>
+- [Rooms per Home in Lee County, AR: 6.8% Have 9 or More Rooms](rooms-per-home-lee-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lee-county-ar>
+- [Rooms per Home in Lee County, GA: 14.0% Have 9 or More Rooms](rooms-per-home-lee-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lee-county-ga>
+- [Rooms per Home in Lee County, IA: 14.6% Have 9 or More Rooms](rooms-per-home-lee-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lee-county-ia>
+- [Rooms per Home in Lee County, IL: 15.4% Have 9 or More Rooms](rooms-per-home-lee-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lee-county-il>
+- [Rooms per Home in Lee County, MS: 11.9% Have 9 or More Rooms](rooms-per-home-lee-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lee-county-ms>
+- [Rooms per Home in Lee County, VA: 10.2% Have 9 or More Rooms](rooms-per-home-lee-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lee-county-va>
+- [Rooms per Home in Leelanau County, MI: 16.7% Have 9 or More Rooms](rooms-per-home-leelanau-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/leelanau-county-mi>
+- [Rooms per Home in Lee's Summit, MO: 22.0% Have 9 or More Rooms](rooms-per-home-lees-summit-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lees-summit-mo>
+- [Rooms per Home in Lehigh Acres, FL: 3.5% Have 9 or More Rooms](rooms-per-home-lehigh-acres-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lehigh-acres-fl>
+- [Rooms per Home in Lehigh County, PA: 15.8% Have 9 or More Rooms](rooms-per-home-lehigh-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lehigh-county-pa>
+- [Rooms per Home in Leisure Knoll, NJ: 1.2% Have 9 or More Rooms](rooms-per-home-leisure-knoll-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/leisure-knoll-nj>
+- [Rooms per Home in Leisure Village East, NJ: 1.2% Have 9 or More Rooms](rooms-per-home-leisure-village-east-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/leisure-village-east-nj>
+- [Rooms per Home in Leisure World, MD: 3.0% Have 9 or More Rooms](rooms-per-home-leisure-world-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/leisure-world-md>
+- [Rooms per Home in Lemhi County, ID: 10.8% Have 9 or More Rooms](rooms-per-home-lemhi-county-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lemhi-county-id>
+- [Rooms per Home in Lenawee County, MI: 14.8% Have 9 or More Rooms](rooms-per-home-lenawee-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lenawee-county-mi>
+- [Rooms per Home in Levittown, PA: 17.2% Have 9 or More Rooms](rooms-per-home-levittown-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/levittown-pa>
+- [Rooms per Home in Lewes, DE: 13.6% Have 9 or More Rooms](rooms-per-home-lewes-de.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lewes-de>
+- [Rooms per Home in Lewis County, MO: 7.5% Have 9 or More Rooms](rooms-per-home-lewis-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lewis-county-mo>
+- [Rooms per Home in Lewis County, TN: 6.4% Have 9 or More Rooms](rooms-per-home-lewis-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lewis-county-tn>
+- [Rooms per Home in Lewisburg, TN: 9.9% Have 9 or More Rooms](rooms-per-home-lewisburg-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lewisburg-tn>
+- [Rooms per Home in Lexington, NC: 5.4% Have 9 or More Rooms](rooms-per-home-lexington-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lexington-nc>
+- [Rooms per Home in Liberty County, FL: 6.4% Have 9 or More Rooms](rooms-per-home-liberty-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/liberty-county-fl>
+- [Rooms per Home in Liberty County, MT: 19.5% Have 9 or More Rooms](rooms-per-home-liberty-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/liberty-county-mt>
+- [Rooms per Home in Liberty County, TX: 7.6% Have 9 or More Rooms](rooms-per-home-liberty-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/liberty-county-tx>
+- [Rooms per Home in Liberty, MO: 19.6% Have 9 or More Rooms](rooms-per-home-liberty-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/liberty-mo>
+- [Rooms per Home in Lima, OH: 8.1% Have 9 or More Rooms](rooms-per-home-lima-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lima-oh>
+- [Rooms per Home in Limestone County, AL: 18.5% Have 9 or More Rooms](rooms-per-home-limestone-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/limestone-county-al>
+- [Rooms per Home in Limestone County, TX: 6.8% Have 9 or More Rooms](rooms-per-home-limestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/limestone-county-tx>
+- [Rooms per Home in Lincoln County, CO: 20.2% Have 9 or More Rooms](rooms-per-home-lincoln-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-county-co>
+- [Rooms per Home in Lincoln County, MN: 21.3% Have 9 or More Rooms](rooms-per-home-lincoln-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-county-mn>
+- [Rooms per Home in Lincoln County, MO: 12.4% Have 9 or More Rooms](rooms-per-home-lincoln-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-county-mo>
+- [Rooms per Home in Lincoln County, MS: 8.6% Have 9 or More Rooms](rooms-per-home-lincoln-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-county-ms>
+- [Rooms per Home in Lincoln County, NE: 15.9% Have 9 or More Rooms](rooms-per-home-lincoln-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-county-ne>
+- [Rooms per Home in Lincoln County, NM: 5.8% Have 9 or More Rooms](rooms-per-home-lincoln-county-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-county-nm>
+- [Rooms per Home in Lincoln, ID: 25.5% Have 9 or More Rooms](rooms-per-home-lincoln-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-id>
+- [Rooms per Home in Lincoln Parish, LA: 6.5% Have 9 or More Rooms](rooms-per-home-lincoln-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lincoln-parish-la>
+- [Rooms per Home in Linden, AZ: 18.2% Have 9 or More Rooms](rooms-per-home-linden-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/linden-az>
+- [Rooms per Home in Linn County, OR: 8.7% Have 9 or More Rooms](rooms-per-home-linn-county-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/linn-county-or>
+- [Rooms per Home in Lisbon, ME: 17.7% Have 9 or More Rooms](rooms-per-home-lisbon-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lisbon-me>
+- [Rooms per Home in Lisbon, ND: 12.6% Have 9 or More Rooms](rooms-per-home-lisbon-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lisbon-nd>
+- [Rooms per Home in Litchfield Park, AZ: 21.7% Have 9 or More Rooms](rooms-per-home-litchfield-park-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/litchfield-park-az>
+- [Rooms per Home in Lithonia, GA: 1.7% Have 9 or More Rooms](rooms-per-home-lithonia-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lithonia-ga>
+- [Rooms per Home in Little Rock, AR: 9.9% Have 9 or More Rooms](rooms-per-home-little-rock-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/little-rock-ar>
+- [Rooms per Home in Livingston County, KY: 13.2% Have 9 or More Rooms](rooms-per-home-livingston-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/livingston-county-ky>
+- [Rooms per Home in Livingston County, MO: 10.5% Have 9 or More Rooms](rooms-per-home-livingston-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/livingston-county-mo>
+- [Rooms per Home in Lodi, NJ: 5.8% Have 9 or More Rooms](rooms-per-home-lodi-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lodi-nj>
+- [Rooms per Home in Logan County, KY: 14.1% Have 9 or More Rooms](rooms-per-home-logan-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/logan-county-ky>
+- [Rooms per Home in Logan County, WV: 11.6% Have 9 or More Rooms](rooms-per-home-logan-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/logan-county-wv>
+- [Rooms per Home in Long Branch, NJ: 6.2% Have 9 or More Rooms](rooms-per-home-long-branch-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/long-branch-nj>
+- [Rooms per Home in Long County, GA: 9.8% Have 9 or More Rooms](rooms-per-home-long-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/long-county-ga>
+- [Rooms per Home in Long Grove, IL: 68.0% Have 9 or More Rooms](rooms-per-home-long-grove-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/long-grove-il>
+- [Rooms per Home in Longmeadow, MA: 28.6% Have 9 or More Rooms](rooms-per-home-longmeadow-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/longmeadow-ma>
+- [Rooms per Home in Lonoke, AR: 15.7% Have 9 or More Rooms](rooms-per-home-lonoke-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lonoke-ar>
+- [Rooms per Home in Lonoke County, AR: 10.4% Have 9 or More Rooms](rooms-per-home-lonoke-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lonoke-county-ar>
+- [Rooms per Home in Los Alamos, NM: 17.4% Have 9 or More Rooms](rooms-per-home-los-alamos-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/los-alamos-nm>
+- [Rooms per Home in Los Angeles County, CA: 5.2% Have 9 or More Rooms](rooms-per-home-los-angeles-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/los-angeles-county-ca>
+- [Rooms per Home in Louisa County, IA: 15.7% Have 9 or More Rooms](rooms-per-home-louisa-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/louisa-county-ia>
+- [Rooms per Home in Louisa County, VA: 17.0% Have 9 or More Rooms](rooms-per-home-louisa-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/louisa-county-va>
+- [Rooms per Home in Love County, OK: 6.4% Have 9 or More Rooms](rooms-per-home-love-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/love-county-ok>
+- [Rooms per Home in Lovell, WY: 15.2% Have 9 or More Rooms](rooms-per-home-lovell-wy.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lovell-wy>
+- [Rooms per Home in Lovington, NM: 6.2% Have 9 or More Rooms](rooms-per-home-lovington-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lovington-nm>
+- [Rooms per Home in Lowndes County, AL: 11.0% Have 9 or More Rooms](rooms-per-home-lowndes-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lowndes-county-al>
+- [Rooms per Home in Lowndes County, MS: 9.8% Have 9 or More Rooms](rooms-per-home-lowndes-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lowndes-county-ms>
+- [Rooms per Home in Lucas, TX: 55.1% Have 9 or More Rooms](rooms-per-home-lucas-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lucas-tx>
+- [Rooms per Home in Luling, LA: 14.9% Have 9 or More Rooms](rooms-per-home-luling-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/luling-la>
+- [Rooms per Home in Lumpkin County, GA: 15.2% Have 9 or More Rooms](rooms-per-home-lumpkin-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lumpkin-county-ga>
+- [Rooms per Home in Lycoming County, PA: 12.4% Have 9 or More Rooms](rooms-per-home-lycoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lycoming-county-pa>
+- [Rooms per Home in Lynn, MA: 6.5% Have 9 or More Rooms](rooms-per-home-lynn-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lynn-ma>
+- [Rooms per Home in Lyon County, KY: 14.4% Have 9 or More Rooms](rooms-per-home-lyon-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lyon-county-ky>
+- [Rooms per Home in Lyon County, MN: 25.1% Have 9 or More Rooms](rooms-per-home-lyon-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/lyon-county-mn>
+- [Rooms per Home in Mableton, GA: 12.7% Have 9 or More Rooms](rooms-per-home-mableton-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mableton-ga>
+- [Rooms per Home in Macon-Bibb County, GA: 10.3% Have 9 or More Rooms](rooms-per-home-macon-bibb-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/macon-bibb-county-ga>
+- [Rooms per Home in Macon County, GA: 8.4% Have 9 or More Rooms](rooms-per-home-macon-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/macon-county-ga>
+- [Rooms per Home in Macon County, NC: 8.7% Have 9 or More Rooms](rooms-per-home-macon-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/macon-county-nc>
+- [Rooms per Home in Madison County, GA: 8.8% Have 9 or More Rooms](rooms-per-home-madison-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-ga>
+- [Rooms per Home in Madison County, IL: 13.5% Have 9 or More Rooms](rooms-per-home-madison-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-il>
+- [Rooms per Home in Madison County, MO: 6.1% Have 9 or More Rooms](rooms-per-home-madison-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-mo>
+- [Rooms per Home in Madison County, MS: 18.3% Have 9 or More Rooms](rooms-per-home-madison-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-ms>
+- [Rooms per Home in Madison County, NC: 10.3% Have 9 or More Rooms](rooms-per-home-madison-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-nc>
+- [Rooms per Home in Madison County, NE: 18.6% Have 9 or More Rooms](rooms-per-home-madison-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-ne>
+- [Rooms per Home in Madison County, NY: 18.2% Have 9 or More Rooms](rooms-per-home-madison-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-ny>
+- [Rooms per Home in Madison County, TN: 13.7% Have 9 or More Rooms](rooms-per-home-madison-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-tn>
+- [Rooms per Home in Madison County, VA: 21.9% Have 9 or More Rooms](rooms-per-home-madison-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-county-va>
+- [Rooms per Home in Madison, MS: 31.1% Have 9 or More Rooms](rooms-per-home-madison-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-ms>
+- [Rooms per Home in Madison, SD: 23.3% Have 9 or More Rooms](rooms-per-home-madison-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madison-sd>
+- [Rooms per Home in Madisonville, KY: 11.6% Have 9 or More Rooms](rooms-per-home-madisonville-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/madisonville-ky>
+- [Rooms per Home in Magnolia, AR: 8.7% Have 9 or More Rooms](rooms-per-home-magnolia-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/magnolia-ar>
+- [Rooms per Home in Mahnomen County, MN: 12.1% Have 9 or More Rooms](rooms-per-home-mahnomen-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mahnomen-county-mn>
+- [Rooms per Home in Mahoning County, OH: 12.4% Have 9 or More Rooms](rooms-per-home-mahoning-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mahoning-county-oh>
+- [Rooms per Home in Makakilo, HI: 9.9% Have 9 or More Rooms](rooms-per-home-makakilo-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/makakilo-hi>
+- [Rooms per Home in Malad City, ID: 22.2% Have 9 or More Rooms](rooms-per-home-malad-city-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/malad-city-id>
+- [Rooms per Home in Manchester, MO: 19.8% Have 9 or More Rooms](rooms-per-home-manchester-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/manchester-mo>
+- [Rooms per Home in Manhattan, KS: 12.6% Have 9 or More Rooms](rooms-per-home-manhattan-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/manhattan-ks>
+- [Rooms per Home in Manistee County, MI: 12.3% Have 9 or More Rooms](rooms-per-home-manistee-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/manistee-county-mi>
+- [Rooms per Home in Manitowoc, WI: 13.6% Have 9 or More Rooms](rooms-per-home-manitowoc-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/manitowoc-wi>
+- [Rooms per Home in Maries County, MO: 15.5% Have 9 or More Rooms](rooms-per-home-maries-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/maries-county-mo>
+- [Rooms per Home in Marinette County, WI: 8.7% Have 9 or More Rooms](rooms-per-home-marinette-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marinette-county-wi>
+- [Rooms per Home in Marion, AR: 13.1% Have 9 or More Rooms](rooms-per-home-marion-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-ar>
+- [Rooms per Home in Marion County, AR: 7.0% Have 9 or More Rooms](rooms-per-home-marion-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-county-ar>
+- [Rooms per Home in Marion County, IA: 20.6% Have 9 or More Rooms](rooms-per-home-marion-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-county-ia>
+- [Rooms per Home in Marion County, KS: 21.9% Have 9 or More Rooms](rooms-per-home-marion-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-county-ks>
+- [Rooms per Home in Marion County, KY: 10.4% Have 9 or More Rooms](rooms-per-home-marion-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-county-ky>
+- [Rooms per Home in Marion County, OR: 9.5% Have 9 or More Rooms](rooms-per-home-marion-county-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-county-or>
+- [Rooms per Home in Marion, KY: 5.5% Have 9 or More Rooms](rooms-per-home-marion-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-ky>
+- [Rooms per Home in Marion, OH: 9.0% Have 9 or More Rooms](rooms-per-home-marion-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marion-oh>
+- [Rooms per Home in Marquette County, WI: 9.6% Have 9 or More Rooms](rooms-per-home-marquette-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marquette-county-wi>
+- [Rooms per Home in Marquette, MI: 10.2% Have 9 or More Rooms](rooms-per-home-marquette-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marquette-mi>
+- [Rooms per Home in Marshall County, AL: 13.0% Have 9 or More Rooms](rooms-per-home-marshall-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshall-county-al>
+- [Rooms per Home in Marshall County, IA: 15.6% Have 9 or More Rooms](rooms-per-home-marshall-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshall-county-ia>
+- [Rooms per Home in Marshall County, IL: 17.3% Have 9 or More Rooms](rooms-per-home-marshall-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshall-county-il>
+- [Rooms per Home in Marshall County, IN: 18.0% Have 9 or More Rooms](rooms-per-home-marshall-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshall-county-in>
+- [Rooms per Home in Marshall County, KS: 15.6% Have 9 or More Rooms](rooms-per-home-marshall-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshall-county-ks>
+- [Rooms per Home in Marshall County, MN: 16.3% Have 9 or More Rooms](rooms-per-home-marshall-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshall-county-mn>
+- [Rooms per Home in Marshall County, WV: 9.7% Have 9 or More Rooms](rooms-per-home-marshall-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshall-county-wv>
+- [Rooms per Home in Marshfield, WI: 13.5% Have 9 or More Rooms](rooms-per-home-marshfield-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marshfield-wi>
+- [Rooms per Home in Martin County, KY: 7.3% Have 9 or More Rooms](rooms-per-home-martin-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/martin-county-ky>
+- [Rooms per Home in Martin County, NC: 10.3% Have 9 or More Rooms](rooms-per-home-martin-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/martin-county-nc>
+- [Rooms per Home in Martinsburg, WV: 13.7% Have 9 or More Rooms](rooms-per-home-martinsburg-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/martinsburg-wv>
+- [Rooms per Home in Marysville, OH: 16.0% Have 9 or More Rooms](rooms-per-home-marysville-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marysville-oh>
+- [Rooms per Home in Marysville, WA: 10.8% Have 9 or More Rooms](rooms-per-home-marysville-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/marysville-wa>
+- [Rooms per Home in Mason County, KY: 16.9% Have 9 or More Rooms](rooms-per-home-mason-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mason-county-ky>
+- [Rooms per Home in Mason County, WA: 7.7% Have 9 or More Rooms](rooms-per-home-mason-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mason-county-wa>
+- [Rooms per Home in Mason County, WV: 9.9% Have 9 or More Rooms](rooms-per-home-mason-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mason-county-wv>
+- [Rooms per Home in Matanuska-Susitna Borough, AK: 9.5% Have 9 or More Rooms](rooms-per-home-matanuska-susitna-borough-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/matanuska-susitna-borough-ak>
+- [Rooms per Home in Mathews County, VA: 11.0% Have 9 or More Rooms](rooms-per-home-mathews-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mathews-county-va>
+- [Rooms per Home in Maumelle, AR: 13.3% Have 9 or More Rooms](rooms-per-home-maumelle-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/maumelle-ar>
+- [Rooms per Home in Mayfield, KY: 7.0% Have 9 or More Rooms](rooms-per-home-mayfield-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mayfield-ky>
+- [Rooms per Home in McAlester, OK: 9.5% Have 9 or More Rooms](rooms-per-home-mcalester-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mcalester-ok>
+- [Rooms per Home in McAllen, TX: 5.8% Have 9 or More Rooms](rooms-per-home-mcallen-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mcallen-tx>
+- [Rooms per Home in McCall, ID: 6.5% Have 9 or More Rooms](rooms-per-home-mccall-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mccall-id>
+- [Rooms per Home in McCone County, MT: 22.5% Have 9 or More Rooms](rooms-per-home-mccone-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mccone-county-mt>
+- [Rooms per Home in McCreary County, KY: 8.6% Have 9 or More Rooms](rooms-per-home-mccreary-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mccreary-county-ky>
+- [Rooms per Home in McHenry County, IL: 22.2% Have 9 or More Rooms](rooms-per-home-mchenry-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mchenry-county-il>
+- [Rooms per Home in McIntosh County, ND: 18.3% Have 9 or More Rooms](rooms-per-home-mcintosh-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mcintosh-county-nd>
+- [Rooms per Home in McKean County, PA: 16.2% Have 9 or More Rooms](rooms-per-home-mckean-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mckean-county-pa>
+- [Rooms per Home in McKeesport, PA: 7.0% Have 9 or More Rooms](rooms-per-home-mckeesport-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mckeesport-pa>
+- [Rooms per Home in McLean, VA: 59.0% Have 9 or More Rooms](rooms-per-home-mclean-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mclean-va>
+- [Rooms per Home in McMinnville, OR: 10.1% Have 9 or More Rooms](rooms-per-home-mcminnville-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mcminnville-or>
+- [Rooms per Home in McNair, VA: 2.2% Have 9 or More Rooms](rooms-per-home-mcnair-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mcnair-va>
+- [Rooms per Home in McNairy County, TN: 8.5% Have 9 or More Rooms](rooms-per-home-mcnairy-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mcnairy-county-tn>
+- [Rooms per Home in McPherson, KS: 20.2% Have 9 or More Rooms](rooms-per-home-mcpherson-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mcpherson-ks>
+- [Rooms per Home in Meade County, SD: 18.1% Have 9 or More Rooms](rooms-per-home-meade-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/meade-county-sd>
+- [Rooms per Home in Mecosta County, MI: 13.2% Have 9 or More Rooms](rooms-per-home-mecosta-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mecosta-county-mi>
+- [Rooms per Home in Medfield, MA: 33.0% Have 9 or More Rooms](rooms-per-home-medfield-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/medfield-ma>
+- [Rooms per Home in Medford, MA: 10.3% Have 9 or More Rooms](rooms-per-home-medford-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/medford-ma>
+- [Rooms per Home in Medina, MN: 53.3% Have 9 or More Rooms](rooms-per-home-medina-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/medina-mn>
+- [Rooms per Home in Mellette County, SD: 9.2% Have 9 or More Rooms](rooms-per-home-mellette-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mellette-county-sd>
+- [Rooms per Home in Memphis, TN: 7.5% Have 9 or More Rooms](rooms-per-home-memphis-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/memphis-tn>
+- [Rooms per Home in Menominee County, MI: 13.0% Have 9 or More Rooms](rooms-per-home-menominee-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/menominee-county-mi>
+- [Rooms per Home in Menominee County, WI: 5.0% Have 9 or More Rooms](rooms-per-home-menominee-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/menominee-county-wi>
+- [Rooms per Home in Menomonee Falls, WI: 16.5% Have 9 or More Rooms](rooms-per-home-menomonee-falls-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/menomonee-falls-wi>
+- [Rooms per Home in Mequon, WI: 38.4% Have 9 or More Rooms](rooms-per-home-mequon-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mequon-wi>
+- [Rooms per Home in Mercer County, IL: 15.7% Have 9 or More Rooms](rooms-per-home-mercer-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mercer-county-il>
+- [Rooms per Home in Mercer County, NJ: 14.1% Have 9 or More Rooms](rooms-per-home-mercer-county-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mercer-county-nj>
+- [Rooms per Home in Mercer County, OH: 12.6% Have 9 or More Rooms](rooms-per-home-mercer-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mercer-county-oh>
+- [Rooms per Home in Meredith, NH: 9.9% Have 9 or More Rooms](rooms-per-home-meredith-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/meredith-nh>
+- [Rooms per Home in Meridian Village, CO: 42.9% Have 9 or More Rooms](rooms-per-home-meridian-village-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/meridian-village-co>
+- [Rooms per Home in Merrimack County, NH: 14.3% Have 9 or More Rooms](rooms-per-home-merrimack-county-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/merrimack-county-nh>
+- [Rooms per Home in Merrionette Park, IL: 2.7% Have 9 or More Rooms](rooms-per-home-merrionette-park-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/merrionette-park-il>
+- [Rooms per Home in Merton, WI: 46.2% Have 9 or More Rooms](rooms-per-home-merton-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/merton-wi>
+- [Rooms per Home in Metcalfe County, KY: 12.7% Have 9 or More Rooms](rooms-per-home-metcalfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/metcalfe-county-ky>
+- [Rooms per Home in Miami Beach, FL: 2.8% Have 9 or More Rooms](rooms-per-home-miami-beach-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/miami-beach-fl>
+- [Rooms per Home in Miami County, OH: 19.3% Have 9 or More Rooms](rooms-per-home-miami-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/miami-county-oh>
+- [Rooms per Home in Miami, OK: 6.3% Have 9 or More Rooms](rooms-per-home-miami-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/miami-ok>
+- [Rooms per Home in Middle River, MD: 12.0% Have 9 or More Rooms](rooms-per-home-middle-river-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/middle-river-md>
+- [Rooms per Home in Middlebury, VT: 5.3% Have 9 or More Rooms](rooms-per-home-middlebury-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/middlebury-vt>
+- [Rooms per Home in Middlesex County, NJ: 12.3% Have 9 or More Rooms](rooms-per-home-middlesex-county-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/middlesex-county-nj>
+- [Rooms per Home in Middletown, CT: 6.2% Have 9 or More Rooms](rooms-per-home-middletown-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/middletown-ct>
+- [Rooms per Home in Middletown, KY: 14.5% Have 9 or More Rooms](rooms-per-home-middletown-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/middletown-ky>
+- [Rooms per Home in Midland, MI: 17.6% Have 9 or More Rooms](rooms-per-home-midland-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/midland-mi>
+- [Rooms per Home in Midvale, UT: 10.4% Have 9 or More Rooms](rooms-per-home-midvale-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/midvale-ut>
+- [Rooms per Home in Milan, NM: 3.1% Have 9 or More Rooms](rooms-per-home-milan-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milan-nm>
+- [Rooms per Home in Miles City, MT: 18.7% Have 9 or More Rooms](rooms-per-home-miles-city-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/miles-city-mt>
+- [Rooms per Home in Milford, CT: 9.9% Have 9 or More Rooms](rooms-per-home-milford-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milford-ct>
+- [Rooms per Home in Milford, DE: 8.4% Have 9 or More Rooms](rooms-per-home-milford-de.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milford-de>
+- [Rooms per Home in Milford Mill, MD: 11.7% Have 9 or More Rooms](rooms-per-home-milford-mill-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milford-mill-md>
+- [Rooms per Home in Mililani Town, HI: 10.5% Have 9 or More Rooms](rooms-per-home-mililani-town-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mililani-town-hi>
+- [Rooms per Home in Mill Bay, AK: 2.5% Have 9 or More Rooms](rooms-per-home-mill-bay-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mill-bay-ak>
+- [Rooms per Home in Mill Creek East, WA: 17.6% Have 9 or More Rooms](rooms-per-home-mill-creek-east-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mill-creek-east-wa>
+- [Rooms per Home in Millard County, UT: 25.2% Have 9 or More Rooms](rooms-per-home-millard-county-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/millard-county-ut>
+- [Rooms per Home in Mille Lacs County, MN: 13.4% Have 9 or More Rooms](rooms-per-home-mille-lacs-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mille-lacs-county-mn>
+- [Rooms per Home in Millersburg, OR: 18.8% Have 9 or More Rooms](rooms-per-home-millersburg-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/millersburg-or>
+- [Rooms per Home in Millington, TN: 13.1% Have 9 or More Rooms](rooms-per-home-millington-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/millington-tn>
+- [Rooms per Home in Millsboro, DE: 8.1% Have 9 or More Rooms](rooms-per-home-millsboro-de.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/millsboro-de>
+- [Rooms per Home in Milton, DE: 14.0% Have 9 or More Rooms](rooms-per-home-milton-de.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milton-de>
+- [Rooms per Home in Milton, GA: 44.8% Have 9 or More Rooms](rooms-per-home-milton-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milton-ga>
+- [Rooms per Home in Milwaukee County, WI: 6.7% Have 9 or More Rooms](rooms-per-home-milwaukee-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milwaukee-county-wi>
+- [Rooms per Home in Milwaukee, WI: 4.7% Have 9 or More Rooms](rooms-per-home-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/milwaukee-wi>
+- [Rooms per Home in Minden, LA: 4.8% Have 9 or More Rooms](rooms-per-home-minden-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/minden-la>
+- [Rooms per Home in Mingo County, WV: 9.5% Have 9 or More Rooms](rooms-per-home-mingo-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mingo-county-wv>
+- [Rooms per Home in Mingo Junction, OH: 3.6% Have 9 or More Rooms](rooms-per-home-mingo-junction-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mingo-junction-oh>
+- [Rooms per Home in Minot AFB, ND: 17.9% Have 9 or More Rooms](rooms-per-home-minot-afb-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/minot-afb-nd>
+- [Rooms per Home in Mirrormont, WA: 33.4% Have 9 or More Rooms](rooms-per-home-mirrormont-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mirrormont-wa>
+- [Rooms per Home in Missaukee County, MI: 12.0% Have 9 or More Rooms](rooms-per-home-missaukee-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/missaukee-county-mi>
+- [Rooms per Home in Mitchell County, IA: 22.0% Have 9 or More Rooms](rooms-per-home-mitchell-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mitchell-county-ia>
+- [Rooms per Home in Mitchell County, NC: 7.8% Have 9 or More Rooms](rooms-per-home-mitchell-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mitchell-county-nc>
+- [Rooms per Home in Moab, UT: 8.8% Have 9 or More Rooms](rooms-per-home-moab-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moab-ut>
+- [Rooms per Home in Modesto, CA: 7.4% Have 9 or More Rooms](rooms-per-home-modesto-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/modesto-ca>
+- [Rooms per Home in Mohave County, AZ: 4.7% Have 9 or More Rooms](rooms-per-home-mohave-county-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mohave-county-az>
+- [Rooms per Home in Mohave Valley, AZ: 0.5% Have 9 or More Rooms](rooms-per-home-mohave-valley-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mohave-valley-az>
+- [Rooms per Home in Moniteau County, MO: 15.6% Have 9 or More Rooms](rooms-per-home-moniteau-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moniteau-county-mo>
+- [Rooms per Home in Monmouth, OR: 8.9% Have 9 or More Rooms](rooms-per-home-monmouth-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monmouth-or>
+- [Rooms per Home in Monongalia County, WV: 15.1% Have 9 or More Rooms](rooms-per-home-monongalia-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monongalia-county-wv>
+- [Rooms per Home in Monroe County, AL: 9.3% Have 9 or More Rooms](rooms-per-home-monroe-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-county-al>
+- [Rooms per Home in Monroe County, AR: 10.0% Have 9 or More Rooms](rooms-per-home-monroe-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-county-ar>
+- [Rooms per Home in Monroe County, FL: 3.3% Have 9 or More Rooms](rooms-per-home-monroe-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-county-fl>
+- [Rooms per Home in Monroe County, IN: 11.8% Have 9 or More Rooms](rooms-per-home-monroe-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-county-in>
+- [Rooms per Home in Monroe County, MI: 15.3% Have 9 or More Rooms](rooms-per-home-monroe-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-county-mi>
+- [Rooms per Home in Monroe County, NY: 13.1% Have 9 or More Rooms](rooms-per-home-monroe-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-county-ny>
+- [Rooms per Home in Monroe County, WV: 13.3% Have 9 or More Rooms](rooms-per-home-monroe-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-county-wv>
+- [Rooms per Home in Monroe, LA: 9.6% Have 9 or More Rooms](rooms-per-home-monroe-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-la>
+- [Rooms per Home in Monroe, NC: 12.9% Have 9 or More Rooms](rooms-per-home-monroe-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroe-nc>
+- [Rooms per Home in Monroeville, PA: 12.9% Have 9 or More Rooms](rooms-per-home-monroeville-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monroeville-pa>
+- [Rooms per Home in Montana City, MT: 34.9% Have 9 or More Rooms](rooms-per-home-montana-city-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montana-city-mt>
+- [Rooms per Home in Monte Sereno, CA: 40.7% Have 9 or More Rooms](rooms-per-home-monte-sereno-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monte-sereno-ca>
+- [Rooms per Home in Montebello, NY: 46.7% Have 9 or More Rooms](rooms-per-home-montebello-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montebello-ny>
+- [Rooms per Home in Monterey County, CA: 7.3% Have 9 or More Rooms](rooms-per-home-monterey-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/monterey-county-ca>
+- [Rooms per Home in Montgomery County, AR: 11.4% Have 9 or More Rooms](rooms-per-home-montgomery-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montgomery-county-ar>
+- [Rooms per Home in Montgomery County, IA: 13.3% Have 9 or More Rooms](rooms-per-home-montgomery-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montgomery-county-ia>
+- [Rooms per Home in Montgomery County, IN: 13.8% Have 9 or More Rooms](rooms-per-home-montgomery-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montgomery-county-in>
+- [Rooms per Home in Montgomery County, KS: 11.5% Have 9 or More Rooms](rooms-per-home-montgomery-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montgomery-county-ks>
+- [Rooms per Home in Montgomery County, PA: 22.9% Have 9 or More Rooms](rooms-per-home-montgomery-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montgomery-county-pa>
+- [Rooms per Home in Montgomery County, TN: 12.2% Have 9 or More Rooms](rooms-per-home-montgomery-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montgomery-county-tn>
+- [Rooms per Home in Montmorency County, MI: 5.3% Have 9 or More Rooms](rooms-per-home-montmorency-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/montmorency-county-mi>
+- [Rooms per Home in Moore County, NC: 16.2% Have 9 or More Rooms](rooms-per-home-moore-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moore-county-nc>
+- [Rooms per Home in Moore County, TX: 4.1% Have 9 or More Rooms](rooms-per-home-moore-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moore-county-tx>
+- [Rooms per Home in Moore, OK: 7.2% Have 9 or More Rooms](rooms-per-home-moore-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moore-ok>
+- [Rooms per Home in Mora County, NM: 16.1% Have 9 or More Rooms](rooms-per-home-mora-county-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mora-county-nm>
+- [Rooms per Home in Morgan County, AL: 13.9% Have 9 or More Rooms](rooms-per-home-morgan-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morgan-county-al>
+- [Rooms per Home in Morgan County, CO: 17.2% Have 9 or More Rooms](rooms-per-home-morgan-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morgan-county-co>
+- [Rooms per Home in Morgan County, GA: 20.6% Have 9 or More Rooms](rooms-per-home-morgan-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morgan-county-ga>
+- [Rooms per Home in Morgan County, IL: 11.7% Have 9 or More Rooms](rooms-per-home-morgan-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morgan-county-il>
+- [Rooms per Home in Morgan County, MO: 13.4% Have 9 or More Rooms](rooms-per-home-morgan-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morgan-county-mo>
+- [Rooms per Home in Morgan County, TN: 13.8% Have 9 or More Rooms](rooms-per-home-morgan-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morgan-county-tn>
+- [Rooms per Home in Morris County, NJ: 24.6% Have 9 or More Rooms](rooms-per-home-morris-county-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morris-county-nj>
+- [Rooms per Home in Morrow County, OR: 8.7% Have 9 or More Rooms](rooms-per-home-morrow-county-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/morrow-county-or>
+- [Rooms per Home in Moscow, ID: 10.9% Have 9 or More Rooms](rooms-per-home-moscow-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moscow-id>
+- [Rooms per Home in Moses Lake, WA: 9.4% Have 9 or More Rooms](rooms-per-home-moses-lake-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moses-lake-wa>
+- [Rooms per Home in Moss Bluff, LA: 13.3% Have 9 or More Rooms](rooms-per-home-moss-bluff-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/moss-bluff-la>
+- [Rooms per Home in Mount Holly, NC: 16.8% Have 9 or More Rooms](rooms-per-home-mount-holly-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mount-holly-nc>
+- [Rooms per Home in Mount Juliet, TN: 20.6% Have 9 or More Rooms](rooms-per-home-mount-juliet-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mount-juliet-tn>
+- [Rooms per Home in Mountain Home, ID: 8.7% Have 9 or More Rooms](rooms-per-home-mountain-home-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mountain-home-id>
+- [Rooms per Home in Mountain View, CA: 0.0% Have 9 or More Rooms](rooms-per-home-mountain-view-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mountain-view-ca>
+- [Rooms per Home in Mountain View, NC: 2.5% Have 9 or More Rooms](rooms-per-home-mountain-view-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mountain-view-nc>
+- [Rooms per Home in Mower County, MN: 18.9% Have 9 or More Rooms](rooms-per-home-mower-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mower-county-mn>
+- [Rooms per Home in Mulvane, KS: 22.6% Have 9 or More Rooms](rooms-per-home-mulvane-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mulvane-ks>
+- [Rooms per Home in Muncie, IN: 6.4% Have 9 or More Rooms](rooms-per-home-muncie-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/muncie-in>
+- [Rooms per Home in Mundelein, IL: 15.8% Have 9 or More Rooms](rooms-per-home-mundelein-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/mundelein-il>
+- [Rooms per Home in Murrysville, PA: 33.9% Have 9 or More Rooms](rooms-per-home-murrysville-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/murrysville-pa>
+- [Rooms per Home in Muskego, WI: 17.8% Have 9 or More Rooms](rooms-per-home-muskego-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/muskego-wi>
+- [Rooms per Home in Muskegon County, MI: 12.9% Have 9 or More Rooms](rooms-per-home-muskegon-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/muskegon-county-mi>
+- [Rooms per Home in Muskogee County, OK: 9.4% Have 9 or More Rooms](rooms-per-home-muskogee-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/muskogee-county-ok>
+- [Rooms per Home in Myrtle Beach, SC: 5.9% Have 9 or More Rooms](rooms-per-home-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/myrtle-beach-sc>
+- [Rooms per Home in Nacogdoches County, TX: 8.1% Have 9 or More Rooms](rooms-per-home-nacogdoches-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nacogdoches-county-tx>
+- [Rooms per Home in Nampa, ID: 9.4% Have 9 or More Rooms](rooms-per-home-nampa-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nampa-id>
+- [Rooms per Home in Nanakuli, HI: 3.9% Have 9 or More Rooms](rooms-per-home-nanakuli-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nanakuli-hi>
+- [Rooms per Home in Nance County, NE: 27.0% Have 9 or More Rooms](rooms-per-home-nance-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nance-county-ne>
+- [Rooms per Home in Nantucket County, MA: 24.1% Have 9 or More Rooms](rooms-per-home-nantucket-county-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nantucket-county-ma>
+- [Rooms per Home in Naperville, IL: 34.6% Have 9 or More Rooms](rooms-per-home-naperville-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/naperville-il>
+- [Rooms per Home in Narragansett Pier, RI: 19.9% Have 9 or More Rooms](rooms-per-home-narragansett-pier-ri.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/narragansett-pier-ri>
+- [Rooms per Home in Nassau County, FL: 11.5% Have 9 or More Rooms](rooms-per-home-nassau-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nassau-county-fl>
+- [Rooms per Home in Natchez, MS: 8.4% Have 9 or More Rooms](rooms-per-home-natchez-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/natchez-ms>
+- [Rooms per Home in Needham, MA: 36.7% Have 9 or More Rooms](rooms-per-home-needham-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/needham-ma>
+- [Rooms per Home in Nellis AFB, NV: 12.4% Have 9 or More Rooms](rooms-per-home-nellis-afb-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nellis-afb-nv>
+- [Rooms per Home in Nelson County, ND: 18.1% Have 9 or More Rooms](rooms-per-home-nelson-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nelson-county-nd>
+- [Rooms per Home in Nelson County, VA: 14.6% Have 9 or More Rooms](rooms-per-home-nelson-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nelson-county-va>
+- [Rooms per Home in Nemaha County, NE: 18.2% Have 9 or More Rooms](rooms-per-home-nemaha-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nemaha-county-ne>
+- [Rooms per Home in Neosho County, KS: 12.1% Have 9 or More Rooms](rooms-per-home-neosho-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/neosho-county-ks>
+- [Rooms per Home in Nevada County, AR: 5.5% Have 9 or More Rooms](rooms-per-home-nevada-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nevada-county-ar>
+- [Rooms per Home in Nevada, IA: 16.1% Have 9 or More Rooms](rooms-per-home-nevada-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nevada-ia>
+- [Rooms per Home in New Albany, IN: 8.4% Have 9 or More Rooms](rooms-per-home-new-albany-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-albany-in>
+- [Rooms per Home in New Albany, MS: 7.5% Have 9 or More Rooms](rooms-per-home-new-albany-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-albany-ms>
+- [Rooms per Home in New Bedford, MA: 5.2% Have 9 or More Rooms](rooms-per-home-new-bedford-ma.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-bedford-ma>
+- [Rooms per Home in New Berlin, WI: 15.5% Have 9 or More Rooms](rooms-per-home-new-berlin-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-berlin-wi>
+- [Rooms per Home in New Bern, NC: 8.8% Have 9 or More Rooms](rooms-per-home-new-bern-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-bern-nc>
+- [Rooms per Home in New Britain, CT: 4.1% Have 9 or More Rooms](rooms-per-home-new-britain-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-britain-ct>
+- [Rooms per Home in New Castle County, DE: 19.3% Have 9 or More Rooms](rooms-per-home-new-castle-county-de.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-castle-county-de>
+- [Rooms per Home in New Castle, PA: 8.4% Have 9 or More Rooms](rooms-per-home-new-castle-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-castle-pa>
+- [Rooms per Home in New Hope, MN: 14.4% Have 9 or More Rooms](rooms-per-home-new-hope-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-hope-mn>
+- [Rooms per Home in New Kent County, VA: 28.2% Have 9 or More Rooms](rooms-per-home-new-kent-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-kent-county-va>
+- [Rooms per Home in New Madrid County, MO: 9.3% Have 9 or More Rooms](rooms-per-home-new-madrid-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-madrid-county-mo>
+- [Rooms per Home in New Martinsville, WV: 16.4% Have 9 or More Rooms](rooms-per-home-new-martinsville-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-martinsville-wv>
+- [Rooms per Home in New River, AZ: 11.8% Have 9 or More Rooms](rooms-per-home-new-river-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-river-az>
+- [Rooms per Home in New York, NY: 3.4% Have 9 or More Rooms](rooms-per-home-new-york-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/new-york-ny>
+- [Rooms per Home in Newberg, OR: 6.7% Have 9 or More Rooms](rooms-per-home-newberg-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newberg-or>
+- [Rooms per Home in Newberry, SC: 7.9% Have 9 or More Rooms](rooms-per-home-newberry-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newberry-sc>
+- [Rooms per Home in Newburgh, NY: 5.9% Have 9 or More Rooms](rooms-per-home-newburgh-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newburgh-ny>
+- [Rooms per Home in Newmarket, NH: 5.1% Have 9 or More Rooms](rooms-per-home-newmarket-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newmarket-nh>
+- [Rooms per Home in Newport, AR: 11.4% Have 9 or More Rooms](rooms-per-home-newport-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newport-ar>
+- [Rooms per Home in Newport, KY: 9.2% Have 9 or More Rooms](rooms-per-home-newport-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newport-ky>
+- [Rooms per Home in Newport News city, VA: 9.4% Have 9 or More Rooms](rooms-per-home-newport-news-city-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newport-news-city-va>
+- [Rooms per Home in Newport News, VA: 9.4% Have 9 or More Rooms](rooms-per-home-newport-news-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newport-news-va>
+- [Rooms per Home in Newport, NH: 3.9% Have 9 or More Rooms](rooms-per-home-newport-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newport-nh>
+- [Rooms per Home in Newport, RI: 13.0% Have 9 or More Rooms](rooms-per-home-newport-ri.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newport-ri>
+- [Rooms per Home in Newport, VT: 9.3% Have 9 or More Rooms](rooms-per-home-newport-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newport-vt>
+- [Rooms per Home in Newton County, TX: 4.3% Have 9 or More Rooms](rooms-per-home-newton-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newton-county-tx>
+- [Rooms per Home in Newton Falls, OH: 3.3% Have 9 or More Rooms](rooms-per-home-newton-falls-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/newton-falls-oh>
+- [Rooms per Home in Noble County, IN: 13.4% Have 9 or More Rooms](rooms-per-home-noble-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/noble-county-in>
+- [Rooms per Home in Noble County, OK: 8.2% Have 9 or More Rooms](rooms-per-home-noble-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/noble-county-ok>
+- [Rooms per Home in Nome Census Area, AK: 1.3% Have 9 or More Rooms](rooms-per-home-nome-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nome-census-area-ak>
+- [Rooms per Home in Normal, IL: 16.5% Have 9 or More Rooms](rooms-per-home-normal-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/normal-il>
+- [Rooms per Home in Noroton, CT: 32.2% Have 9 or More Rooms](rooms-per-home-noroton-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/noroton-ct>
+- [Rooms per Home in Norristown, PA: 6.9% Have 9 or More Rooms](rooms-per-home-norristown-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/norristown-pa>
+- [Rooms per Home in North Charleston, SC: 6.4% Have 9 or More Rooms](rooms-per-home-north-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-charleston-sc>
+- [Rooms per Home in North Hobbs, NM: 8.3% Have 9 or More Rooms](rooms-per-home-north-hobbs-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-hobbs-nm>
+- [Rooms per Home in North Hudson, WI: 28.7% Have 9 or More Rooms](rooms-per-home-north-hudson-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-hudson-wi>
+- [Rooms per Home in North Liberty, IA: 16.3% Have 9 or More Rooms](rooms-per-home-north-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-liberty-ia>
+- [Rooms per Home in North Ogden, UT: 38.6% Have 9 or More Rooms](rooms-per-home-north-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-ogden-ut>
+- [Rooms per Home in North Plainfield, NJ: 5.8% Have 9 or More Rooms](rooms-per-home-north-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-plainfield-nj>
+- [Rooms per Home in North Ridgeville, OH: 17.2% Have 9 or More Rooms](rooms-per-home-north-ridgeville-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-ridgeville-oh>
+- [Rooms per Home in North Royalton, OH: 19.9% Have 9 or More Rooms](rooms-per-home-north-royalton-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-royalton-oh>
+- [Rooms per Home in North Tonawanda, NY: 12.4% Have 9 or More Rooms](rooms-per-home-north-tonawanda-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/north-tonawanda-ny>
+- [Rooms per Home in Northampton County, PA: 17.2% Have 9 or More Rooms](rooms-per-home-northampton-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/northampton-county-pa>
+- [Rooms per Home in Northampton County, VA: 11.5% Have 9 or More Rooms](rooms-per-home-northampton-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/northampton-county-va>
+- [Rooms per Home in Northfield, VT: 15.5% Have 9 or More Rooms](rooms-per-home-northfield-vt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/northfield-vt>
+- [Rooms per Home in Northumberland County, VA: 10.5% Have 9 or More Rooms](rooms-per-home-northumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/northumberland-county-va>
+- [Rooms per Home in Norwalk, CT: 10.4% Have 9 or More Rooms](rooms-per-home-norwalk-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/norwalk-ct>
+- [Rooms per Home in Norwood, NC: 2.6% Have 9 or More Rooms](rooms-per-home-norwood-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/norwood-nc>
+- [Rooms per Home in Nottoway County, VA: 11.6% Have 9 or More Rooms](rooms-per-home-nottoway-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/nottoway-county-va>
+- [Rooms per Home in Oak Creek, WI: 7.5% Have 9 or More Rooms](rooms-per-home-oak-creek-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-creek-wi>
+- [Rooms per Home in Oak Grove, KY: 2.3% Have 9 or More Rooms](rooms-per-home-oak-grove-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-grove-ky>
+- [Rooms per Home in Oak Grove, OR: 9.9% Have 9 or More Rooms](rooms-per-home-oak-grove-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-grove-or>
+- [Rooms per Home in Oak Grove, SC: 4.4% Have 9 or More Rooms](rooms-per-home-oak-grove-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-grove-sc>
+- [Rooms per Home in Oak Harbor, WA: 6.8% Have 9 or More Rooms](rooms-per-home-oak-harbor-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-harbor-wa>
+- [Rooms per Home in Oak Hill, ME: 5.3% Have 9 or More Rooms](rooms-per-home-oak-hill-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-hill-me>
+- [Rooms per Home in Oak Hill, WV: 9.0% Have 9 or More Rooms](rooms-per-home-oak-hill-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-hill-wv>
+- [Rooms per Home in Oak Hills, OR: 17.6% Have 9 or More Rooms](rooms-per-home-oak-hills-or.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-hills-or>
+- [Rooms per Home in Oak Hills Place, LA: 17.1% Have 9 or More Rooms](rooms-per-home-oak-hills-place-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-hills-place-la>
+- [Rooms per Home in Oak Lawn, IL: 8.8% Have 9 or More Rooms](rooms-per-home-oak-lawn-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oak-lawn-il>
+- [Rooms per Home in Oakland County, MI: 19.3% Have 9 or More Rooms](rooms-per-home-oakland-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oakland-county-mi>
+- [Rooms per Home in Oaklawn-Sunview, KS: 1.0% Have 9 or More Rooms](rooms-per-home-oaklawn-sunview-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oaklawn-sunview-ks>
+- [Rooms per Home in Oakville, MO: 23.4% Have 9 or More Rooms](rooms-per-home-oakville-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oakville-mo>
+- [Rooms per Home in Oberlin, KS: 27.0% Have 9 or More Rooms](rooms-per-home-oberlin-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oberlin-ks>
+- [Rooms per Home in Obion County, TN: 10.1% Have 9 or More Rooms](rooms-per-home-obion-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/obion-county-tn>
+- [Rooms per Home in Ocean Pointe, HI: 6.3% Have 9 or More Rooms](rooms-per-home-ocean-pointe-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ocean-pointe-hi>
+- [Rooms per Home in Oceana County, MI: 10.9% Have 9 or More Rooms](rooms-per-home-oceana-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oceana-county-mi>
+- [Rooms per Home in Oceanside, NY: 16.4% Have 9 or More Rooms](rooms-per-home-oceanside-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oceanside-ny>
+- [Rooms per Home in Ochiltree County, TX: 8.8% Have 9 or More Rooms](rooms-per-home-ochiltree-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ochiltree-county-tx>
+- [Rooms per Home in Oconee County, GA: 33.0% Have 9 or More Rooms](rooms-per-home-oconee-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oconee-county-ga>
+- [Rooms per Home in Oconomowoc, WI: 22.3% Have 9 or More Rooms](rooms-per-home-oconomowoc-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oconomowoc-wi>
+- [Rooms per Home in Oconto County, WI: 10.4% Have 9 or More Rooms](rooms-per-home-oconto-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oconto-county-wi>
+- [Rooms per Home in Ogden, UT: 13.2% Have 9 or More Rooms](rooms-per-home-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ogden-ut>
+- [Rooms per Home in Ogemaw County, MI: 10.2% Have 9 or More Rooms](rooms-per-home-ogemaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ogemaw-county-mi>
+- [Rooms per Home in Oglethorpe County, GA: 10.9% Have 9 or More Rooms](rooms-per-home-oglethorpe-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oglethorpe-county-ga>
+- [Rooms per Home in Ohio County, IN: 12.6% Have 9 or More Rooms](rooms-per-home-ohio-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ohio-county-in>
+- [Rooms per Home in Ohio County, KY: 10.5% Have 9 or More Rooms](rooms-per-home-ohio-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ohio-county-ky>
+- [Rooms per Home in Okeechobee County, FL: 3.2% Have 9 or More Rooms](rooms-per-home-okeechobee-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/okeechobee-county-fl>
+- [Rooms per Home in Okemos, MI: 21.8% Have 9 or More Rooms](rooms-per-home-okemos-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/okemos-mi>
+- [Rooms per Home in Okfuskee County, OK: 6.0% Have 9 or More Rooms](rooms-per-home-okfuskee-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/okfuskee-county-ok>
+- [Rooms per Home in Oklahoma City, OK: 8.1% Have 9 or More Rooms](rooms-per-home-oklahoma-city-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oklahoma-city-ok>
+- [Rooms per Home in Olathe, KS: 24.3% Have 9 or More Rooms](rooms-per-home-olathe-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/olathe-ks>
+- [Rooms per Home in Old Bridge, NJ: 13.0% Have 9 or More Rooms](rooms-per-home-old-bridge-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/old-bridge-nj>
+- [Rooms per Home in Old Orchard Beach, ME: 8.2% Have 9 or More Rooms](rooms-per-home-old-orchard-beach-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/old-orchard-beach-me>
+- [Rooms per Home in Olmsted County, MN: 22.3% Have 9 or More Rooms](rooms-per-home-olmsted-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/olmsted-county-mn>
+- [Rooms per Home in Olympia, WA: 7.5% Have 9 or More Rooms](rooms-per-home-olympia-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/olympia-wa>
+- [Rooms per Home in Onalaska, TX: 0.6% Have 9 or More Rooms](rooms-per-home-onalaska-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/onalaska-tx>
+- [Rooms per Home in Oneida County, ID: 25.7% Have 9 or More Rooms](rooms-per-home-oneida-county-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oneida-county-id>
+- [Rooms per Home in Oneida County, WI: 8.5% Have 9 or More Rooms](rooms-per-home-oneida-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oneida-county-wi>
+- [Rooms per Home in O'Neill, NE: 25.6% Have 9 or More Rooms](rooms-per-home-oneill-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oneill-ne>
+- [Rooms per Home in Ontario County, NY: 18.1% Have 9 or More Rooms](rooms-per-home-ontario-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ontario-county-ny>
+- [Rooms per Home in Ontonagon County, MI: 8.1% Have 9 or More Rooms](rooms-per-home-ontonagon-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ontonagon-county-mi>
+- [Rooms per Home in Opelika, AL: 11.9% Have 9 or More Rooms](rooms-per-home-opelika-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/opelika-al>
+- [Rooms per Home in Opelousas, LA: 4.8% Have 9 or More Rooms](rooms-per-home-opelousas-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/opelousas-la>
+- [Rooms per Home in Orange County, IN: 11.4% Have 9 or More Rooms](rooms-per-home-orange-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orange-county-in>
+- [Rooms per Home in Orange County, VA: 19.2% Have 9 or More Rooms](rooms-per-home-orange-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orange-county-va>
+- [Rooms per Home in Orange, CT: 20.3% Have 9 or More Rooms](rooms-per-home-orange-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orange-ct>
+- [Rooms per Home in Orangeburg, SC: 3.2% Have 9 or More Rooms](rooms-per-home-orangeburg-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orangeburg-sc>
+- [Rooms per Home in Orchard Homes, MT: 22.6% Have 9 or More Rooms](rooms-per-home-orchard-homes-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orchard-homes-mt>
+- [Rooms per Home in Orchidlands Estates, HI: 1.5% Have 9 or More Rooms](rooms-per-home-orchidlands-estates-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orchidlands-estates-hi>
+- [Rooms per Home in Ord, NE: 20.1% Have 9 or More Rooms](rooms-per-home-ord-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ord-ne>
+- [Rooms per Home in Orland Park, IL: 19.8% Have 9 or More Rooms](rooms-per-home-orland-park-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orland-park-il>
+- [Rooms per Home in Orleans County, NY: 18.0% Have 9 or More Rooms](rooms-per-home-orleans-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orleans-county-ny>
+- [Rooms per Home in Orono, ME: 9.9% Have 9 or More Rooms](rooms-per-home-orono-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/orono-me>
+- [Rooms per Home in Oronoque, CT: 4.3% Have 9 or More Rooms](rooms-per-home-oronoque-ct.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oronoque-ct>
+- [Rooms per Home in Osborne County, KS: 15.1% Have 9 or More Rooms](rooms-per-home-osborne-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/osborne-county-ks>
+- [Rooms per Home in Osceola County, FL: 8.2% Have 9 or More Rooms](rooms-per-home-osceola-county-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/osceola-county-fl>
+- [Rooms per Home in Osceola County, IA: 20.0% Have 9 or More Rooms](rooms-per-home-osceola-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/osceola-county-ia>
+- [Rooms per Home in Osceola County, MI: 11.6% Have 9 or More Rooms](rooms-per-home-osceola-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/osceola-county-mi>
+- [Rooms per Home in Osceola, IA: 6.0% Have 9 or More Rooms](rooms-per-home-osceola-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/osceola-ia>
+- [Rooms per Home in Oscoda County, MI: 5.7% Have 9 or More Rooms](rooms-per-home-oscoda-county-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oscoda-county-mi>
+- [Rooms per Home in Ossining, NY: 9.7% Have 9 or More Rooms](rooms-per-home-ossining-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ossining-ny>
+- [Rooms per Home in Otero County, CO: 13.4% Have 9 or More Rooms](rooms-per-home-otero-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/otero-county-co>
+- [Rooms per Home in Otero County, NM: 7.4% Have 9 or More Rooms](rooms-per-home-otero-county-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/otero-county-nm>
+- [Rooms per Home in Otoe County, NE: 22.8% Have 9 or More Rooms](rooms-per-home-otoe-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/otoe-county-ne>
+- [Rooms per Home in Otsego County, NY: 17.9% Have 9 or More Rooms](rooms-per-home-otsego-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/otsego-county-ny>
+- [Rooms per Home in Ottawa County, OH: 11.5% Have 9 or More Rooms](rooms-per-home-ottawa-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ottawa-county-oh>
+- [Rooms per Home in Ouachita Parish, LA: 8.6% Have 9 or More Rooms](rooms-per-home-ouachita-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ouachita-parish-la>
+- [Rooms per Home in Ouray County, CO: 13.3% Have 9 or More Rooms](rooms-per-home-ouray-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ouray-county-co>
+- [Rooms per Home in Outagamie County, WI: 15.4% Have 9 or More Rooms](rooms-per-home-outagamie-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/outagamie-county-wi>
+- [Rooms per Home in Overland Park, KS: 24.5% Have 9 or More Rooms](rooms-per-home-overland-park-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/overland-park-ks>
+- [Rooms per Home in Owasso, OK: 10.1% Have 9 or More Rooms](rooms-per-home-owasso-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/owasso-ok>
+- [Rooms per Home in Oxford, MS: 8.2% Have 9 or More Rooms](rooms-per-home-oxford-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oxford-ms>
+- [Rooms per Home in Oxnard, CA: 5.2% Have 9 or More Rooms](rooms-per-home-oxnard-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/oxnard-ca>
+- [Rooms per Home in Ozark County, MO: 6.9% Have 9 or More Rooms](rooms-per-home-ozark-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ozark-county-mo>
+- [Rooms per Home in Ozark, MO: 12.7% Have 9 or More Rooms](rooms-per-home-ozark-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ozark-mo>
+- [Rooms per Home in Pacific County, WA: 8.3% Have 9 or More Rooms](rooms-per-home-pacific-county-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pacific-county-wa>
+- [Rooms per Home in Page County, VA: 11.5% Have 9 or More Rooms](rooms-per-home-page-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/page-county-va>
+- [Rooms per Home in Pahrump, NV: 10.9% Have 9 or More Rooms](rooms-per-home-pahrump-nv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pahrump-nv>
+- [Rooms per Home in Palm Bay, FL: 8.5% Have 9 or More Rooms](rooms-per-home-palm-bay-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/palm-bay-fl>
+- [Rooms per Home in Palm Coast, FL: 8.7% Have 9 or More Rooms](rooms-per-home-palm-coast-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/palm-coast-fl>
+- [Rooms per Home in Palmdale, CA: 12.1% Have 9 or More Rooms](rooms-per-home-palmdale-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/palmdale-ca>
+- [Rooms per Home in Palo Pinto County, TX: 8.5% Have 9 or More Rooms](rooms-per-home-palo-pinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/palo-pinto-county-tx>
+- [Rooms per Home in Panola County, MS: 10.8% Have 9 or More Rooms](rooms-per-home-panola-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/panola-county-ms>
+- [Rooms per Home in Panola County, TX: 6.7% Have 9 or More Rooms](rooms-per-home-panola-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/panola-county-tx>
+- [Rooms per Home in Paola, KS: 7.2% Have 9 or More Rooms](rooms-per-home-paola-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/paola-ks>
+- [Rooms per Home in Paradise Valley, AZ: 47.2% Have 9 or More Rooms](rooms-per-home-paradise-valley-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/paradise-valley-az>
+- [Rooms per Home in Park County, CO: 9.0% Have 9 or More Rooms](rooms-per-home-park-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/park-county-co>
+- [Rooms per Home in Park County, MT: 10.8% Have 9 or More Rooms](rooms-per-home-park-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/park-county-mt>
+- [Rooms per Home in Park Falls, WI: 4.9% Have 9 or More Rooms](rooms-per-home-park-falls-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/park-falls-wi>
+- [Rooms per Home in Parke County, IN: 9.7% Have 9 or More Rooms](rooms-per-home-parke-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/parke-county-in>
+- [Rooms per Home in Parker, CO: 28.2% Have 9 or More Rooms](rooms-per-home-parker-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/parker-co>
+- [Rooms per Home in Parkville, MD: 14.3% Have 9 or More Rooms](rooms-per-home-parkville-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/parkville-md>
+- [Rooms per Home in Parma, OH: 9.5% Have 9 or More Rooms](rooms-per-home-parma-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/parma-oh>
+- [Rooms per Home in Parsons, KS: 14.0% Have 9 or More Rooms](rooms-per-home-parsons-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/parsons-ks>
+- [Rooms per Home in Pasadena, MD: 19.0% Have 9 or More Rooms](rooms-per-home-pasadena-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pasadena-md>
+- [Rooms per Home in Pasquotank County, NC: 10.8% Have 9 or More Rooms](rooms-per-home-pasquotank-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pasquotank-county-nc>
+- [Rooms per Home in Passaic County, NJ: 10.0% Have 9 or More Rooms](rooms-per-home-passaic-county-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/passaic-county-nj>
+- [Rooms per Home in Paterson, NJ: 3.6% Have 9 or More Rooms](rooms-per-home-paterson-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/paterson-nj>
+- [Rooms per Home in Patrick County, VA: 6.9% Have 9 or More Rooms](rooms-per-home-patrick-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/patrick-county-va>
+- [Rooms per Home in Paulding County, GA: 21.2% Have 9 or More Rooms](rooms-per-home-paulding-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/paulding-county-ga>
+- [Rooms per Home in Pawnee County, KS: 15.6% Have 9 or More Rooms](rooms-per-home-pawnee-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pawnee-county-ks>
+- [Rooms per Home in Payson, AZ: 7.8% Have 9 or More Rooms](rooms-per-home-payson-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/payson-az>
+- [Rooms per Home in Pea Ridge, WV: 20.1% Have 9 or More Rooms](rooms-per-home-pea-ridge-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pea-ridge-wv>
+- [Rooms per Home in Peach County, GA: 11.7% Have 9 or More Rooms](rooms-per-home-peach-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/peach-county-ga>
+- [Rooms per Home in Pearl City, HI: 9.1% Have 9 or More Rooms](rooms-per-home-pearl-city-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pearl-city-hi>
+- [Rooms per Home in Pearl River County, MS: 8.9% Have 9 or More Rooms](rooms-per-home-pearl-river-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pearl-river-county-ms>
+- [Rooms per Home in Pelham, AL: 20.8% Have 9 or More Rooms](rooms-per-home-pelham-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pelham-al>
+- [Rooms per Home in Pell City, AL: 20.2% Have 9 or More Rooms](rooms-per-home-pell-city-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pell-city-al>
+- [Rooms per Home in Pembroke Park, FL: 0.0% Have 9 or More Rooms](rooms-per-home-pembroke-park-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pembroke-park-fl>
+- [Rooms per Home in Pembroke Pines, FL: 6.4% Have 9 or More Rooms](rooms-per-home-pembroke-pines-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pembroke-pines-fl>
+- [Rooms per Home in Penn Farms, PA: 40.9% Have 9 or More Rooms](rooms-per-home-penn-farms-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/penn-farms-pa>
+- [Rooms per Home in Pennington County, MN: 16.1% Have 9 or More Rooms](rooms-per-home-pennington-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pennington-county-mn>
+- [Rooms per Home in Peoria, IL: 14.4% Have 9 or More Rooms](rooms-per-home-peoria-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/peoria-il>
+- [Rooms per Home in Pepin County, WI: 17.9% Have 9 or More Rooms](rooms-per-home-pepin-county-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pepin-county-wi>
+- [Rooms per Home in Peralta, NM: 8.8% Have 9 or More Rooms](rooms-per-home-peralta-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/peralta-nm>
+- [Rooms per Home in Perkins County, NE: 21.7% Have 9 or More Rooms](rooms-per-home-perkins-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perkins-county-ne>
+- [Rooms per Home in Perkins County, SD: 15.3% Have 9 or More Rooms](rooms-per-home-perkins-county-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perkins-county-sd>
+- [Rooms per Home in Perquimans County, NC: 12.3% Have 9 or More Rooms](rooms-per-home-perquimans-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perquimans-county-nc>
+- [Rooms per Home in Perry County, AL: 4.9% Have 9 or More Rooms](rooms-per-home-perry-county-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perry-county-al>
+- [Rooms per Home in Perry County, MO: 12.3% Have 9 or More Rooms](rooms-per-home-perry-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perry-county-mo>
+- [Rooms per Home in Perry County, MS: 4.4% Have 9 or More Rooms](rooms-per-home-perry-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perry-county-ms>
+- [Rooms per Home in Perry County, OH: 10.7% Have 9 or More Rooms](rooms-per-home-perry-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perry-county-oh>
+- [Rooms per Home in Perry, GA: 11.1% Have 9 or More Rooms](rooms-per-home-perry-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perry-ga>
+- [Rooms per Home in Perry, IA: 12.5% Have 9 or More Rooms](rooms-per-home-perry-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/perry-ia>
+- [Rooms per Home in Petersburg, AK: 4.3% Have 9 or More Rooms](rooms-per-home-petersburg-ak.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/petersburg-ak>
+- [Rooms per Home in Pharr, TX: 1.2% Have 9 or More Rooms](rooms-per-home-pharr-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pharr-tx>
+- [Rooms per Home in Phelps County, NE: 25.7% Have 9 or More Rooms](rooms-per-home-phelps-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/phelps-county-ne>
+- [Rooms per Home in Philadelphia County, PA: 6.5% Have 9 or More Rooms](rooms-per-home-philadelphia-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/philadelphia-county-pa>
+- [Rooms per Home in Philadelphia, PA: 6.5% Have 9 or More Rooms](rooms-per-home-philadelphia-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/philadelphia-pa>
+- [Rooms per Home in Philippi, WV: 6.8% Have 9 or More Rooms](rooms-per-home-philippi-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/philippi-wv>
+- [Rooms per Home in Phillips County, KS: 22.3% Have 9 or More Rooms](rooms-per-home-phillips-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/phillips-county-ks>
+- [Rooms per Home in Phillipsburg, KS: 26.8% Have 9 or More Rooms](rooms-per-home-phillipsburg-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/phillipsburg-ks>
+- [Rooms per Home in Piatt County, IL: 20.3% Have 9 or More Rooms](rooms-per-home-piatt-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/piatt-county-il>
+- [Rooms per Home in Pickens County, GA: 17.6% Have 9 or More Rooms](rooms-per-home-pickens-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pickens-county-ga>
+- [Rooms per Home in Pickens County, SC: 12.1% Have 9 or More Rooms](rooms-per-home-pickens-county-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pickens-county-sc>
+- [Rooms per Home in Pierce County, NE: 18.8% Have 9 or More Rooms](rooms-per-home-pierce-county-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pierce-county-ne>
+- [Rooms per Home in Pierre, SD: 23.2% Have 9 or More Rooms](rooms-per-home-pierre-sd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pierre-sd>
+- [Rooms per Home in Pike County, AR: 7.9% Have 9 or More Rooms](rooms-per-home-pike-county-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pike-county-ar>
+- [Rooms per Home in Pike County, KY: 10.3% Have 9 or More Rooms](rooms-per-home-pike-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pike-county-ky>
+- [Rooms per Home in Pike County, PA: 11.2% Have 9 or More Rooms](rooms-per-home-pike-county-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pike-county-pa>
+- [Rooms per Home in Pikesville, MD: 26.2% Have 9 or More Rooms](rooms-per-home-pikesville-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pikesville-md>
+- [Rooms per Home in Pima County, AZ: 7.4% Have 9 or More Rooms](rooms-per-home-pima-county-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pima-county-az>
+- [Rooms per Home in Pinal County, AZ: 9.7% Have 9 or More Rooms](rooms-per-home-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pinal-county-az>
+- [Rooms per Home in Pinehurst, NC: 22.6% Have 9 or More Rooms](rooms-per-home-pinehurst-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pinehurst-nc>
+- [Rooms per Home in Pineville, LA: 8.0% Have 9 or More Rooms](rooms-per-home-pineville-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pineville-la>
+- [Rooms per Home in Pitkin County, CO: 22.5% Have 9 or More Rooms](rooms-per-home-pitkin-county-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pitkin-county-co>
+- [Rooms per Home in Pitt County, NC: 8.6% Have 9 or More Rooms](rooms-per-home-pitt-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pitt-county-nc>
+- [Rooms per Home in Pittsburgh, PA: 8.6% Have 9 or More Rooms](rooms-per-home-pittsburgh-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pittsburgh-pa>
+- [Rooms per Home in Pittsfield, ME: 21.2% Have 9 or More Rooms](rooms-per-home-pittsfield-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pittsfield-me>
+- [Rooms per Home in Placer County, CA: 13.1% Have 9 or More Rooms](rooms-per-home-placer-county-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/placer-county-ca>
+- [Rooms per Home in Planada, CA: 0.0% Have 9 or More Rooms](rooms-per-home-planada-ca.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/planada-ca>
+- [Rooms per Home in Plantation, FL: 6.7% Have 9 or More Rooms](rooms-per-home-plantation-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/plantation-fl>
+- [Rooms per Home in Platte County, MO: 22.2% Have 9 or More Rooms](rooms-per-home-platte-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/platte-county-mo>
+- [Rooms per Home in Pleasant Hill, IA: 20.3% Have 9 or More Rooms](rooms-per-home-pleasant-hill-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pleasant-hill-ia>
+- [Rooms per Home in Plymouth, MN: 33.2% Have 9 or More Rooms](rooms-per-home-plymouth-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/plymouth-mn>
+- [Rooms per Home in Pocahontas County, IA: 20.7% Have 9 or More Rooms](rooms-per-home-pocahontas-county-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pocahontas-county-ia>
+- [Rooms per Home in Pocatello, ID: 21.1% Have 9 or More Rooms](rooms-per-home-pocatello-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pocatello-id>
+- [Rooms per Home in Polk County, TN: 8.3% Have 9 or More Rooms](rooms-per-home-polk-county-tn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/polk-county-tn>
+- [Rooms per Home in Pomona, NY: 46.6% Have 9 or More Rooms](rooms-per-home-pomona-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pomona-ny>
+- [Rooms per Home in Pontiac, MI: 5.5% Have 9 or More Rooms](rooms-per-home-pontiac-mi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pontiac-mi>
+- [Rooms per Home in Pope County, IL: 5.0% Have 9 or More Rooms](rooms-per-home-pope-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pope-county-il>
+- [Rooms per Home in Poplar Bluff, MO: 9.3% Have 9 or More Rooms](rooms-per-home-poplar-bluff-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/poplar-bluff-mo>
+- [Rooms per Home in Poquoson city, VA: 25.5% Have 9 or More Rooms](rooms-per-home-poquoson-city-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/poquoson-city-va>
+- [Rooms per Home in Port Chester, NY: 5.8% Have 9 or More Rooms](rooms-per-home-port-chester-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/port-chester-ny>
+- [Rooms per Home in Port Orange, FL: 7.0% Have 9 or More Rooms](rooms-per-home-port-orange-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/port-orange-fl>
+- [Rooms per Home in Port St. Lucie, FL: 9.8% Have 9 or More Rooms](rooms-per-home-port-st-lucie-fl.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/port-st-lucie-fl>
+- [Rooms per Home in Portales, NM: 10.9% Have 9 or More Rooms](rooms-per-home-portales-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/portales-nm>
+- [Rooms per Home in Porter County, IN: 15.6% Have 9 or More Rooms](rooms-per-home-porter-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/porter-county-in>
+- [Rooms per Home in Poteau, OK: 8.2% Have 9 or More Rooms](rooms-per-home-poteau-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/poteau-ok>
+- [Rooms per Home in Poteet, TX: 0.0% Have 9 or More Rooms](rooms-per-home-poteet-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/poteet-tx>
+- [Rooms per Home in Potomac, MD: 58.2% Have 9 or More Rooms](rooms-per-home-potomac-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/potomac-md>
+- [Rooms per Home in Pottsgrove, PA: 38.9% Have 9 or More Rooms](rooms-per-home-pottsgrove-pa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pottsgrove-pa>
+- [Rooms per Home in Poughkeepsie, NY: 8.0% Have 9 or More Rooms](rooms-per-home-poughkeepsie-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/poughkeepsie-ny>
+- [Rooms per Home in Powell County, MT: 14.7% Have 9 or More Rooms](rooms-per-home-powell-county-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/powell-county-mt>
+- [Rooms per Home in Power County, ID: 20.8% Have 9 or More Rooms](rooms-per-home-power-county-id.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/power-county-id>
+- [Rooms per Home in Powhatan County, VA: 25.1% Have 9 or More Rooms](rooms-per-home-powhatan-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/powhatan-county-va>
+- [Rooms per Home in Prairie Grove, AR: 8.5% Have 9 or More Rooms](rooms-per-home-prairie-grove-ar.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/prairie-grove-ar>
+- [Rooms per Home in Prairieville, LA: 14.5% Have 9 or More Rooms](rooms-per-home-prairieville-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/prairieville-la>
+- [Rooms per Home in Pratt, KS: 15.0% Have 9 or More Rooms](rooms-per-home-pratt-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pratt-ks>
+- [Rooms per Home in Prattville, AL: 15.2% Have 9 or More Rooms](rooms-per-home-prattville-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/prattville-al>
+- [Rooms per Home in Preble County, OH: 12.9% Have 9 or More Rooms](rooms-per-home-preble-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/preble-county-oh>
+- [Rooms per Home in Prentiss County, MS: 12.6% Have 9 or More Rooms](rooms-per-home-prentiss-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/prentiss-county-ms>
+- [Rooms per Home in Presque Isle, ME: 7.1% Have 9 or More Rooms](rooms-per-home-presque-isle-me.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/presque-isle-me>
+- [Rooms per Home in Princess Anne, MD: 2.2% Have 9 or More Rooms](rooms-per-home-princess-anne-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/princess-anne-md>
+- [Rooms per Home in Prior Lake, MN: 31.3% Have 9 or More Rooms](rooms-per-home-prior-lake-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/prior-lake-mn>
+- [Rooms per Home in Prospect, KY: 64.7% Have 9 or More Rooms](rooms-per-home-prospect-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/prospect-ky>
+- [Rooms per Home in Providence County, RI: 8.3% Have 9 or More Rooms](rooms-per-home-providence-county-ri.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/providence-county-ri>
+- [Rooms per Home in Provo, UT: 16.6% Have 9 or More Rooms](rooms-per-home-provo-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/provo-ut>
+- [Rooms per Home in Pueblo, CO: 10.5% Have 9 or More Rooms](rooms-per-home-pueblo-co.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pueblo-co>
+- [Rooms per Home in Puhi, HI: 1.0% Have 9 or More Rooms](rooms-per-home-puhi-hi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/puhi-hi>
+- [Rooms per Home in Pulaski County, GA: 12.0% Have 9 or More Rooms](rooms-per-home-pulaski-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pulaski-county-ga>
+- [Rooms per Home in Pulaski County, IN: 15.8% Have 9 or More Rooms](rooms-per-home-pulaski-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pulaski-county-in>
+- [Rooms per Home in Pulaski County, KY: 12.8% Have 9 or More Rooms](rooms-per-home-pulaski-county-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pulaski-county-ky>
+- [Rooms per Home in Pullman, WA: 8.4% Have 9 or More Rooms](rooms-per-home-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pullman-wa>
+- [Rooms per Home in Pushmataha County, OK: 4.6% Have 9 or More Rooms](rooms-per-home-pushmataha-county-ok.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/pushmataha-county-ok>
+- [Rooms per Home in Putnam County, IL: 16.4% Have 9 or More Rooms](rooms-per-home-putnam-county-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/putnam-county-il>
+- [Rooms per Home in Putnam County, MO: 11.5% Have 9 or More Rooms](rooms-per-home-putnam-county-mo.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/putnam-county-mo>
+- [Rooms per Home in Putnam County, OH: 20.9% Have 9 or More Rooms](rooms-per-home-putnam-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/putnam-county-oh>
+- [Rooms per Home in Putnam County, WV: 17.9% Have 9 or More Rooms](rooms-per-home-putnam-county-wv.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/putnam-county-wv>
+- [Rooms per Home in Quartzsite, AZ: 0.0% Have 9 or More Rooms](rooms-per-home-quartzsite-az.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/quartzsite-az>
+- [Rooms per Home in Quay County, NM: 8.8% Have 9 or More Rooms](rooms-per-home-quay-county-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/quay-county-nm>
+- [Rooms per Home in Questa, NM: 2.1% Have 9 or More Rooms](rooms-per-home-questa-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/questa-nm>
+- [Rooms per Home in Quincy, IL: 14.4% Have 9 or More Rooms](rooms-per-home-quincy-il.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/quincy-il>
+- [Rooms per Home in Quitman County, MS: 11.8% Have 9 or More Rooms](rooms-per-home-quitman-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/quitman-county-ms>
+- [Rooms per Home in Raceland, LA: 14.9% Have 9 or More Rooms](rooms-per-home-raceland-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/raceland-la>
+- [Rooms per Home in Racine, WI: 8.9% Have 9 or More Rooms](rooms-per-home-racine-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/racine-wi>
+- [Rooms per Home in Ralston, NE: 12.9% Have 9 or More Rooms](rooms-per-home-ralston-ne.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ralston-ne>
+- [Rooms per Home in Ramsey County, MN: 14.9% Have 9 or More Rooms](rooms-per-home-ramsey-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ramsey-county-mn>
+- [Rooms per Home in Ramsey, MN: 21.1% Have 9 or More Rooms](rooms-per-home-ramsey-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ramsey-mn>
+- [Rooms per Home in Randallstown, MD: 25.5% Have 9 or More Rooms](rooms-per-home-randallstown-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/randallstown-md>
+- [Rooms per Home in Randolph County, IN: 14.2% Have 9 or More Rooms](rooms-per-home-randolph-county-in.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/randolph-county-in>
+- [Rooms per Home in Randolph County, NC: 8.8% Have 9 or More Rooms](rooms-per-home-randolph-county-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/randolph-county-nc>
+- [Rooms per Home in Rankin County, MS: 12.3% Have 9 or More Rooms](rooms-per-home-rankin-county-ms.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/rankin-county-ms>
+- [Rooms per Home in Rappahannock County, VA: 20.8% Have 9 or More Rooms](rooms-per-home-rappahannock-county-va.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/rappahannock-county-va>
+- [Rooms per Home in Rawlins County, KS: 19.3% Have 9 or More Rooms](rooms-per-home-rawlins-county-ks.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/rawlins-county-ks>
+- [Rooms per Home in Raymond, NH: 6.5% Have 9 or More Rooms](rooms-per-home-raymond-nh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/raymond-nh>
+- [Rooms per Home in Real County, TX: 3.4% Have 9 or More Rooms](rooms-per-home-real-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/real-county-tx>
+- [Rooms per Home in Red Bank, SC: 5.6% Have 9 or More Rooms](rooms-per-home-red-bank-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/red-bank-sc>
+- [Rooms per Home in Red Chute, LA: 15.3% Have 9 or More Rooms](rooms-per-home-red-chute-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/red-chute-la>
+- [Rooms per Home in Red Hill, SC: 8.1% Have 9 or More Rooms](rooms-per-home-red-hill-sc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/red-hill-sc>
+- [Rooms per Home in Red Lodge, MT: 3.4% Have 9 or More Rooms](rooms-per-home-red-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/red-lodge-mt>
+- [Rooms per Home in Red Oak, IA: 8.9% Have 9 or More Rooms](rooms-per-home-red-oak-ia.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/red-oak-ia>
+- [Rooms per Home in Red River Parish, LA: 6.8% Have 9 or More Rooms](rooms-per-home-red-river-parish-la.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/red-river-parish-la>
+- [Rooms per Home in Red Springs, NC: 1.6% Have 9 or More Rooms](rooms-per-home-red-springs-nc.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/red-springs-nc>
+- [Rooms per Home in Redan, GA: 16.6% Have 9 or More Rooms](rooms-per-home-redan-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/redan-ga>
+- [Rooms per Home in Redland, AL: 24.3% Have 9 or More Rooms](rooms-per-home-redland-al.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/redland-al>
+- [Rooms per Home in Redwood County, MN: 24.8% Have 9 or More Rooms](rooms-per-home-redwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/redwood-county-mn>
+- [Rooms per Home in Reeves County, TX: 8.7% Have 9 or More Rooms](rooms-per-home-reeves-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/reeves-county-tx>
+- [Rooms per Home in Refugio County, TX: 2.8% Have 9 or More Rooms](rooms-per-home-refugio-county-tx.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/refugio-county-tx>
+- [Rooms per Home in Reisterstown, MD: 17.5% Have 9 or More Rooms](rooms-per-home-reisterstown-md.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/reisterstown-md>
+- [Rooms per Home in Rensselaer County, NY: 12.4% Have 9 or More Rooms](rooms-per-home-rensselaer-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/rensselaer-county-ny>
+- [Rooms per Home in Renton, WA: 11.1% Have 9 or More Rooms](rooms-per-home-renton-wa.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/renton-wa>
+- [Rooms per Home in Renville County, ND: 17.8% Have 9 or More Rooms](rooms-per-home-renville-county-nd.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/renville-county-nd>
+- [Rooms per Home in Rice County, MN: 22.0% Have 9 or More Rooms](rooms-per-home-rice-county-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/rice-county-mn>
+- [Rooms per Home in Rich County, UT: 25.7% Have 9 or More Rooms](rooms-per-home-rich-county-ut.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/rich-county-ut>
+- [Rooms per Home in Richfield, MN: 13.9% Have 9 or More Rooms](rooms-per-home-richfield-mn.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/richfield-mn>
+- [Rooms per Home in Richfield, WI: 31.2% Have 9 or More Rooms](rooms-per-home-richfield-wi.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/richfield-wi>
+- [Rooms per Home in Richland County, OH: 12.7% Have 9 or More Rooms](rooms-per-home-richland-county-oh.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/richland-county-oh>
+- [Rooms per Home in Richmond County, GA: 8.7% Have 9 or More Rooms](rooms-per-home-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/richmond-county-ga>
+- [Rooms per Home in Richmond County, NY: 8.6% Have 9 or More Rooms](rooms-per-home-richmond-county-ny.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/richmond-county-ny>
+- [Rooms per Home in Richmond, KY: 7.1% Have 9 or More Rooms](rooms-per-home-richmond-ky.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/richmond-ky>
+- [Rooms per Home in Richwood, NJ: 62.9% Have 9 or More Rooms](rooms-per-home-richwood-nj.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/richwood-nj>
+- [Rooms per Home in Ringgold, GA: 3.3% Have 9 or More Rooms](rooms-per-home-ringgold-ga.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/ringgold-ga>
+- [Rooms per Home in Rio Communities, NM: 4.0% Have 9 or More Rooms](rooms-per-home-rio-communities-nm.md) — source: <https://www.aptologia.com/us/studies/rooms-per-home/rio-communities-nm>
