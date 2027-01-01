@@ -1,0 +1,94 @@
+---
+title: "Rent Price Distribution in Cheyenne, WY: 10.4% Pay $2,000 or More"
+description: "In Cheyenne, WY, 10.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). Cheyenne has the 3rd highest share of 21 "
+---
+
+# Rent Price Distribution in Cheyenne, WY: 10.4% Pay $2,000 or More
+
+In Cheyenne, WY, 10.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). Cheyenne has the 3rd highest share of 21 Wyomi
+
+In Cheyenne, WY, 10.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). Cheyenne has the 3rd highest share of 21 Wyoming…
+
+## Rent Price Distribution in Cheyenne, WY
+
+In Cheyenne, WY, 10.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+Cheyenne has the 3rd highest share of 21 Wyoming cities and towns.
+
+It also stands out on “$500–$999”: 32.5%, against 20.2% nationwide.
+
+## How it compares
+
+Cheyenne 10.4% Laramie County 9.4% Wyoming 6.8% United States 24.3%
+
+## The full picture in Cheyenne
+
+The dark line marks the U.S. share.
+
+Under $500 6.7% $500–$999 32.5% $1,000–$1,499 35.9% $1,500–$1,999 14.4% $2,000–$2,499 6.0% $2,500–$2,999 2.5% $3,000 or more 1.9% Group Renter homes Share Wyoming U.S.
+
+Under $500 614 6.7% 8.4% 6.3%
+
+$500–$999 2,959 32.5% 42.3% 20.2%
+
+$1,000–$1,499 3,275 35.9% 31.0% 28.1%
+
+$1,500–$1,999 1,317 14.4% 11.5% 21.1%
+
+$2,000–$2,499 549 6.0% 3.1% 12.0%
+
+$2,500–$2,999 228 2.5% 1.6% 5.5%
+
+$3,000 or more 174 1.9% 2.2% 6.8%
+
+## Cheyenne breaks a Wyoming pattern
+
+Across 40 Wyoming cities and towns with 1,000 or more residents, those with a higher share of homes worth $1 million or more tend to have a higher share of renters paying $2,000 or more (correlation 0.95). Cheyenne's share of homes worth $1 million or more is 0.9%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 1.6%. It is 10.4%, much higher than expected.
+
+↑ Share of renters paying $2,000 or more (0.0% to 73.0%) Share of homes worth $1 million or more (0.0% to 82.3%) → Each dot is one of the Wyoming cities and towns. The purple dot is Cheyenne. Two things moving together does not mean one causes the other.
+
+## Cheyenne's statistical twins
+
+We compared Cheyenne with 55 other Wyoming cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Casper.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Cheyenne 65,239 10.4%
+
+Casper 58,839 1.9%
+
+Sheridan 19,285 3.6%
+
+Rock Springs 23,127 1.1%
+
+Cody 10,276 5.5%
+
+Powell 6,503 0.0%
+
+## What else is unusual about Cheyenne
+
+Measure Cheyenne Against U.S. cities and towns
+
+Share of residents who came from another state 6.5% higher than about 95%
+
+Share of adults who are veterans 13.4% higher than about 94%
+
+## Highest and lowest in Laramie County
+
+City or town Share of renters paying $2,000 or more
+
+Warren AFB 17.6%
+
+Cheyenne 10.4%
+
+South Greeley 3.0%
+
+Fox Farm-College 0.0%
+
+4 cities and towns in Laramie County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/cheyenne-wy](https://www.aptologia.com/us/studies/rent-price-distribution/cheyenne-wy)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

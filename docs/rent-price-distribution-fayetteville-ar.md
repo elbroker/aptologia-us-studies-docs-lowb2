@@ -1,0 +1,102 @@
+---
+title: "Rent Price Distribution in Fayetteville, AR: 6.7% Pay $2,000 or More"
+description: "In Fayetteville, AR, 6.7% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 40."
+---
+
+# Rent Price Distribution in Fayetteville, AR: 6.7% Pay $2,000 or More
+
+In Fayetteville, AR, 6.7% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 40.5%…
+
+## Rent Price Distribution in Fayetteville, AR
+
+In Fayetteville, AR, 6.7% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$500–$999”: 40.5%, against 20.2% nationwide.
+
+Fayetteville has the 11th highest share of 85 Arkansas cities and towns.
+
+## How it compares
+
+Fayetteville 6.7% Washington County 5.7% Arkansas 3.4% United States 24.3%
+
+## The full picture in Fayetteville
+
+The dark line marks the U.S. share.
+
+Under $500 3.2% $500–$999 40.5% $1,000–$1,499 35.4% $1,500–$1,999 14.1% $2,000–$2,499 3.9% $2,500–$2,999 1.1% $3,000 or more 1.7% Group Renter homes Share Arkansas U.S.
+
+Under $500 739 3.2% 10.1% 6.3%
+
+$500–$999 9,393 40.5% 45.9% 20.2%
+
+$1,000–$1,499 8,213 35.4% 31.6% 28.1%
+
+$1,500–$1,999 3,276 14.1% 9.0% 21.1%
+
+$2,000–$2,499 913 3.9% 1.8% 12.0%
+
+$2,500–$2,999 261 1.1% 0.7% 5.5%
+
+$3,000 or more 388 1.7% 0.9% 6.8%
+
+## Where Fayetteville falls among Arkansas cities and towns
+
+Each bar counts Arkansas cities and towns. The purple bar is where Fayetteville falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 196 Arkansas cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.58). Fayetteville's share of households earning $200,000 or more is 9.7%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 8.4%. It is 6.7%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 41.6%) Share of households earning $200,000 or more (0.0% to 23.9%) → Each dot is one of the Arkansas cities and towns. The purple dot is Fayetteville. Two things moving together does not mean one causes the other.
+
+## Fayetteville's statistical twins
+
+We compared Fayetteville with 217 other Arkansas cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Conway.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Fayetteville 99,319 6.7%
+
+Conway 67,642 2.9%
+
+Little Rock 203,436 5.7%
+
+Little Flock 3,056 1.6%
+
+North Little Rock 64,538 1.8%
+
+Jonesboro 80,137 2.4%
+
+## What else is unusual about Fayetteville
+
+Measure Fayetteville Against U.S. cities and towns
+
+Share of households that moved in since 2020 40.5% higher than about 97%
+
+Share of households that rent 58.2% higher than about 96%
+
+Median age 28.8 years lower than about 95%
+
+## Highest and lowest in Washington County
+
+City or town Share of renters paying $2,000 or more
+
+Farmington 12.3%
+
+Tontitown 8.7%
+
+Fayetteville 6.7%
+
+Springdale 4.2%
+
+Prairie Grove 3.4%
+
+Johnson 2.8%
+
+6 cities and towns in Washington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/fayetteville-ar](https://www.aptologia.com/us/studies/rent-price-distribution/fayetteville-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

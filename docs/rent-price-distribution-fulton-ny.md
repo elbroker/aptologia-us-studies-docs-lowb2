@@ -1,0 +1,84 @@
+---
+title: "Rent Price Distribution in Fulton, NY: 0.0% Pay $2,000 or More"
+description: "In Fulton, NY, 0.0% of renters pay $2,000 or more a month, against 24.3% for the U.S. share. It also stands out on “$500–$999”: 51.7%, against 20.2%…"
+---
+
+# Rent Price Distribution in Fulton, NY: 0.0% Pay $2,000 or More
+
+In Fulton, NY, 0.0% of renters pay $2,000 or more a month, against 24.3% for the U.S. share. It also stands out on “$500–$999”: 51.7%, against 20.2%…
+
+## Rent Price Distribution in Fulton, NY
+
+In Fulton, NY, 0.0% of renters pay $2,000 or more a month, against 24.3% for the U.S. share.
+
+It also stands out on “$500–$999”: 51.7%, against 20.2% nationwide.
+
+It is lower than in about 93% of U.S. cities and towns.
+
+## How it compares
+
+Fulton 0.0% Oswego County 3.0% New York 35.0% United States 24.3%
+
+## The full picture in Fulton
+
+The dark line marks the U.S. share.
+
+Under $500 14.0% $500–$999 51.7% $1,000–$1,499 29.4% $1,500–$1,999 4.9% $2,000–$2,499 0.0% $2,500–$2,999 0.0% $3,000 or more 0.0% Group Renter homes Share New York U.S.
+
+Under $500 301 14.0% 7.8% 6.3%
+
+$500–$999 1,107 51.7% 15.2% 20.2%
+
+$1,000–$1,499 629 29.4% 22.2% 28.1%
+
+$1,500–$1,999 106 4.9% 19.8% 21.1%
+
+$2,000–$2,499 0 0.0% 14.3% 12.0%
+
+$2,500–$2,999 0 0.0% 7.6% 5.5%
+
+$3,000 or more 0 0.0% 13.2% 6.8%
+
+## Where Fulton falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Fulton falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 697 New York cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.76). Fulton's share of households earning $200,000 or more is 3.5%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 8.0%. It is 0.0%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 100.0%) Share of households earning $200,000 or more (0.0% to 57.5%) → Each dot is one of the New York cities and towns; 233 of 697 are drawn. The purple dot is Fulton. Two things moving together does not mean one causes the other.
+
+## Fulton's statistical twins
+
+We compared Fulton with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Phoenix.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Fulton 11,272 0.0%
+
+Phoenix 2,329 6.2%
+
+Mechanicville 5,124 0.4%
+
+Batavia 15,097 3.7%
+
+Utica 64,217 6.8%
+
+Wolcott 1,444 1.2%
+
+## What else is unusual about Fulton
+
+Measure Fulton Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 75.5% higher than about 99%
+
+Share of households without a car 20.8% higher than about 98%
+
+Median home value $101,000 lower than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/fulton-ny](https://www.aptologia.com/us/studies/rent-price-distribution/fulton-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

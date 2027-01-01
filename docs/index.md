@@ -21001,3 +21001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Rent Price Distribution in ZIP Code 65803 (Springfield, MO)](rent-price-distribution-65803.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/65803>
 - [Rent Price Distribution in ZIP Code 65804 (Springfield, MO)](rent-price-distribution-65804.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/65804>
 - [Rent Price Distribution in ZIP Code 66046 (Lawrence, KS)](rent-price-distribution-66046.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66046>
+- [Rent Price Distribution in ZIP Code 66062 (Olathe, KS)](rent-price-distribution-66062.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66062>
+- [Rent Price Distribution in ZIP Code 66112 (Kansas City, KS)](rent-price-distribution-66112.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66112>
+- [Rent Price Distribution in ZIP Code 66207 (Overland Park, KS)](rent-price-distribution-66207.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66207>
+- [Rent Price Distribution in ZIP Code 66216 (Shawnee, KS)](rent-price-distribution-66216.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66216>
+- [Rent Price Distribution in ZIP Code 66221 (Overland Park, KS)](rent-price-distribution-66221.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66221>
+- [Rent Price Distribution in ZIP Code 66226 (Shawnee, KS)](rent-price-distribution-66226.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66226>
+- [Rent Price Distribution in ZIP Code 66614 (Topeka, KS)](rent-price-distribution-66614.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/66614>
+- [Rent Price Distribution in ZIP Code 67010 (Augusta, KS)](rent-price-distribution-67010.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67010>
+- [Rent Price Distribution in ZIP Code 67037 (Derby, KS): 1.7% Pay $2,000 or More](rent-price-distribution-67037.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67037>
+- [Rent Price Distribution in ZIP Code 67060 (Haysville, KS)](rent-price-distribution-67060.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67060>
+- [Rent Price Distribution in ZIP Code 67204 (Wichita, KS)](rent-price-distribution-67204.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67204>
+- [Rent Price Distribution in ZIP Code 67205 (Wichita, KS)](rent-price-distribution-67205.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67205>
+- [Rent Price Distribution in ZIP Code 67206 (Wichita, KS)](rent-price-distribution-67206.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67206>
+- [Rent Price Distribution in ZIP Code 67207 (Wichita, KS)](rent-price-distribution-67207.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67207>
+- [Rent Price Distribution in ZIP Code 67211 (Wichita, KS)](rent-price-distribution-67211.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67211>
+- [Rent Price Distribution in ZIP Code 67219 (Wichita, KS)](rent-price-distribution-67219.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67219>
+- [Rent Price Distribution in ZIP Code 67220 (Wichita, KS)](rent-price-distribution-67220.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67220>
+- [Rent Price Distribution in ZIP Code 67226 (Wichita, KS)](rent-price-distribution-67226.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67226>
+- [Rent Price Distribution in ZIP Code 67301 (Independence, KS)](rent-price-distribution-67301.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67301>
+- [Rent Price Distribution in ZIP Code 67460 (Mcpherson, KS)](rent-price-distribution-67460.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67460>
+- [Rent Price Distribution in ZIP Code 67530 (Great Bend, KS)](rent-price-distribution-67530.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/67530>
+- [Rent Price Distribution in ZIP Code 68005 (Bellevue, NE)](rent-price-distribution-68005.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68005>
+- [Rent Price Distribution in ZIP Code 68025 (Fremont, NE)](rent-price-distribution-68025.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68025>
+- [Rent Price Distribution in ZIP Code 68102 (Omaha, NE)](rent-price-distribution-68102.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68102>
+- [Rent Price Distribution in ZIP Code 68105 (Omaha, NE): 5.0% Pay $2,000 or More](rent-price-distribution-68105.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68105>
+- [Rent Price Distribution in ZIP Code 68107 (Omaha, NE): 6.3% Pay $2,000 or More](rent-price-distribution-68107.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68107>
+- [Rent Price Distribution in ZIP Code 68108 (Omaha, NE): 4.1% Pay $2,000 or More](rent-price-distribution-68108.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68108>
+- [Rent Price Distribution in ZIP Code 68111 (Omaha, NE): 1.7% Pay $2,000 or More](rent-price-distribution-68111.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68111>
+- [Rent Price Distribution in ZIP Code 68118 (Omaha, NE)](rent-price-distribution-68118.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68118>
+- [Rent Price Distribution in ZIP Code 68122 (Omaha, NE): 6.2% Pay $2,000 or More](rent-price-distribution-68122.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68122>
+- [Rent Price Distribution in ZIP Code 68127 (Omaha, NE): 1.2% Pay $2,000 or More](rent-price-distribution-68127.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68127>
+- [Rent Price Distribution in ZIP Code 68130 (Omaha, NE)](rent-price-distribution-68130.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68130>
+- [Rent Price Distribution in ZIP Code 68137 (Omaha, NE)](rent-price-distribution-68137.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68137>
+- [Rent Price Distribution in ZIP Code 68152 (Omaha, NE)](rent-price-distribution-68152.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68152>
+- [Rent Price Distribution in ZIP Code 68333 (Crete, NE): 1.0% Pay $2,000 or More](rent-price-distribution-68333.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68333>
+- [Rent Price Distribution in ZIP Code 68410 (Nebraska City, NE)](rent-price-distribution-68410.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68410>
+- [Rent Price Distribution in ZIP Code 68510 (Lincoln, NE)](rent-price-distribution-68510.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68510>
+- [Rent Price Distribution in ZIP Code 68516 (Lincoln, NE)](rent-price-distribution-68516.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68516>
+- [Rent Price Distribution in ZIP Code 68521 (Lincoln, NE)](rent-price-distribution-68521.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68521>
+- [Rent Price Distribution in ZIP Code 68528 (Lincoln, NE)](rent-price-distribution-68528.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68528>
+- [Rent Price Distribution in ZIP Code 68701 (Norfolk, NE)](rent-price-distribution-68701.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68701>
+- [Rent Price Distribution in ZIP Code 68776 (South Sioux City, NE)](rent-price-distribution-68776.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68776>
+- [Rent Price Distribution in ZIP Code 68803 (Grand Island, NE)](rent-price-distribution-68803.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68803>
+- [Rent Price Distribution in ZIP Code 68850 (Lexington, NE)](rent-price-distribution-68850.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/68850>
+- [Rent Price Distribution in ZIP Code 69001 (Mc Cook, NE)](rent-price-distribution-69001.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/69001>
+- [Rent Price Distribution in ZIP Code 69162 (Sidney, NE)](rent-price-distribution-69162.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/69162>
+- [Rent Price Distribution in ZIP Code 69341 (Gering, NE)](rent-price-distribution-69341.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/69341>
+- [Rent Price Distribution in ZIP Code 70001 (Metairie, LA)](rent-price-distribution-70001.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70001>
+- [Rent Price Distribution in ZIP Code 70003 (Metairie, LA)](rent-price-distribution-70003.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70003>
+- [Rent Price Distribution in ZIP Code 70043 (Chalmette, LA)](rent-price-distribution-70043.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70043>
+- [Rent Price Distribution in ZIP Code 70056 (Gretna, LA)](rent-price-distribution-70056.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70056>
+- [Rent Price Distribution in ZIP Code 70123 (New Orleans, LA)](rent-price-distribution-70123.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70123>
+- [Rent Price Distribution in ZIP Code 70124 (New Orleans, LA)](rent-price-distribution-70124.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70124>
+- [Rent Price Distribution in ZIP Code 70364 (Houma, LA): 2.7% Pay $2,000 or More](rent-price-distribution-70364.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70364>
+- [Rent Price Distribution in ZIP Code 70460 (Slidell, LA)](rent-price-distribution-70460.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70460>
+- [Rent Price Distribution in ZIP Code 70461 (Slidell, LA)](rent-price-distribution-70461.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70461>
+- [Rent Price Distribution in ZIP Code 70471 (Mandeville, LA)](rent-price-distribution-70471.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70471>
+- [Rent Price Distribution in ZIP Code 70510 (Abbeville, LA)](rent-price-distribution-70510.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70510>
+- [Rent Price Distribution in ZIP Code 70560 (New Iberia, LA)](rent-price-distribution-70560.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70560>
+- [Rent Price Distribution in ZIP Code 70605 (Lake Charles, LA)](rent-price-distribution-70605.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70605>
+- [Rent Price Distribution in ZIP Code 70611 (Lake Charles, LA)](rent-price-distribution-70611.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70611>
+- [Rent Price Distribution in ZIP Code 70634 (Deridder, LA)](rent-price-distribution-70634.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70634>
+- [Rent Price Distribution in ZIP Code 70769 (Prairieville, LA)](rent-price-distribution-70769.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70769>
+- [Rent Price Distribution in ZIP Code 70785 (Walker, LA)](rent-price-distribution-70785.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70785>
+- [Rent Price Distribution in ZIP Code 70791 (Zachary, LA)](rent-price-distribution-70791.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70791>
+- [Rent Price Distribution in ZIP Code 70817 (Baton Rouge, LA)](rent-price-distribution-70817.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70817>
+- [Rent Price Distribution in ZIP Code 70820 (Baton Rouge, LA)](rent-price-distribution-70820.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/70820>
+- [Rent Price Distribution in ZIP Code 71202 (Monroe, LA)](rent-price-distribution-71202.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71202>
+- [Rent Price Distribution in ZIP Code 71203 (Monroe, LA)](rent-price-distribution-71203.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71203>
+- [Rent Price Distribution in ZIP Code 71291 (West Monroe, LA)](rent-price-distribution-71291.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71291>
+- [Rent Price Distribution in ZIP Code 71303 (Alexandria, LA)](rent-price-distribution-71303.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71303>
+- [Rent Price Distribution in ZIP Code 71360 (Pineville, LA)](rent-price-distribution-71360.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71360>
+- [Rent Price Distribution in ZIP Code 71655 (Monticello, AR)](rent-price-distribution-71655.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71655>
+- [Rent Price Distribution in ZIP Code 71701 (Camden, AR)](rent-price-distribution-71701.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71701>
+- [Rent Price Distribution in ZIP Code 71953 (Mena, AR): 0.0% Pay $2,000 or More](rent-price-distribution-71953.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/71953>
+- [Rent Price Distribution in ZIP Code 72019 (Benton, AR)](rent-price-distribution-72019.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72019>
+- [Rent Price Distribution in ZIP Code 72034 (Conway, AR)](rent-price-distribution-72034.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72034>
+- [Rent Price Distribution in ZIP Code 72086 (Lonoke, AR)](rent-price-distribution-72086.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72086>
+- [Rent Price Distribution in ZIP Code 72104 (Malvern, AR)](rent-price-distribution-72104.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72104>
+- [Rent Price Distribution in ZIP Code 72116 (North Little Rock, AR)](rent-price-distribution-72116.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72116>
+- [Rent Price Distribution in ZIP Code 72118 (North Little Rock, AR)](rent-price-distribution-72118.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72118>
+- [Rent Price Distribution in ZIP Code 72120 (Sherwood, AR)](rent-price-distribution-72120.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72120>
+- [Rent Price Distribution in ZIP Code 72150 (Sheridan, AR)](rent-price-distribution-72150.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72150>
+- [Rent Price Distribution in ZIP Code 72205 (Little Rock, AR)](rent-price-distribution-72205.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72205>
+- [Rent Price Distribution in ZIP Code 72209 (Little Rock, AR)](rent-price-distribution-72209.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72209>
+- [Rent Price Distribution in ZIP Code 72212 (Little Rock, AR)](rent-price-distribution-72212.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72212>
+- [Rent Price Distribution in ZIP Code 72335 (Forrest City, AR)](rent-price-distribution-72335.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72335>
+- [Rent Price Distribution in ZIP Code 72404 (Jonesboro, AR)](rent-price-distribution-72404.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72404>
+- [Rent Price Distribution in ZIP Code 72450 (Paragould, AR)](rent-price-distribution-72450.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72450>
+- [Rent Price Distribution in ZIP Code 72714 (Bella Vista, AR)](rent-price-distribution-72714.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72714>
+- [Rent Price Distribution in ZIP Code 72715 (Bella Vista, AR)](rent-price-distribution-72715.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72715>
+- [Rent Price Distribution in ZIP Code 72745 (Lowell, AR)](rent-price-distribution-72745.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72745>
+- [Rent Price Distribution in ZIP Code 72758 (Rogers, AR)](rent-price-distribution-72758.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72758>
+- [Rent Price Distribution in ZIP Code 72764 (Springdale, AR)](rent-price-distribution-72764.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72764>
+- [Rent Price Distribution in ZIP Code 72802 (Russellville, AR)](rent-price-distribution-72802.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72802>
+- [Rent Price Distribution in ZIP Code 72830 (Clarksville, AR)](rent-price-distribution-72830.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72830>
+- [Rent Price Distribution in ZIP Code 72908 (Fort Smith, AR)](rent-price-distribution-72908.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72908>
+- [Rent Price Distribution in ZIP Code 72921 (Alma, AR): 0.0% Pay $2,000 or More](rent-price-distribution-72921.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/72921>
+- [Rent Price Distribution in ZIP Code 73008 (Bethany, OK)](rent-price-distribution-73008.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73008>
+- [Rent Price Distribution in ZIP Code 73020 (Choctaw, OK)](rent-price-distribution-73020.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73020>
+- [Rent Price Distribution in ZIP Code 73044 (Guthrie, OK)](rent-price-distribution-73044.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73044>
+- [Rent Price Distribution in ZIP Code 73064 (Mustang, OK)](rent-price-distribution-73064.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73064>
+- [Rent Price Distribution in ZIP Code 73069 (Norman, OK)](rent-price-distribution-73069.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73069>
+- [Rent Price Distribution in ZIP Code 73071 (Norman, OK)](rent-price-distribution-73071.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73071>
+- [Rent Price Distribution in ZIP Code 73072 (Norman, OK)](rent-price-distribution-73072.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73072>
+- [Rent Price Distribution in ZIP Code 73109 (Oklahoma City, OK)](rent-price-distribution-73109.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73109>
+- [Rent Price Distribution in ZIP Code 73110 (Oklahoma City, OK)](rent-price-distribution-73110.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73110>
+- [Rent Price Distribution in ZIP Code 73119 (Oklahoma City, OK)](rent-price-distribution-73119.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73119>
+- [Rent Price Distribution in ZIP Code 73120 (Oklahoma City, OK)](rent-price-distribution-73120.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73120>
+- [Rent Price Distribution in ZIP Code 73129 (Oklahoma City, OK)](rent-price-distribution-73129.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73129>
+- [Rent Price Distribution in ZIP Code 73142 (Oklahoma City, OK)](rent-price-distribution-73142.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73142>
+- [Rent Price Distribution in ZIP Code 73160 (Oklahoma City, OK)](rent-price-distribution-73160.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73160>
+- [Rent Price Distribution in ZIP Code 73162 (Oklahoma City, OK)](rent-price-distribution-73162.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73162>
+- [Rent Price Distribution in ZIP Code 73401 (Ardmore, OK)](rent-price-distribution-73401.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73401>
+- [Rent Price Distribution in ZIP Code 73703 (Enid, OK): 10.3% Pay $2,000 or More](rent-price-distribution-73703.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/73703>
+- [Rent Price Distribution in ZIP Code 74019 (Claremore, OK)](rent-price-distribution-74019.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74019>
+- [Rent Price Distribution in ZIP Code 74021 (Collinsville, OK)](rent-price-distribution-74021.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74021>
+- [Rent Price Distribution in ZIP Code 74055 (Owasso, OK)](rent-price-distribution-74055.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74055>
+- [Rent Price Distribution in ZIP Code 74063 (Sand Springs, OK)](rent-price-distribution-74063.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74063>
+- [Rent Price Distribution in ZIP Code 74075 (Stillwater, OK)](rent-price-distribution-74075.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74075>
+- [Rent Price Distribution in ZIP Code 74129 (Tulsa, OK): 2.7% Pay $2,000 or More](rent-price-distribution-74129.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74129>
+- [Rent Price Distribution in ZIP Code 74137 (Tulsa, OK)](rent-price-distribution-74137.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74137>
+- [Rent Price Distribution in ZIP Code 74146 (Tulsa, OK): 0.9% Pay $2,000 or More](rent-price-distribution-74146.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/74146>
+- [Rent Price Distribution in ZIP Code 75043 (Garland, TX)](rent-price-distribution-75043.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75043>
+- [Rent Price Distribution in ZIP Code 75056 (The Colony, TX)](rent-price-distribution-75056.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75056>
+- [Rent Price Distribution in ZIP Code 75068 (Little Elm, TX)](rent-price-distribution-75068.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75068>
+- [Rent Price Distribution in ZIP Code 75070 (Mckinney, TX)](rent-price-distribution-75070.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75070>
+- [Rent Price Distribution in ZIP Code 75098 (Wylie, TX)](rent-price-distribution-75098.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75098>
+- [Rent Price Distribution in ZIP Code 75126 (Forney, TX)](rent-price-distribution-75126.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75126>
+- [Rent Price Distribution in ZIP Code 75211 (Dallas, TX)](rent-price-distribution-75211.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75211>
+- [Rent Price Distribution in ZIP Code 75217 (Dallas, TX)](rent-price-distribution-75217.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75217>
+- [Rent Price Distribution in ZIP Code 75243 (Dallas, TX)](rent-price-distribution-75243.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/75243>
+- [Rent Price Distribution in ZIP Code 76028 (Burleson, TX)](rent-price-distribution-76028.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/76028>
+- [Rent Price Distribution in ZIP Code 76137 (Fort Worth, TX)](rent-price-distribution-76137.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/76137>
+- [Rent Price Distribution in ZIP Code 76227 (Aubrey, TX)](rent-price-distribution-76227.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/76227>
+- [Rent Price Distribution in ZIP Code 77036 (Houston, TX)](rent-price-distribution-77036.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77036>
+- [Rent Price Distribution in ZIP Code 77077 (Houston, TX)](rent-price-distribution-77077.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77077>
+- [Rent Price Distribution in ZIP Code 77084 (Houston, TX)](rent-price-distribution-77084.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77084>
+- [Rent Price Distribution in ZIP Code 77375 (Tomball, TX)](rent-price-distribution-77375.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77375>
+- [Rent Price Distribution in ZIP Code 77386 (Spring, TX)](rent-price-distribution-77386.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77386>
+- [Rent Price Distribution in ZIP Code 77429 (Cypress, TX)](rent-price-distribution-77429.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77429>
+- [Rent Price Distribution in ZIP Code 77479 (Sugar Land, TX)](rent-price-distribution-77479.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77479>
+- [Rent Price Distribution in ZIP Code 77493 (Katy, TX): 41.6% Pay $2,000 or More](rent-price-distribution-77493.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77493>
+- [Rent Price Distribution in ZIP Code 77494 (Katy, TX): 57.6% Pay $2,000 or More](rent-price-distribution-77494.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77494>
+- [Rent Price Distribution in ZIP Code 77521 (Baytown, TX)](rent-price-distribution-77521.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77521>
+- [Rent Price Distribution in ZIP Code 77573 (League City, TX)](rent-price-distribution-77573.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/77573>
+- [Rent Price Distribution in ZIP Code 78109 (Converse, TX)](rent-price-distribution-78109.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78109>
+- [Rent Price Distribution in ZIP Code 78249 (San Antonio, TX)](rent-price-distribution-78249.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78249>
+- [Rent Price Distribution in ZIP Code 78504 (Mcallen, TX)](rent-price-distribution-78504.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78504>
+- [Rent Price Distribution in ZIP Code 78526 (Brownsville, TX)](rent-price-distribution-78526.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78526>
+- [Rent Price Distribution in ZIP Code 78542 (Edinburg, TX)](rent-price-distribution-78542.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78542>
+- [Rent Price Distribution in ZIP Code 78572 (Mission, TX)](rent-price-distribution-78572.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78572>
+- [Rent Price Distribution in ZIP Code 78574 (Mission, TX)](rent-price-distribution-78574.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78574>
+- [Rent Price Distribution in ZIP Code 78577 (Pharr, TX): 2.3% Pay $2,000 or More](rent-price-distribution-78577.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78577>
+- [Rent Price Distribution in ZIP Code 78660 (Pflugerville, TX)](rent-price-distribution-78660.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78660>
+- [Rent Price Distribution in ZIP Code 78666 (San Marcos, TX)](rent-price-distribution-78666.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/78666>
+- [Rent Price Distribution in ZIP Code 79924 (El Paso, TX)](rent-price-distribution-79924.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/79924>
+- [Rent Price Distribution in ZIP Code 79928 (El Paso, TX)](rent-price-distribution-79928.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/79928>
+- [Rent Price Distribution in ZIP Code 80016 (Aurora, CO)](rent-price-distribution-80016.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80016>
+- [Rent Price Distribution in ZIP Code 80021 (Broomfield, CO)](rent-price-distribution-80021.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80021>
+- [Rent Price Distribution in ZIP Code 80026 (Lafayette, CO)](rent-price-distribution-80026.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80026>
+- [Rent Price Distribution in ZIP Code 80031 (Westminster, CO)](rent-price-distribution-80031.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80031>
+- [Rent Price Distribution in ZIP Code 80108 (Castle Rock, CO)](rent-price-distribution-80108.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80108>
+- [Rent Price Distribution in ZIP Code 80111 (Englewood, CO)](rent-price-distribution-80111.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80111>
+- [Rent Price Distribution in ZIP Code 80126 (Littleton, CO)](rent-price-distribution-80126.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80126>
+- [Rent Price Distribution in ZIP Code 80128 (Littleton, CO)](rent-price-distribution-80128.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80128>
+- [Rent Price Distribution in ZIP Code 80129 (Littleton, CO)](rent-price-distribution-80129.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80129>
+- [Rent Price Distribution in ZIP Code 80132 (Monument, CO)](rent-price-distribution-80132.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80132>
+- [Rent Price Distribution in ZIP Code 80204 (Denver, CO)](rent-price-distribution-80204.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80204>
+- [Rent Price Distribution in ZIP Code 80205 (Denver, CO)](rent-price-distribution-80205.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80205>
+- [Rent Price Distribution in ZIP Code 80211 (Denver, CO)](rent-price-distribution-80211.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80211>
+- [Rent Price Distribution in ZIP Code 80228 (Denver, CO)](rent-price-distribution-80228.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80228>
+- [Rent Price Distribution in ZIP Code 80229 (Denver, CO)](rent-price-distribution-80229.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80229>
+- [Rent Price Distribution in ZIP Code 80241 (Thornton, CO)](rent-price-distribution-80241.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80241>
+- [Rent Price Distribution in ZIP Code 80249 (Denver, CO)](rent-price-distribution-80249.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80249>
+- [Rent Price Distribution in ZIP Code 80503 (Longmont, CO)](rent-price-distribution-80503.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80503>
+- [Rent Price Distribution in ZIP Code 80516 (Erie, CO): 75.3% Pay $2,000 or More](rent-price-distribution-80516.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80516>
+- [Rent Price Distribution in ZIP Code 80634 (Greeley, CO)](rent-price-distribution-80634.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80634>
+- [Rent Price Distribution in ZIP Code 80906 (Colorado Springs, CO)](rent-price-distribution-80906.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80906>
+- [Rent Price Distribution in ZIP Code 80918 (Colorado Springs, CO)](rent-price-distribution-80918.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80918>
+- [Rent Price Distribution in ZIP Code 80920 (Colorado Springs, CO)](rent-price-distribution-80920.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/80920>
+- [Rent Price Distribution in ZIP Code 82301 (Rawlins, WY)](rent-price-distribution-82301.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/82301>
+- [Rent Price Distribution in ZIP Code 82401 (Worland, WY)](rent-price-distribution-82401.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/82401>
+- [Rent Price Distribution in ZIP Code 82414 (Cody, WY): 4.7% Pay $2,000 or More](rent-price-distribution-82414.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/82414>
+- [Rent Price Distribution in ZIP Code 82601 (Casper, WY)](rent-price-distribution-82601.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/82601>
+- [Rent Price Distribution in ZIP Code 82609 (Casper, WY)](rent-price-distribution-82609.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/82609>
+- [Rent Price Distribution in ZIP Code 82633 (Douglas, WY)](rent-price-distribution-82633.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/82633>
+- [Rent Price Distribution in ZIP Code 83001 (Jackson, WY)](rent-price-distribution-83001.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83001>
+- [Rent Price Distribution in ZIP Code 83201 (Pocatello, ID)](rent-price-distribution-83201.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83201>
+- [Rent Price Distribution in ZIP Code 83263 (Preston, ID)](rent-price-distribution-83263.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83263>
+- [Rent Price Distribution in ZIP Code 83274 (Shelley, ID)](rent-price-distribution-83274.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83274>
+- [Rent Price Distribution in ZIP Code 83316 (Buhl, ID): 2.7% Pay $2,000 or More](rent-price-distribution-83316.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83316>
+- [Rent Price Distribution in ZIP Code 83333 (Hailey, ID)](rent-price-distribution-83333.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83333>
+- [Rent Price Distribution in ZIP Code 83350 (Rupert, ID)](rent-price-distribution-83350.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83350>
+- [Rent Price Distribution in ZIP Code 83402 (Idaho Falls, ID)](rent-price-distribution-83402.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83402>
+- [Rent Price Distribution in ZIP Code 83445 (Saint Anthony, ID)](rent-price-distribution-83445.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83445>
+- [Rent Price Distribution in ZIP Code 83617 (Emmett, ID)](rent-price-distribution-83617.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83617>
+- [Rent Price Distribution in ZIP Code 83660 (Parma, ID): 3.8% Pay $2,000 or More](rent-price-distribution-83660.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83660>
+- [Rent Price Distribution in ZIP Code 83669 (Star, ID): 47.5% Pay $2,000 or More](rent-price-distribution-83669.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83669>
+- [Rent Price Distribution in ZIP Code 83703 (Boise, ID)](rent-price-distribution-83703.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83703>
+- [Rent Price Distribution in ZIP Code 83712 (Boise, ID)](rent-price-distribution-83712.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83712>
+- [Rent Price Distribution in ZIP Code 83713 (Boise, ID)](rent-price-distribution-83713.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83713>
+- [Rent Price Distribution in ZIP Code 83814 (Coeur d'Alene, ID)](rent-price-distribution-83814.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83814>
+- [Rent Price Distribution in ZIP Code 83815 (Coeur d'Alene, ID)](rent-price-distribution-83815.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83815>
+- [Rent Price Distribution in ZIP Code 83854 (Post Falls, ID)](rent-price-distribution-83854.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/83854>
+- [Rent Price Distribution in ZIP Code 84015 (Clearfield, UT)](rent-price-distribution-84015.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84015>
+- [Rent Price Distribution in ZIP Code 84020 (Draper, UT)](rent-price-distribution-84020.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84020>
+- [Rent Price Distribution in ZIP Code 84043 (Lehi, UT): 49.3% Pay $2,000 or More](rent-price-distribution-84043.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84043>
+- [Rent Price Distribution in ZIP Code 84045 (Saratoga Springs, UT)](rent-price-distribution-84045.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84045>
+- [Rent Price Distribution in ZIP Code 84047 (Midvale, UT)](rent-price-distribution-84047.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84047>
+- [Rent Price Distribution in ZIP Code 84057 (Orem, UT): 16.2% Pay $2,000 or More](rent-price-distribution-84057.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84057>
+- [Rent Price Distribution in ZIP Code 84058 (Orem, UT): 12.6% Pay $2,000 or More](rent-price-distribution-84058.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84058>
+- [Rent Price Distribution in ZIP Code 84066 (Roosevelt, UT)](rent-price-distribution-84066.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84066>
+- [Rent Price Distribution in ZIP Code 84067 (Roy, UT): 29.6% Pay $2,000 or More](rent-price-distribution-84067.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84067>
+- [Rent Price Distribution in ZIP Code 84078 (Vernal, UT)](rent-price-distribution-84078.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84078>
+- [Rent Price Distribution in ZIP Code 84084 (West Jordan, UT)](rent-price-distribution-84084.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84084>
+- [Rent Price Distribution in ZIP Code 84103 (Salt Lake City, UT)](rent-price-distribution-84103.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84103>
+- [Rent Price Distribution in ZIP Code 84115 (Salt Lake City, UT)](rent-price-distribution-84115.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84115>
+- [Rent Price Distribution in ZIP Code 84120 (West Valley City, UT)](rent-price-distribution-84120.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84120>
+- [Rent Price Distribution in ZIP Code 84124 (Salt Lake City, UT)](rent-price-distribution-84124.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84124>
+- [Rent Price Distribution in ZIP Code 84128 (West Valley City, UT)](rent-price-distribution-84128.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84128>
+- [Rent Price Distribution in ZIP Code 84341 (Logan, UT): 7.3% Pay $2,000 or More](rent-price-distribution-84341.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84341>
+- [Rent Price Distribution in ZIP Code 84404 (Ogden, UT)](rent-price-distribution-84404.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84404>
+- [Rent Price Distribution in ZIP Code 84405 (Ogden, UT)](rent-price-distribution-84405.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84405>
+- [Rent Price Distribution in ZIP Code 84414 (Ogden, UT)](rent-price-distribution-84414.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84414>
+- [Rent Price Distribution in ZIP Code 84601 (Provo, UT)](rent-price-distribution-84601.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84601>
+- [Rent Price Distribution in ZIP Code 84606 (Provo, UT)](rent-price-distribution-84606.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84606>
+- [Rent Price Distribution in ZIP Code 84663 (Springville, UT)](rent-price-distribution-84663.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84663>
+- [Rent Price Distribution in ZIP Code 84737 (Hurricane, UT)](rent-price-distribution-84737.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/84737>
+- [Rent Price Distribution in ZIP Code 85015 (Phoenix, AZ)](rent-price-distribution-85015.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85015>
+- [Rent Price Distribution in ZIP Code 85037 (Phoenix, AZ)](rent-price-distribution-85037.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85037>
+- [Rent Price Distribution in ZIP Code 85041 (Phoenix, AZ)](rent-price-distribution-85041.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85041>
+- [Rent Price Distribution in ZIP Code 85044 (Phoenix, AZ)](rent-price-distribution-85044.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85044>
+- [Rent Price Distribution in ZIP Code 85143 (San Tan Valley, AZ)](rent-price-distribution-85143.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85143>
+- [Rent Price Distribution in ZIP Code 85201 (Mesa, AZ): 12.0% Pay $2,000 or More](rent-price-distribution-85201.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85201>
+- [Rent Price Distribution in ZIP Code 85202 (Mesa, AZ): 14.8% Pay $2,000 or More](rent-price-distribution-85202.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85202>
+- [Rent Price Distribution in ZIP Code 85207 (Mesa, AZ): 35.9% Pay $2,000 or More](rent-price-distribution-85207.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85207>
+- [Rent Price Distribution in ZIP Code 85251 (Scottsdale, AZ)](rent-price-distribution-85251.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85251>
+- [Rent Price Distribution in ZIP Code 85260 (Scottsdale, AZ)](rent-price-distribution-85260.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85260>
+- [Rent Price Distribution in ZIP Code 85281 (Tempe, AZ)](rent-price-distribution-85281.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85281>
+- [Rent Price Distribution in ZIP Code 85295 (Gilbert, AZ)](rent-price-distribution-85295.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85295>
+- [Rent Price Distribution in ZIP Code 85301 (Glendale, AZ)](rent-price-distribution-85301.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85301>
+- [Rent Price Distribution in ZIP Code 85302 (Glendale, AZ)](rent-price-distribution-85302.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85302>
+- [Rent Price Distribution in ZIP Code 85308 (Glendale, AZ)](rent-price-distribution-85308.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85308>
+- [Rent Price Distribution in ZIP Code 85396 (Buckeye, AZ)](rent-price-distribution-85396.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85396>
+- [Rent Price Distribution in ZIP Code 85705 (Tucson, AZ)](rent-price-distribution-85705.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85705>
+- [Rent Price Distribution in ZIP Code 85713 (Tucson, AZ)](rent-price-distribution-85713.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85713>
+- [Rent Price Distribution in ZIP Code 85756 (Tucson, AZ)](rent-price-distribution-85756.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/85756>
+- [Rent Price Distribution in ZIP Code 86314 (Prescott Valley, AZ)](rent-price-distribution-86314.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/86314>
+- [Rent Price Distribution in ZIP Code 87004 (Bernalillo, NM)](rent-price-distribution-87004.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87004>
+- [Rent Price Distribution in ZIP Code 87020 (Grants, NM)](rent-price-distribution-87020.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87020>
+- [Rent Price Distribution in ZIP Code 87105 (Albuquerque, NM)](rent-price-distribution-87105.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87105>
+- [Rent Price Distribution in ZIP Code 87108 (Albuquerque, NM)](rent-price-distribution-87108.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87108>
+- [Rent Price Distribution in ZIP Code 87109 (Albuquerque, NM)](rent-price-distribution-87109.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87109>
+- [Rent Price Distribution in ZIP Code 87116 (Albuquerque, NM)](rent-price-distribution-87116.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87116>
+- [Rent Price Distribution in ZIP Code 87402 (Farmington, NM)](rent-price-distribution-87402.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87402>
+- [Rent Price Distribution in ZIP Code 87413 (Bloomfield, NM)](rent-price-distribution-87413.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87413>
+- [Rent Price Distribution in ZIP Code 87801 (Socorro, NM)](rent-price-distribution-87801.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/87801>
+- [Rent Price Distribution in ZIP Code 88008 (Santa Teresa, NM)](rent-price-distribution-88008.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88008>
+- [Rent Price Distribution in ZIP Code 88011 (Las Cruces, NM)](rent-price-distribution-88011.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88011>
+- [Rent Price Distribution in ZIP Code 88021 (Anthony, NM)](rent-price-distribution-88021.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88021>
+- [Rent Price Distribution in ZIP Code 88030 (Deming, NM)](rent-price-distribution-88030.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88030>
+- [Rent Price Distribution in ZIP Code 88061 (Silver City, NM)](rent-price-distribution-88061.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88061>
+- [Rent Price Distribution in ZIP Code 88063 (Sunland Park, NM)](rent-price-distribution-88063.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88063>
+- [Rent Price Distribution in ZIP Code 88130 (Portales, NM)](rent-price-distribution-88130.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88130>
+- [Rent Price Distribution in ZIP Code 88240 (Hobbs, NM): 3.4% Pay $2,000 or More](rent-price-distribution-88240.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88240>
+- [Rent Price Distribution in ZIP Code 88401 (Tucumcari, NM)](rent-price-distribution-88401.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/88401>
+- [Rent Price Distribution in ZIP Code 89002 (Henderson, NV)](rent-price-distribution-89002.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89002>
+- [Rent Price Distribution in ZIP Code 89011 (Henderson, NV)](rent-price-distribution-89011.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89011>
+- [Rent Price Distribution in ZIP Code 89012 (Henderson, NV)](rent-price-distribution-89012.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89012>
+- [Rent Price Distribution in ZIP Code 89031 (North Las Vegas, NV)](rent-price-distribution-89031.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89031>
+- [Rent Price Distribution in ZIP Code 89074 (Henderson, NV)](rent-price-distribution-89074.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89074>
+- [Rent Price Distribution in ZIP Code 89103 (Las Vegas, NV)](rent-price-distribution-89103.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89103>
+- [Rent Price Distribution in ZIP Code 89107 (Las Vegas, NV)](rent-price-distribution-89107.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89107>
+- [Rent Price Distribution in ZIP Code 89120 (Las Vegas, NV)](rent-price-distribution-89120.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89120>
+- [Rent Price Distribution in ZIP Code 89134 (Las Vegas, NV)](rent-price-distribution-89134.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89134>
+- [Rent Price Distribution in ZIP Code 89135 (Las Vegas, NV)](rent-price-distribution-89135.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89135>
+- [Rent Price Distribution in ZIP Code 89143 (Las Vegas, NV)](rent-price-distribution-89143.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89143>
+- [Rent Price Distribution in ZIP Code 89144 (Las Vegas, NV)](rent-price-distribution-89144.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89144>
+- [Rent Price Distribution in ZIP Code 89145 (Las Vegas, NV)](rent-price-distribution-89145.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89145>
+- [Rent Price Distribution in ZIP Code 89169 (Las Vegas, NV)](rent-price-distribution-89169.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89169>
+- [Rent Price Distribution in ZIP Code 89403 (Dayton, NV)](rent-price-distribution-89403.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89403>
+- [Rent Price Distribution in ZIP Code 89423 (Minden, NV)](rent-price-distribution-89423.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89423>
+- [Rent Price Distribution in ZIP Code 89506 (Reno, NV): 38.5% Pay $2,000 or More](rent-price-distribution-89506.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89506>
+- [Rent Price Distribution in ZIP Code 89523 (Reno, NV): 38.1% Pay $2,000 or More](rent-price-distribution-89523.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89523>
+- [Rent Price Distribution in ZIP Code 89815 (Spring Creek, NV)](rent-price-distribution-89815.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/89815>
+- [Rent Price Distribution in ZIP Code 90003 (Los Angeles, CA)](rent-price-distribution-90003.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/90003>
+- [Rent Price Distribution in ZIP Code 90011 (Los Angeles, CA)](rent-price-distribution-90011.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/90011>
+- [Rent Price Distribution in ZIP Code 90044 (Los Angeles, CA)](rent-price-distribution-90044.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/90044>
+- [Rent Price Distribution in ZIP Code 90201 (Bell Gardens, CA)](rent-price-distribution-90201.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/90201>
+- [Rent Price Distribution in ZIP Code 91335 (Reseda, CA)](rent-price-distribution-91335.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/91335>
+- [Rent Price Distribution in ZIP Code 91706 (Baldwin Park, CA)](rent-price-distribution-91706.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/91706>
+- [Rent Price Distribution in ZIP Code 91710 (Chino, CA)](rent-price-distribution-91710.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/91710>
+- [Rent Price Distribution in ZIP Code 91744 (La Puente, CA)](rent-price-distribution-91744.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/91744>
+- [Rent Price Distribution in ZIP Code 91910 (Chula Vista, CA)](rent-price-distribution-91910.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/91910>
+- [Rent Price Distribution in ZIP Code 92126 (San Diego, CA)](rent-price-distribution-92126.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92126>
+- [Rent Price Distribution in ZIP Code 92201 (Indio, CA)](rent-price-distribution-92201.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92201>
+- [Rent Price Distribution in ZIP Code 92335 (Fontana, CA)](rent-price-distribution-92335.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92335>
+- [Rent Price Distribution in ZIP Code 92345 (Hesperia, CA)](rent-price-distribution-92345.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92345>
+- [Rent Price Distribution in ZIP Code 92407 (San Bernardino, CA)](rent-price-distribution-92407.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92407>
+- [Rent Price Distribution in ZIP Code 92503 (Riverside, CA)](rent-price-distribution-92503.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92503>
+- [Rent Price Distribution in ZIP Code 92509 (Riverside, CA)](rent-price-distribution-92509.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92509>
+- [Rent Price Distribution in ZIP Code 92805 (Anaheim, CA)](rent-price-distribution-92805.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/92805>
+- [Rent Price Distribution in ZIP Code 93033 (Oxnard, CA)](rent-price-distribution-93033.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/93033>
+- [Rent Price Distribution in ZIP Code 93535 (Lancaster, CA)](rent-price-distribution-93535.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/93535>
+- [Rent Price Distribution in ZIP Code 93727 (Fresno, CA)](rent-price-distribution-93727.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/93727>
+- [Rent Price Distribution in ZIP Code 94110 (San Francisco, CA)](rent-price-distribution-94110.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/94110>
+- [Rent Price Distribution in ZIP Code 94509 (Antioch, CA)](rent-price-distribution-94509.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/94509>
+- [Rent Price Distribution in ZIP Code 94513 (Brentwood, CA)](rent-price-distribution-94513.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/94513>
+- [Rent Price Distribution in ZIP Code 94536 (Fremont, CA)](rent-price-distribution-94536.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/94536>
+- [Rent Price Distribution in ZIP Code 94587 (Union City, CA)](rent-price-distribution-94587.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/94587>
+- [Rent Price Distribution in ZIP Code 95035 (Milpitas, CA)](rent-price-distribution-95035.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/95035>
+- [Rent Price Distribution in ZIP Code 95823 (Sacramento, CA)](rent-price-distribution-95823.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/95823>
+- [Rent Price Distribution in ZIP Code 96701 (Aiea, HI): 48.8% Pay $2,000 or More](rent-price-distribution-96701.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96701>
+- [Rent Price Distribution in ZIP Code 96712 (Haleiwa, HI)](rent-price-distribution-96712.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96712>
+- [Rent Price Distribution in ZIP Code 96717 (Hauula, HI)](rent-price-distribution-96717.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96717>
+- [Rent Price Distribution in ZIP Code 96732 (Kahului, HI)](rent-price-distribution-96732.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96732>
+- [Rent Price Distribution in ZIP Code 96738 (Waikoloa, HI)](rent-price-distribution-96738.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96738>
+- [Rent Price Distribution in ZIP Code 96762 (Laie, HI): 67.1% Pay $2,000 or More](rent-price-distribution-96762.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96762>
+- [Rent Price Distribution in ZIP Code 96763 (Lanai City, HI)](rent-price-distribution-96763.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96763>
+- [Rent Price Distribution in ZIP Code 96768 (Makawao, HI)](rent-price-distribution-96768.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96768>
+- [Rent Price Distribution in ZIP Code 96778 (Pahoa, HI)](rent-price-distribution-96778.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96778>
+- [Rent Price Distribution in ZIP Code 96790 (Kula, HI): 56.8% Pay $2,000 or More](rent-price-distribution-96790.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96790>
+- [Rent Price Distribution in ZIP Code 96814 (Honolulu, HI)](rent-price-distribution-96814.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96814>
+- [Rent Price Distribution in ZIP Code 96821 (Honolulu, HI)](rent-price-distribution-96821.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/96821>
+- [Rent Price Distribution in ZIP Code 97003 (Beaverton, OR)](rent-price-distribution-97003.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97003>
+- [Rent Price Distribution in ZIP Code 97062 (Tualatin, OR)](rent-price-distribution-97062.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97062>
+- [Rent Price Distribution in ZIP Code 97068 (West Linn, OR)](rent-price-distribution-97068.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97068>
+- [Rent Price Distribution in ZIP Code 97123 (Hillsboro, OR)](rent-price-distribution-97123.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97123>
+- [Rent Price Distribution in ZIP Code 97202 (Portland, OR)](rent-price-distribution-97202.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97202>
+- [Rent Price Distribution in ZIP Code 97209 (Portland, OR)](rent-price-distribution-97209.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97209>
+- [Rent Price Distribution in ZIP Code 97214 (Portland, OR)](rent-price-distribution-97214.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97214>
+- [Rent Price Distribution in ZIP Code 97219 (Portland, OR)](rent-price-distribution-97219.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97219>
+- [Rent Price Distribution in ZIP Code 97236 (Portland, OR)](rent-price-distribution-97236.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97236>
+- [Rent Price Distribution in ZIP Code 97267 (Portland, OR)](rent-price-distribution-97267.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97267>
+- [Rent Price Distribution in ZIP Code 97303 (Salem, OR)](rent-price-distribution-97303.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97303>
+- [Rent Price Distribution in ZIP Code 97321 (Albany, OR)](rent-price-distribution-97321.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97321>
+- [Rent Price Distribution in ZIP Code 97404 (Eugene, OR)](rent-price-distribution-97404.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97404>
+- [Rent Price Distribution in ZIP Code 97420 (Coos Bay, OR)](rent-price-distribution-97420.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97420>
+- [Rent Price Distribution in ZIP Code 97471 (Roseburg, OR)](rent-price-distribution-97471.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97471>
+- [Rent Price Distribution in ZIP Code 97502 (Central Point, OR)](rent-price-distribution-97502.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97502>
+- [Rent Price Distribution in ZIP Code 97526 (Grants Pass, OR)](rent-price-distribution-97526.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97526>
+- [Rent Price Distribution in ZIP Code 97601 (Klamath Falls, OR)](rent-price-distribution-97601.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97601>
+- [Rent Price Distribution in ZIP Code 97603 (Klamath Falls, OR)](rent-price-distribution-97603.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97603>
+- [Rent Price Distribution in ZIP Code 97702 (Bend, OR): 49.7% Pay $2,000 or More](rent-price-distribution-97702.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97702>
+- [Rent Price Distribution in ZIP Code 97703 (Bend, OR): 45.5% Pay $2,000 or More](rent-price-distribution-97703.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/97703>
+- [Rent Price Distribution in ZIP Code 98002 (Auburn, WA)](rent-price-distribution-98002.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98002>
+- [Rent Price Distribution in ZIP Code 98033 (Kirkland, WA)](rent-price-distribution-98033.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98033>
+- [Rent Price Distribution in ZIP Code 98034 (Kirkland, WA)](rent-price-distribution-98034.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98034>
+- [Rent Price Distribution in ZIP Code 98056 (Renton, WA)](rent-price-distribution-98056.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98056>
+- [Rent Price Distribution in ZIP Code 98058 (Renton, WA)](rent-price-distribution-98058.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98058>
+- [Rent Price Distribution in ZIP Code 98103 (Seattle, WA)](rent-price-distribution-98103.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98103>
+- [Rent Price Distribution in ZIP Code 98109 (Seattle, WA)](rent-price-distribution-98109.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98109>
+- [Rent Price Distribution in ZIP Code 98118 (Seattle, WA)](rent-price-distribution-98118.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98118>
+- [Rent Price Distribution in ZIP Code 98133 (Seattle, WA)](rent-price-distribution-98133.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98133>
+- [Rent Price Distribution in ZIP Code 98168 (Seattle, WA)](rent-price-distribution-98168.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98168>
+- [Rent Price Distribution in ZIP Code 98203 (Everett, WA)](rent-price-distribution-98203.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98203>
+- [Rent Price Distribution in ZIP Code 98208 (Everett, WA)](rent-price-distribution-98208.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98208>
+- [Rent Price Distribution in ZIP Code 98223 (Arlington, WA)](rent-price-distribution-98223.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98223>
+- [Rent Price Distribution in ZIP Code 98258 (Lake Stevens, WA)](rent-price-distribution-98258.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98258>
+- [Rent Price Distribution in ZIP Code 98366 (Port Orchard, WA)](rent-price-distribution-98366.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98366>
+- [Rent Price Distribution in ZIP Code 98391 (Bonney Lake, WA)](rent-price-distribution-98391.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98391>
+- [Rent Price Distribution in ZIP Code 98501 (Olympia, WA)](rent-price-distribution-98501.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98501>
+- [Rent Price Distribution in ZIP Code 98502 (Olympia, WA)](rent-price-distribution-98502.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98502>
+- [Rent Price Distribution in ZIP Code 98604 (Battle Ground, WA)](rent-price-distribution-98604.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98604>
+- [Rent Price Distribution in ZIP Code 98607 (Camas, WA)](rent-price-distribution-98607.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98607>
+- [Rent Price Distribution in ZIP Code 98662 (Vancouver, WA)](rent-price-distribution-98662.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98662>
+- [Rent Price Distribution in ZIP Code 98682 (Vancouver, WA)](rent-price-distribution-98682.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98682>
+- [Rent Price Distribution in ZIP Code 98684 (Vancouver, WA)](rent-price-distribution-98684.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98684>
+- [Rent Price Distribution in ZIP Code 98902 (Yakima, WA)](rent-price-distribution-98902.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/98902>
+- [Rent Price Distribution in ZIP Code 99208 (Spokane, WA)](rent-price-distribution-99208.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99208>
+- [Rent Price Distribution in ZIP Code 99223 (Spokane, WA)](rent-price-distribution-99223.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99223>
+- [Rent Price Distribution in ZIP Code 99301 (Pasco, WA)](rent-price-distribution-99301.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99301>
+- [Rent Price Distribution in ZIP Code 99352 (Richland, WA)](rent-price-distribution-99352.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99352>
+- [Rent Price Distribution in ZIP Code 99501 (Anchorage, AK)](rent-price-distribution-99501.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99501>
+- [Rent Price Distribution in ZIP Code 99559 (Bethel, AK)](rent-price-distribution-99559.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99559>
+- [Rent Price Distribution in ZIP Code 99603 (Homer, AK): 6.9% Pay $2,000 or More](rent-price-distribution-99603.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99603>
+- [Rent Price Distribution in ZIP Code 99611 (Kenai, AK): 9.9% Pay $2,000 or More](rent-price-distribution-99611.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99611>
+- [Rent Price Distribution in ZIP Code 99615 (Kodiak, AK)](rent-price-distribution-99615.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99615>
+- [Rent Price Distribution in ZIP Code 99669 (Soldotna, AK)](rent-price-distribution-99669.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99669>
+- [Rent Price Distribution in ZIP Code 99712 (Fairbanks, AK)](rent-price-distribution-99712.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99712>
+- [Rent Price Distribution in ZIP Code 99835 (Sitka, AK)](rent-price-distribution-99835.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/99835>
+- [Rent Price Distribution in Abingdon, VA: 1.8% Pay $2,000 or More](rent-price-distribution-abingdon-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/abingdon-va>
+- [Rent Price Distribution in Adair County, MO: 1.8% Pay $2,000 or More](rent-price-distribution-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/adair-county-mo>
+- [Rent Price Distribution in Adams County, IN: 0.9% Pay $2,000 or More](rent-price-distribution-adams-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/adams-county-in>
+- [Rent Price Distribution in Adams County, NE: 0.7% Pay $2,000 or More](rent-price-distribution-adams-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/adams-county-ne>
+- [Rent Price Distribution in Adams County, PA: 6.4% Pay $2,000 or More](rent-price-distribution-adams-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/adams-county-pa>
+- [Rent Price Distribution in Affton, MO: 3.9% Pay $2,000 or More](rent-price-distribution-affton-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/affton-mo>
+- [Rent Price Distribution in Agawam Town, MA: 5.4% Pay $2,000 or More](rent-price-distribution-agawam-town-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/agawam-town-ma>
+- [Rent Price Distribution in Aiken County, SC: 3.9% Pay $2,000 or More](rent-price-distribution-aiken-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/aiken-county-sc>
+- [Rent Price Distribution in Aitkin County, MN: 1.1% Pay $2,000 or More](rent-price-distribution-aitkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/aitkin-county-mn>
+- [Rent Price Distribution in Akron, OH: 2.5% Pay $2,000 or More](rent-price-distribution-akron-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/akron-oh>
+- [Rent Price Distribution in Alachua County, FL: 15.1% Pay $2,000 or More](rent-price-distribution-alachua-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/alachua-county-fl>
+- [Rent Price Distribution in Alamogordo, NM: 4.1% Pay $2,000 or More](rent-price-distribution-alamogordo-nm.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/alamogordo-nm>
+- [Rent Price Distribution in Alamosa County, CO: 0.4% Pay $2,000 or More](rent-price-distribution-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/alamosa-county-co>
+- [Rent Price Distribution in Albany County, WY: 5.0% Pay $2,000 or More](rent-price-distribution-albany-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/albany-county-wy>
+- [Rent Price Distribution in Albany, OR: 14.9% Pay $2,000 or More](rent-price-distribution-albany-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/albany-or>
+- [Rent Price Distribution in Albuquerque, NM: 8.5% Pay $2,000 or More](rent-price-distribution-albuquerque-nm.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/albuquerque-nm>
+- [Rent Price Distribution in Alcorn County, MS: 0.5% Pay $2,000 or More](rent-price-distribution-alcorn-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/alcorn-county-ms>
+- [Rent Price Distribution in Allegan County, MI: 3.4% Pay $2,000 or More](rent-price-distribution-allegan-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/allegan-county-mi>
+- [Rent Price Distribution in Allen County, IN: 3.0% Pay $2,000 or More](rent-price-distribution-allen-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/allen-county-in>
+- [Rent Price Distribution in Allen County, OH: 2.0% Pay $2,000 or More](rent-price-distribution-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/allen-county-oh>
+- [Rent Price Distribution in Allen Park, MI: 11.1% Pay $2,000 or More](rent-price-distribution-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/allen-park-mi>
+- [Rent Price Distribution in Allendale County, SC: 0.0% Pay $2,000 or More](rent-price-distribution-allendale-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/allendale-county-sc>
+- [Rent Price Distribution in Alpena County, MI: 2.0% Pay $2,000 or More](rent-price-distribution-alpena-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/alpena-county-mi>
+- [Rent Price Distribution in Americus, GA: 0.0% Pay $2,000 or More](rent-price-distribution-americus-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/americus-ga>
+- [Rent Price Distribution in Ames, IA: 5.1% Pay $2,000 or More](rent-price-distribution-ames-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ames-ia>
+- [Rent Price Distribution in Anderson County, KS: 0.9% Pay $2,000 or More](rent-price-distribution-anderson-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/anderson-county-ks>
+- [Rent Price Distribution in Anderson County, KY: 0.0% Pay $2,000 or More](rent-price-distribution-anderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/anderson-county-ky>
+- [Rent Price Distribution in Anderson, IN: 2.7% Pay $2,000 or More](rent-price-distribution-anderson-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/anderson-in>
+- [Rent Price Distribution in Andrew County, MO: 1.0% Pay $2,000 or More](rent-price-distribution-andrew-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/andrew-county-mo>
+- [Rent Price Distribution in Anna, TX: 60.6% Pay $2,000 or More](rent-price-distribution-anna-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/anna-tx>
+- [Rent Price Distribution in Anthem, AZ: 74.6% Pay $2,000 or More](rent-price-distribution-anthem-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/anthem-az>
+- [Rent Price Distribution in Antioch, CA: 63.5% Pay $2,000 or More](rent-price-distribution-antioch-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/antioch-ca>
+- [Rent Price Distribution in Appleton, WI: 4.1% Pay $2,000 or More](rent-price-distribution-appleton-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/appleton-wi>
+- [Rent Price Distribution in Appomattox County, VA: 3.6% Pay $2,000 or More](rent-price-distribution-appomattox-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/appomattox-county-va>
+- [Rent Price Distribution in Archuleta County, CO: 27.1% Pay $2,000 or More](rent-price-distribution-archuleta-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/archuleta-county-co>
+- [Rent Price Distribution in Ardmore, OK: 1.7% Pay $2,000 or More](rent-price-distribution-ardmore-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ardmore-ok>
+- [Rent Price Distribution in Arenac County, MI: 2.2% Pay $2,000 or More](rent-price-distribution-arenac-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/arenac-county-mi>
+- [Rent Price Distribution in Arkadelphia, AR: 0.2% Pay $2,000 or More](rent-price-distribution-arkadelphia-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/arkadelphia-ar>
+- [Rent Price Distribution in Arkansas City, KS: 0.3% Pay $2,000 or More](rent-price-distribution-arkansas-city-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/arkansas-city-ks>
+- [Rent Price Distribution in Arnold, MO: 2.1% Pay $2,000 or More](rent-price-distribution-arnold-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/arnold-mo>
+- [Rent Price Distribution in Artesia, NM: 6.9% Pay $2,000 or More](rent-price-distribution-artesia-nm.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/artesia-nm>
+- [Rent Price Distribution in Arvada, CO: 42.7% Pay $2,000 or More](rent-price-distribution-arvada-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/arvada-co>
+- [Rent Price Distribution in Arvin, CA: 3.2% Pay $2,000 or More](rent-price-distribution-arvin-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/arvin-ca>
+- [Rent Price Distribution in Ashburn, VA: 76.9% Pay $2,000 or More](rent-price-distribution-ashburn-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ashburn-va>
+- [Rent Price Distribution in Ashe County, NC: 1.3% Pay $2,000 or More](rent-price-distribution-ashe-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ashe-county-nc>
+- [Rent Price Distribution in Ashland County, OH: 4.1% Pay $2,000 or More](rent-price-distribution-ashland-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ashland-county-oh>
+- [Rent Price Distribution in Ashland County, WI: 0.1% Pay $2,000 or More](rent-price-distribution-ashland-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ashland-county-wi>
+- [Rent Price Distribution in Ashland, OR: 17.9% Pay $2,000 or More](rent-price-distribution-ashland-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ashland-or>
+- [Rent Price Distribution in Atchison County, KS: 2.4% Pay $2,000 or More](rent-price-distribution-atchison-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/atchison-county-ks>
+- [Rent Price Distribution in Atchison, KS: 2.8% Pay $2,000 or More](rent-price-distribution-atchison-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/atchison-ks>
+- [Rent Price Distribution in Athens, TN: 0.4% Pay $2,000 or More](rent-price-distribution-athens-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/athens-tn>
+- [Rent Price Distribution in Atoka County, OK: 0.6% Pay $2,000 or More](rent-price-distribution-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/atoka-county-ok>
+- [Rent Price Distribution in Attala County, MS: 1.4% Pay $2,000 or More](rent-price-distribution-attala-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/attala-county-ms>
+- [Rent Price Distribution in Auburn, AL: 8.2% Pay $2,000 or More](rent-price-distribution-auburn-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/auburn-al>
+- [Rent Price Distribution in Auburn Hills, MI: 16.1% Pay $2,000 or More](rent-price-distribution-auburn-hills-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/auburn-hills-mi>
+- [Rent Price Distribution in Auburn, IN: 12.6% Pay $2,000 or More](rent-price-distribution-auburn-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/auburn-in>
+- [Rent Price Distribution in Audrain County, MO: 1.7% Pay $2,000 or More](rent-price-distribution-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/audrain-county-mo>
+- [Rent Price Distribution in Audubon County, IA: 0.0% Pay $2,000 or More](rent-price-distribution-audubon-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/audubon-county-ia>
+- [Rent Price Distribution in Augusta, KS: 0.9% Pay $2,000 or More](rent-price-distribution-augusta-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/augusta-ks>
+- [Rent Price Distribution in Augusta, ME: 4.7% Pay $2,000 or More](rent-price-distribution-augusta-me.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/augusta-me>
+- [Rent Price Distribution in Austin, MN: 3.6% Pay $2,000 or More](rent-price-distribution-austin-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/austin-mn>
+- [Rent Price Distribution in Autauga County, AL: 14.3% Pay $2,000 or More](rent-price-distribution-autauga-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/autauga-county-al>
+- [Rent Price Distribution in Avon Park, FL: 2.6% Pay $2,000 or More](rent-price-distribution-avon-park-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/avon-park-fl>
+- [Rent Price Distribution in Avondale, AZ: 36.7% Pay $2,000 or More](rent-price-distribution-avondale-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/avondale-az>
+- [Rent Price Distribution in Avoyelles Parish, LA: 2.7% Pay $2,000 or More](rent-price-distribution-avoyelles-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/avoyelles-parish-la>
+- [Rent Price Distribution in Badger, AK: 30.2% Pay $2,000 or More](rent-price-distribution-badger-ak.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/badger-ak>
+- [Rent Price Distribution in Bainbridge Island, WA: 57.0% Pay $2,000 or More](rent-price-distribution-bainbridge-island-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bainbridge-island-wa>
+- [Rent Price Distribution in Baker City, OR: 3.3% Pay $2,000 or More](rent-price-distribution-baker-city-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baker-city-or>
+- [Rent Price Distribution in Baker County, FL: 13.4% Pay $2,000 or More](rent-price-distribution-baker-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baker-county-fl>
+- [Rent Price Distribution in Baker County, OR: 4.6% Pay $2,000 or More](rent-price-distribution-baker-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baker-county-or>
+- [Rent Price Distribution in Baldwin County, AL: 14.5% Pay $2,000 or More](rent-price-distribution-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baldwin-county-al>
+- [Rent Price Distribution in Baldwin, NY: 43.3% Pay $2,000 or More](rent-price-distribution-baldwin-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baldwin-ny>
+- [Rent Price Distribution in Ballard County, KY: 0.0% Pay $2,000 or More](rent-price-distribution-ballard-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ballard-county-ky>
+- [Rent Price Distribution in Baltimore County, MD: 23.1% Pay $2,000 or More](rent-price-distribution-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baltimore-county-md>
+- [Rent Price Distribution in Bangor, ME: 4.8% Pay $2,000 or More](rent-price-distribution-bangor-me.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bangor-me>
+- [Rent Price Distribution in Baraga County, MI: 0.0% Pay $2,000 or More](rent-price-distribution-baraga-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baraga-county-mi>
+- [Rent Price Distribution in Bardstown, KY: 0.3% Pay $2,000 or More](rent-price-distribution-bardstown-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bardstown-ky>
+- [Rent Price Distribution in Barrington, NJ: 4.6% Pay $2,000 or More](rent-price-distribution-barrington-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/barrington-nj>
+- [Rent Price Distribution in Bastrop, LA: 1.1% Pay $2,000 or More](rent-price-distribution-bastrop-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bastrop-la>
+- [Rent Price Distribution in Batesville, MS: 2.1% Pay $2,000 or More](rent-price-distribution-batesville-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/batesville-ms>
+- [Rent Price Distribution in Bath County, KY: 0.0% Pay $2,000 or More](rent-price-distribution-bath-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bath-county-ky>
+- [Rent Price Distribution in Battle Creek, MI: 3.3% Pay $2,000 or More](rent-price-distribution-battle-creek-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/battle-creek-mi>
+- [Rent Price Distribution in Baxter, MN: 1.2% Pay $2,000 or More](rent-price-distribution-baxter-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/baxter-mn>
+- [Rent Price Distribution in Bay City, MI: 2.9% Pay $2,000 or More](rent-price-distribution-bay-city-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bay-city-mi>
+- [Rent Price Distribution in Bay County, FL: 17.1% Pay $2,000 or More](rent-price-distribution-bay-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bay-county-fl>
+- [Rent Price Distribution in Bay Shore, NY: 54.0% Pay $2,000 or More](rent-price-distribution-bay-shore-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bay-shore-ny>
+- [Rent Price Distribution in Bayonet Point, FL: 3.8% Pay $2,000 or More](rent-price-distribution-bayonet-point-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bayonet-point-fl>
+- [Rent Price Distribution in Beachwood, OH: 52.2% Pay $2,000 or More](rent-price-distribution-beachwood-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/beachwood-oh>
+- [Rent Price Distribution in Beatrice, NE: 0.9% Pay $2,000 or More](rent-price-distribution-beatrice-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/beatrice-ne>
+- [Rent Price Distribution in Beauregard Parish, LA: 3.3% Pay $2,000 or More](rent-price-distribution-beauregard-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/beauregard-parish-la>
+- [Rent Price Distribution in Beaverton, OR: 36.8% Pay $2,000 or More](rent-price-distribution-beaverton-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/beaverton-or>
+- [Rent Price Distribution in Becker County, MN: 2.5% Pay $2,000 or More](rent-price-distribution-becker-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/becker-county-mn>
+- [Rent Price Distribution in Bedford County, PA: 2.5% Pay $2,000 or More](rent-price-distribution-bedford-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bedford-county-pa>
+- [Rent Price Distribution in Bedford County, TN: 2.2% Pay $2,000 or More](rent-price-distribution-bedford-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bedford-county-tn>
+- [Rent Price Distribution in Bedford County, VA: 6.3% Pay $2,000 or More](rent-price-distribution-bedford-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bedford-county-va>
+- [Rent Price Distribution in Bee County, TX: 0.0% Pay $2,000 or More](rent-price-distribution-bee-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bee-county-tx>
+- [Rent Price Distribution in Bel Air, MD: 8.2% Pay $2,000 or More](rent-price-distribution-bel-air-md-2405550.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bel-air-md-2405550>
+- [Rent Price Distribution in Belknap County, NH: 11.9% Pay $2,000 or More](rent-price-distribution-belknap-county-nh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/belknap-county-nh>
+- [Rent Price Distribution in Belleville, IL: 2.1% Pay $2,000 or More](rent-price-distribution-belleville-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/belleville-il>
+- [Rent Price Distribution in Bellevue, NE: 7.5% Pay $2,000 or More](rent-price-distribution-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bellevue-ne>
+- [Rent Price Distribution in Bellwood, VA: 0.6% Pay $2,000 or More](rent-price-distribution-bellwood-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bellwood-va>
+- [Rent Price Distribution in Beloit, WI: 1.8% Pay $2,000 or More](rent-price-distribution-beloit-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/beloit-wi>
+- [Rent Price Distribution in Beltrami County, MN: 4.9% Pay $2,000 or More](rent-price-distribution-beltrami-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/beltrami-county-mn>
+- [Rent Price Distribution in Benewah County, ID: 0.7% Pay $2,000 or More](rent-price-distribution-benewah-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/benewah-county-id>
+- [Rent Price Distribution in Benton, AR: 5.4% Pay $2,000 or More](rent-price-distribution-benton-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/benton-ar>
+- [Rent Price Distribution in Benton County, AR: 9.7% Pay $2,000 or More](rent-price-distribution-benton-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/benton-county-ar>
+- [Rent Price Distribution in Benton County, MN: 3.9% Pay $2,000 or More](rent-price-distribution-benton-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/benton-county-mn>
+- [Rent Price Distribution in Benton County, TN: 1.7% Pay $2,000 or More](rent-price-distribution-benton-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/benton-county-tn>
+- [Rent Price Distribution in Benton County, WA: 12.2% Pay $2,000 or More](rent-price-distribution-benton-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/benton-county-wa>
+- [Rent Price Distribution in Bergen County, NJ: 44.4% Pay $2,000 or More](rent-price-distribution-bergen-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bergen-county-nj>
+- [Rent Price Distribution in Bergenfield, NJ: 28.8% Pay $2,000 or More](rent-price-distribution-bergenfield-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bergenfield-nj>
+- [Rent Price Distribution in Berkeley County, WV: 6.9% Pay $2,000 or More](rent-price-distribution-berkeley-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/berkeley-county-wv>
+- [Rent Price Distribution in Berkley, CO: 38.8% Pay $2,000 or More](rent-price-distribution-berkley-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/berkley-co>
+- [Rent Price Distribution in Berlin, NH: 0.6% Pay $2,000 or More](rent-price-distribution-berlin-nh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/berlin-nh>
+- [Rent Price Distribution in Berrien County, GA: 4.9% Pay $2,000 or More](rent-price-distribution-berrien-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/berrien-county-ga>
+- [Rent Price Distribution in Bethel Park, PA: 8.6% Pay $2,000 or More](rent-price-distribution-bethel-park-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bethel-park-pa>
+- [Rent Price Distribution in Bethlehem, PA: 16.0% Pay $2,000 or More](rent-price-distribution-bethlehem-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bethlehem-pa>
+- [Rent Price Distribution in Bexar County, TX: 13.0% Pay $2,000 or More](rent-price-distribution-bexar-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bexar-county-tx>
+- [Rent Price Distribution in Bienville Parish, LA: 0.0% Pay $2,000 or More](rent-price-distribution-bienville-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bienville-parish-la>
+- [Rent Price Distribution in Big Horn County, WY: 0.0% Pay $2,000 or More](rent-price-distribution-big-horn-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/big-horn-county-wy>
+- [Rent Price Distribution in Billings, MT: 6.6% Pay $2,000 or More](rent-price-distribution-billings-mt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/billings-mt>
+- [Rent Price Distribution in Biloxi, MS: 3.6% Pay $2,000 or More](rent-price-distribution-biloxi-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/biloxi-ms>
+- [Rent Price Distribution in Blackfoot, ID: 1.2% Pay $2,000 or More](rent-price-distribution-blackfoot-id.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/blackfoot-id>
+- [Rent Price Distribution in Blaine County, MT: 0.0% Pay $2,000 or More](rent-price-distribution-blaine-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/blaine-county-mt>
+- [Rent Price Distribution in Blair County, PA: 2.6% Pay $2,000 or More](rent-price-distribution-blair-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/blair-county-pa>
+- [Rent Price Distribution in Bledsoe County, TN: 0.0% Pay $2,000 or More](rent-price-distribution-bledsoe-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bledsoe-county-tn>
+- [Rent Price Distribution in Blue Earth County, MN: 8.6% Pay $2,000 or More](rent-price-distribution-blue-earth-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/blue-earth-county-mn>
+- [Rent Price Distribution in Blytheville, AR: 0.0% Pay $2,000 or More](rent-price-distribution-blytheville-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/blytheville-ar>
+- [Rent Price Distribution in Bond County, IL: 4.9% Pay $2,000 or More](rent-price-distribution-bond-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bond-county-il>
+- [Rent Price Distribution in Bonner County, ID: 11.9% Pay $2,000 or More](rent-price-distribution-bonner-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bonner-county-id>
+- [Rent Price Distribution in Bonneville County, ID: 7.5% Pay $2,000 or More](rent-price-distribution-bonneville-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bonneville-county-id>
+- [Rent Price Distribution in Boone County, IN: 19.9% Pay $2,000 or More](rent-price-distribution-boone-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/boone-county-in>
+- [Rent Price Distribution in Bosque County, TX: 3.1% Pay $2,000 or More](rent-price-distribution-bosque-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bosque-county-tx>
+- [Rent Price Distribution in Bossier City, LA: 3.7% Pay $2,000 or More](rent-price-distribution-bossier-city-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bossier-city-la>
+- [Rent Price Distribution in Bothell East, WA: 86.1% Pay $2,000 or More](rent-price-distribution-bothell-east-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bothell-east-wa>
+- [Rent Price Distribution in Bothell West, WA: 78.7% Pay $2,000 or More](rent-price-distribution-bothell-west-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bothell-west-wa>
+- [Rent Price Distribution in Boulder City, NV: 17.7% Pay $2,000 or More](rent-price-distribution-boulder-city-nv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/boulder-city-nv>
+- [Rent Price Distribution in Bowling Green, KY: 4.1% Pay $2,000 or More](rent-price-distribution-bowling-green-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bowling-green-ky>
+- [Rent Price Distribution in Bradford County, FL: 2.9% Pay $2,000 or More](rent-price-distribution-bradford-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bradford-county-fl>
+- [Rent Price Distribution in Braintree Town, MA: 50.8% Pay $2,000 or More](rent-price-distribution-braintree-town-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/braintree-town-ma>
+- [Rent Price Distribution in Branch County, MI: 0.6% Pay $2,000 or More](rent-price-distribution-branch-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/branch-county-mi>
+- [Rent Price Distribution in Brandon, MS: 2.8% Pay $2,000 or More](rent-price-distribution-brandon-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brandon-ms>
+- [Rent Price Distribution in Braselton, GA: 54.0% Pay $2,000 or More](rent-price-distribution-braselton-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/braselton-ga>
+- [Rent Price Distribution in Brattleboro, VT: 10.9% Pay $2,000 or More](rent-price-distribution-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brattleboro-vt>
+- [Rent Price Distribution in Brawley, CA: 0.8% Pay $2,000 or More](rent-price-distribution-brawley-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brawley-ca>
+- [Rent Price Distribution in Brazoria County, TX: 21.8% Pay $2,000 or More](rent-price-distribution-brazoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brazoria-county-tx>
+- [Rent Price Distribution in Breathitt County, KY: 0.0% Pay $2,000 or More](rent-price-distribution-breathitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/breathitt-county-ky>
+- [Rent Price Distribution in Bremer County, IA: 1.4% Pay $2,000 or More](rent-price-distribution-bremer-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bremer-county-ia>
+- [Rent Price Distribution in Brevard County, FL: 22.1% Pay $2,000 or More](rent-price-distribution-brevard-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brevard-county-fl>
+- [Rent Price Distribution in Brewster County, TX: 0.0% Pay $2,000 or More](rent-price-distribution-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brewster-county-tx>
+- [Rent Price Distribution in Bridgewater Town, MA: 55.3% Pay $2,000 or More](rent-price-distribution-bridgewater-town-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bridgewater-town-ma>
+- [Rent Price Distribution in Brigham City, UT: 6.3% Pay $2,000 or More](rent-price-distribution-brigham-city-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brigham-city-ut>
+- [Rent Price Distribution in Bristol County, MA: 12.6% Pay $2,000 or More](rent-price-distribution-bristol-county-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bristol-county-ma>
+- [Rent Price Distribution in Brook Highland, AL: 17.4% Pay $2,000 or More](rent-price-distribution-brook-highland-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brook-highland-al>
+- [Rent Price Distribution in Brooke County, WV: 0.0% Pay $2,000 or More](rent-price-distribution-brooke-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brooke-county-wv>
+- [Rent Price Distribution in Brookhaven, MS: 0.0% Pay $2,000 or More](rent-price-distribution-brookhaven-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brookhaven-ms>
+- [Rent Price Distribution in Brookings County, SD: 5.2% Pay $2,000 or More](rent-price-distribution-brookings-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brookings-county-sd>
+- [Rent Price Distribution in Brookline, MA: 77.1% Pay $2,000 or More](rent-price-distribution-brookline-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brookline-ma>
+- [Rent Price Distribution in Brooklyn Center, MN: 13.9% Pay $2,000 or More](rent-price-distribution-brooklyn-center-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brooklyn-center-mn>
+- [Rent Price Distribution in Brooklyn Park, MN: 12.2% Pay $2,000 or More](rent-price-distribution-brooklyn-park-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brooklyn-park-mn>
+- [Rent Price Distribution in Brooks County, TX: 0.0% Pay $2,000 or More](rent-price-distribution-brooks-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brooks-county-tx>
+- [Rent Price Distribution in Brookside, DE: 18.3% Pay $2,000 or More](rent-price-distribution-brookside-de.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brookside-de>
+- [Rent Price Distribution in Broomfield County, CO: 58.2% Pay $2,000 or More](rent-price-distribution-broomfield-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/broomfield-county-co>
+- [Rent Price Distribution in Brown County, WI: 3.1% Pay $2,000 or More](rent-price-distribution-brown-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brown-county-wi>
+- [Rent Price Distribution in Brunswick County, NC: 15.8% Pay $2,000 or More](rent-price-distribution-brunswick-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brunswick-county-nc>
+- [Rent Price Distribution in Brunswick, OH: 5.5% Pay $2,000 or More](rent-price-distribution-brunswick-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brunswick-oh>
+- [Rent Price Distribution in Brushy Creek, TX: 58.6% Pay $2,000 or More](rent-price-distribution-brushy-creek-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/brushy-creek-tx>
+- [Rent Price Distribution in Bryan County, OK: 2.3% Pay $2,000 or More](rent-price-distribution-bryan-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bryan-county-ok>
+- [Rent Price Distribution in Bryan, TX: 9.0% Pay $2,000 or More](rent-price-distribution-bryan-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bryan-tx>
+- [Rent Price Distribution in Buchanan County, MO: 1.8% Pay $2,000 or More](rent-price-distribution-buchanan-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/buchanan-county-mo>
+- [Rent Price Distribution in Buchanan County, VA: 2.0% Pay $2,000 or More](rent-price-distribution-buchanan-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/buchanan-county-va>
+- [Rent Price Distribution in Buena Vista city, VA: 8.7% Pay $2,000 or More](rent-price-distribution-buena-vista-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/buena-vista-city-va>
+- [Rent Price Distribution in Buffalo County, WI: 2.5% Pay $2,000 or More](rent-price-distribution-buffalo-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/buffalo-county-wi>
+- [Rent Price Distribution in Bullitt County, KY: 2.8% Pay $2,000 or More](rent-price-distribution-bullitt-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bullitt-county-ky>
+- [Rent Price Distribution in Bulloch County, GA: 5.0% Pay $2,000 or More](rent-price-distribution-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/bulloch-county-ga>
+- [Rent Price Distribution in Burien, WA: 34.2% Pay $2,000 or More](rent-price-distribution-burien-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burien-wa>
+- [Rent Price Distribution in Burke County, NC: 1.2% Pay $2,000 or More](rent-price-distribution-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burke-county-nc>
+- [Rent Price Distribution in Burleigh County, ND: 4.3% Pay $2,000 or More](rent-price-distribution-burleigh-county-nd.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burleigh-county-nd>
+- [Rent Price Distribution in Burleson County, TX: 7.7% Pay $2,000 or More](rent-price-distribution-burleson-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burleson-county-tx>
+- [Rent Price Distribution in Burlington County, NJ: 35.7% Pay $2,000 or More](rent-price-distribution-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burlington-county-nj>
+- [Rent Price Distribution in Burnet County, TX: 12.1% Pay $2,000 or More](rent-price-distribution-burnet-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burnet-county-tx>
+- [Rent Price Distribution in Burnett County, WI: 0.5% Pay $2,000 or More](rent-price-distribution-burnett-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burnett-county-wi>
+- [Rent Price Distribution in Burton, MI: 1.3% Pay $2,000 or More](rent-price-distribution-burton-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/burton-mi>
+- [Rent Price Distribution in Butler County, AL: 0.0% Pay $2,000 or More](rent-price-distribution-butler-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/butler-county-al>
+- [Rent Price Distribution in Butler County, KS: 4.0% Pay $2,000 or More](rent-price-distribution-butler-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/butler-county-ks>
+- [Rent Price Distribution in Butler County, MO: 0.8% Pay $2,000 or More](rent-price-distribution-butler-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/butler-county-mo>
+- [Rent Price Distribution in Butler, PA: 1.1% Pay $2,000 or More](rent-price-distribution-butler-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/butler-pa>
+- [Rent Price Distribution in Cache County, UT: 5.8% Pay $2,000 or More](rent-price-distribution-cache-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cache-county-ut>
+- [Rent Price Distribution in Calabasas, CA: 94.2% Pay $2,000 or More](rent-price-distribution-calabasas-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calabasas-ca>
+- [Rent Price Distribution in Calaveras County, CA: 29.5% Pay $2,000 or More](rent-price-distribution-calaveras-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calaveras-county-ca>
+- [Rent Price Distribution in Calcasieu Parish, LA: 3.7% Pay $2,000 or More](rent-price-distribution-calcasieu-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calcasieu-parish-la>
+- [Rent Price Distribution in Caldwell County, NC: 0.7% Pay $2,000 or More](rent-price-distribution-caldwell-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/caldwell-county-nc>
+- [Rent Price Distribution in Caldwell County, TX: 4.2% Pay $2,000 or More](rent-price-distribution-caldwell-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/caldwell-county-tx>
+- [Rent Price Distribution in Calexico, CA: 3.5% Pay $2,000 or More](rent-price-distribution-calexico-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calexico-ca>
+- [Rent Price Distribution in Calhoun County, FL: 1.2% Pay $2,000 or More](rent-price-distribution-calhoun-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calhoun-county-fl>
+- [Rent Price Distribution in Calhoun County, IA: 0.4% Pay $2,000 or More](rent-price-distribution-calhoun-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calhoun-county-ia>
+- [Rent Price Distribution in Calhoun County, MI: 3.3% Pay $2,000 or More](rent-price-distribution-calhoun-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calhoun-county-mi>
+- [Rent Price Distribution in Calhoun County, MS: 0.2% Pay $2,000 or More](rent-price-distribution-calhoun-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/calhoun-county-ms>
+- [Rent Price Distribution in Callaway County, MO: 2.4% Pay $2,000 or More](rent-price-distribution-callaway-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/callaway-county-mo>
+- [Rent Price Distribution in Camden, NJ: 6.7% Pay $2,000 or More](rent-price-distribution-camden-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/camden-nj>
+- [Rent Price Distribution in Cameron County, TX: 3.6% Pay $2,000 or More](rent-price-distribution-cameron-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cameron-county-tx>
+- [Rent Price Distribution in Candler-McAfee, GA: 18.2% Pay $2,000 or More](rent-price-distribution-candler-mcafee-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/candler-mcafee-ga>
+- [Rent Price Distribution in Cape Coral, FL: 39.3% Pay $2,000 or More](rent-price-distribution-cape-coral-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cape-coral-fl>
+- [Rent Price Distribution in Cape Girardeau, MO: 4.4% Pay $2,000 or More](rent-price-distribution-cape-girardeau-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cape-girardeau-mo>
+- [Rent Price Distribution in Carbon County, WY: 6.3% Pay $2,000 or More](rent-price-distribution-carbon-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/carbon-county-wy>
+- [Rent Price Distribution in Carnot-Moon, PA: 5.2% Pay $2,000 or More](rent-price-distribution-carnot-moon-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/carnot-moon-pa>
+- [Rent Price Distribution in Caroline County, VA: 11.5% Pay $2,000 or More](rent-price-distribution-caroline-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/caroline-county-va>
+- [Rent Price Distribution in Carpentersville, IL: 17.2% Pay $2,000 or More](rent-price-distribution-carpentersville-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/carpentersville-il>
+- [Rent Price Distribution in Carroll County, GA: 5.6% Pay $2,000 or More](rent-price-distribution-carroll-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/carroll-county-ga>
+- [Rent Price Distribution in Carroll County, MD: 18.7% Pay $2,000 or More](rent-price-distribution-carroll-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/carroll-county-md>
+- [Rent Price Distribution in Carroll County, TN: 1.6% Pay $2,000 or More](rent-price-distribution-carroll-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/carroll-county-tn>
+- [Rent Price Distribution in Cascade County, MT: 5.2% Pay $2,000 or More](rent-price-distribution-cascade-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cascade-county-mt>
+- [Rent Price Distribution in Cass County, IN: 0.7% Pay $2,000 or More](rent-price-distribution-cass-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cass-county-in>
+- [Rent Price Distribution in Cass County, ND: 4.6% Pay $2,000 or More](rent-price-distribution-cass-county-nd.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cass-county-nd>
+- [Rent Price Distribution in Cass County, NE: 2.6% Pay $2,000 or More](rent-price-distribution-cass-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cass-county-ne>
+- [Rent Price Distribution in Cass County, TX: 4.5% Pay $2,000 or More](rent-price-distribution-cass-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cass-county-tx>
+- [Rent Price Distribution in Catalina Foothills, AZ: 26.8% Pay $2,000 or More](rent-price-distribution-catalina-foothills-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/catalina-foothills-az>
+- [Rent Price Distribution in Cave Spring, VA: 10.3% Pay $2,000 or More](rent-price-distribution-cave-spring-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cave-spring-va>
+- [Rent Price Distribution in Cedar City, UT: 9.9% Pay $2,000 or More](rent-price-distribution-cedar-city-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cedar-city-ut>
+- [Rent Price Distribution in Cedar Falls, IA: 10.6% Pay $2,000 or More](rent-price-distribution-cedar-falls-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cedar-falls-ia>
+- [Rent Price Distribution in Cedar Park, TX: 39.8% Pay $2,000 or More](rent-price-distribution-cedar-park-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cedar-park-tx>
+- [Rent Price Distribution in Cedartown, GA: 0.0% Pay $2,000 or More](rent-price-distribution-cedartown-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cedartown-ga>
+- [Rent Price Distribution in Centennial, CO: 59.3% Pay $2,000 or More](rent-price-distribution-centennial-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/centennial-co>
+- [Rent Price Distribution in Center Point, AL: 3.5% Pay $2,000 or More](rent-price-distribution-center-point-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/center-point-al>
+- [Rent Price Distribution in Centerton, AR: 7.1% Pay $2,000 or More](rent-price-distribution-centerton-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/centerton-ar>
+- [Rent Price Distribution in Centerville, IA: 0.0% Pay $2,000 or More](rent-price-distribution-centerville-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/centerville-ia>
+- [Rent Price Distribution in Central, LA: 14.9% Pay $2,000 or More](rent-price-distribution-central-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/central-la>
+- [Rent Price Distribution in Central Point, OR: 17.4% Pay $2,000 or More](rent-price-distribution-central-point-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/central-point-or>
+- [Rent Price Distribution in Central, SC: 1.2% Pay $2,000 or More](rent-price-distribution-central-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/central-sc>
+- [Rent Price Distribution in Centralia, WA: 4.3% Pay $2,000 or More](rent-price-distribution-centralia-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/centralia-wa>
+- [Rent Price Distribution in Chambers County, AL: 2.5% Pay $2,000 or More](rent-price-distribution-chambers-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chambers-county-al>
+- [Rent Price Distribution in Champaign County, IL: 5.1% Pay $2,000 or More](rent-price-distribution-champaign-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/champaign-county-il>
+- [Rent Price Distribution in Champaign, IL: 5.7% Pay $2,000 or More](rent-price-distribution-champaign-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/champaign-il>
+- [Rent Price Distribution in Champlin, MN: 27.8% Pay $2,000 or More](rent-price-distribution-champlin-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/champlin-mn>
+- [Rent Price Distribution in Chaparral, NM: 0.7% Pay $2,000 or More](rent-price-distribution-chaparral-nm.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chaparral-nm>
+- [Rent Price Distribution in Chapel Hill, NC: 24.2% Pay $2,000 or More](rent-price-distribution-chapel-hill-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chapel-hill-nc>
+- [Rent Price Distribution in Charleston, IL: 0.2% Pay $2,000 or More](rent-price-distribution-charleston-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/charleston-il>
+- [Rent Price Distribution in Charleston, SC: 32.3% Pay $2,000 or More](rent-price-distribution-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/charleston-sc>
+- [Rent Price Distribution in Charlotte, NC: 21.9% Pay $2,000 or More](rent-price-distribution-charlotte-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/charlotte-nc>
+- [Rent Price Distribution in Chatham County, GA: 16.4% Pay $2,000 or More](rent-price-distribution-chatham-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chatham-county-ga>
+- [Rent Price Distribution in Chattooga County, GA: 0.8% Pay $2,000 or More](rent-price-distribution-chattooga-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chattooga-county-ga>
+- [Rent Price Distribution in Cheatham County, TN: 16.0% Pay $2,000 or More](rent-price-distribution-cheatham-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cheatham-county-tn>
+- [Rent Price Distribution in Chelan County, WA: 12.4% Pay $2,000 or More](rent-price-distribution-chelan-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chelan-county-wa>
+- [Rent Price Distribution in Chemung County, NY: 4.6% Pay $2,000 or More](rent-price-distribution-chemung-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chemung-county-ny>
+- [Rent Price Distribution in Chenango County, NY: 1.9% Pay $2,000 or More](rent-price-distribution-chenango-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chenango-county-ny>
+- [Rent Price Distribution in Cherokee County, GA: 36.4% Pay $2,000 or More](rent-price-distribution-cherokee-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cherokee-county-ga>
+- [Rent Price Distribution in Cherokee County, NC: 0.0% Pay $2,000 or More](rent-price-distribution-cherokee-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cherokee-county-nc>
+- [Rent Price Distribution in Chester County, PA: 35.7% Pay $2,000 or More](rent-price-distribution-chester-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chester-county-pa>
+- [Rent Price Distribution in Chesterfield County, VA: 20.2% Pay $2,000 or More](rent-price-distribution-chesterfield-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chesterfield-county-va>
+- [Rent Price Distribution in Chesterton, IN: 11.2% Pay $2,000 or More](rent-price-distribution-chesterton-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chesterton-in>
+- [Rent Price Distribution in Cheyenne, WY: 10.4% Pay $2,000 or More](rent-price-distribution-cheyenne-wy.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cheyenne-wy>
+- [Rent Price Distribution in Chickasaw County, MS: 0.0% Pay $2,000 or More](rent-price-distribution-chickasaw-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chickasaw-county-ms>
+- [Rent Price Distribution in Chickasha, OK: 5.4% Pay $2,000 or More](rent-price-distribution-chickasha-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chickasha-ok>
+- [Rent Price Distribution in Chicot County, AR: 0.4% Pay $2,000 or More](rent-price-distribution-chicot-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chicot-county-ar>
+- [Rent Price Distribution in Chippewa County, MN: 0.8% Pay $2,000 or More](rent-price-distribution-chippewa-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chippewa-county-mn>
+- [Rent Price Distribution in Chisago County, MN: 13.3% Pay $2,000 or More](rent-price-distribution-chisago-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chisago-county-mn>
+- [Rent Price Distribution in Choctaw County, AL: 2.0% Pay $2,000 or More](rent-price-distribution-choctaw-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/choctaw-county-al>
+- [Rent Price Distribution in Choctaw County, OK: 0.0% Pay $2,000 or More](rent-price-distribution-choctaw-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/choctaw-county-ok>
+- [Rent Price Distribution in Chowan County, NC: 0.0% Pay $2,000 or More](rent-price-distribution-chowan-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chowan-county-nc>
+- [Rent Price Distribution in Christian County, IL: 3.1% Pay $2,000 or More](rent-price-distribution-christian-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/christian-county-il>
+- [Rent Price Distribution in Chubbuck, ID: 4.7% Pay $2,000 or More](rent-price-distribution-chubbuck-id.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chubbuck-id>
+- [Rent Price Distribution in Chugach Census Area, AK: 29.8% Pay $2,000 or More](rent-price-distribution-chugach-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/chugach-census-area-ak>
+- [Rent Price Distribution in Cibolo, TX: 59.5% Pay $2,000 or More](rent-price-distribution-cibolo-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cibolo-tx>
+- [Rent Price Distribution in Cimarron Hills, CO: 25.0% Pay $2,000 or More](rent-price-distribution-cimarron-hills-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cimarron-hills-co>
+- [Rent Price Distribution in Citrus County, FL: 7.0% Pay $2,000 or More](rent-price-distribution-citrus-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/citrus-county-fl>
+- [Rent Price Distribution in Claiborne, LA: 4.7% Pay $2,000 or More](rent-price-distribution-claiborne-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/claiborne-la>
+- [Rent Price Distribution in Clanton, AL: 0.0% Pay $2,000 or More](rent-price-distribution-clanton-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clanton-al>
+- [Rent Price Distribution in Clark County, KY: 0.5% Pay $2,000 or More](rent-price-distribution-clark-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clark-county-ky>
+- [Rent Price Distribution in Clark County, NV: 25.5% Pay $2,000 or More](rent-price-distribution-clark-county-nv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clark-county-nv>
+- [Rent Price Distribution in Clark County, OH: 2.0% Pay $2,000 or More](rent-price-distribution-clark-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clark-county-oh>
+- [Rent Price Distribution in Clark County, WA: 31.8% Pay $2,000 or More](rent-price-distribution-clark-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clark-county-wa>
+- [Rent Price Distribution in Clark County, WI: 2.3% Pay $2,000 or More](rent-price-distribution-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clark-county-wi>
+- [Rent Price Distribution in Clarke County, AL: 1.8% Pay $2,000 or More](rent-price-distribution-clarke-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clarke-county-al>
+- [Rent Price Distribution in Clarke County, IA: 0.2% Pay $2,000 or More](rent-price-distribution-clarke-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clarke-county-ia>
+- [Rent Price Distribution in Clarke County, MS: 0.0% Pay $2,000 or More](rent-price-distribution-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clarke-county-ms>
+- [Rent Price Distribution in Clarkston, WA: 3.3% Pay $2,000 or More](rent-price-distribution-clarkston-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clarkston-wa>
+- [Rent Price Distribution in Clarksville, TN: 7.3% Pay $2,000 or More](rent-price-distribution-clarksville-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clarksville-tn>
+- [Rent Price Distribution in Clay County, FL: 24.1% Pay $2,000 or More](rent-price-distribution-clay-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clay-county-fl>
+- [Rent Price Distribution in Clay County, KY: 0.8% Pay $2,000 or More](rent-price-distribution-clay-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clay-county-ky>
+- [Rent Price Distribution in Clay County, MO: 9.3% Pay $2,000 or More](rent-price-distribution-clay-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clay-county-mo>
+- [Rent Price Distribution in Clay County, SD: 0.0% Pay $2,000 or More](rent-price-distribution-clay-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clay-county-sd>
+- [Rent Price Distribution in Clayton County, GA: 10.9% Pay $2,000 or More](rent-price-distribution-clayton-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clayton-county-ga>
+- [Rent Price Distribution in Clayton County, IA: 2.9% Pay $2,000 or More](rent-price-distribution-clayton-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clayton-county-ia>
+- [Rent Price Distribution in Clearfield, UT: 15.8% Pay $2,000 or More](rent-price-distribution-clearfield-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clearfield-ut>
+- [Rent Price Distribution in Clearwater County, ID: 2.3% Pay $2,000 or More](rent-price-distribution-clearwater-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clearwater-county-id>
+- [Rent Price Distribution in Clemmons, NC: 17.6% Pay $2,000 or More](rent-price-distribution-clemmons-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clemmons-nc>
+- [Rent Price Distribution in Clermont County, OH: 5.2% Pay $2,000 or More](rent-price-distribution-clermont-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clermont-county-oh>
+- [Rent Price Distribution in Cleveland, MS: 1.1% Pay $2,000 or More](rent-price-distribution-cleveland-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cleveland-ms>
+- [Rent Price Distribution in Cleveland, OH: 5.7% Pay $2,000 or More](rent-price-distribution-cleveland-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cleveland-oh>
+- [Rent Price Distribution in Clifton, NJ: 29.7% Pay $2,000 or More](rent-price-distribution-clifton-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clifton-nj>
+- [Rent Price Distribution in Clinton, MD: 42.5% Pay $2,000 or More](rent-price-distribution-clinton-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clinton-md>
+- [Rent Price Distribution in Clinton, MS: 1.8% Pay $2,000 or More](rent-price-distribution-clinton-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clinton-ms>
+- [Rent Price Distribution in Clinton, TN: 2.0% Pay $2,000 or More](rent-price-distribution-clinton-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clinton-tn>
+- [Rent Price Distribution in Clive, IA: 11.7% Pay $2,000 or More](rent-price-distribution-clive-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clive-ia>
+- [Rent Price Distribution in Cloud County, KS: 0.0% Pay $2,000 or More](rent-price-distribution-cloud-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cloud-county-ks>
+- [Rent Price Distribution in Clovis, CA: 39.3% Pay $2,000 or More](rent-price-distribution-clovis-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/clovis-ca>
+- [Rent Price Distribution in Coahoma County, MS: 0.1% Pay $2,000 or More](rent-price-distribution-coahoma-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coahoma-county-ms>
+- [Rent Price Distribution in Coatesville, PA: 13.4% Pay $2,000 or More](rent-price-distribution-coatesville-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coatesville-pa>
+- [Rent Price Distribution in Cochise County, AZ: 3.4% Pay $2,000 or More](rent-price-distribution-cochise-county-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cochise-county-az>
+- [Rent Price Distribution in Coffee County, GA: 1.6% Pay $2,000 or More](rent-price-distribution-coffee-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coffee-county-ga>
+- [Rent Price Distribution in Coffee County, TN: 4.0% Pay $2,000 or More](rent-price-distribution-coffee-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coffee-county-tn>
+- [Rent Price Distribution in Coffey County, KS: 0.0% Pay $2,000 or More](rent-price-distribution-coffey-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coffey-county-ks>
+- [Rent Price Distribution in Colbert County, AL: 1.9% Pay $2,000 or More](rent-price-distribution-colbert-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/colbert-county-al>
+- [Rent Price Distribution in Coleman County, TX: 0.0% Pay $2,000 or More](rent-price-distribution-coleman-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coleman-county-tx>
+- [Rent Price Distribution in Coles County, IL: 0.8% Pay $2,000 or More](rent-price-distribution-coles-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coles-county-il>
+- [Rent Price Distribution in College Station, TX: 13.2% Pay $2,000 or More](rent-price-distribution-college-station-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/college-station-tx>
+- [Rent Price Distribution in Collierville, TN: 26.2% Pay $2,000 or More](rent-price-distribution-collierville-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/collierville-tn>
+- [Rent Price Distribution in Collin County, TX: 40.5% Pay $2,000 or More](rent-price-distribution-collin-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/collin-county-tx>
+- [Rent Price Distribution in Colonial Heights city, VA: 2.3% Pay $2,000 or More](rent-price-distribution-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/colonial-heights-city-va>
+- [Rent Price Distribution in Colonial Park, PA: 4.0% Pay $2,000 or More](rent-price-distribution-colonial-park-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/colonial-park-pa>
+- [Rent Price Distribution in Columbia City, IN: 0.0% Pay $2,000 or More](rent-price-distribution-columbia-city-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/columbia-city-in>
+- [Rent Price Distribution in Columbia County, OR: 20.5% Pay $2,000 or More](rent-price-distribution-columbia-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/columbia-county-or>
+- [Rent Price Distribution in Columbia, MO: 8.8% Pay $2,000 or More](rent-price-distribution-columbia-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/columbia-mo>
+- [Rent Price Distribution in Columbus, IN: 5.2% Pay $2,000 or More](rent-price-distribution-columbus-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/columbus-in>
+- [Rent Price Distribution in Columbus, NE: 1.6% Pay $2,000 or More](rent-price-distribution-columbus-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/columbus-ne>
+- [Rent Price Distribution in Columbus, OH: 9.2% Pay $2,000 or More](rent-price-distribution-columbus-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/columbus-oh>
+- [Rent Price Distribution in Conecuh County, AL: 0.0% Pay $2,000 or More](rent-price-distribution-conecuh-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/conecuh-county-al>
+- [Rent Price Distribution in Cook County, GA: 5.0% Pay $2,000 or More](rent-price-distribution-cook-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cook-county-ga>
+- [Rent Price Distribution in Cook County, MN: 0.0% Pay $2,000 or More](rent-price-distribution-cook-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cook-county-mn>
+- [Rent Price Distribution in Coolidge, AZ: 9.8% Pay $2,000 or More](rent-price-distribution-coolidge-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coolidge-az>
+- [Rent Price Distribution in Cooper City, FL: 72.6% Pay $2,000 or More](rent-price-distribution-cooper-city-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cooper-city-fl>
+- [Rent Price Distribution in Copiah County, MS: 0.0% Pay $2,000 or More](rent-price-distribution-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/copiah-county-ms>
+- [Rent Price Distribution in Coral Springs, FL: 54.9% Pay $2,000 or More](rent-price-distribution-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coral-springs-fl>
+- [Rent Price Distribution in Cortez, CO: 8.9% Pay $2,000 or More](rent-price-distribution-cortez-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cortez-co>
+- [Rent Price Distribution in Cortland County, NY: 6.0% Pay $2,000 or More](rent-price-distribution-cortland-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cortland-county-ny>
+- [Rent Price Distribution in Coryell County, TX: 3.4% Pay $2,000 or More](rent-price-distribution-coryell-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coryell-county-tx>
+- [Rent Price Distribution in Coshocton County, OH: 1.4% Pay $2,000 or More](rent-price-distribution-coshocton-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/coshocton-county-oh>
+- [Rent Price Distribution in Cottage Grove, MN: 35.4% Pay $2,000 or More](rent-price-distribution-cottage-grove-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cottage-grove-mn>
+- [Rent Price Distribution in Cottonwood Heights, UT: 27.2% Pay $2,000 or More](rent-price-distribution-cottonwood-heights-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cottonwood-heights-ut>
+- [Rent Price Distribution in Covington city, VA: 5.5% Pay $2,000 or More](rent-price-distribution-covington-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/covington-city-va>
+- [Rent Price Distribution in Covington, KY: 7.3% Pay $2,000 or More](rent-price-distribution-covington-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/covington-ky>
+- [Rent Price Distribution in Craven County, NC: 3.4% Pay $2,000 or More](rent-price-distribution-craven-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/craven-county-nc>
+- [Rent Price Distribution in Crawford County, IL: 1.0% Pay $2,000 or More](rent-price-distribution-crawford-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/crawford-county-il>
+- [Rent Price Distribution in Crawford County, KS: 0.7% Pay $2,000 or More](rent-price-distribution-crawford-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/crawford-county-ks>
+- [Rent Price Distribution in Crawford County, PA: 1.4% Pay $2,000 or More](rent-price-distribution-crawford-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/crawford-county-pa>
+- [Rent Price Distribution in Crockett County, TN: 0.0% Pay $2,000 or More](rent-price-distribution-crockett-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/crockett-county-tn>
+- [Rent Price Distribution in Cross County, AR: 0.0% Pay $2,000 or More](rent-price-distribution-cross-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cross-county-ar>
+- [Rent Price Distribution in Cullman, AL: 4.3% Pay $2,000 or More](rent-price-distribution-cullman-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cullman-al>
+- [Rent Price Distribution in Cumberland County, IL: 1.4% Pay $2,000 or More](rent-price-distribution-cumberland-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cumberland-county-il>
+- [Rent Price Distribution in Cumberland County, ME: 27.5% Pay $2,000 or More](rent-price-distribution-cumberland-county-me.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cumberland-county-me>
+- [Rent Price Distribution in Cumberland County, VA: 0.0% Pay $2,000 or More](rent-price-distribution-cumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cumberland-county-va>
+- [Rent Price Distribution in Cuming County, NE: 4.8% Pay $2,000 or More](rent-price-distribution-cuming-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cuming-county-ne>
+- [Rent Price Distribution in Currituck County, NC: 12.5% Pay $2,000 or More](rent-price-distribution-currituck-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/currituck-county-nc>
+- [Rent Price Distribution in Curry County, NM: 5.4% Pay $2,000 or More](rent-price-distribution-curry-county-nm.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/curry-county-nm>
+- [Rent Price Distribution in Curry County, OR: 8.6% Pay $2,000 or More](rent-price-distribution-curry-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/curry-county-or>
+- [Rent Price Distribution in Custer County, MT: 3.5% Pay $2,000 or More](rent-price-distribution-custer-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/custer-county-mt>
+- [Rent Price Distribution in Cuyahoga Falls, OH: 2.6% Pay $2,000 or More](rent-price-distribution-cuyahoga-falls-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/cuyahoga-falls-oh>
+- [Rent Price Distribution in Dade County, GA: 0.0% Pay $2,000 or More](rent-price-distribution-dade-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dade-county-ga>
+- [Rent Price Distribution in Dakota County, NE: 6.9% Pay $2,000 or More](rent-price-distribution-dakota-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dakota-county-ne>
+- [Rent Price Distribution in Dallas County, AR: 3.3% Pay $2,000 or More](rent-price-distribution-dallas-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dallas-county-ar>
+- [Rent Price Distribution in Dallas, OR: 5.2% Pay $2,000 or More](rent-price-distribution-dallas-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dallas-or>
+- [Rent Price Distribution in Dallas, TX: 19.6% Pay $2,000 or More](rent-price-distribution-dallas-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dallas-tx>
+- [Rent Price Distribution in Dane County, WI: 14.0% Pay $2,000 or More](rent-price-distribution-dane-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dane-county-wi>
+- [Rent Price Distribution in Danville, CA: 96.1% Pay $2,000 or More](rent-price-distribution-danville-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/danville-ca>
+- [Rent Price Distribution in Danville city, VA: 0.8% Pay $2,000 or More](rent-price-distribution-danville-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/danville-city-va>
+- [Rent Price Distribution in Darien, IL: 46.0% Pay $2,000 or More](rent-price-distribution-darien-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/darien-il>
+- [Rent Price Distribution in Darke County, OH: 1.5% Pay $2,000 or More](rent-price-distribution-darke-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/darke-county-oh>
+- [Rent Price Distribution in Darlington County, SC: 0.4% Pay $2,000 or More](rent-price-distribution-darlington-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/darlington-county-sc>
+- [Rent Price Distribution in Davenport, IA: 5.6% Pay $2,000 or More](rent-price-distribution-davenport-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/davenport-ia>
+- [Rent Price Distribution in Davidson County, NC: 2.4% Pay $2,000 or More](rent-price-distribution-davidson-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/davidson-county-nc>
+- [Rent Price Distribution in Davidson, NC: 26.6% Pay $2,000 or More](rent-price-distribution-davidson-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/davidson-nc>
+- [Rent Price Distribution in Davie County, NC: 4.3% Pay $2,000 or More](rent-price-distribution-davie-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/davie-county-nc>
+- [Rent Price Distribution in Daviess County, IN: 3.9% Pay $2,000 or More](rent-price-distribution-daviess-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/daviess-county-in>
+- [Rent Price Distribution in Dearborn County, IN: 1.9% Pay $2,000 or More](rent-price-distribution-dearborn-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dearborn-county-in>
+- [Rent Price Distribution in Dearborn, MI: 15.9% Pay $2,000 or More](rent-price-distribution-dearborn-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dearborn-mi>
+- [Rent Price Distribution in Decatur, AL: 3.4% Pay $2,000 or More](rent-price-distribution-decatur-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/decatur-al>
+- [Rent Price Distribution in Deerfield, IL: 78.6% Pay $2,000 or More](rent-price-distribution-deerfield-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/deerfield-il>
+- [Rent Price Distribution in DeKalb County, MO: 0.0% Pay $2,000 or More](rent-price-distribution-dekalb-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dekalb-county-mo>
+- [Rent Price Distribution in Del City, OK: 3.5% Pay $2,000 or More](rent-price-distribution-del-city-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/del-city-ok>
+- [Rent Price Distribution in Delaware County, IA: 5.2% Pay $2,000 or More](rent-price-distribution-delaware-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delaware-county-ia>
+- [Rent Price Distribution in Delaware County, IN: 3.0% Pay $2,000 or More](rent-price-distribution-delaware-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delaware-county-in>
+- [Rent Price Distribution in Delaware County, OK: 0.6% Pay $2,000 or More](rent-price-distribution-delaware-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delaware-county-ok>
+- [Rent Price Distribution in Delaware County, PA: 16.7% Pay $2,000 or More](rent-price-distribution-delaware-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delaware-county-pa>
+- [Rent Price Distribution in Delaware, OH: 10.7% Pay $2,000 or More](rent-price-distribution-delaware-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delaware-oh>
+- [Rent Price Distribution in Delray Beach, FL: 47.9% Pay $2,000 or More](rent-price-distribution-delray-beach-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delray-beach-fl>
+- [Rent Price Distribution in Delta, CO: 9.5% Pay $2,000 or More](rent-price-distribution-delta-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delta-co>
+- [Rent Price Distribution in Delta County, MI: 1.1% Pay $2,000 or More](rent-price-distribution-delta-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/delta-county-mi>
+- [Rent Price Distribution in Denham Springs, LA: 15.5% Pay $2,000 or More](rent-price-distribution-denham-springs-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/denham-springs-la>
+- [Rent Price Distribution in Denton, TX: 19.0% Pay $2,000 or More](rent-price-distribution-denton-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/denton-tx>
+- [Rent Price Distribution in Dentsville, SC: 2.2% Pay $2,000 or More](rent-price-distribution-dentsville-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dentsville-sc>
+- [Rent Price Distribution in Denver, CO: 40.1% Pay $2,000 or More](rent-price-distribution-denver-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/denver-co>
+- [Rent Price Distribution in Des Moines County, IA: 0.8% Pay $2,000 or More](rent-price-distribution-des-moines-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/des-moines-county-ia>
+- [Rent Price Distribution in Des Moines, IA: 3.7% Pay $2,000 or More](rent-price-distribution-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/des-moines-ia>
+- [Rent Price Distribution in Deschutes County, OR: 37.3% Pay $2,000 or More](rent-price-distribution-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/deschutes-county-or>
+- [Rent Price Distribution in Detroit Lakes, MN: 1.9% Pay $2,000 or More](rent-price-distribution-detroit-lakes-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/detroit-lakes-mn>
+- [Rent Price Distribution in Dickinson County, KS: 0.3% Pay $2,000 or More](rent-price-distribution-dickinson-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dickinson-county-ks>
+- [Rent Price Distribution in Dillon County, SC: 0.7% Pay $2,000 or More](rent-price-distribution-dillon-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dillon-county-sc>
+- [Rent Price Distribution in Dinwiddie County, VA: 1.9% Pay $2,000 or More](rent-price-distribution-dinwiddie-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dinwiddie-county-va>
+- [Rent Price Distribution in Dodge City, KS: 1.1% Pay $2,000 or More](rent-price-distribution-dodge-city-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dodge-city-ks>
+- [Rent Price Distribution in Dodge County, GA: 0.2% Pay $2,000 or More](rent-price-distribution-dodge-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dodge-county-ga>
+- [Rent Price Distribution in Donaldsonville, LA: 0.0% Pay $2,000 or More](rent-price-distribution-donaldsonville-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/donaldsonville-la>
+- [Rent Price Distribution in Dorchester County, MD: 4.1% Pay $2,000 or More](rent-price-distribution-dorchester-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dorchester-county-md>
+- [Rent Price Distribution in Douglas, AZ: 0.0% Pay $2,000 or More](rent-price-distribution-douglas-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/douglas-az>
+- [Rent Price Distribution in Douglas County, IL: 0.0% Pay $2,000 or More](rent-price-distribution-douglas-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/douglas-county-il>
+- [Rent Price Distribution in Douglas County, MO: 2.6% Pay $2,000 or More](rent-price-distribution-douglas-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/douglas-county-mo>
+- [Rent Price Distribution in Douglas County, WI: 3.7% Pay $2,000 or More](rent-price-distribution-douglas-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/douglas-county-wi>
+- [Rent Price Distribution in Dover, DE: 3.4% Pay $2,000 or More](rent-price-distribution-dover-de.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dover-de>
+- [Rent Price Distribution in Doylestown, PA: 36.9% Pay $2,000 or More](rent-price-distribution-doylestown-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/doylestown-pa>
+- [Rent Price Distribution in Drexel Heights, AZ: 2.5% Pay $2,000 or More](rent-price-distribution-drexel-heights-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/drexel-heights-az>
+- [Rent Price Distribution in Dubois County, IN: 2.2% Pay $2,000 or More](rent-price-distribution-dubois-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dubois-county-in>
+- [Rent Price Distribution in Dunkirk, NY: 0.3% Pay $2,000 or More](rent-price-distribution-dunkirk-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dunkirk-ny>
+- [Rent Price Distribution in Dunklin County, MO: 0.2% Pay $2,000 or More](rent-price-distribution-dunklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dunklin-county-mo>
+- [Rent Price Distribution in DuPage County, IL: 29.6% Pay $2,000 or More](rent-price-distribution-dupage-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/dupage-county-il>
+- [Rent Price Distribution in Durant, OK: 2.4% Pay $2,000 or More](rent-price-distribution-durant-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/durant-ok>
+- [Rent Price Distribution in Duval County, FL: 17.9% Pay $2,000 or More](rent-price-distribution-duval-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/duval-county-fl>
+- [Rent Price Distribution in Eagan, MN: 23.1% Pay $2,000 or More](rent-price-distribution-eagan-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/eagan-mn>
+- [Rent Price Distribution in East Baton Rouge Parish, LA](rent-price-distribution-east-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/east-baton-rouge-parish-la>
+- [Rent Price Distribution in East Chicago, IN: 1.1% Pay $2,000 or More](rent-price-distribution-east-chicago-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/east-chicago-in>
+- [Rent Price Distribution in East Haven, CT: 24.2% Pay $2,000 or More](rent-price-distribution-east-haven-ct.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/east-haven-ct>
+- [Rent Price Distribution in East Los Angeles, CA: 19.0% Pay $2,000 or More](rent-price-distribution-east-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/east-los-angeles-ca>
+- [Rent Price Distribution in East Point, GA: 10.9% Pay $2,000 or More](rent-price-distribution-east-point-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/east-point-ga>
+- [Rent Price Distribution in Eau Claire, WI: 3.6% Pay $2,000 or More](rent-price-distribution-eau-claire-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/eau-claire-wi>
+- [Rent Price Distribution in Ector County, TX: 7.1% Pay $2,000 or More](rent-price-distribution-ector-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ector-county-tx>
+- [Rent Price Distribution in Edgemoor, DE: 8.1% Pay $2,000 or More](rent-price-distribution-edgemoor-de.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/edgemoor-de>
+- [Rent Price Distribution in Edina, MN: 39.9% Pay $2,000 or More](rent-price-distribution-edina-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/edina-mn>
+- [Rent Price Distribution in Edmond, OK: 12.2% Pay $2,000 or More](rent-price-distribution-edmond-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/edmond-ok>
+- [Rent Price Distribution in Edmonds, WA: 41.8% Pay $2,000 or More](rent-price-distribution-edmonds-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/edmonds-wa>
+- [Rent Price Distribution in El Dorado, AR: 0.6% Pay $2,000 or More](rent-price-distribution-el-dorado-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/el-dorado-ar>
+- [Rent Price Distribution in El Reno, OK: 5.3% Pay $2,000 or More](rent-price-distribution-el-reno-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/el-reno-ok>
+- [Rent Price Distribution in Elbert County, GA: 3.2% Pay $2,000 or More](rent-price-distribution-elbert-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elbert-county-ga>
+- [Rent Price Distribution in Elk City, OK: 0.0% Pay $2,000 or More](rent-price-distribution-elk-city-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elk-city-ok>
+- [Rent Price Distribution in Elk County, PA: 0.2% Pay $2,000 or More](rent-price-distribution-elk-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elk-county-pa>
+- [Rent Price Distribution in Elkhart County, IN: 2.9% Pay $2,000 or More](rent-price-distribution-elkhart-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elkhart-county-in>
+- [Rent Price Distribution in Elko County, NV: 6.3% Pay $2,000 or More](rent-price-distribution-elko-county-nv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elko-county-nv>
+- [Rent Price Distribution in Elkton, MD: 11.9% Pay $2,000 or More](rent-price-distribution-elkton-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elkton-md>
+- [Rent Price Distribution in Ellis County, KS: 3.9% Pay $2,000 or More](rent-price-distribution-ellis-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ellis-county-ks>
+- [Rent Price Distribution in Elmira, NY: 2.7% Pay $2,000 or More](rent-price-distribution-elmira-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elmira-ny>
+- [Rent Price Distribution in Elmore County, AL: 2.4% Pay $2,000 or More](rent-price-distribution-elmore-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elmore-county-al>
+- [Rent Price Distribution in Elyria, OH: 2.3% Pay $2,000 or More](rent-price-distribution-elyria-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/elyria-oh>
+- [Rent Price Distribution in Emanuel County, GA: 0.0% Pay $2,000 or More](rent-price-distribution-emanuel-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/emanuel-county-ga>
+- [Rent Price Distribution in Emmet County, IA: 2.9% Pay $2,000 or More](rent-price-distribution-emmet-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/emmet-county-ia>
+- [Rent Price Distribution in Emporia city, VA: 4.6% Pay $2,000 or More](rent-price-distribution-emporia-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/emporia-city-va>
+- [Rent Price Distribution in Enterprise, NV: 44.8% Pay $2,000 or More](rent-price-distribution-enterprise-nv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/enterprise-nv>
+- [Rent Price Distribution in Ephrata, PA: 2.1% Pay $2,000 or More](rent-price-distribution-ephrata-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ephrata-pa>
+- [Rent Price Distribution in Erie County, PA: 2.9% Pay $2,000 or More](rent-price-distribution-erie-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/erie-county-pa>
+- [Rent Price Distribution in Erie, PA: 2.1% Pay $2,000 or More](rent-price-distribution-erie-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/erie-pa>
+- [Rent Price Distribution in Erlanger, KY: 4.5% Pay $2,000 or More](rent-price-distribution-erlanger-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/erlanger-ky>
+- [Rent Price Distribution in Escambia County, FL: 11.2% Pay $2,000 or More](rent-price-distribution-escambia-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/escambia-county-fl>
+- [Rent Price Distribution in Essex County, MA: 37.4% Pay $2,000 or More](rent-price-distribution-essex-county-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/essex-county-ma>
+- [Rent Price Distribution in Estill County, KY: 2.6% Pay $2,000 or More](rent-price-distribution-estill-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/estill-county-ky>
+- [Rent Price Distribution in Etowah County, AL: 1.5% Pay $2,000 or More](rent-price-distribution-etowah-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/etowah-county-al>
+- [Rent Price Distribution in Evangeline Parish, LA: 0.0% Pay $2,000 or More](rent-price-distribution-evangeline-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/evangeline-parish-la>
+- [Rent Price Distribution in Evans County, GA: 2.8% Pay $2,000 or More](rent-price-distribution-evans-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/evans-county-ga>
+- [Rent Price Distribution in Evans, GA: 36.4% Pay $2,000 or More](rent-price-distribution-evans-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/evans-ga>
+- [Rent Price Distribution in Evansville, IN: 1.6% Pay $2,000 or More](rent-price-distribution-evansville-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/evansville-in>
+- [Rent Price Distribution in Everett, MA: 54.8% Pay $2,000 or More](rent-price-distribution-everett-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/everett-ma>
+- [Rent Price Distribution in Everett, WA: 30.1% Pay $2,000 or More](rent-price-distribution-everett-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/everett-wa>
+- [Rent Price Distribution in Fairfax city, VA: 65.6% Pay $2,000 or More](rent-price-distribution-fairfax-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fairfax-city-va>
+- [Rent Price Distribution in Fairfax County, VA: 67.2% Pay $2,000 or More](rent-price-distribution-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fairfax-county-va>
+- [Rent Price Distribution in Fairfield, OH: 5.6% Pay $2,000 or More](rent-price-distribution-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fairfield-oh>
+- [Rent Price Distribution in Fairmont, WV: 1.4% Pay $2,000 or More](rent-price-distribution-fairmont-wv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fairmont-wv>
+- [Rent Price Distribution in Fallon, NV: 12.0% Pay $2,000 or More](rent-price-distribution-fallon-nv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fallon-nv>
+- [Rent Price Distribution in Fannin County, TX: 2.8% Pay $2,000 or More](rent-price-distribution-fannin-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fannin-county-tx>
+- [Rent Price Distribution in Fargo, ND: 3.7% Pay $2,000 or More](rent-price-distribution-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fargo-nd>
+- [Rent Price Distribution in Faribault County, MN: 2.5% Pay $2,000 or More](rent-price-distribution-faribault-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/faribault-county-mn>
+- [Rent Price Distribution in Faribault, MN: 6.7% Pay $2,000 or More](rent-price-distribution-faribault-mn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/faribault-mn>
+- [Rent Price Distribution in Farmington, MO: 0.4% Pay $2,000 or More](rent-price-distribution-farmington-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/farmington-mo>
+- [Rent Price Distribution in Farmington, NM: 5.0% Pay $2,000 or More](rent-price-distribution-farmington-nm.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/farmington-nm>
+- [Rent Price Distribution in Farmville, VA: 0.0% Pay $2,000 or More](rent-price-distribution-farmville-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/farmville-va>
+- [Rent Price Distribution in Fayette County, IN: 0.8% Pay $2,000 or More](rent-price-distribution-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fayette-county-in>
+- [Rent Price Distribution in Fayette County, OH: 1.5% Pay $2,000 or More](rent-price-distribution-fayette-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fayette-county-oh>
+- [Rent Price Distribution in Fayette County, TX: 5.5% Pay $2,000 or More](rent-price-distribution-fayette-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fayette-county-tx>
+- [Rent Price Distribution in Fayetteville, AR: 6.7% Pay $2,000 or More](rent-price-distribution-fayetteville-ar.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fayetteville-ar>
+- [Rent Price Distribution in Federal Heights, CO: 18.5% Pay $2,000 or More](rent-price-distribution-federal-heights-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/federal-heights-co>
+- [Rent Price Distribution in Findlay, OH: 2.6% Pay $2,000 or More](rent-price-distribution-findlay-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/findlay-oh>
+- [Rent Price Distribution in Fishers, IN: 26.6% Pay $2,000 or More](rent-price-distribution-fishers-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fishers-in>
+- [Rent Price Distribution in Fitchburg, MA: 11.0% Pay $2,000 or More](rent-price-distribution-fitchburg-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fitchburg-ma>
+- [Rent Price Distribution in Flagler County, FL: 27.4% Pay $2,000 or More](rent-price-distribution-flagler-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/flagler-county-fl>
+- [Rent Price Distribution in Flagstaff, AZ: 29.4% Pay $2,000 or More](rent-price-distribution-flagstaff-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/flagstaff-az>
+- [Rent Price Distribution in Florence, KY: 10.6% Pay $2,000 or More](rent-price-distribution-florence-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/florence-ky>
+- [Rent Price Distribution in Florence, SC: 1.9% Pay $2,000 or More](rent-price-distribution-florence-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/florence-sc>
+- [Rent Price Distribution in Florissant, MO: 4.7% Pay $2,000 or More](rent-price-distribution-florissant-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/florissant-mo>
+- [Rent Price Distribution in Flowing Wells, AZ: 9.3% Pay $2,000 or More](rent-price-distribution-flowing-wells-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/flowing-wells-az>
+- [Rent Price Distribution in Flowood, MS: 9.2% Pay $2,000 or More](rent-price-distribution-flowood-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/flowood-ms>
+- [Rent Price Distribution in Fluvanna County, VA: 14.1% Pay $2,000 or More](rent-price-distribution-fluvanna-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fluvanna-county-va>
+- [Rent Price Distribution in Fond du Lac, WI: 1.2% Pay $2,000 or More](rent-price-distribution-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fond-du-lac-wi>
+- [Rent Price Distribution in Fontana, CA: 40.7% Pay $2,000 or More](rent-price-distribution-fontana-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fontana-ca>
+- [Rent Price Distribution in Ford County, IL: 1.1% Pay $2,000 or More](rent-price-distribution-ford-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/ford-county-il>
+- [Rent Price Distribution in Forest City, NC: 1.0% Pay $2,000 or More](rent-price-distribution-forest-city-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/forest-city-nc>
+- [Rent Price Distribution in Forest County, WI: 0.4% Pay $2,000 or More](rent-price-distribution-forest-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/forest-county-wi>
+- [Rent Price Distribution in Forest Grove, OR: 11.5% Pay $2,000 or More](rent-price-distribution-forest-grove-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/forest-grove-or>
+- [Rent Price Distribution in Forest Park, GA: 1.0% Pay $2,000 or More](rent-price-distribution-forest-park-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/forest-park-ga>
+- [Rent Price Distribution in Forsyth County, GA: 55.1% Pay $2,000 or More](rent-price-distribution-forsyth-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/forsyth-county-ga>
+- [Rent Price Distribution in Forsyth County, NC: 6.8% Pay $2,000 or More](rent-price-distribution-forsyth-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/forsyth-county-nc>
+- [Rent Price Distribution in Fort Bend County, TX: 38.3% Pay $2,000 or More](rent-price-distribution-fort-bend-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-bend-county-tx>
+- [Rent Price Distribution in Fort Campbell North, KY: 4.6% Pay $2,000 or More](rent-price-distribution-fort-campbell-north-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-campbell-north-ky>
+- [Rent Price Distribution in Fort Collins, CO: 29.1% Pay $2,000 or More](rent-price-distribution-fort-collins-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-collins-co>
+- [Rent Price Distribution in Fort Lauderdale, FL: 42.5% Pay $2,000 or More](rent-price-distribution-fort-lauderdale-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-lauderdale-fl>
+- [Rent Price Distribution in Fort Madison, IA: 1.8% Pay $2,000 or More](rent-price-distribution-fort-madison-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-madison-ia>
+- [Rent Price Distribution in Fort Mitchell, KY: 1.7% Pay $2,000 or More](rent-price-distribution-fort-mitchell-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-mitchell-ky>
+- [Rent Price Distribution in Fort Morgan, CO: 0.9% Pay $2,000 or More](rent-price-distribution-fort-morgan-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-morgan-co>
+- [Rent Price Distribution in Fort Polk South, LA: 1.6% Pay $2,000 or More](rent-price-distribution-fort-polk-south-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-polk-south-la>
+- [Rent Price Distribution in Fort Wayne, IN: 2.2% Pay $2,000 or More](rent-price-distribution-fort-wayne-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fort-wayne-in>
+- [Rent Price Distribution in Four Square Mile, CO: 35.4% Pay $2,000 or More](rent-price-distribution-four-square-mile-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/four-square-mile-co>
+- [Rent Price Distribution in Franconia, VA: 91.7% Pay $2,000 or More](rent-price-distribution-franconia-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franconia-va>
+- [Rent Price Distribution in Frankfort, IN: 0.0% Pay $2,000 or More](rent-price-distribution-frankfort-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/frankfort-in>
+- [Rent Price Distribution in Franklin city, VA: 4.0% Pay $2,000 or More](rent-price-distribution-franklin-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-city-va>
+- [Rent Price Distribution in Franklin County, AL: 0.5% Pay $2,000 or More](rent-price-distribution-franklin-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-al>
+- [Rent Price Distribution in Franklin County, IA: 2.9% Pay $2,000 or More](rent-price-distribution-franklin-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-ia>
+- [Rent Price Distribution in Franklin County, ME: 1.8% Pay $2,000 or More](rent-price-distribution-franklin-county-me.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-me>
+- [Rent Price Distribution in Franklin County, NC: 3.9% Pay $2,000 or More](rent-price-distribution-franklin-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-nc>
+- [Rent Price Distribution in Franklin County, TN: 0.8% Pay $2,000 or More](rent-price-distribution-franklin-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-tn>
+- [Rent Price Distribution in Franklin County, TX: 0.0% Pay $2,000 or More](rent-price-distribution-franklin-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-tx>
+- [Rent Price Distribution in Franklin County, VA: 3.1% Pay $2,000 or More](rent-price-distribution-franklin-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-va>
+- [Rent Price Distribution in Franklin County, VT: 5.2% Pay $2,000 or More](rent-price-distribution-franklin-county-vt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-vt>
+- [Rent Price Distribution in Franklin, KY: 2.8% Pay $2,000 or More](rent-price-distribution-franklin-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-ky>
+- [Rent Price Distribution in Franklin, WI: 16.0% Pay $2,000 or More](rent-price-distribution-franklin-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/franklin-wi>
+- [Rent Price Distribution in Fredericksburg, VA: 23.1% Pay $2,000 or More](rent-price-distribution-fredericksburg-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fredericksburg-va>
+- [Rent Price Distribution in Freeport, NY: 53.6% Pay $2,000 or More](rent-price-distribution-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/freeport-ny>
+- [Rent Price Distribution in Fremont, NE: 3.0% Pay $2,000 or More](rent-price-distribution-fremont-ne.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fremont-ne>
+- [Rent Price Distribution in Fresno, CA: 19.9% Pay $2,000 or More](rent-price-distribution-fresno-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fresno-ca>
+- [Rent Price Distribution in Fulton County, IN: 1.7% Pay $2,000 or More](rent-price-distribution-fulton-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fulton-county-in>
+- [Rent Price Distribution in Fulton, NY: 0.0% Pay $2,000 or More](rent-price-distribution-fulton-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/fulton-ny>
+- [Rent Price Distribution in Gainesville, FL: 14.0% Pay $2,000 or More](rent-price-distribution-gainesville-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gainesville-fl>
+- [Rent Price Distribution in Gallatin County, KY: 0.0% Pay $2,000 or More](rent-price-distribution-gallatin-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gallatin-county-ky>
+- [Rent Price Distribution in Gallatin County, MT: 36.0% Pay $2,000 or More](rent-price-distribution-gallatin-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gallatin-county-mt>
+- [Rent Price Distribution in Gallia County, OH: 0.2% Pay $2,000 or More](rent-price-distribution-gallia-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gallia-county-oh>
+- [Rent Price Distribution in Gantt, SC: 5.1% Pay $2,000 or More](rent-price-distribution-gantt-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gantt-sc>
+- [Rent Price Distribution in Garden Grove, CA: 50.6% Pay $2,000 or More](rent-price-distribution-garden-grove-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/garden-grove-ca>
+- [Rent Price Distribution in Gardner, KS: 15.0% Pay $2,000 or More](rent-price-distribution-gardner-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gardner-ks>
+- [Rent Price Distribution in Garfield County, UT: 14.8% Pay $2,000 or More](rent-price-distribution-garfield-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/garfield-county-ut>
+- [Rent Price Distribution in Garrard County, KY: 1.6% Pay $2,000 or More](rent-price-distribution-garrard-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/garrard-county-ky>
+- [Rent Price Distribution in Garrett County, MD: 4.2% Pay $2,000 or More](rent-price-distribution-garrett-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/garrett-county-md>
+- [Rent Price Distribution in Garvin County, OK: 1.4% Pay $2,000 or More](rent-price-distribution-garvin-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/garvin-county-ok>
+- [Rent Price Distribution in Gary, IN: 1.6% Pay $2,000 or More](rent-price-distribution-gary-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gary-in>
+- [Rent Price Distribution in Gaston County, NC: 6.7% Pay $2,000 or More](rent-price-distribution-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gaston-county-nc>
+- [Rent Price Distribution in Geary County, KS: 4.0% Pay $2,000 or More](rent-price-distribution-geary-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/geary-county-ks>
+- [Rent Price Distribution in Gem County, ID: 6.0% Pay $2,000 or More](rent-price-distribution-gem-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gem-county-id>
+- [Rent Price Distribution in Genesee County, MI: 3.3% Pay $2,000 or More](rent-price-distribution-genesee-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/genesee-county-mi>
+- [Rent Price Distribution in Genesee County, NY: 2.7% Pay $2,000 or More](rent-price-distribution-genesee-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/genesee-county-ny>
+- [Rent Price Distribution in Georgetown County, SC: 7.2% Pay $2,000 or More](rent-price-distribution-georgetown-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/georgetown-county-sc>
+- [Rent Price Distribution in Georgetown, DE: 6.6% Pay $2,000 or More](rent-price-distribution-georgetown-de.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/georgetown-de>
+- [Rent Price Distribution in Germantown, WI: 15.3% Pay $2,000 or More](rent-price-distribution-germantown-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/germantown-wi>
+- [Rent Price Distribution in Gibson County, IN: 0.6% Pay $2,000 or More](rent-price-distribution-gibson-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gibson-county-in>
+- [Rent Price Distribution in Gibson County, TN: 1.7% Pay $2,000 or More](rent-price-distribution-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gibson-county-tn>
+- [Rent Price Distribution in Gilchrist County, FL: 5.4% Pay $2,000 or More](rent-price-distribution-gilchrist-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gilchrist-county-fl>
+- [Rent Price Distribution in Giles County, TN: 0.0% Pay $2,000 or More](rent-price-distribution-giles-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/giles-county-tn>
+- [Rent Price Distribution in Giles County, VA: 0.7% Pay $2,000 or More](rent-price-distribution-giles-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/giles-county-va>
+- [Rent Price Distribution in Gilmer County, GA: 5.4% Pay $2,000 or More](rent-price-distribution-gilmer-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gilmer-county-ga>
+- [Rent Price Distribution in Gladstone, MO: 7.7% Pay $2,000 or More](rent-price-distribution-gladstone-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gladstone-mo>
+- [Rent Price Distribution in Gladwin County, MI: 0.0% Pay $2,000 or More](rent-price-distribution-gladwin-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gladwin-county-mi>
+- [Rent Price Distribution in Glassboro, NJ: 31.6% Pay $2,000 or More](rent-price-distribution-glassboro-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/glassboro-nj>
+- [Rent Price Distribution in Glastonbury Center, CT: 31.3% Pay $2,000 or More](rent-price-distribution-glastonbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/glastonbury-center-ct>
+- [Rent Price Distribution in Glen Cove, NY: 66.6% Pay $2,000 or More](rent-price-distribution-glen-cove-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/glen-cove-ny>
+- [Rent Price Distribution in Glendale, AZ: 23.5% Pay $2,000 or More](rent-price-distribution-glendale-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/glendale-az>
+- [Rent Price Distribution in Glenn County, CA: 8.3% Pay $2,000 or More](rent-price-distribution-glenn-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/glenn-county-ca>
+- [Rent Price Distribution in Glenview, IL: 57.4% Pay $2,000 or More](rent-price-distribution-glenview-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/glenview-il>
+- [Rent Price Distribution in Gloucester County, NJ: 24.9% Pay $2,000 or More](rent-price-distribution-gloucester-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gloucester-county-nj>
+- [Rent Price Distribution in Gogebic County, MI: 0.2% Pay $2,000 or More](rent-price-distribution-gogebic-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gogebic-county-mi>
+- [Rent Price Distribution in Gonzales County, TX: 2.4% Pay $2,000 or More](rent-price-distribution-gonzales-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gonzales-county-tx>
+- [Rent Price Distribution in Goochland County, VA: 27.3% Pay $2,000 or More](rent-price-distribution-goochland-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/goochland-county-va>
+- [Rent Price Distribution in Goodlettsville, TN: 11.9% Pay $2,000 or More](rent-price-distribution-goodlettsville-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/goodlettsville-tn>
+- [Rent Price Distribution in Goshen, IN: 3.8% Pay $2,000 or More](rent-price-distribution-goshen-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/goshen-in>
+- [Rent Price Distribution in Grady County, OK: 4.2% Pay $2,000 or More](rent-price-distribution-grady-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grady-county-ok>
+- [Rent Price Distribution in Graham, TX: 0.0% Pay $2,000 or More](rent-price-distribution-graham-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/graham-tx>
+- [Rent Price Distribution in Grain Valley, MO: 13.1% Pay $2,000 or More](rent-price-distribution-grain-valley-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grain-valley-mo>
+- [Rent Price Distribution in Grand County, CO: 17.0% Pay $2,000 or More](rent-price-distribution-grand-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grand-county-co>
+- [Rent Price Distribution in Grand County, UT: 14.7% Pay $2,000 or More](rent-price-distribution-grand-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grand-county-ut>
+- [Rent Price Distribution in Grandview, MO: 3.1% Pay $2,000 or More](rent-price-distribution-grandview-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grandview-mo>
+- [Rent Price Distribution in Grant County, KS: 0.0% Pay $2,000 or More](rent-price-distribution-grant-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grant-county-ks>
+- [Rent Price Distribution in Grant County, NM: 0.2% Pay $2,000 or More](rent-price-distribution-grant-county-nm.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grant-county-nm>
+- [Rent Price Distribution in Grant County, OR: 0.4% Pay $2,000 or More](rent-price-distribution-grant-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grant-county-or>
+- [Rent Price Distribution in Grays Harbor County, WA: 6.5% Pay $2,000 or More](rent-price-distribution-grays-harbor-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grays-harbor-county-wa>
+- [Rent Price Distribution in Grayson County, KY: 0.0% Pay $2,000 or More](rent-price-distribution-grayson-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grayson-county-ky>
+- [Rent Price Distribution in Grayson County, VA: 7.9% Pay $2,000 or More](rent-price-distribution-grayson-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grayson-county-va>
+- [Rent Price Distribution in Great Falls, MT: 4.7% Pay $2,000 or More](rent-price-distribution-great-falls-mt.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/great-falls-mt>
+- [Rent Price Distribution in Green Bay, WI: 1.6% Pay $2,000 or More](rent-price-distribution-green-bay-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/green-bay-wi>
+- [Rent Price Distribution in Green County, WI: 1.2% Pay $2,000 or More](rent-price-distribution-green-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/green-county-wi>
+- [Rent Price Distribution in Green, OH: 13.2% Pay $2,000 or More](rent-price-distribution-green-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/green-oh>
+- [Rent Price Distribution in Green Valley, AZ: 15.2% Pay $2,000 or More](rent-price-distribution-green-valley-az.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/green-valley-az>
+- [Rent Price Distribution in Greene County, GA: 11.4% Pay $2,000 or More](rent-price-distribution-greene-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/greene-county-ga>
+- [Rent Price Distribution in Greeneville, TN: 0.0% Pay $2,000 or More](rent-price-distribution-greeneville-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/greeneville-tn>
+- [Rent Price Distribution in Greenfield, MA: 5.4% Pay $2,000 or More](rent-price-distribution-greenfield-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/greenfield-ma>
+- [Rent Price Distribution in Greenup County, KY: 1.3% Pay $2,000 or More](rent-price-distribution-greenup-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/greenup-county-ky>
+- [Rent Price Distribution in Greenville, MS: 1.9% Pay $2,000 or More](rent-price-distribution-greenville-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/greenville-ms>
+- [Rent Price Distribution in Greenville, SC: 10.3% Pay $2,000 or More](rent-price-distribution-greenville-sc.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/greenville-sc>
+- [Rent Price Distribution in Grenada County, MS: 0.4% Pay $2,000 or More](rent-price-distribution-grenada-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grenada-county-ms>
+- [Rent Price Distribution in Grenada, MS: 0.4% Pay $2,000 or More](rent-price-distribution-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grenada-ms>
+- [Rent Price Distribution in Gretna, LA: 0.8% Pay $2,000 or More](rent-price-distribution-gretna-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gretna-la>
+- [Rent Price Distribution in Griffith, IN: 4.2% Pay $2,000 or More](rent-price-distribution-griffith-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/griffith-in>
+- [Rent Price Distribution in Grimes County, TX: 2.7% Pay $2,000 or More](rent-price-distribution-grimes-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grimes-county-tx>
+- [Rent Price Distribution in Grosse Pointe Park, MI: 23.2% Pay $2,000 or More](rent-price-distribution-grosse-pointe-park-mi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grosse-pointe-park-mi>
+- [Rent Price Distribution in Groton, CT: 6.1% Pay $2,000 or More](rent-price-distribution-groton-ct.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/groton-ct>
+- [Rent Price Distribution in Grundy County, IL: 4.8% Pay $2,000 or More](rent-price-distribution-grundy-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grundy-county-il>
+- [Rent Price Distribution in Grundy County, TN: 0.0% Pay $2,000 or More](rent-price-distribution-grundy-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/grundy-county-tn>
+- [Rent Price Distribution in Gulf County, FL: 5.1% Pay $2,000 or More](rent-price-distribution-gulf-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gulf-county-fl>
+- [Rent Price Distribution in Gulf Shores, AL: 8.7% Pay $2,000 or More](rent-price-distribution-gulf-shores-al.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/gulf-shores-al>
+- [Rent Price Distribution in Guymon, OK: 0.0% Pay $2,000 or More](rent-price-distribution-guymon-ok.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/guymon-ok>
+- [Rent Price Distribution in Hagerstown, MD: 5.1% Pay $2,000 or More](rent-price-distribution-hagerstown-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hagerstown-md>
+- [Rent Price Distribution in Halifax County, VA: 2.9% Pay $2,000 or More](rent-price-distribution-halifax-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/halifax-county-va>
+- [Rent Price Distribution in Hall County, GA: 15.0% Pay $2,000 or More](rent-price-distribution-hall-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hall-county-ga>
+- [Rent Price Distribution in Hamburg, NY: 0.0% Pay $2,000 or More](rent-price-distribution-hamburg-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hamburg-ny>
+- [Rent Price Distribution in Hamilton County, IN: 22.1% Pay $2,000 or More](rent-price-distribution-hamilton-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hamilton-county-in>
+- [Rent Price Distribution in Hamilton County, TN: 9.8% Pay $2,000 or More](rent-price-distribution-hamilton-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hamilton-county-tn>
+- [Rent Price Distribution in Hammond, LA: 0.0% Pay $2,000 or More](rent-price-distribution-hammond-la.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hammond-la>
+- [Rent Price Distribution in Hampshire County, MA: 19.9% Pay $2,000 or More](rent-price-distribution-hampshire-county-ma.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hampshire-county-ma>
+- [Rent Price Distribution in Hampton, NH: 17.4% Pay $2,000 or More](rent-price-distribution-hampton-nh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hampton-nh>
+- [Rent Price Distribution in Hancock County, IA: 5.5% Pay $2,000 or More](rent-price-distribution-hancock-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hancock-county-ia>
+- [Rent Price Distribution in Hancock County, KY: 1.4% Pay $2,000 or More](rent-price-distribution-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hancock-county-ky>
+- [Rent Price Distribution in Hancock County, TN: 0.0% Pay $2,000 or More](rent-price-distribution-hancock-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hancock-county-tn>
+- [Rent Price Distribution in Hannibal, MO: 0.8% Pay $2,000 or More](rent-price-distribution-hannibal-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hannibal-mo>
+- [Rent Price Distribution in Hanover, PA: 4.8% Pay $2,000 or More](rent-price-distribution-hanover-pa.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hanover-pa>
+- [Rent Price Distribution in Hanover Park, IL: 23.4% Pay $2,000 or More](rent-price-distribution-hanover-park-il.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hanover-park-il>
+- [Rent Price Distribution in Happy Valley, OR: 51.7% Pay $2,000 or More](rent-price-distribution-happy-valley-or.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/happy-valley-or>
+- [Rent Price Distribution in Haralson County, GA: 0.2% Pay $2,000 or More](rent-price-distribution-haralson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/haralson-county-ga>
+- [Rent Price Distribution in Hardin County, OH: 3.0% Pay $2,000 or More](rent-price-distribution-hardin-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hardin-county-oh>
+- [Rent Price Distribution in Hardin County, TN: 1.0% Pay $2,000 or More](rent-price-distribution-hardin-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hardin-county-tn>
+- [Rent Price Distribution in Hardy County, WV: 0.0% Pay $2,000 or More](rent-price-distribution-hardy-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hardy-county-wv>
+- [Rent Price Distribution in Harford County, MD: 24.6% Pay $2,000 or More](rent-price-distribution-harford-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harford-county-md>
+- [Rent Price Distribution in Harlan County, KY: 0.1% Pay $2,000 or More](rent-price-distribution-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harlan-county-ky>
+- [Rent Price Distribution in Harlingen, TX: 4.6% Pay $2,000 or More](rent-price-distribution-harlingen-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harlingen-tx>
+- [Rent Price Distribution in Harris County, TX: 16.5% Pay $2,000 or More](rent-price-distribution-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harris-county-tx>
+- [Rent Price Distribution in Harrison County, KY: 0.4% Pay $2,000 or More](rent-price-distribution-harrison-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harrison-county-ky>
+- [Rent Price Distribution in Harrison County, OH: 0.2% Pay $2,000 or More](rent-price-distribution-harrison-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harrison-county-oh>
+- [Rent Price Distribution in Harrison, NY: 72.4% Pay $2,000 or More](rent-price-distribution-harrison-ny.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harrison-ny>
+- [Rent Price Distribution in Harrisonville, MO: 0.0% Pay $2,000 or More](rent-price-distribution-harrisonville-mo.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/harrisonville-mo>
+- [Rent Price Distribution in Hart County, KY: 1.2% Pay $2,000 or More](rent-price-distribution-hart-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hart-county-ky>
+- [Rent Price Distribution in Hartford, WI: 7.5% Pay $2,000 or More](rent-price-distribution-hartford-wi.md) — source: <https://www.aptologia.com/us/studies/rent-price-distribution/hartford-wi>

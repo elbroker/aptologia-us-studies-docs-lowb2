@@ -1,0 +1,106 @@
+---
+title: "Rent Price Distribution in ZIP Code 72714 (Bella Vista, AR)"
+description: "In ZIP Code 72714 (Bella Vista, AR), 3.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on…"
+---
+
+# Rent Price Distribution in ZIP Code 72714 (Bella Vista, AR)
+
+In ZIP Code 72714 (Bella Vista, AR), 3.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on…
+
+In ZIP Code 72714 (Bella Vista, AR), 3.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$1,500–$1,999”: 35.0%, against 21.1% nationwide.
+
+ZIP 72714 has the 42nd highest share of 124 Arkansas ZIP codes.
+
+## How it compares
+
+ZIP 72714 3.0% Benton County 9.7% Arkansas 3.4% United States 24.3%
+
+## The full picture in ZIP 72714
+
+The dark line marks the U.S. share.
+
+Under $500 0.0% $500–$999 26.3% $1,000–$1,499 35.7% $1,500–$1,999 35.0% $2,000–$2,499 1.9% $2,500–$2,999 0.0% $3,000 or more 1.1% Group Renter homes Share Arkansas U.S.
+
+Under $500 0 0.0% 10.1% 6.3%
+
+$500–$999 168 26.3% 45.9% 20.2%
+
+$1,000–$1,499 228 35.7% 31.6% 28.1%
+
+$1,500–$1,999 223 35.0% 9.0% 21.1%
+
+$2,000–$2,499 12 1.9% 1.8% 12.0%
+
+$2,500–$2,999 0 0.0% 0.7% 5.5%
+
+$3,000 or more 7 1.1% 0.9% 6.8%
+
+## Where ZIP 72714 falls among Arkansas ZIP codes
+
+Each bar counts Arkansas ZIP codes. The purple bar is where ZIP 72714 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 259 Arkansas ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.50). ZIP 72714's share of households earning $200,000 or more is 14.3%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 9.3%. It is 3.0%.
+
+↑ Share of renters paying $2,000 or more (0.0% to 24.3%) Share of households earning $200,000 or more (0.0% to 25.2%) → Each dot is one of the Arkansas ZIP codes. The purple dot is ZIP 72714. Two things moving together does not mean one causes the other.
+
+## ZIP 72714's statistical twins
+
+We compared ZIP 72714 with 336 other Arkansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 72715.
+
+ZIP code Residents Share of renters paying $2,000 or more
+
+ZIP 72714 14,350 3.0%
+
+ZIP 72715 17,288 10.4%
+
+ZIP 72774 7,082 0.0%
+
+ZIP 72023 37,452 1.8%
+
+ZIP 72019 30,055 4.2%
+
+ZIP 72002 21,495 13.4%
+
+## What else is unusual about ZIP 72714
+
+Measure ZIP 72714 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 27.9% lower than about 98%
+
+Share of households without a car 0.8% lower than about 95%
+
+## Highest and lowest in Benton County
+
+ZIP code Share of renters paying $2,000 or more
+
+ZIP 72751 41.6%
+
+ZIP 72713 17.3%
+
+ZIP 72745 13.9%
+
+ZIP 72712 10.9%
+
+ZIP 72715 10.4%
+
+ZIP 72719 4.7%
+
+ZIP 72756 4.4%
+
+ZIP 72714 3.0%
+
+ZIP 72761 1.1%
+
+ZIP 72734 0.0%
+
+11 ZIP codes in Benton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/72714](https://www.aptologia.com/us/studies/rent-price-distribution/72714)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
