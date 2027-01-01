@@ -44001,3 +44001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Why Homes Sit Empty in Cass County, NE: 67.6% Are Seasonal](why-homes-sit-empty-cass-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cass-county-ne>
 - [Why Homes Sit Empty in Cass County, TX: 16.8% Are Seasonal](why-homes-sit-empty-cass-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cass-county-tx>
 - [Why Homes Sit Empty in Catahoula Parish, LA: 16.7% Are Seasonal](why-homes-sit-empty-catahoula-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/catahoula-parish-la>
+- [Why Homes Sit Empty in Cattaraugus County, NY: 59.4% Are Seasonal](why-homes-sit-empty-cattaraugus-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cattaraugus-county-ny>
+- [Why Homes Sit Empty in Cayuga County, NY: 48.5% Are Seasonal](why-homes-sit-empty-cayuga-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cayuga-county-ny>
+- [Why Homes Sit Empty in Cedar County, MO: 31.6% Are Seasonal](why-homes-sit-empty-cedar-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cedar-county-mo>
+- [Why Homes Sit Empty in Central Islip, NY: 7.6% Are Seasonal](why-homes-sit-empty-central-islip-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/central-islip-ny>
+- [Why Homes Sit Empty in Chambers County, AL: 13.7% Are Seasonal](why-homes-sit-empty-chambers-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chambers-county-al>
+- [Why Homes Sit Empty in Charles Mix County, SD: 23.3% Are Seasonal](why-homes-sit-empty-charles-mix-county-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/charles-mix-county-sd>
+- [Why Homes Sit Empty in Chatham, MA: 100.0% Are Seasonal](why-homes-sit-empty-chatham-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chatham-ma>
+- [Why Homes Sit Empty in Chattooga County, GA: 17.9% Are Seasonal](why-homes-sit-empty-chattooga-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chattooga-county-ga>
+- [Why Homes Sit Empty in Chautauqua County, KS: 32.5% Are Seasonal](why-homes-sit-empty-chautauqua-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chautauqua-county-ks>
+- [Why Homes Sit Empty in Cherokee County, AL: 47.5% Are Seasonal](why-homes-sit-empty-cherokee-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cherokee-county-al>
+- [Why Homes Sit Empty in Cherokee County, GA: 14.1% Are Seasonal](why-homes-sit-empty-cherokee-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cherokee-county-ga>
+- [Why Homes Sit Empty in Cherokee County, SC: 1.5% Are Seasonal](why-homes-sit-empty-cherokee-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cherokee-county-sc>
+- [Why Homes Sit Empty in Cherokee County, TX: 27.0% Are Seasonal](why-homes-sit-empty-cherokee-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cherokee-county-tx>
+- [Why Homes Sit Empty in Cherry County, NE: 31.6% Are Seasonal](why-homes-sit-empty-cherry-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cherry-county-ne>
+- [Why Homes Sit Empty in Chester County, SC: 4.9% Are Seasonal](why-homes-sit-empty-chester-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chester-county-sc>
+- [Why Homes Sit Empty in Chesterfield County, SC: 16.3% Are Seasonal](why-homes-sit-empty-chesterfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chesterfield-county-sc>
+- [Why Homes Sit Empty in Chicopee, MA: 5.9% Are Seasonal](why-homes-sit-empty-chicopee-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chicopee-ma>
+- [Why Homes Sit Empty in Childress County, TX: 30.7% Are Seasonal](why-homes-sit-empty-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/childress-county-tx>
+- [Why Homes Sit Empty in Chippewa County, WI: 55.6% Are Seasonal](why-homes-sit-empty-chippewa-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chippewa-county-wi>
+- [Why Homes Sit Empty in Chouteau County, MT: 26.4% Are Seasonal](why-homes-sit-empty-chouteau-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chouteau-county-mt>
+- [Why Homes Sit Empty in Chowan County, NC: 36.5% Are Seasonal](why-homes-sit-empty-chowan-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chowan-county-nc>
+- [Why Homes Sit Empty in Christian County, MO: 13.1% Are Seasonal](why-homes-sit-empty-christian-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/christian-county-mo>
+- [Why Homes Sit Empty in Chula Vista, CA: 12.6% Are Seasonal](why-homes-sit-empty-chula-vista-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/chula-vista-ca>
+- [Why Homes Sit Empty in Cimarron County, OK: 4.7% Are Seasonal](why-homes-sit-empty-cimarron-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cimarron-county-ok>
+- [Why Homes Sit Empty in Clackamas County, OR: 30.4% Are Seasonal](why-homes-sit-empty-clackamas-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clackamas-county-or>
+- [Why Homes Sit Empty in Claiborne County, MS: 20.0% Are Seasonal](why-homes-sit-empty-claiborne-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/claiborne-county-ms>
+- [Why Homes Sit Empty in Clallam County, WA: 46.6% Are Seasonal](why-homes-sit-empty-clallam-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clallam-county-wa>
+- [Why Homes Sit Empty in Clarendon County, SC: 53.0% Are Seasonal](why-homes-sit-empty-clarendon-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clarendon-county-sc>
+- [Why Homes Sit Empty in Clarion County, PA: 47.8% Are Seasonal](why-homes-sit-empty-clarion-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clarion-county-pa>
+- [Why Homes Sit Empty in Clark County, IL: 10.5% Are Seasonal](why-homes-sit-empty-clark-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clark-county-il>
+- [Why Homes Sit Empty in Clarke County, GA: 11.4% Are Seasonal](why-homes-sit-empty-clarke-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clarke-county-ga>
+- [Why Homes Sit Empty in Clarke County, MS: 9.6% Are Seasonal](why-homes-sit-empty-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clarke-county-ms>
+- [Why Homes Sit Empty in Clarke County, VA: 13.9% Are Seasonal](why-homes-sit-empty-clarke-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clarke-county-va>
+- [Why Homes Sit Empty in Clay County, AL: 12.8% Are Seasonal](why-homes-sit-empty-clay-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clay-county-al>
+- [Why Homes Sit Empty in Clay County, GA: 52.1% Are Seasonal](why-homes-sit-empty-clay-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clay-county-ga>
+- [Why Homes Sit Empty in Clay County, IA: 18.2% Are Seasonal](why-homes-sit-empty-clay-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clay-county-ia>
+- [Why Homes Sit Empty in Clay County, IN: 6.5% Are Seasonal](why-homes-sit-empty-clay-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clay-county-in>
+- [Why Homes Sit Empty in Clayton County, IA: 59.1% Are Seasonal](why-homes-sit-empty-clayton-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clayton-county-ia>
+- [Why Homes Sit Empty in Clearfield County, PA: 45.8% Are Seasonal](why-homes-sit-empty-clearfield-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clearfield-county-pa>
+- [Why Homes Sit Empty in Clearwater County, MN: 67.7% Are Seasonal](why-homes-sit-empty-clearwater-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clearwater-county-mn>
+- [Why Homes Sit Empty in Clearwater, FL: 56.9% Are Seasonal](why-homes-sit-empty-clearwater-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clearwater-fl>
+- [Why Homes Sit Empty in Cleburne County, AL: 19.7% Are Seasonal](why-homes-sit-empty-cleburne-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cleburne-county-al>
+- [Why Homes Sit Empty in Cleora, OK: 90.5% Are Seasonal](why-homes-sit-empty-cleora-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cleora-ok>
+- [Why Homes Sit Empty in Cleveland County, NC: 2.4% Are Seasonal](why-homes-sit-empty-cleveland-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cleveland-county-nc>
+- [Why Homes Sit Empty in Cleveland Heights, OH: 5.1% Are Seasonal](why-homes-sit-empty-cleveland-heights-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cleveland-heights-oh>
+- [Why Homes Sit Empty in Clinton County, OH: 9.0% Are Seasonal](why-homes-sit-empty-clinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clinton-county-oh>
+- [Why Homes Sit Empty in Clovis, CA: 13.3% Are Seasonal](why-homes-sit-empty-clovis-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/clovis-ca>
+- [Why Homes Sit Empty in Cochise County, AZ: 29.9% Are Seasonal](why-homes-sit-empty-cochise-county-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cochise-county-az>
+- [Why Homes Sit Empty in Coeur d'Alene, ID: 44.5% Are Seasonal](why-homes-sit-empty-coeur-dalene-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coeur-dalene-id>
+- [Why Homes Sit Empty in Coffee County, AL: 7.1% Are Seasonal](why-homes-sit-empty-coffee-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coffee-county-al>
+- [Why Homes Sit Empty in Coke County, TX: 43.3% Are Seasonal](why-homes-sit-empty-coke-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coke-county-tx>
+- [Why Homes Sit Empty in Cole County, MO: 12.0% Are Seasonal](why-homes-sit-empty-cole-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cole-county-mo>
+- [Why Homes Sit Empty in College Station, TX: 11.0% Are Seasonal](why-homes-sit-empty-college-station-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/college-station-tx>
+- [Why Homes Sit Empty in Collin County, TX: 3.5% Are Seasonal](why-homes-sit-empty-collin-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/collin-county-tx>
+- [Why Homes Sit Empty in Colonial Heights city, VA: 0.0% Are Seasonal](why-homes-sit-empty-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/colonial-heights-city-va>
+- [Why Homes Sit Empty in Colorado Springs, CO: 11.0% Are Seasonal](why-homes-sit-empty-colorado-springs-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/colorado-springs-co>
+- [Why Homes Sit Empty in Columbia County, AR: 38.5% Are Seasonal](why-homes-sit-empty-columbia-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/columbia-county-ar>
+- [Why Homes Sit Empty in Columbia County, WI: 54.3% Are Seasonal](why-homes-sit-empty-columbia-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/columbia-county-wi>
+- [Why Homes Sit Empty in Columbia, MD: 3.1% Are Seasonal](why-homes-sit-empty-columbia-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/columbia-md>
+- [Why Homes Sit Empty in Columbia, MO: 5.3% Are Seasonal](why-homes-sit-empty-columbia-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/columbia-mo>
+- [Why Homes Sit Empty in Columbiana County, OH: 9.5% Are Seasonal](why-homes-sit-empty-columbiana-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/columbiana-county-oh>
+- [Why Homes Sit Empty in Columbus County, NC: 13.3% Are Seasonal](why-homes-sit-empty-columbus-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/columbus-county-nc>
+- [Why Homes Sit Empty in Colusa County, CA: 20.6% Are Seasonal](why-homes-sit-empty-colusa-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/colusa-county-ca>
+- [Why Homes Sit Empty in Concho County, TX: 60.2% Are Seasonal](why-homes-sit-empty-concho-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/concho-county-tx>
+- [Why Homes Sit Empty in Concord, CA: 4.9% Are Seasonal](why-homes-sit-empty-concord-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/concord-ca>
+- [Why Homes Sit Empty in Concord, NC: 14.1% Are Seasonal](why-homes-sit-empty-concord-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/concord-nc>
+- [Why Homes Sit Empty in Connersville, IN: 3.0% Are Seasonal](why-homes-sit-empty-connersville-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/connersville-in>
+- [Why Homes Sit Empty in Conroe, TX: 12.3% Are Seasonal](why-homes-sit-empty-conroe-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/conroe-tx>
+- [Why Homes Sit Empty in Converse County, WY: 32.5% Are Seasonal](why-homes-sit-empty-converse-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/converse-county-wy>
+- [Why Homes Sit Empty in Cook County, IL: 7.0% Are Seasonal](why-homes-sit-empty-cook-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cook-county-il>
+- [Why Homes Sit Empty in Cookeville, TN: 6.4% Are Seasonal](why-homes-sit-empty-cookeville-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cookeville-tn>
+- [Why Homes Sit Empty in Coos County, NH: 75.8% Are Seasonal](why-homes-sit-empty-coos-county-nh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coos-county-nh>
+- [Why Homes Sit Empty in Coos County, OR: 39.9% Are Seasonal](why-homes-sit-empty-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coos-county-or>
+- [Why Homes Sit Empty in Coral Springs, FL: 15.7% Are Seasonal](why-homes-sit-empty-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coral-springs-fl>
+- [Why Homes Sit Empty in Coram, NY: 14.5% Are Seasonal](why-homes-sit-empty-coram-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coram-ny>
+- [Why Homes Sit Empty in Cornelius, NC: 46.1% Are Seasonal](why-homes-sit-empty-cornelius-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cornelius-nc>
+- [Why Homes Sit Empty in Coryell County, TX: 12.8% Are Seasonal](why-homes-sit-empty-coryell-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/coryell-county-tx>
+- [Why Homes Sit Empty in Council Bluffs, IA: 0.9% Are Seasonal](why-homes-sit-empty-council-bluffs-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/council-bluffs-ia>
+- [Why Homes Sit Empty in Covington County, AL: 18.4% Are Seasonal](why-homes-sit-empty-covington-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/covington-county-al>
+- [Why Homes Sit Empty in Covington County, MS: 6.5% Are Seasonal](why-homes-sit-empty-covington-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/covington-county-ms>
+- [Why Homes Sit Empty in Cowley County, KS: 7.4% Are Seasonal](why-homes-sit-empty-cowley-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cowley-county-ks>
+- [Why Homes Sit Empty in Craighead County, AR: 16.1% Are Seasonal](why-homes-sit-empty-craighead-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/craighead-county-ar>
+- [Why Homes Sit Empty in Cranston, RI: 7.4% Are Seasonal](why-homes-sit-empty-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cranston-ri>
+- [Why Homes Sit Empty in Crawford County, OH: 4.4% Are Seasonal](why-homes-sit-empty-crawford-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/crawford-county-oh>
+- [Why Homes Sit Empty in Crawford County, PA: 60.2% Are Seasonal](why-homes-sit-empty-crawford-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/crawford-county-pa>
+- [Why Homes Sit Empty in Crenshaw County, AL: 13.6% Are Seasonal](why-homes-sit-empty-crenshaw-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/crenshaw-county-al>
+- [Why Homes Sit Empty in Crestwood Village, NJ: 31.7% Are Seasonal](why-homes-sit-empty-crestwood-village-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/crestwood-village-nj>
+- [Why Homes Sit Empty in Crisp County, GA: 37.0% Are Seasonal](why-homes-sit-empty-crisp-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/crisp-county-ga>
+- [Why Homes Sit Empty in Cullman County, AL: 27.5% Are Seasonal](why-homes-sit-empty-cullman-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cullman-county-al>
+- [Why Homes Sit Empty in Cumberland, MD: 5.5% Are Seasonal](why-homes-sit-empty-cumberland-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cumberland-md>
+- [Why Homes Sit Empty in Custer County, SD: 60.0% Are Seasonal](why-homes-sit-empty-custer-county-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/custer-county-sd>
+- [Why Homes Sit Empty in Cuyahoga Falls, OH: 5.6% Are Seasonal](why-homes-sit-empty-cuyahoga-falls-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/cuyahoga-falls-oh>
+- [Why Homes Sit Empty in Dade County, GA: 21.4% Are Seasonal](why-homes-sit-empty-dade-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dade-county-ga>
+- [Why Homes Sit Empty in Dakota County, MN: 8.7% Are Seasonal](why-homes-sit-empty-dakota-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dakota-county-mn>
+- [Why Homes Sit Empty in Dallas County, IA: 6.6% Are Seasonal](why-homes-sit-empty-dallas-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dallas-county-ia>
+- [Why Homes Sit Empty in Danville city, VA: 6.1% Are Seasonal](why-homes-sit-empty-danville-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/danville-city-va>
+- [Why Homes Sit Empty in Dare County, NC: 58.9% Are Seasonal](why-homes-sit-empty-dare-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dare-county-nc>
+- [Why Homes Sit Empty in Day County, SD: 69.0% Are Seasonal](why-homes-sit-empty-day-county-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/day-county-sd>
+- [Why Homes Sit Empty in Dayton, OH: 5.0% Are Seasonal](why-homes-sit-empty-dayton-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dayton-oh>
+- [Why Homes Sit Empty in Dearborn Heights, MI: 7.8% Are Seasonal](why-homes-sit-empty-dearborn-heights-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dearborn-heights-mi>
+- [Why Homes Sit Empty in Defiance County, OH: 4.7% Are Seasonal](why-homes-sit-empty-defiance-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/defiance-county-oh>
+- [Why Homes Sit Empty in Del Rio, TX: 1.0% Are Seasonal](why-homes-sit-empty-del-rio-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/del-rio-tx>
+- [Why Homes Sit Empty in Delaware County, IN: 5.4% Are Seasonal](why-homes-sit-empty-delaware-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/delaware-county-in>
+- [Why Homes Sit Empty in Delaware County, OH: 23.4% Are Seasonal](why-homes-sit-empty-delaware-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/delaware-county-oh>
+- [Why Homes Sit Empty in Delaware County, PA: 5.0% Are Seasonal](why-homes-sit-empty-delaware-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/delaware-county-pa>
+- [Why Homes Sit Empty in Delta County, CO: 35.6% Are Seasonal](why-homes-sit-empty-delta-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/delta-county-co>
+- [Why Homes Sit Empty in Deming, NM: 9.1% Are Seasonal](why-homes-sit-empty-deming-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/deming-nm>
+- [Why Homes Sit Empty in Denton, TX: 1.1% Are Seasonal](why-homes-sit-empty-denton-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/denton-tx>
+- [Why Homes Sit Empty in Denver, CO: 11.4% Are Seasonal](why-homes-sit-empty-denver-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/denver-co>
+- [Why Homes Sit Empty in Des Moines County, IA: 11.0% Are Seasonal](why-homes-sit-empty-des-moines-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/des-moines-county-ia>
+- [Why Homes Sit Empty in Dickenson County, VA: 6.0% Are Seasonal](why-homes-sit-empty-dickenson-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dickenson-county-va>
+- [Why Homes Sit Empty in Dickinson County, KS: 8.4% Are Seasonal](why-homes-sit-empty-dickinson-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dickinson-county-ks>
+- [Why Homes Sit Empty in Dickson County, TN: 9.4% Are Seasonal](why-homes-sit-empty-dickson-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dickson-county-tn>
+- [Why Homes Sit Empty in Dillingham Census Area, AK: 66.6% Are Seasonal](why-homes-sit-empty-dillingham-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dillingham-census-area-ak>
+- [Why Homes Sit Empty in District of Columbia, DC: 7.5% Are Seasonal](why-homes-sit-empty-district-of-columbia-dc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/district-of-columbia-dc>
+- [Why Homes Sit Empty in Doddridge County, WV: 38.0% Are Seasonal](why-homes-sit-empty-doddridge-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/doddridge-county-wv>
+- [Why Homes Sit Empty in Dodge County, GA: 12.1% Are Seasonal](why-homes-sit-empty-dodge-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dodge-county-ga>
+- [Why Homes Sit Empty in Doña Ana County, NM: 16.2% Are Seasonal](why-homes-sit-empty-dona-ana-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dona-ana-county-nm>
+- [Why Homes Sit Empty in Dougherty County, GA: 8.1% Are Seasonal](why-homes-sit-empty-dougherty-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dougherty-county-ga>
+- [Why Homes Sit Empty in Douglas County, GA: 9.2% Are Seasonal](why-homes-sit-empty-douglas-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/douglas-county-ga>
+- [Why Homes Sit Empty in Douglas County, NE: 8.9% Are Seasonal](why-homes-sit-empty-douglas-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/douglas-county-ne>
+- [Why Homes Sit Empty in Douglas County, NV: 64.4% Are Seasonal](why-homes-sit-empty-douglas-county-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/douglas-county-nv>
+- [Why Homes Sit Empty in Douglas County, WI: 65.7% Are Seasonal](why-homes-sit-empty-douglas-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/douglas-county-wi>
+- [Why Homes Sit Empty in Douglasville, GA: 4.3% Are Seasonal](why-homes-sit-empty-douglasville-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/douglasville-ga>
+- [Why Homes Sit Empty in Dover Beaches North, NJ: 96.4% Are Seasonal](why-homes-sit-empty-dover-beaches-north-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dover-beaches-north-nj>
+- [Why Homes Sit Empty in Dover Beaches South, NJ: 96.4% Are Seasonal](why-homes-sit-empty-dover-beaches-south-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dover-beaches-south-nj>
+- [Why Homes Sit Empty in Dubuque County, IA: 14.0% Are Seasonal](why-homes-sit-empty-dubuque-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dubuque-county-ia>
+- [Why Homes Sit Empty in Dukes County, MA: 94.7% Are Seasonal](why-homes-sit-empty-dukes-county-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dukes-county-ma>
+- [Why Homes Sit Empty in Duncan, OK: 8.5% Are Seasonal](why-homes-sit-empty-duncan-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/duncan-ok>
+- [Why Homes Sit Empty in Dundalk, MD: 1.8% Are Seasonal](why-homes-sit-empty-dundalk-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dundalk-md>
+- [Why Homes Sit Empty in Dunn County, WI: 21.5% Are Seasonal](why-homes-sit-empty-dunn-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/dunn-county-wi>
+- [Why Homes Sit Empty in Durham County, NC: 8.5% Are Seasonal](why-homes-sit-empty-durham-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/durham-county-nc>
+- [Why Homes Sit Empty in Eagle County, CO: 80.6% Are Seasonal](why-homes-sit-empty-eagle-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/eagle-county-co>
+- [Why Homes Sit Empty in East Baton Rouge Parish, LA: 10.8% Are Seasonal](why-homes-sit-empty-east-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/east-baton-rouge-parish-la>
+- [Why Homes Sit Empty in East Chicago, IN: 2.6% Are Seasonal](why-homes-sit-empty-east-chicago-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/east-chicago-in>
+- [Why Homes Sit Empty in East Cleveland, OH: 0.7% Are Seasonal](why-homes-sit-empty-east-cleveland-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/east-cleveland-oh>
+- [Why Homes Sit Empty in East Honolulu, HI: 43.7% Are Seasonal](why-homes-sit-empty-east-honolulu-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/east-honolulu-hi>
+- [Why Homes Sit Empty in East Orange, NJ: 0.0% Are Seasonal](why-homes-sit-empty-east-orange-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/east-orange-nj>
+- [Why Homes Sit Empty in East Quogue, NY: 92.9% Are Seasonal](why-homes-sit-empty-east-quogue-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/east-quogue-ny>
+- [Why Homes Sit Empty in Edinburg, TX: 20.6% Are Seasonal](why-homes-sit-empty-edinburg-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/edinburg-tx>
+- [Why Homes Sit Empty in El Dorado, AR: 27.1% Are Seasonal](why-homes-sit-empty-el-dorado-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/el-dorado-ar>
+- [Why Homes Sit Empty in El Dorado County, CA: 81.6% Are Seasonal](why-homes-sit-empty-el-dorado-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/el-dorado-county-ca>
+- [Why Homes Sit Empty in El Paso County, CO: 14.6% Are Seasonal](why-homes-sit-empty-el-paso-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/el-paso-county-co>
+- [Why Homes Sit Empty in El Paso County, TX: 10.3% Are Seasonal](why-homes-sit-empty-el-paso-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/el-paso-county-tx>
+- [Why Homes Sit Empty in El Paso, TX: 9.9% Are Seasonal](why-homes-sit-empty-el-paso-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/el-paso-tx>
+- [Why Homes Sit Empty in Elizabeth, NJ: 1.2% Are Seasonal](why-homes-sit-empty-elizabeth-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/elizabeth-nj>
+- [Why Homes Sit Empty in Elizabethtown, KY: 7.3% Are Seasonal](why-homes-sit-empty-elizabethtown-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/elizabethtown-ky>
+- [Why Homes Sit Empty in Elk City, OK: 0.7% Are Seasonal](why-homes-sit-empty-elk-city-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/elk-city-ok>
+- [Why Homes Sit Empty in Elk Grove, CA: 13.1% Are Seasonal](why-homes-sit-empty-elk-grove-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/elk-grove-ca>
+- [Why Homes Sit Empty in Elliott County, KY: 18.1% Are Seasonal](why-homes-sit-empty-elliott-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/elliott-county-ky>
+- [Why Homes Sit Empty in Ellis County, OK: 4.2% Are Seasonal](why-homes-sit-empty-ellis-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ellis-county-ok>
+- [Why Homes Sit Empty in Ellis County, TX: 9.6% Are Seasonal](why-homes-sit-empty-ellis-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ellis-county-tx>
+- [Why Homes Sit Empty in Ellsworth County, KS: 40.2% Are Seasonal](why-homes-sit-empty-ellsworth-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ellsworth-county-ks>
+- [Why Homes Sit Empty in Emery County, UT: 48.0% Are Seasonal](why-homes-sit-empty-emery-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/emery-county-ut>
+- [Why Homes Sit Empty in Emmet County, MI: 86.6% Are Seasonal](why-homes-sit-empty-emmet-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/emmet-county-mi>
+- [Why Homes Sit Empty in Emmons County, ND: 48.2% Are Seasonal](why-homes-sit-empty-emmons-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/emmons-county-nd>
+- [Why Homes Sit Empty in Enterprise, NV: 35.2% Are Seasonal](why-homes-sit-empty-enterprise-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/enterprise-nv>
+- [Why Homes Sit Empty in Erie, PA: 8.1% Are Seasonal](why-homes-sit-empty-erie-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/erie-pa>
+- [Why Homes Sit Empty in Escambia County, AL: 22.8% Are Seasonal](why-homes-sit-empty-escambia-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/escambia-county-al>
+- [Why Homes Sit Empty in Essex County, NY: 78.5% Are Seasonal](why-homes-sit-empty-essex-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/essex-county-ny>
+- [Why Homes Sit Empty in Essex, MD: 9.2% Are Seasonal](why-homes-sit-empty-essex-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/essex-md>
+- [Why Homes Sit Empty in Estill County, KY: 2.8% Are Seasonal](why-homes-sit-empty-estill-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/estill-county-ky>
+- [Why Homes Sit Empty in Evans, GA: 12.8% Are Seasonal](why-homes-sit-empty-evans-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/evans-ga>
+- [Why Homes Sit Empty in Fairbanks, AK: 4.1% Are Seasonal](why-homes-sit-empty-fairbanks-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fairbanks-ak>
+- [Why Homes Sit Empty in Fairfield, CA: 3.6% Are Seasonal](why-homes-sit-empty-fairfield-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fairfield-ca>
+- [Why Homes Sit Empty in Fairfield County, OH: 11.8% Are Seasonal](why-homes-sit-empty-fairfield-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fairfield-county-oh>
+- [Why Homes Sit Empty in Fairfield County, SC: 30.1% Are Seasonal](why-homes-sit-empty-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fairfield-county-sc>
+- [Why Homes Sit Empty in Fairhope, AL: 62.1% Are Seasonal](why-homes-sit-empty-fairhope-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fairhope-al>
+- [Why Homes Sit Empty in Fall River, MA: 6.8% Are Seasonal](why-homes-sit-empty-fall-river-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fall-river-ma>
+- [Why Homes Sit Empty in Falmouth, MA: 88.6% Are Seasonal](why-homes-sit-empty-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/falmouth-ma>
+- [Why Homes Sit Empty in Fannin County, GA: 75.4% Are Seasonal](why-homes-sit-empty-fannin-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fannin-county-ga>
+- [Why Homes Sit Empty in Fannin County, TX: 13.8% Are Seasonal](why-homes-sit-empty-fannin-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fannin-county-tx>
+- [Why Homes Sit Empty in Fargo, ND: 2.2% Are Seasonal](why-homes-sit-empty-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fargo-nd>
+- [Why Homes Sit Empty in Fayette County, AL: 4.7% Are Seasonal](why-homes-sit-empty-fayette-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fayette-county-al>
+- [Why Homes Sit Empty in Fayette County, IA: 25.2% Are Seasonal](why-homes-sit-empty-fayette-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fayette-county-ia>
+- [Why Homes Sit Empty in Fayette County, IL: 12.3% Are Seasonal](why-homes-sit-empty-fayette-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fayette-county-il>
+- [Why Homes Sit Empty in Fayette County, IN: 4.1% Are Seasonal](why-homes-sit-empty-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fayette-county-in>
+- [Why Homes Sit Empty in Fayette County, TN: 16.9% Are Seasonal](why-homes-sit-empty-fayette-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fayette-county-tn>
+- [Why Homes Sit Empty in Fayette County, WV: 18.0% Are Seasonal](why-homes-sit-empty-fayette-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fayette-county-wv>
+- [Why Homes Sit Empty in Ferguson, MO: 2.3% Are Seasonal](why-homes-sit-empty-ferguson-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ferguson-mo>
+- [Why Homes Sit Empty in Ferry Pass, FL: 1.9% Are Seasonal](why-homes-sit-empty-ferry-pass-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ferry-pass-fl>
+- [Why Homes Sit Empty in Finney County, KS: 21.2% Are Seasonal](why-homes-sit-empty-finney-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/finney-county-ks>
+- [Why Homes Sit Empty in Fishers, IN: 7.4% Are Seasonal](why-homes-sit-empty-fishers-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fishers-in>
+- [Why Homes Sit Empty in Fitchburg, MA: 2.6% Are Seasonal](why-homes-sit-empty-fitchburg-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fitchburg-ma>
+- [Why Homes Sit Empty in Flagstaff, AZ: 58.0% Are Seasonal](why-homes-sit-empty-flagstaff-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/flagstaff-az>
+- [Why Homes Sit Empty in Foley, AL: 48.4% Are Seasonal](why-homes-sit-empty-foley-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/foley-al>
+- [Why Homes Sit Empty in Fond du Lac County, WI: 24.8% Are Seasonal](why-homes-sit-empty-fond-du-lac-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fond-du-lac-county-wi>
+- [Why Homes Sit Empty in Fontana, CA: 0.3% Are Seasonal](why-homes-sit-empty-fontana-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fontana-ca>
+- [Why Homes Sit Empty in Ford County, KS: 3.1% Are Seasonal](why-homes-sit-empty-ford-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ford-county-ks>
+- [Why Homes Sit Empty in Forest County, PA: 96.2% Are Seasonal](why-homes-sit-empty-forest-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/forest-county-pa>
+- [Why Homes Sit Empty in Forest County, WI: 91.7% Are Seasonal](why-homes-sit-empty-forest-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/forest-county-wi>
+- [Why Homes Sit Empty in Four Corners, FL: 73.1% Are Seasonal](why-homes-sit-empty-four-corners-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/four-corners-fl>
+- [Why Homes Sit Empty in Franklin County, FL: 56.2% Are Seasonal](why-homes-sit-empty-franklin-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-fl>
+- [Why Homes Sit Empty in Franklin County, IL: 16.0% Are Seasonal](why-homes-sit-empty-franklin-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-il>
+- [Why Homes Sit Empty in Franklin County, KY: 6.6% Are Seasonal](why-homes-sit-empty-franklin-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-ky>
+- [Why Homes Sit Empty in Franklin County, MA: 36.1% Are Seasonal](why-homes-sit-empty-franklin-county-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-ma>
+- [Why Homes Sit Empty in Franklin County, NC: 35.5% Are Seasonal](why-homes-sit-empty-franklin-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-nc>
+- [Why Homes Sit Empty in Franklin County, NY: 63.1% Are Seasonal](why-homes-sit-empty-franklin-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-ny>
+- [Why Homes Sit Empty in Franklin County, TN: 36.1% Are Seasonal](why-homes-sit-empty-franklin-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/franklin-county-tn>
+- [Why Homes Sit Empty in Frederick, MD: 8.0% Are Seasonal](why-homes-sit-empty-frederick-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/frederick-md>
+- [Why Homes Sit Empty in Fredericksburg, TX: 53.6% Are Seasonal](why-homes-sit-empty-fredericksburg-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fredericksburg-tx>
+- [Why Homes Sit Empty in Fremont County, CO: 69.0% Are Seasonal](why-homes-sit-empty-fremont-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fremont-county-co>
+- [Why Homes Sit Empty in Fremont County, ID: 92.5% Are Seasonal](why-homes-sit-empty-fremont-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fremont-county-id>
+- [Why Homes Sit Empty in Fremont County, WY: 41.6% Are Seasonal](why-homes-sit-empty-fremont-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fremont-county-wy>
+- [Why Homes Sit Empty in Fresno County, CA: 24.2% Are Seasonal](why-homes-sit-empty-fresno-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fresno-county-ca>
+- [Why Homes Sit Empty in Frio County, TX: 16.1% Are Seasonal](why-homes-sit-empty-frio-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/frio-county-tx>
+- [Why Homes Sit Empty in Fullerton, CA: 12.9% Are Seasonal](why-homes-sit-empty-fullerton-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fullerton-ca>
+- [Why Homes Sit Empty in Fulton County, AR: 37.9% Are Seasonal](why-homes-sit-empty-fulton-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fulton-county-ar>
+- [Why Homes Sit Empty in Fulton County, GA: 9.6% Are Seasonal](why-homes-sit-empty-fulton-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fulton-county-ga>
+- [Why Homes Sit Empty in Fulton County, IL: 10.9% Are Seasonal](why-homes-sit-empty-fulton-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fulton-county-il>
+- [Why Homes Sit Empty in Fulton County, KY: 2.8% Are Seasonal](why-homes-sit-empty-fulton-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fulton-county-ky>
+- [Why Homes Sit Empty in Fulton County, NY: 61.1% Are Seasonal](why-homes-sit-empty-fulton-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/fulton-county-ny>
+- [Why Homes Sit Empty in Furnas County, NE: 19.8% Are Seasonal](why-homes-sit-empty-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/furnas-county-ne>
+- [Why Homes Sit Empty in Gainesville, FL: 2.9% Are Seasonal](why-homes-sit-empty-gainesville-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gainesville-fl>
+- [Why Homes Sit Empty in Gallatin County, KY: 28.1% Are Seasonal](why-homes-sit-empty-gallatin-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gallatin-county-ky>
+- [Why Homes Sit Empty in Garfield Heights, OH: 8.9% Are Seasonal](why-homes-sit-empty-garfield-heights-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/garfield-heights-oh>
+- [Why Homes Sit Empty in Garland County, AR: 50.0% Are Seasonal](why-homes-sit-empty-garland-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/garland-county-ar>
+- [Why Homes Sit Empty in Garland, TX: 6.5% Are Seasonal](why-homes-sit-empty-garland-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/garland-tx>
+- [Why Homes Sit Empty in Garner, NC: 1.1% Are Seasonal](why-homes-sit-empty-garner-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/garner-nc>
+- [Why Homes Sit Empty in Garrard County, KY: 45.5% Are Seasonal](why-homes-sit-empty-garrard-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/garrard-county-ky>
+- [Why Homes Sit Empty in Garvin County, OK: 4.6% Are Seasonal](why-homes-sit-empty-garvin-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/garvin-county-ok>
+- [Why Homes Sit Empty in Gaston County, NC: 5.6% Are Seasonal](why-homes-sit-empty-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gaston-county-nc>
+- [Why Homes Sit Empty in Gatlinburg, TN: 47.9% Are Seasonal](why-homes-sit-empty-gatlinburg-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gatlinburg-tn>
+- [Why Homes Sit Empty in Geary County, KS: 4.5% Are Seasonal](why-homes-sit-empty-geary-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/geary-county-ks>
+- [Why Homes Sit Empty in Geauga County, OH: 7.4% Are Seasonal](why-homes-sit-empty-geauga-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/geauga-county-oh>
+- [Why Homes Sit Empty in Geneva County, AL: 19.7% Are Seasonal](why-homes-sit-empty-geneva-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/geneva-county-al>
+- [Why Homes Sit Empty in Gibson County, IN: 8.8% Are Seasonal](why-homes-sit-empty-gibson-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gibson-county-in>
+- [Why Homes Sit Empty in Giles County, TN: 10.0% Are Seasonal](why-homes-sit-empty-giles-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/giles-county-tn>
+- [Why Homes Sit Empty in Gillespie County, TX: 58.7% Are Seasonal](why-homes-sit-empty-gillespie-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gillespie-county-tx>
+- [Why Homes Sit Empty in Glacier County, MT: 47.1% Are Seasonal](why-homes-sit-empty-glacier-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/glacier-county-mt>
+- [Why Homes Sit Empty in Glades County, FL: 64.8% Are Seasonal](why-homes-sit-empty-glades-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/glades-county-fl>
+- [Why Homes Sit Empty in Glendale, AZ: 7.3% Are Seasonal](why-homes-sit-empty-glendale-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/glendale-az>
+- [Why Homes Sit Empty in Glendale, CA: 8.5% Are Seasonal](why-homes-sit-empty-glendale-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/glendale-ca>
+- [Why Homes Sit Empty in Gold Canyon, AZ: 86.6% Are Seasonal](why-homes-sit-empty-gold-canyon-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gold-canyon-az>
+- [Why Homes Sit Empty in Goliad County, TX: 31.8% Are Seasonal](why-homes-sit-empty-goliad-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/goliad-county-tx>
+- [Why Homes Sit Empty in Gonzales County, TX: 31.2% Are Seasonal](why-homes-sit-empty-gonzales-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gonzales-county-tx>
+- [Why Homes Sit Empty in Goshen County, WY: 11.9% Are Seasonal](why-homes-sit-empty-goshen-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/goshen-county-wy>
+- [Why Homes Sit Empty in Grand Forks County, ND: 12.4% Are Seasonal](why-homes-sit-empty-grand-forks-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grand-forks-county-nd>
+- [Why Homes Sit Empty in Grand Forks, ND: 10.8% Are Seasonal](why-homes-sit-empty-grand-forks-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grand-forks-nd>
+- [Why Homes Sit Empty in Grand Isle County, VT: 91.3% Are Seasonal](why-homes-sit-empty-grand-isle-county-vt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grand-isle-county-vt>
+- [Why Homes Sit Empty in Grand Prairie, TX: 5.9% Are Seasonal](why-homes-sit-empty-grand-prairie-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grand-prairie-tx>
+- [Why Homes Sit Empty in Grand Traverse County, MI: 61.5% Are Seasonal](why-homes-sit-empty-grand-traverse-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grand-traverse-county-mi>
+- [Why Homes Sit Empty in Granite County, MT: 85.3% Are Seasonal](why-homes-sit-empty-granite-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/granite-county-mt>
+- [Why Homes Sit Empty in Grant County, NM: 19.0% Are Seasonal](why-homes-sit-empty-grant-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grant-county-nm>
+- [Why Homes Sit Empty in Grant County, OR: 47.5% Are Seasonal](why-homes-sit-empty-grant-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grant-county-or>
+- [Why Homes Sit Empty in Grant County, WI: 31.9% Are Seasonal](why-homes-sit-empty-grant-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grant-county-wi>
+- [Why Homes Sit Empty in Grant Parish, LA: 8.0% Are Seasonal](why-homes-sit-empty-grant-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grant-parish-la>
+- [Why Homes Sit Empty in Grayson County, VA: 35.7% Are Seasonal](why-homes-sit-empty-grayson-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grayson-county-va>
+- [Why Homes Sit Empty in Greater Bridgeport Planning Region, CT](why-homes-sit-empty-greater-bridgeport-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greater-bridgeport-planning-region-ct>
+- [Why Homes Sit Empty in Greeley, CO: 2.0% Are Seasonal](why-homes-sit-empty-greeley-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greeley-co>
+- [Why Homes Sit Empty in Green Bay, WI: 12.8% Are Seasonal](why-homes-sit-empty-green-bay-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/green-bay-wi>
+- [Why Homes Sit Empty in Green County, KY: 1.0% Are Seasonal](why-homes-sit-empty-green-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/green-county-ky>
+- [Why Homes Sit Empty in Green Lake County, WI: 72.7% Are Seasonal](why-homes-sit-empty-green-lake-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/green-lake-county-wi>
+- [Why Homes Sit Empty in Greene County, GA: 86.9% Are Seasonal](why-homes-sit-empty-greene-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greene-county-ga>
+- [Why Homes Sit Empty in Greene County, IN: 17.8% Are Seasonal](why-homes-sit-empty-greene-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greene-county-in>
+- [Why Homes Sit Empty in Greene County, NY: 82.6% Are Seasonal](why-homes-sit-empty-greene-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greene-county-ny>
+- [Why Homes Sit Empty in Greene County, PA: 9.9% Are Seasonal](why-homes-sit-empty-greene-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greene-county-pa>
+- [Why Homes Sit Empty in Greene County, TN: 7.1% Are Seasonal](why-homes-sit-empty-greene-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greene-county-tn>
+- [Why Homes Sit Empty in Greenlee County, AZ: 19.8% Are Seasonal](why-homes-sit-empty-greenlee-county-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greenlee-county-az>
+- [Why Homes Sit Empty in Greensboro, NC: 8.0% Are Seasonal](why-homes-sit-empty-greensboro-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greensboro-nc>
+- [Why Homes Sit Empty in Greensville County, VA: 19.6% Are Seasonal](why-homes-sit-empty-greensville-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greensville-county-va>
+- [Why Homes Sit Empty in Greenville County, SC: 8.2% Are Seasonal](why-homes-sit-empty-greenville-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greenville-county-sc>
+- [Why Homes Sit Empty in Greenville, MS: 1.3% Are Seasonal](why-homes-sit-empty-greenville-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greenville-ms>
+- [Why Homes Sit Empty in Greenwood, MS: 6.8% Are Seasonal](why-homes-sit-empty-greenwood-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/greenwood-ms>
+- [Why Homes Sit Empty in Gregg County, TX: 7.7% Are Seasonal](why-homes-sit-empty-gregg-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gregg-county-tx>
+- [Why Homes Sit Empty in Grenada County, MS: 14.4% Are Seasonal](why-homes-sit-empty-grenada-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grenada-county-ms>
+- [Why Homes Sit Empty in Grenada, MS: 11.9% Are Seasonal](why-homes-sit-empty-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grenada-ms>
+- [Why Homes Sit Empty in Gresham, OR: 13.0% Are Seasonal](why-homes-sit-empty-gresham-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gresham-or>
+- [Why Homes Sit Empty in Grundy County, TN: 34.3% Are Seasonal](why-homes-sit-empty-grundy-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/grundy-county-tn>
+- [Why Homes Sit Empty in Guadalupe County, NM: 24.1% Are Seasonal](why-homes-sit-empty-guadalupe-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/guadalupe-county-nm>
+- [Why Homes Sit Empty in Guadalupe County, TX: 18.7% Are Seasonal](why-homes-sit-empty-guadalupe-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/guadalupe-county-tx>
+- [Why Homes Sit Empty in Guilford County, NC: 9.1% Are Seasonal](why-homes-sit-empty-guilford-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/guilford-county-nc>
+- [Why Homes Sit Empty in Gwinnett County, GA: 5.3% Are Seasonal](why-homes-sit-empty-gwinnett-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/gwinnett-county-ga>
+- [Why Homes Sit Empty in Habersham County, GA: 28.5% Are Seasonal](why-homes-sit-empty-habersham-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/habersham-county-ga>
+- [Why Homes Sit Empty in Hale County, AL: 54.5% Are Seasonal](why-homes-sit-empty-hale-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hale-county-al>
+- [Why Homes Sit Empty in Hamilton County, NE: 23.4% Are Seasonal](why-homes-sit-empty-hamilton-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hamilton-county-ne>
+- [Why Homes Sit Empty in Hamilton County, NY: 94.0% Are Seasonal](why-homes-sit-empty-hamilton-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hamilton-county-ny>
+- [Why Homes Sit Empty in Hamilton County, OH: 5.9% Are Seasonal](why-homes-sit-empty-hamilton-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hamilton-county-oh>
+- [Why Homes Sit Empty in Hamilton County, TN: 12.8% Are Seasonal](why-homes-sit-empty-hamilton-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hamilton-county-tn>
+- [Why Homes Sit Empty in Hammond, LA: 16.0% Are Seasonal](why-homes-sit-empty-hammond-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hammond-la>
+- [Why Homes Sit Empty in Hampden County, MA: 10.5% Are Seasonal](why-homes-sit-empty-hampden-county-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hampden-county-ma>
+- [Why Homes Sit Empty in Hampshire County, MA: 22.5% Are Seasonal](why-homes-sit-empty-hampshire-county-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hampshire-county-ma>
+- [Why Homes Sit Empty in Hampshire County, WV: 65.6% Are Seasonal](why-homes-sit-empty-hampshire-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hampshire-county-wv>
+- [Why Homes Sit Empty in Hancock County, GA: 81.4% Are Seasonal](why-homes-sit-empty-hancock-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hancock-county-ga>
+- [Why Homes Sit Empty in Hancock County, IL: 14.1% Are Seasonal](why-homes-sit-empty-hancock-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hancock-county-il>
+- [Why Homes Sit Empty in Hancock County, IN: 1.7% Are Seasonal](why-homes-sit-empty-hancock-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hancock-county-in>
+- [Why Homes Sit Empty in Hancock County, ME: 82.2% Are Seasonal](why-homes-sit-empty-hancock-county-me.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hancock-county-me>
+- [Why Homes Sit Empty in Hancock County, OH: 21.6% Are Seasonal](why-homes-sit-empty-hancock-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hancock-county-oh>
+- [Why Homes Sit Empty in Hancock County, TN: 26.4% Are Seasonal](why-homes-sit-empty-hancock-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hancock-county-tn>
+- [Why Homes Sit Empty in Haralson County, GA: 2.5% Are Seasonal](why-homes-sit-empty-haralson-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/haralson-county-ga>
+- [Why Homes Sit Empty in Hardee County, FL: 48.1% Are Seasonal](why-homes-sit-empty-hardee-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hardee-county-fl>
+- [Why Homes Sit Empty in Hardin County, IA: 6.0% Are Seasonal](why-homes-sit-empty-hardin-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hardin-county-ia>
+- [Why Homes Sit Empty in Hardin County, OH: 3.4% Are Seasonal](why-homes-sit-empty-hardin-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hardin-county-oh>
+- [Why Homes Sit Empty in Hardin County, TN: 63.6% Are Seasonal](why-homes-sit-empty-hardin-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hardin-county-tn>
+- [Why Homes Sit Empty in Harlan County, NE: 83.1% Are Seasonal](why-homes-sit-empty-harlan-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harlan-county-ne>
+- [Why Homes Sit Empty in Harper County, KS: 29.1% Are Seasonal](why-homes-sit-empty-harper-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harper-county-ks>
+- [Why Homes Sit Empty in Harris County, GA: 39.4% Are Seasonal](why-homes-sit-empty-harris-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harris-county-ga>
+- [Why Homes Sit Empty in Harrison County, IN: 8.5% Are Seasonal](why-homes-sit-empty-harrison-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harrison-county-in>
+- [Why Homes Sit Empty in Harrison County, OH: 41.6% Are Seasonal](why-homes-sit-empty-harrison-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harrison-county-oh>
+- [Why Homes Sit Empty in Harwich Port, MA: 93.7% Are Seasonal](why-homes-sit-empty-harwich-port-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/harwich-port-ma>
+- [Why Homes Sit Empty in Hays County, TX: 15.9% Are Seasonal](why-homes-sit-empty-hays-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hays-county-tx>
+- [Why Homes Sit Empty in Heard County, GA: 30.8% Are Seasonal](why-homes-sit-empty-heard-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/heard-county-ga>
+- [Why Homes Sit Empty in Heber-Overgaard, AZ: 93.6% Are Seasonal](why-homes-sit-empty-heber-overgaard-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/heber-overgaard-az>
+- [Why Homes Sit Empty in Henderson County, IL: 22.2% Are Seasonal](why-homes-sit-empty-henderson-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henderson-county-il>
+- [Why Homes Sit Empty in Henderson County, KY: 2.5% Are Seasonal](why-homes-sit-empty-henderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henderson-county-ky>
+- [Why Homes Sit Empty in Henderson County, TN: 17.8% Are Seasonal](why-homes-sit-empty-henderson-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henderson-county-tn>
+- [Why Homes Sit Empty in Henderson, KY: 1.6% Are Seasonal](why-homes-sit-empty-henderson-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henderson-ky>
+- [Why Homes Sit Empty in Henderson, NV: 35.2% Are Seasonal](why-homes-sit-empty-henderson-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henderson-nv>
+- [Why Homes Sit Empty in Henrico County, VA: 3.6% Are Seasonal](why-homes-sit-empty-henrico-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henrico-county-va>
+- [Why Homes Sit Empty in Henry County, GA: 8.0% Are Seasonal](why-homes-sit-empty-henry-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henry-county-ga>
+- [Why Homes Sit Empty in Henry County, IL: 5.2% Are Seasonal](why-homes-sit-empty-henry-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henry-county-il>
+- [Why Homes Sit Empty in Henry County, KY: 9.9% Are Seasonal](why-homes-sit-empty-henry-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henry-county-ky>
+- [Why Homes Sit Empty in Henry County, MO: 15.0% Are Seasonal](why-homes-sit-empty-henry-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/henry-county-mo>
+- [Why Homes Sit Empty in Hickman County, TN: 12.9% Are Seasonal](why-homes-sit-empty-hickman-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hickman-county-tn>
+- [Why Homes Sit Empty in Hidalgo County, NM: 16.6% Are Seasonal](why-homes-sit-empty-hidalgo-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hidalgo-county-nm>
+- [Why Homes Sit Empty in Hillsboro Beach, FL: 90.3% Are Seasonal](why-homes-sit-empty-hillsboro-beach-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hillsboro-beach-fl>
+- [Why Homes Sit Empty in Hillsborough County, FL: 21.8% Are Seasonal](why-homes-sit-empty-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hillsborough-county-fl>
+- [Why Homes Sit Empty in Hillsborough County, NH: 23.0% Are Seasonal](why-homes-sit-empty-hillsborough-county-nh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hillsborough-county-nh>
+- [Why Homes Sit Empty in Hilo, HI: 20.9% Are Seasonal](why-homes-sit-empty-hilo-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hilo-hi>
+- [Why Homes Sit Empty in Hocking County, OH: 37.5% Are Seasonal](why-homes-sit-empty-hocking-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hocking-county-oh>
+- [Why Homes Sit Empty in Holden Beach, NC: 80.7% Are Seasonal](why-homes-sit-empty-holden-beach-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/holden-beach-nc>
+- [Why Homes Sit Empty in Hoonah-Angoon Census Area, AK: 66.5% Are Seasonal](why-homes-sit-empty-hoonah-angoon-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hoonah-angoon-census-area-ak>
+- [Why Homes Sit Empty in Horry County, SC: 69.9% Are Seasonal](why-homes-sit-empty-horry-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/horry-county-sc>
+- [Why Homes Sit Empty in Horseshoe Bay, TX: 79.9% Are Seasonal](why-homes-sit-empty-horseshoe-bay-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/horseshoe-bay-tx>
+- [Why Homes Sit Empty in Houma, LA: 0.6% Are Seasonal](why-homes-sit-empty-houma-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/houma-la>
+- [Why Homes Sit Empty in Houston County, AL: 6.3% Are Seasonal](why-homes-sit-empty-houston-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/houston-county-al>
+- [Why Homes Sit Empty in Houston County, TN: 27.0% Are Seasonal](why-homes-sit-empty-houston-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/houston-county-tn>
+- [Why Homes Sit Empty in Howard County, AR: 15.9% Are Seasonal](why-homes-sit-empty-howard-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/howard-county-ar>
+- [Why Homes Sit Empty in Howard County, IA: 38.2% Are Seasonal](why-homes-sit-empty-howard-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/howard-county-ia>
+- [Why Homes Sit Empty in Hudson County, NJ: 9.6% Are Seasonal](why-homes-sit-empty-hudson-county-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hudson-county-nj>
+- [Why Homes Sit Empty in Huerfano County, CO: 82.2% Are Seasonal](why-homes-sit-empty-huerfano-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/huerfano-county-co>
+- [Why Homes Sit Empty in Hull, MA: 66.4% Are Seasonal](why-homes-sit-empty-hull-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hull-ma>
+- [Why Homes Sit Empty in Humboldt County, CA: 36.0% Are Seasonal](why-homes-sit-empty-humboldt-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/humboldt-county-ca>
+- [Why Homes Sit Empty in Humphreys County, MS: 3.8% Are Seasonal](why-homes-sit-empty-humphreys-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/humphreys-county-ms>
+- [Why Homes Sit Empty in Huntington County, IN: 5.7% Are Seasonal](why-homes-sit-empty-huntington-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/huntington-county-in>
+- [Why Homes Sit Empty in Huntington, WV: 3.7% Are Seasonal](why-homes-sit-empty-huntington-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/huntington-wv>
+- [Why Homes Sit Empty in Huntsville, AL: 4.6% Are Seasonal](why-homes-sit-empty-huntsville-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/huntsville-al>
+- [Why Homes Sit Empty in Huron County, OH: 9.3% Are Seasonal](why-homes-sit-empty-huron-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/huron-county-oh>
+- [Why Homes Sit Empty in Hutchinson, KS: 8.6% Are Seasonal](why-homes-sit-empty-hutchinson-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/hutchinson-ks>
+- [Why Homes Sit Empty in Iberville Parish, LA: 23.7% Are Seasonal](why-homes-sit-empty-iberville-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/iberville-parish-la>
+- [Why Homes Sit Empty in Independence County, AR: 14.9% Are Seasonal](why-homes-sit-empty-independence-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/independence-county-ar>
+- [Why Homes Sit Empty in Iosco County, MI: 88.3% Are Seasonal](why-homes-sit-empty-iosco-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/iosco-county-mi>
+- [Why Homes Sit Empty in Iowa City, IA: 5.7% Are Seasonal](why-homes-sit-empty-iowa-city-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/iowa-city-ia>
+- [Why Homes Sit Empty in Iowa County, WI: 36.3% Are Seasonal](why-homes-sit-empty-iowa-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/iowa-county-wi>
+- [Why Homes Sit Empty in Iron County, MI: 81.2% Are Seasonal](why-homes-sit-empty-iron-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/iron-county-mi>
+- [Why Homes Sit Empty in Irondequoit, NY: 12.3% Are Seasonal](why-homes-sit-empty-irondequoit-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/irondequoit-ny>
+- [Why Homes Sit Empty in Irwin County, GA: 45.4% Are Seasonal](why-homes-sit-empty-irwin-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/irwin-county-ga>
+- [Why Homes Sit Empty in Island County, WA: 63.5% Are Seasonal](why-homes-sit-empty-island-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/island-county-wa>
+- [Why Homes Sit Empty in Isle of Palms, SC: 43.1% Are Seasonal](why-homes-sit-empty-isle-of-palms-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/isle-of-palms-sc>
+- [Why Homes Sit Empty in Izard County, AR: 36.6% Are Seasonal](why-homes-sit-empty-izard-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/izard-county-ar>
+- [Why Homes Sit Empty in Jack County, TX: 31.9% Are Seasonal](why-homes-sit-empty-jack-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jack-county-tx>
+- [Why Homes Sit Empty in Jackson County, AR: 5.0% Are Seasonal](why-homes-sit-empty-jackson-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-county-ar>
+- [Why Homes Sit Empty in Jackson County, KS: 1.4% Are Seasonal](why-homes-sit-empty-jackson-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-county-ks>
+- [Why Homes Sit Empty in Jackson County, KY: 12.0% Are Seasonal](why-homes-sit-empty-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-county-ky>
+- [Why Homes Sit Empty in Jackson County, MO: 6.2% Are Seasonal](why-homes-sit-empty-jackson-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-county-mo>
+- [Why Homes Sit Empty in Jackson County, MS: 13.4% Are Seasonal](why-homes-sit-empty-jackson-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-county-ms>
+- [Why Homes Sit Empty in Jackson County, OH: 11.0% Are Seasonal](why-homes-sit-empty-jackson-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jackson-county-oh>
+- [Why Homes Sit Empty in Jacksonville, NC: 9.0% Are Seasonal](why-homes-sit-empty-jacksonville-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jacksonville-nc>
+- [Why Homes Sit Empty in Janesville, WI: 18.3% Are Seasonal](why-homes-sit-empty-janesville-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/janesville-wi>
+- [Why Homes Sit Empty in Jasper County, GA: 57.5% Are Seasonal](why-homes-sit-empty-jasper-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jasper-county-ga>
+- [Why Homes Sit Empty in Jasper County, IA: 11.3% Are Seasonal](why-homes-sit-empty-jasper-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jasper-county-ia>
+- [Why Homes Sit Empty in Jasper County, IN: 24.6% Are Seasonal](why-homes-sit-empty-jasper-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jasper-county-in>
+- [Why Homes Sit Empty in Jeff Davis County, GA: 7.8% Are Seasonal](why-homes-sit-empty-jeff-davis-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jeff-davis-county-ga>
+- [Why Homes Sit Empty in Jefferson County, AL: 3.5% Are Seasonal](why-homes-sit-empty-jefferson-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-al>
+- [Why Homes Sit Empty in Jefferson County, AR: 7.1% Are Seasonal](why-homes-sit-empty-jefferson-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-ar>
+- [Why Homes Sit Empty in Jefferson County, FL: 23.9% Are Seasonal](why-homes-sit-empty-jefferson-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-fl>
+- [Why Homes Sit Empty in Jefferson County, IA: 18.6% Are Seasonal](why-homes-sit-empty-jefferson-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-ia>
+- [Why Homes Sit Empty in Jefferson County, ID: 8.6% Are Seasonal](why-homes-sit-empty-jefferson-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-id>
+- [Why Homes Sit Empty in Jefferson County, IL: 10.0% Are Seasonal](why-homes-sit-empty-jefferson-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-il>
+- [Why Homes Sit Empty in Jefferson County, NY: 63.3% Are Seasonal](why-homes-sit-empty-jefferson-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-ny>
+- [Why Homes Sit Empty in Jefferson County, OH: 9.6% Are Seasonal](why-homes-sit-empty-jefferson-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-oh>
+- [Why Homes Sit Empty in Jefferson County, OR: 70.0% Are Seasonal](why-homes-sit-empty-jefferson-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-or>
+- [Why Homes Sit Empty in Jefferson County, TN: 45.4% Are Seasonal](why-homes-sit-empty-jefferson-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-county-tn>
+- [Why Homes Sit Empty in Jefferson Parish, LA: 11.7% Are Seasonal](why-homes-sit-empty-jefferson-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jefferson-parish-la>
+- [Why Homes Sit Empty in Jenkins County, GA: 25.9% Are Seasonal](why-homes-sit-empty-jenkins-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jenkins-county-ga>
+- [Why Homes Sit Empty in Jennings, MO: 0.0% Are Seasonal](why-homes-sit-empty-jennings-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jennings-mo>
+- [Why Homes Sit Empty in Jerome County, ID: 7.1% Are Seasonal](why-homes-sit-empty-jerome-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jerome-county-id>
+- [Why Homes Sit Empty in Jersey City, NJ: 7.9% Are Seasonal](why-homes-sit-empty-jersey-city-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jersey-city-nj>
+- [Why Homes Sit Empty in Jessamine County, KY: 7.2% Are Seasonal](why-homes-sit-empty-jessamine-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jessamine-county-ky>
+- [Why Homes Sit Empty in Jim Hogg County, TX: 45.0% Are Seasonal](why-homes-sit-empty-jim-hogg-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jim-hogg-county-tx>
+- [Why Homes Sit Empty in Johnson County, MO: 8.2% Are Seasonal](why-homes-sit-empty-johnson-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/johnson-county-mo>
+- [Why Homes Sit Empty in Johnson County, WY: 52.4% Are Seasonal](why-homes-sit-empty-johnson-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/johnson-county-wy>
+- [Why Homes Sit Empty in Johnston County, NC: 12.9% Are Seasonal](why-homes-sit-empty-johnston-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/johnston-county-nc>
+- [Why Homes Sit Empty in Johnstown, PA: 2.7% Are Seasonal](why-homes-sit-empty-johnstown-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/johnstown-pa>
+- [Why Homes Sit Empty in Jones County, GA: 10.9% Are Seasonal](why-homes-sit-empty-jones-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jones-county-ga>
+- [Why Homes Sit Empty in Jones County, IA: 16.4% Are Seasonal](why-homes-sit-empty-jones-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jones-county-ia>
+- [Why Homes Sit Empty in Jones County, TX: 7.2% Are Seasonal](why-homes-sit-empty-jones-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/jones-county-tx>
+- [Why Homes Sit Empty in Juneau City and Borough, AK: 37.4% Are Seasonal](why-homes-sit-empty-juneau-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/juneau-city-and-borough-ak>
+- [Why Homes Sit Empty in Juneau County, WI: 78.4% Are Seasonal](why-homes-sit-empty-juneau-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/juneau-county-wi>
+- [Why Homes Sit Empty in Kalkaska County, MI: 93.6% Are Seasonal](why-homes-sit-empty-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kalkaska-county-mi>
+- [Why Homes Sit Empty in Kankakee, IL: 2.5% Are Seasonal](why-homes-sit-empty-kankakee-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kankakee-il>
+- [Why Homes Sit Empty in Kannapolis, NC: 13.0% Are Seasonal](why-homes-sit-empty-kannapolis-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kannapolis-nc>
+- [Why Homes Sit Empty in Kauai County, HI: 58.4% Are Seasonal](why-homes-sit-empty-kauai-county-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kauai-county-hi>
+- [Why Homes Sit Empty in Keene, NH: 14.9% Are Seasonal](why-homes-sit-empty-keene-nh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/keene-nh>
+- [Why Homes Sit Empty in Kendall County, TX: 41.2% Are Seasonal](why-homes-sit-empty-kendall-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kendall-county-tx>
+- [Why Homes Sit Empty in Kendall, FL: 10.8% Are Seasonal](why-homes-sit-empty-kendall-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kendall-fl>
+- [Why Homes Sit Empty in Kennewick, WA: 2.6% Are Seasonal](why-homes-sit-empty-kennewick-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kennewick-wa>
+- [Why Homes Sit Empty in Kewaunee County, WI: 56.5% Are Seasonal](why-homes-sit-empty-kewaunee-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kewaunee-county-wi>
+- [Why Homes Sit Empty in Kihei, HI: 63.3% Are Seasonal](why-homes-sit-empty-kihei-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kihei-hi>
+- [Why Homes Sit Empty in Killeen, TX: 4.3% Are Seasonal](why-homes-sit-empty-killeen-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/killeen-tx>
+- [Why Homes Sit Empty in Killington Village, VT: 94.2% Are Seasonal](why-homes-sit-empty-killington-village-vt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/killington-village-vt>
+- [Why Homes Sit Empty in King County, WA: 14.5% Are Seasonal](why-homes-sit-empty-king-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/king-county-wa>
+- [Why Homes Sit Empty in King George County, VA: 18.3% Are Seasonal](why-homes-sit-empty-king-george-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/king-george-county-va>
+- [Why Homes Sit Empty in Kings County, CA: 6.3% Are Seasonal](why-homes-sit-empty-kings-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kings-county-ca>
+- [Why Homes Sit Empty in Kingsland, TX: 61.1% Are Seasonal](why-homes-sit-empty-kingsland-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kingsland-tx>
+- [Why Homes Sit Empty in Kingston, NY: 19.7% Are Seasonal](why-homes-sit-empty-kingston-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kingston-ny>
+- [Why Homes Sit Empty in Kiowa County, OK: 13.9% Are Seasonal](why-homes-sit-empty-kiowa-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kiowa-county-ok>
+- [Why Homes Sit Empty in Kit Carson County, CO: 6.4% Are Seasonal](why-homes-sit-empty-kit-carson-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kit-carson-county-co>
+- [Why Homes Sit Empty in Kittitas County, WA: 70.0% Are Seasonal](why-homes-sit-empty-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kittitas-county-wa>
+- [Why Homes Sit Empty in Klickitat County, WA: 45.4% Are Seasonal](why-homes-sit-empty-klickitat-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/klickitat-county-wa>
+- [Why Homes Sit Empty in Knox County, NE: 59.7% Are Seasonal](why-homes-sit-empty-knox-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/knox-county-ne>
+- [Why Homes Sit Empty in Kodiak Island Borough, AK: 64.6% Are Seasonal](why-homes-sit-empty-kodiak-island-borough-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kodiak-island-borough-ak>
+- [Why Homes Sit Empty in Kootenai County, ID: 66.1% Are Seasonal](why-homes-sit-empty-kootenai-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kootenai-county-id>
+- [Why Homes Sit Empty in Kure Beach, NC: 79.0% Are Seasonal](why-homes-sit-empty-kure-beach-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/kure-beach-nc>
+- [Why Homes Sit Empty in La Crosse County, WI: 25.7% Are Seasonal](why-homes-sit-empty-la-crosse-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/la-crosse-county-wi>
+- [Why Homes Sit Empty in La Plata County, CO: 58.9% Are Seasonal](why-homes-sit-empty-la-plata-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/la-plata-county-co>
+- [Why Homes Sit Empty in La Porte, IN: 16.1% Are Seasonal](why-homes-sit-empty-la-porte-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/la-porte-in>
+- [Why Homes Sit Empty in La Salle County, TX: 23.4% Are Seasonal](why-homes-sit-empty-la-salle-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/la-salle-county-tx>
+- [Why Homes Sit Empty in Lafayette County, FL: 70.3% Are Seasonal](why-homes-sit-empty-lafayette-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lafayette-county-fl>
+- [Why Homes Sit Empty in Lafayette County, MO: 4.8% Are Seasonal](why-homes-sit-empty-lafayette-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lafayette-county-mo>
+- [Why Homes Sit Empty in LaGrange, GA: 3.6% Are Seasonal](why-homes-sit-empty-lagrange-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lagrange-ga>
+- [Why Homes Sit Empty in Lake Arrowhead, CA: 89.8% Are Seasonal](why-homes-sit-empty-lake-arrowhead-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lake-arrowhead-ca>
+- [Why Homes Sit Empty in Lake County, CA: 54.5% Are Seasonal](why-homes-sit-empty-lake-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lake-county-ca>
+- [Why Homes Sit Empty in Lake County, CO: 86.4% Are Seasonal](why-homes-sit-empty-lake-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lake-county-co>
+- [Why Homes Sit Empty in Lake County, OR: 60.5% Are Seasonal](why-homes-sit-empty-lake-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lake-county-or>
+- [Why Homes Sit Empty in Lake Lure, NC: 58.2% Are Seasonal](why-homes-sit-empty-lake-lure-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lake-lure-nc>
+- [Why Homes Sit Empty in Lamb County, TX: 4.4% Are Seasonal](why-homes-sit-empty-lamb-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lamb-county-tx>
+- [Why Homes Sit Empty in Lander County, NV: 38.4% Are Seasonal](why-homes-sit-empty-lander-county-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lander-county-nv>
+- [Why Homes Sit Empty in Lane County, OR: 29.2% Are Seasonal](why-homes-sit-empty-lane-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lane-county-or>
+- [Why Homes Sit Empty in Laplace, LA: 9.2% Are Seasonal](why-homes-sit-empty-laplace-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/laplace-la>
+- [Why Homes Sit Empty in LaPorte County, IN: 40.4% Are Seasonal](why-homes-sit-empty-laporte-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/laporte-county-in>
+- [Why Homes Sit Empty in Largo, FL: 53.9% Are Seasonal](why-homes-sit-empty-largo-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/largo-fl>
+- [Why Homes Sit Empty in Las Animas County, CO: 50.8% Are Seasonal](why-homes-sit-empty-las-animas-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/las-animas-county-co>
+- [Why Homes Sit Empty in Las Cruces, NM: 20.0% Are Seasonal](why-homes-sit-empty-las-cruces-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/las-cruces-nm>
+- [Why Homes Sit Empty in Lauderdale County, AL: 23.7% Are Seasonal](why-homes-sit-empty-lauderdale-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lauderdale-county-al>
+- [Why Homes Sit Empty in Lauderdale County, TN: 18.6% Are Seasonal](why-homes-sit-empty-lauderdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lauderdale-county-tn>
+- [Why Homes Sit Empty in Lauderhill, FL: 33.1% Are Seasonal](why-homes-sit-empty-lauderhill-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lauderhill-fl>
+- [Why Homes Sit Empty in Laurel, MS: 5.7% Are Seasonal](why-homes-sit-empty-laurel-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/laurel-ms>
+- [Why Homes Sit Empty in Laurens County, SC: 29.2% Are Seasonal](why-homes-sit-empty-laurens-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/laurens-county-sc>
+- [Why Homes Sit Empty in Lawrence County, IN: 14.2% Are Seasonal](why-homes-sit-empty-lawrence-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lawrence-county-in>
+- [Why Homes Sit Empty in Lawrence County, KY: 17.0% Are Seasonal](why-homes-sit-empty-lawrence-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lawrence-county-ky>
+- [Why Homes Sit Empty in Lawrence County, TN: 12.4% Are Seasonal](why-homes-sit-empty-lawrence-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lawrence-county-tn>
+- [Why Homes Sit Empty in Leake County, MS: 9.7% Are Seasonal](why-homes-sit-empty-leake-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/leake-county-ms>
+- [Why Homes Sit Empty in Lee County, GA: 22.9% Are Seasonal](why-homes-sit-empty-lee-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lee-county-ga>
+- [Why Homes Sit Empty in Lemhi County, ID: 65.6% Are Seasonal](why-homes-sit-empty-lemhi-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lemhi-county-id>
+- [Why Homes Sit Empty in Lenoir County, NC: 10.5% Are Seasonal](why-homes-sit-empty-lenoir-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lenoir-county-nc>
+- [Why Homes Sit Empty in Lewis County, MO: 14.9% Are Seasonal](why-homes-sit-empty-lewis-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lewis-county-mo>
+- [Why Homes Sit Empty in Lewis County, WA: 60.8% Are Seasonal](why-homes-sit-empty-lewis-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lewis-county-wa>
+- [Why Homes Sit Empty in Lexington County, SC: 19.0% Are Seasonal](why-homes-sit-empty-lexington-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lexington-county-sc>
+- [Why Homes Sit Empty in Lexington, NC: 0.4% Are Seasonal](why-homes-sit-empty-lexington-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lexington-nc>
+- [Why Homes Sit Empty in Limestone County, AL: 18.7% Are Seasonal](why-homes-sit-empty-limestone-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/limestone-county-al>
+- [Why Homes Sit Empty in Limestone County, TX: 35.0% Are Seasonal](why-homes-sit-empty-limestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/limestone-county-tx>
+- [Why Homes Sit Empty in Lincoln City, OR: 87.9% Are Seasonal](why-homes-sit-empty-lincoln-city-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lincoln-city-or>
+- [Why Homes Sit Empty in Lincoln County, MN: 39.2% Are Seasonal](why-homes-sit-empty-lincoln-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lincoln-county-mn>
+- [Why Homes Sit Empty in Lincoln County, NV: 46.4% Are Seasonal](why-homes-sit-empty-lincoln-county-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lincoln-county-nv>
+- [Why Homes Sit Empty in Lincoln County, WI: 86.1% Are Seasonal](why-homes-sit-empty-lincoln-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lincoln-county-wi>
+- [Why Homes Sit Empty in Lincoln Parish, LA: 3.5% Are Seasonal](why-homes-sit-empty-lincoln-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lincoln-parish-la>
+- [Why Homes Sit Empty in Linn County, KS: 35.9% Are Seasonal](why-homes-sit-empty-linn-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/linn-county-ks>
+- [Why Homes Sit Empty in Linn County, MO: 3.8% Are Seasonal](why-homes-sit-empty-linn-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/linn-county-mo>
+- [Why Homes Sit Empty in Little River, SC: 81.7% Are Seasonal](why-homes-sit-empty-little-river-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/little-river-sc>
+- [Why Homes Sit Empty in Livingston County, MI: 32.8% Are Seasonal](why-homes-sit-empty-livingston-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/livingston-county-mi>
+- [Why Homes Sit Empty in Livingston County, MO: 1.4% Are Seasonal](why-homes-sit-empty-livingston-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/livingston-county-mo>
+- [Why Homes Sit Empty in Llano County, TX: 77.3% Are Seasonal](why-homes-sit-empty-llano-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/llano-county-tx>
+- [Why Homes Sit Empty in Lockport, NY: 4.5% Are Seasonal](why-homes-sit-empty-lockport-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lockport-ny>
+- [Why Homes Sit Empty in Logan County, WV: 0.6% Are Seasonal](why-homes-sit-empty-logan-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/logan-county-wv>
+- [Why Homes Sit Empty in Lombard, IL: 5.6% Are Seasonal](why-homes-sit-empty-lombard-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lombard-il>
+- [Why Homes Sit Empty in Long Beach, CA: 12.2% Are Seasonal](why-homes-sit-empty-long-beach-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/long-beach-ca>
+- [Why Homes Sit Empty in Long Branch, NJ: 58.0% Are Seasonal](why-homes-sit-empty-long-branch-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/long-branch-nj>
+- [Why Homes Sit Empty in Long Neck, DE: 89.7% Are Seasonal](why-homes-sit-empty-long-neck-de.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/long-neck-de>
+- [Why Homes Sit Empty in Longview, TX: 5.5% Are Seasonal](why-homes-sit-empty-longview-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/longview-tx>
+- [Why Homes Sit Empty in Los Angeles, CA: 11.5% Are Seasonal](why-homes-sit-empty-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/los-angeles-ca>
+- [Why Homes Sit Empty in Loudoun County, VA: 11.2% Are Seasonal](why-homes-sit-empty-loudoun-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/loudoun-county-va>
+- [Why Homes Sit Empty in Love County, OK: 23.8% Are Seasonal](why-homes-sit-empty-love-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/love-county-ok>
+- [Why Homes Sit Empty in Lowell, MA: 8.4% Are Seasonal](why-homes-sit-empty-lowell-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lowell-ma>
+- [Why Homes Sit Empty in Lower Connecticut River Valley Planning Region, CT](why-homes-sit-empty-lower-connecticut-river-valley-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lower-connecticut-river-valley-planning-region-ct>
+- [Why Homes Sit Empty in Lumpkin County, GA: 47.8% Are Seasonal](why-homes-sit-empty-lumpkin-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lumpkin-county-ga>
+- [Why Homes Sit Empty in Luna County, NM: 8.5% Are Seasonal](why-homes-sit-empty-luna-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/luna-county-nm>
+- [Why Homes Sit Empty in Luzerne County, PA: 21.0% Are Seasonal](why-homes-sit-empty-luzerne-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/luzerne-county-pa>
+- [Why Homes Sit Empty in Lycoming County, PA: 39.8% Are Seasonal](why-homes-sit-empty-lycoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/lycoming-county-pa>
+- [Why Homes Sit Empty in Macon County, IL: 2.6% Are Seasonal](why-homes-sit-empty-macon-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/macon-county-il>
+- [Why Homes Sit Empty in Madera County, CA: 38.0% Are Seasonal](why-homes-sit-empty-madera-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/madera-county-ca>
+- [Why Homes Sit Empty in Madison County, AR: 14.4% Are Seasonal](why-homes-sit-empty-madison-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/madison-county-ar>
+- [Why Homes Sit Empty in Madison County, OH: 10.8% Are Seasonal](why-homes-sit-empty-madison-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/madison-county-oh>
+- [Why Homes Sit Empty in Madison County, VA: 32.7% Are Seasonal](why-homes-sit-empty-madison-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/madison-county-va>
+- [Why Homes Sit Empty in Madison Heights, MI: 0.0% Are Seasonal](why-homes-sit-empty-madison-heights-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/madison-heights-mi>
+- [Why Homes Sit Empty in Mahnomen County, MN: 67.7% Are Seasonal](why-homes-sit-empty-mahnomen-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mahnomen-county-mn>
+- [Why Homes Sit Empty in Manchester, NH: 7.0% Are Seasonal](why-homes-sit-empty-manchester-nh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/manchester-nh>
+- [Why Homes Sit Empty in Mankato, MN: 11.6% Are Seasonal](why-homes-sit-empty-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mankato-mn>
+- [Why Homes Sit Empty in Maricopa, AZ: 70.4% Are Seasonal](why-homes-sit-empty-maricopa-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/maricopa-az>
+- [Why Homes Sit Empty in Maricopa County, AZ: 38.2% Are Seasonal](why-homes-sit-empty-maricopa-county-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/maricopa-county-az>
+- [Why Homes Sit Empty in Marin County, CA: 38.7% Are Seasonal](why-homes-sit-empty-marin-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marin-county-ca>
+- [Why Homes Sit Empty in Marinette County, WI: 88.0% Are Seasonal](why-homes-sit-empty-marinette-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marinette-county-wi>
+- [Why Homes Sit Empty in Marion County, AR: 47.1% Are Seasonal](why-homes-sit-empty-marion-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-county-ar>
+- [Why Homes Sit Empty in Marion County, IA: 4.8% Are Seasonal](why-homes-sit-empty-marion-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-county-ia>
+- [Why Homes Sit Empty in Marion County, IL: 14.9% Are Seasonal](why-homes-sit-empty-marion-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-county-il>
+- [Why Homes Sit Empty in Marion County, MO: 7.5% Are Seasonal](why-homes-sit-empty-marion-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-county-mo>
+- [Why Homes Sit Empty in Marion County, OH: 0.0% Are Seasonal](why-homes-sit-empty-marion-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-county-oh>
+- [Why Homes Sit Empty in Marion County, WV: 13.2% Are Seasonal](why-homes-sit-empty-marion-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-county-wv>
+- [Why Homes Sit Empty in Marion, IN: 2.5% Are Seasonal](why-homes-sit-empty-marion-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-in>
+- [Why Homes Sit Empty in Marion, OH: 0.0% Are Seasonal](why-homes-sit-empty-marion-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marion-oh>
+- [Why Homes Sit Empty in Marlboro County, SC: 6.4% Are Seasonal](why-homes-sit-empty-marlboro-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marlboro-county-sc>
+- [Why Homes Sit Empty in Marshall County, IL: 35.9% Are Seasonal](why-homes-sit-empty-marshall-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-county-il>
+- [Why Homes Sit Empty in Marshall County, KS: 11.0% Are Seasonal](why-homes-sit-empty-marshall-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-county-ks>
+- [Why Homes Sit Empty in Marshall County, KY: 41.7% Are Seasonal](why-homes-sit-empty-marshall-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-county-ky>
+- [Why Homes Sit Empty in Marshall County, MN: 37.1% Are Seasonal](why-homes-sit-empty-marshall-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-county-mn>
+- [Why Homes Sit Empty in Marshall County, SD: 54.8% Are Seasonal](why-homes-sit-empty-marshall-county-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-county-sd>
+- [Why Homes Sit Empty in Marshall County, TN: 0.0% Are Seasonal](why-homes-sit-empty-marshall-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-county-tn>
+- [Why Homes Sit Empty in Marshall, TX: 0.0% Are Seasonal](why-homes-sit-empty-marshall-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/marshall-tx>
+- [Why Homes Sit Empty in Martin County, KY: 10.3% Are Seasonal](why-homes-sit-empty-martin-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/martin-county-ky>
+- [Why Homes Sit Empty in Martinsville, VA: 10.7% Are Seasonal](why-homes-sit-empty-martinsville-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/martinsville-va>
+- [Why Homes Sit Empty in Mason City, IA: 7.5% Are Seasonal](why-homes-sit-empty-mason-city-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mason-city-ia>
+- [Why Homes Sit Empty in Mason County, TX: 49.9% Are Seasonal](why-homes-sit-empty-mason-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mason-county-tx>
+- [Why Homes Sit Empty in Mason County, WA: 77.3% Are Seasonal](why-homes-sit-empty-mason-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mason-county-wa>
+- [Why Homes Sit Empty in Mason County, WV: 18.3% Are Seasonal](why-homes-sit-empty-mason-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mason-county-wv>
+- [Why Homes Sit Empty in Massanutten, VA: 100.0% Are Seasonal](why-homes-sit-empty-massanutten-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/massanutten-va>
+- [Why Homes Sit Empty in Masthope, PA: 100.0% Are Seasonal](why-homes-sit-empty-masthope-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/masthope-pa>
+- [Why Homes Sit Empty in Mayes County, OK: 35.9% Are Seasonal](why-homes-sit-empty-mayes-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mayes-county-ok>
+- [Why Homes Sit Empty in McComb, MS: 6.2% Are Seasonal](why-homes-sit-empty-mccomb-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mccomb-ms>
+- [Why Homes Sit Empty in McCurtain County, OK: 31.0% Are Seasonal](why-homes-sit-empty-mccurtain-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mccurtain-county-ok>
+- [Why Homes Sit Empty in McDuffie County, GA: 53.3% Are Seasonal](why-homes-sit-empty-mcduffie-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mcduffie-county-ga>
+- [Why Homes Sit Empty in McHenry County, ND: 29.0% Are Seasonal](why-homes-sit-empty-mchenry-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mchenry-county-nd>
+- [Why Homes Sit Empty in McIntosh County, OK: 70.5% Are Seasonal](why-homes-sit-empty-mcintosh-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mcintosh-county-ok>
+- [Why Homes Sit Empty in McKean County, PA: 54.3% Are Seasonal](why-homes-sit-empty-mckean-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mckean-county-pa>
+- [Why Homes Sit Empty in McKenzie County, ND: 27.8% Are Seasonal](why-homes-sit-empty-mckenzie-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mckenzie-county-nd>
+- [Why Homes Sit Empty in McKinney, TX: 1.8% Are Seasonal](why-homes-sit-empty-mckinney-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mckinney-tx>
+- [Why Homes Sit Empty in McLennan County, TX: 10.4% Are Seasonal](why-homes-sit-empty-mclennan-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mclennan-county-tx>
+- [Why Homes Sit Empty in McLeod County, MN: 8.3% Are Seasonal](why-homes-sit-empty-mcleod-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mcleod-county-mn>
+- [Why Homes Sit Empty in Meagher County, MT: 88.5% Are Seasonal](why-homes-sit-empty-meagher-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/meagher-county-mt>
+- [Why Homes Sit Empty in Mecklenburg County, NC: 8.0% Are Seasonal](why-homes-sit-empty-mecklenburg-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mecklenburg-county-nc>
+- [Why Homes Sit Empty in Mecklenburg County, VA: 68.5% Are Seasonal](why-homes-sit-empty-mecklenburg-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mecklenburg-county-va>
+- [Why Homes Sit Empty in Mecosta County, MI: 74.5% Are Seasonal](why-homes-sit-empty-mecosta-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mecosta-county-mi>
+- [Why Homes Sit Empty in Meigs County, TN: 43.9% Are Seasonal](why-homes-sit-empty-meigs-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/meigs-county-tn>
+- [Why Homes Sit Empty in Melbourne, FL: 36.6% Are Seasonal](why-homes-sit-empty-melbourne-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/melbourne-fl>
+- [Why Homes Sit Empty in Menifee County, KY: 53.5% Are Seasonal](why-homes-sit-empty-menifee-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/menifee-county-ky>
+- [Why Homes Sit Empty in Mercer County, IL: 16.5% Are Seasonal](why-homes-sit-empty-mercer-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mercer-county-il>
+- [Why Homes Sit Empty in Mercer County, MO: 36.7% Are Seasonal](why-homes-sit-empty-mercer-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mercer-county-mo>
+- [Why Homes Sit Empty in Mercer County, NJ: 14.7% Are Seasonal](why-homes-sit-empty-mercer-county-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mercer-county-nj>
+- [Why Homes Sit Empty in Mercer County, PA: 17.5% Are Seasonal](why-homes-sit-empty-mercer-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mercer-county-pa>
+- [Why Homes Sit Empty in Meriden, CT: 6.2% Are Seasonal](why-homes-sit-empty-meriden-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/meriden-ct>
+- [Why Homes Sit Empty in Meridian, MS: 1.9% Are Seasonal](why-homes-sit-empty-meridian-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/meridian-ms>
+- [Why Homes Sit Empty in Meriwether County, GA: 6.5% Are Seasonal](why-homes-sit-empty-meriwether-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/meriwether-county-ga>
+- [Why Homes Sit Empty in Metairie, LA: 10.0% Are Seasonal](why-homes-sit-empty-metairie-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/metairie-la>
+- [Why Homes Sit Empty in Miami Beach, FL: 61.8% Are Seasonal](why-homes-sit-empty-miami-beach-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/miami-beach-fl>
+- [Why Homes Sit Empty in Miami-Dade County, FL: 42.2% Are Seasonal](why-homes-sit-empty-miami-dade-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/miami-dade-county-fl>
+- [Why Homes Sit Empty in Miami, FL: 32.7% Are Seasonal](why-homes-sit-empty-miami-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/miami-fl>
+- [Why Homes Sit Empty in Miami Gardens, FL: 24.0% Are Seasonal](why-homes-sit-empty-miami-gardens-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/miami-gardens-fl>
+- [Why Homes Sit Empty in Michigan City, IN: 34.6% Are Seasonal](why-homes-sit-empty-michigan-city-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/michigan-city-in>
+- [Why Homes Sit Empty in Midland County, MI: 50.9% Are Seasonal](why-homes-sit-empty-midland-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/midland-county-mi>
+- [Why Homes Sit Empty in Midwest City, OK: 5.2% Are Seasonal](why-homes-sit-empty-midwest-city-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/midwest-city-ok>
+- [Why Homes Sit Empty in Milam County, TX: 27.3% Are Seasonal](why-homes-sit-empty-milam-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/milam-county-tx>
+- [Why Homes Sit Empty in Miller County, AR: 7.7% Are Seasonal](why-homes-sit-empty-miller-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/miller-county-ar>
+- [Why Homes Sit Empty in Mineral County, WV: 20.6% Are Seasonal](why-homes-sit-empty-mineral-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mineral-county-wv>
+- [Why Homes Sit Empty in Mingo County, WV: 9.7% Are Seasonal](why-homes-sit-empty-mingo-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mingo-county-wv>
+- [Why Homes Sit Empty in Minnetonka, MN: 27.0% Are Seasonal](why-homes-sit-empty-minnetonka-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/minnetonka-mn>
+- [Why Homes Sit Empty in Mishawaka, IN: 7.5% Are Seasonal](why-homes-sit-empty-mishawaka-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mishawaka-in>
+- [Why Homes Sit Empty in Missoula County, MT: 38.7% Are Seasonal](why-homes-sit-empty-missoula-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/missoula-county-mt>
+- [Why Homes Sit Empty in Missouri City, TX: 5.7% Are Seasonal](why-homes-sit-empty-missouri-city-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/missouri-city-tx>
+- [Why Homes Sit Empty in Mitchell County, GA: 11.4% Are Seasonal](why-homes-sit-empty-mitchell-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mitchell-county-ga>
+- [Why Homes Sit Empty in Mobile, AL: 6.8% Are Seasonal](why-homes-sit-empty-mobile-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mobile-al>
+- [Why Homes Sit Empty in Mohave County, AZ: 70.1% Are Seasonal](why-homes-sit-empty-mohave-county-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mohave-county-az>
+- [Why Homes Sit Empty in Moline, IL: 2.4% Are Seasonal](why-homes-sit-empty-moline-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/moline-il>
+- [Why Homes Sit Empty in Monmouth County, NJ: 51.8% Are Seasonal](why-homes-sit-empty-monmouth-county-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/monmouth-county-nj>
+- [Why Homes Sit Empty in Mono County, CA: 84.5% Are Seasonal](why-homes-sit-empty-mono-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mono-county-ca>
+- [Why Homes Sit Empty in Monroe County, AL: 29.8% Are Seasonal](why-homes-sit-empty-monroe-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/monroe-county-al>
+- [Why Homes Sit Empty in Monroe County, NY: 7.3% Are Seasonal](why-homes-sit-empty-monroe-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/monroe-county-ny>
+- [Why Homes Sit Empty in Montezuma County, CO: 38.8% Are Seasonal](why-homes-sit-empty-montezuma-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montezuma-county-co>
+- [Why Homes Sit Empty in Montgomery, AL: 2.2% Are Seasonal](why-homes-sit-empty-montgomery-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montgomery-al>
+- [Why Homes Sit Empty in Montgomery County, PA: 5.6% Are Seasonal](why-homes-sit-empty-montgomery-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montgomery-county-pa>
+- [Why Homes Sit Empty in Montgomery County, TN: 3.0% Are Seasonal](why-homes-sit-empty-montgomery-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montgomery-county-tn>
+- [Why Homes Sit Empty in Montgomery County, TX: 14.5% Are Seasonal](why-homes-sit-empty-montgomery-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montgomery-county-tx>
+- [Why Homes Sit Empty in Montmorency County, MI: 87.8% Are Seasonal](why-homes-sit-empty-montmorency-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/montmorency-county-mi>
+- [Why Homes Sit Empty in Moore County, NC: 32.9% Are Seasonal](why-homes-sit-empty-moore-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/moore-county-nc>
+- [Why Homes Sit Empty in Moore, OK: 8.4% Are Seasonal](why-homes-sit-empty-moore-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/moore-ok>
+- [Why Homes Sit Empty in Mooresville, NC: 22.0% Are Seasonal](why-homes-sit-empty-mooresville-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mooresville-nc>
+- [Why Homes Sit Empty in Morgan County, CO: 31.6% Are Seasonal](why-homes-sit-empty-morgan-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/morgan-county-co>
+- [Why Homes Sit Empty in Morgan County, IL: 4.5% Are Seasonal](why-homes-sit-empty-morgan-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/morgan-county-il>
+- [Why Homes Sit Empty in Morris County, TX: 6.9% Are Seasonal](why-homes-sit-empty-morris-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/morris-county-tx>
+- [Why Homes Sit Empty in Morrisville, NC: 3.2% Are Seasonal](why-homes-sit-empty-morrisville-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/morrisville-nc>
+- [Why Homes Sit Empty in Mount Pleasant, SC: 24.9% Are Seasonal](why-homes-sit-empty-mount-pleasant-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mount-pleasant-sc>
+- [Why Homes Sit Empty in Mountrail County, ND: 34.9% Are Seasonal](why-homes-sit-empty-mountrail-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/mountrail-county-nd>
+- [Why Homes Sit Empty in Muhlenberg County, KY: 10.8% Are Seasonal](why-homes-sit-empty-muhlenberg-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/muhlenberg-county-ky>
+- [Why Homes Sit Empty in Muncie, IN: 3.1% Are Seasonal](why-homes-sit-empty-muncie-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/muncie-in>
+- [Why Homes Sit Empty in Munds Park, AZ: 96.6% Are Seasonal](why-homes-sit-empty-munds-park-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/munds-park-az>
+- [Why Homes Sit Empty in Murray, UT: 14.6% Are Seasonal](why-homes-sit-empty-murray-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/murray-ut>
+- [Why Homes Sit Empty in Muskegon County, MI: 29.6% Are Seasonal](why-homes-sit-empty-muskegon-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/muskegon-county-mi>
+- [Why Homes Sit Empty in Musselshell County, MT: 18.8% Are Seasonal](why-homes-sit-empty-musselshell-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/musselshell-county-mt>
+- [Why Homes Sit Empty in Myrtle Beach, SC: 62.1% Are Seasonal](why-homes-sit-empty-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/myrtle-beach-sc>
+- [Why Homes Sit Empty in Nampa, ID: 11.4% Are Seasonal](why-homes-sit-empty-nampa-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/nampa-id>
+- [Why Homes Sit Empty in Naperville, IL: 16.8% Are Seasonal](why-homes-sit-empty-naperville-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/naperville-il>
+- [Why Homes Sit Empty in Nash County, NC: 17.9% Are Seasonal](why-homes-sit-empty-nash-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/nash-county-nc>
+- [Why Homes Sit Empty in Nashville-Davidson, TN: 11.9% Are Seasonal](why-homes-sit-empty-nashville-davidson-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/nashville-davidson-tn>
+- [Why Homes Sit Empty in Natchitoches, LA: 7.6% Are Seasonal](why-homes-sit-empty-natchitoches-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/natchitoches-la>
+- [Why Homes Sit Empty in Natchitoches Parish, LA: 14.9% Are Seasonal](why-homes-sit-empty-natchitoches-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/natchitoches-parish-la>
+- [Why Homes Sit Empty in Naugatuck Valley Planning Region, CT](why-homes-sit-empty-naugatuck-valley-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/naugatuck-valley-planning-region-ct>
+- [Why Homes Sit Empty in Neosho County, KS: 37.4% Are Seasonal](why-homes-sit-empty-neosho-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/neosho-county-ks>
+- [Why Homes Sit Empty in Neshoba County, MS: 19.0% Are Seasonal](why-homes-sit-empty-neshoba-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/neshoba-county-ms>
+- [Why Homes Sit Empty in New Bedford, MA: 5.2% Are Seasonal](why-homes-sit-empty-new-bedford-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-bedford-ma>
+- [Why Homes Sit Empty in New Bern, NC: 10.4% Are Seasonal](why-homes-sit-empty-new-bern-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-bern-nc>
+- [Why Homes Sit Empty in New Castle County, DE: 4.2% Are Seasonal](why-homes-sit-empty-new-castle-county-de.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-castle-county-de>
+- [Why Homes Sit Empty in New Castle, IN: 0.0% Are Seasonal](why-homes-sit-empty-new-castle-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-castle-in>
+- [Why Homes Sit Empty in New Kent County, VA: 7.3% Are Seasonal](why-homes-sit-empty-new-kent-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-kent-county-va>
+- [Why Homes Sit Empty in New Seabury, MA: 95.6% Are Seasonal](why-homes-sit-empty-new-seabury-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-seabury-ma>
+- [Why Homes Sit Empty in New York County, NY: 33.5% Are Seasonal](why-homes-sit-empty-new-york-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/new-york-county-ny>
+- [Why Homes Sit Empty in Newark, NJ: 1.5% Are Seasonal](why-homes-sit-empty-newark-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/newark-nj>
+- [Why Homes Sit Empty in Newberry County, SC: 28.7% Are Seasonal](why-homes-sit-empty-newberry-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/newberry-county-sc>
+- [Why Homes Sit Empty in Newton County, GA: 9.8% Are Seasonal](why-homes-sit-empty-newton-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/newton-county-ga>
+- [Why Homes Sit Empty in Newton County, MS: 5.9% Are Seasonal](why-homes-sit-empty-newton-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/newton-county-ms>
+- [Why Homes Sit Empty in Newton, MA: 19.0% Are Seasonal](why-homes-sit-empty-newton-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/newton-ma>
+- [Why Homes Sit Empty in Nicholas County, WV: 41.7% Are Seasonal](why-homes-sit-empty-nicholas-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/nicholas-county-wv>
+- [Why Homes Sit Empty in Noble County, OK: 19.1% Are Seasonal](why-homes-sit-empty-noble-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/noble-county-ok>
+- [Why Homes Sit Empty in Nobles County, MN: 10.8% Are Seasonal](why-homes-sit-empty-nobles-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/nobles-county-mn>
+- [Why Homes Sit Empty in Noblesville, IN: 14.2% Are Seasonal](why-homes-sit-empty-noblesville-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/noblesville-in>
+- [Why Homes Sit Empty in Norfolk city, VA: 5.9% Are Seasonal](why-homes-sit-empty-norfolk-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/norfolk-city-va>
+- [Why Homes Sit Empty in Norfolk, VA: 5.9% Are Seasonal](why-homes-sit-empty-norfolk-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/norfolk-va>
+- [Why Homes Sit Empty in Normal, IL: 0.0% Are Seasonal](why-homes-sit-empty-normal-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/normal-il>
+- [Why Homes Sit Empty in North Adams, MA: 10.6% Are Seasonal](why-homes-sit-empty-north-adams-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-adams-ma>
+- [Why Homes Sit Empty in North Beach Haven, NJ: 98.7% Are Seasonal](why-homes-sit-empty-north-beach-haven-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-beach-haven-nj>
+- [Why Homes Sit Empty in North Bethesda, MD: 28.6% Are Seasonal](why-homes-sit-empty-north-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-bethesda-md>
+- [Why Homes Sit Empty in North Charleston, SC: 6.4% Are Seasonal](why-homes-sit-empty-north-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-charleston-sc>
+- [Why Homes Sit Empty in North Decatur, GA: 3.5% Are Seasonal](why-homes-sit-empty-north-decatur-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-decatur-ga>
+- [Why Homes Sit Empty in North Falmouth, MA: 77.9% Are Seasonal](why-homes-sit-empty-north-falmouth-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-falmouth-ma>
+- [Why Homes Sit Empty in North Little Rock, AR: 3.0% Are Seasonal](why-homes-sit-empty-north-little-rock-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-little-rock-ar>
+- [Why Homes Sit Empty in North Myrtle Beach, SC: 75.7% Are Seasonal](why-homes-sit-empty-north-myrtle-beach-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-myrtle-beach-sc>
+- [Why Homes Sit Empty in North Richland Hills, TX: 9.9% Are Seasonal](why-homes-sit-empty-north-richland-hills-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-richland-hills-tx>
+- [Why Homes Sit Empty in North Shore, VA: 99.3% Are Seasonal](why-homes-sit-empty-north-shore-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/north-shore-va>
+- [Why Homes Sit Empty in Northampton County, NC: 38.9% Are Seasonal](why-homes-sit-empty-northampton-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/northampton-county-nc>
+- [Why Homes Sit Empty in Northbrook, IL: 10.0% Are Seasonal](why-homes-sit-empty-northbrook-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/northbrook-il>
+- [Why Homes Sit Empty in Northeastern Connecticut Planning Region, CT](why-homes-sit-empty-northeastern-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/northeastern-connecticut-planning-region-ct>
+- [Why Homes Sit Empty in Novi, MI: 11.9% Are Seasonal](why-homes-sit-empty-novi-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/novi-mi>
+- [Why Homes Sit Empty in Nowata County, OK: 8.1% Are Seasonal](why-homes-sit-empty-nowata-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/nowata-county-ok>
+- [Why Homes Sit Empty in Oak Bluffs, MA: 96.7% Are Seasonal](why-homes-sit-empty-oak-bluffs-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oak-bluffs-ma>
+- [Why Homes Sit Empty in Oak Park, IL: 15.1% Are Seasonal](why-homes-sit-empty-oak-park-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oak-park-il>
+- [Why Homes Sit Empty in Oakland, CA: 7.4% Are Seasonal](why-homes-sit-empty-oakland-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oakland-ca>
+- [Why Homes Sit Empty in Ocala, FL: 19.4% Are Seasonal](why-homes-sit-empty-ocala-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ocala-fl>
+- [Why Homes Sit Empty in Ocean Grove, NJ: 72.7% Are Seasonal](why-homes-sit-empty-ocean-grove-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ocean-grove-nj>
+- [Why Homes Sit Empty in Oceanside, CA: 49.2% Are Seasonal](why-homes-sit-empty-oceanside-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oceanside-ca>
+- [Why Homes Sit Empty in Ogden, UT: 13.5% Are Seasonal](why-homes-sit-empty-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ogden-ut>
+- [Why Homes Sit Empty in Okanogan County, WA: 63.4% Are Seasonal](why-homes-sit-empty-okanogan-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/okanogan-county-wa>
+- [Why Homes Sit Empty in Oktibbeha County, MS: 27.7% Are Seasonal](why-homes-sit-empty-oktibbeha-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oktibbeha-county-ms>
+- [Why Homes Sit Empty in Omaha, NE: 6.8% Are Seasonal](why-homes-sit-empty-omaha-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/omaha-ne>
+- [Why Homes Sit Empty in Oneonta, NY: 3.7% Are Seasonal](why-homes-sit-empty-oneonta-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oneonta-ny>
+- [Why Homes Sit Empty in Onondaga County, NY: 17.0% Are Seasonal](why-homes-sit-empty-onondaga-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/onondaga-county-ny>
+- [Why Homes Sit Empty in Opelousas, LA: 8.8% Are Seasonal](why-homes-sit-empty-opelousas-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/opelousas-la>
+- [Why Homes Sit Empty in Orange County, NC: 8.2% Are Seasonal](why-homes-sit-empty-orange-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/orange-county-nc>
+- [Why Homes Sit Empty in Orange County, NY: 21.5% Are Seasonal](why-homes-sit-empty-orange-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/orange-county-ny>
+- [Why Homes Sit Empty in Orange County, VT: 68.1% Are Seasonal](why-homes-sit-empty-orange-county-vt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/orange-county-vt>
+- [Why Homes Sit Empty in Orangeburg County, SC: 19.7% Are Seasonal](why-homes-sit-empty-orangeburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/orangeburg-county-sc>
+- [Why Homes Sit Empty in Orleans County, NY: 42.6% Are Seasonal](why-homes-sit-empty-orleans-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/orleans-county-ny>
+- [Why Homes Sit Empty in Oro Valley, AZ: 61.6% Are Seasonal](why-homes-sit-empty-oro-valley-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oro-valley-az>
+- [Why Homes Sit Empty in Oswego County, NY: 48.5% Are Seasonal](why-homes-sit-empty-oswego-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oswego-county-ny>
+- [Why Homes Sit Empty in Otero County, CO: 0.5% Are Seasonal](why-homes-sit-empty-otero-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/otero-county-co>
+- [Why Homes Sit Empty in Otero County, NM: 44.3% Are Seasonal](why-homes-sit-empty-otero-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/otero-county-nm>
+- [Why Homes Sit Empty in Otsego County, NY: 50.6% Are Seasonal](why-homes-sit-empty-otsego-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/otsego-county-ny>
+- [Why Homes Sit Empty in Ouachita County, AR: 54.9% Are Seasonal](why-homes-sit-empty-ouachita-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ouachita-county-ar>
+- [Why Homes Sit Empty in Overland Park, KS: 4.3% Are Seasonal](why-homes-sit-empty-overland-park-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/overland-park-ks>
+- [Why Homes Sit Empty in Overton County, TN: 30.2% Are Seasonal](why-homes-sit-empty-overton-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/overton-county-tn>
+- [Why Homes Sit Empty in Owen County, KY: 41.4% Are Seasonal](why-homes-sit-empty-owen-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/owen-county-ky>
+- [Why Homes Sit Empty in Owensboro, KY: 8.8% Are Seasonal](why-homes-sit-empty-owensboro-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/owensboro-ky>
+- [Why Homes Sit Empty in Oxnard, CA: 45.9% Are Seasonal](why-homes-sit-empty-oxnard-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/oxnard-ca>
+- [Why Homes Sit Empty in Page County, IA: 10.1% Are Seasonal](why-homes-sit-empty-page-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/page-county-ia>
+- [Why Homes Sit Empty in Palatine, IL: 14.8% Are Seasonal](why-homes-sit-empty-palatine-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/palatine-il>
+- [Why Homes Sit Empty in Pamlico County, NC: 42.2% Are Seasonal](why-homes-sit-empty-pamlico-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pamlico-county-nc>
+- [Why Homes Sit Empty in Panola County, MS: 27.1% Are Seasonal](why-homes-sit-empty-panola-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/panola-county-ms>
+- [Why Homes Sit Empty in Panola County, TX: 30.6% Are Seasonal](why-homes-sit-empty-panola-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/panola-county-tx>
+- [Why Homes Sit Empty in Paradise, NV: 22.5% Are Seasonal](why-homes-sit-empty-paradise-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/paradise-nv>
+- [Why Homes Sit Empty in Park City, UT: 82.9% Are Seasonal](why-homes-sit-empty-park-city-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/park-city-ut>
+- [Why Homes Sit Empty in Park County, MT: 62.2% Are Seasonal](why-homes-sit-empty-park-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/park-county-mt>
+- [Why Homes Sit Empty in Parker County, TX: 15.1% Are Seasonal](why-homes-sit-empty-parker-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/parker-county-tx>
+- [Why Homes Sit Empty in Parkersburg, WV: 5.7% Are Seasonal](why-homes-sit-empty-parkersburg-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/parkersburg-wv>
+- [Why Homes Sit Empty in Parmer County, TX: 16.7% Are Seasonal](why-homes-sit-empty-parmer-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/parmer-county-tx>
+- [Why Homes Sit Empty in Pasadena, TX: 0.6% Are Seasonal](why-homes-sit-empty-pasadena-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pasadena-tx>
+- [Why Homes Sit Empty in Pasquotank County, NC: 13.5% Are Seasonal](why-homes-sit-empty-pasquotank-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pasquotank-county-nc>
+- [Why Homes Sit Empty in Paulding County, OH: 16.2% Are Seasonal](why-homes-sit-empty-paulding-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/paulding-county-oh>
+- [Why Homes Sit Empty in Pawnee County, OK: 8.5% Are Seasonal](why-homes-sit-empty-pawnee-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pawnee-county-ok>
+- [Why Homes Sit Empty in Payson, AZ: 65.3% Are Seasonal](why-homes-sit-empty-payson-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/payson-az>
+- [Why Homes Sit Empty in Peachtree Corners, GA: 10.6% Are Seasonal](why-homes-sit-empty-peachtree-corners-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/peachtree-corners-ga>
+- [Why Homes Sit Empty in Pembroke Park, FL: 93.0% Are Seasonal](why-homes-sit-empty-pembroke-park-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pembroke-park-fl>
+- [Why Homes Sit Empty in Pembroke Pines, FL: 27.7% Are Seasonal](why-homes-sit-empty-pembroke-pines-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pembroke-pines-fl>
+- [Why Homes Sit Empty in Pender County, NC: 58.9% Are Seasonal](why-homes-sit-empty-pender-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pender-county-nc>
+- [Why Homes Sit Empty in Peoria, IL: 5.1% Are Seasonal](why-homes-sit-empty-peoria-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/peoria-il>
+- [Why Homes Sit Empty in Pepin County, WI: 48.4% Are Seasonal](why-homes-sit-empty-pepin-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pepin-county-wi>
+- [Why Homes Sit Empty in Perry County, AR: 31.5% Are Seasonal](why-homes-sit-empty-perry-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/perry-county-ar>
+- [Why Homes Sit Empty in Perry County, IN: 24.3% Are Seasonal](why-homes-sit-empty-perry-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/perry-county-in>
+- [Why Homes Sit Empty in Perry County, PA: 53.5% Are Seasonal](why-homes-sit-empty-perry-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/perry-county-pa>
+- [Why Homes Sit Empty in Petersburg, VA: 2.2% Are Seasonal](why-homes-sit-empty-petersburg-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/petersburg-va>
+- [Why Homes Sit Empty in Phenix City, AL: 6.2% Are Seasonal](why-homes-sit-empty-phenix-city-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/phenix-city-al>
+- [Why Homes Sit Empty in Philadelphia, PA: 3.8% Are Seasonal](why-homes-sit-empty-philadelphia-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/philadelphia-pa>
+- [Why Homes Sit Empty in Pierce County, WI: 16.3% Are Seasonal](why-homes-sit-empty-pierce-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pierce-county-wi>
+- [Why Homes Sit Empty in Pike County, KY: 5.9% Are Seasonal](why-homes-sit-empty-pike-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pike-county-ky>
+- [Why Homes Sit Empty in Pike County, OH: 13.1% Are Seasonal](why-homes-sit-empty-pike-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pike-county-oh>
+- [Why Homes Sit Empty in Pinal County, AZ: 63.1% Are Seasonal](why-homes-sit-empty-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pinal-county-az>
+- [Why Homes Sit Empty in Pine, AZ: 92.4% Are Seasonal](why-homes-sit-empty-pine-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pine-az>
+- [Why Homes Sit Empty in Pinetop Country Club, AZ: 96.7% Are Seasonal](why-homes-sit-empty-pinetop-country-club-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pinetop-country-club-az>
+- [Why Homes Sit Empty in Pinetop-Lakeside, AZ: 72.0% Are Seasonal](why-homes-sit-empty-pinetop-lakeside-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pinetop-lakeside-az>
+- [Why Homes Sit Empty in Pitt County, NC: 13.3% Are Seasonal](why-homes-sit-empty-pitt-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pitt-county-nc>
+- [Why Homes Sit Empty in Plano, TX: 3.9% Are Seasonal](why-homes-sit-empty-plano-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/plano-tx>
+- [Why Homes Sit Empty in Plaquemines Parish, LA: 16.7% Are Seasonal](why-homes-sit-empty-plaquemines-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/plaquemines-parish-la>
+- [Why Homes Sit Empty in Platte County, WY: 26.3% Are Seasonal](why-homes-sit-empty-platte-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/platte-county-wy>
+- [Why Homes Sit Empty in Pleasanton, CA: 2.0% Are Seasonal](why-homes-sit-empty-pleasanton-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pleasanton-ca>
+- [Why Homes Sit Empty in Plumas County, CA: 84.1% Are Seasonal](why-homes-sit-empty-plumas-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/plumas-county-ca>
+- [Why Homes Sit Empty in Plymouth County, IA: 27.5% Are Seasonal](why-homes-sit-empty-plymouth-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/plymouth-county-ia>
+- [Why Homes Sit Empty in Plymouth County, MA: 54.2% Are Seasonal](why-homes-sit-empty-plymouth-county-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/plymouth-county-ma>
+- [Why Homes Sit Empty in Plymouth, MN: 26.9% Are Seasonal](why-homes-sit-empty-plymouth-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/plymouth-mn>
+- [Why Homes Sit Empty in Poipu, HI: 89.6% Are Seasonal](why-homes-sit-empty-poipu-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/poipu-hi>
+- [Why Homes Sit Empty in Polk County, AR: 12.5% Are Seasonal](why-homes-sit-empty-polk-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/polk-county-ar>
+- [Why Homes Sit Empty in Polk County, FL: 56.5% Are Seasonal](why-homes-sit-empty-polk-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/polk-county-fl>
+- [Why Homes Sit Empty in Polk County, GA: 4.5% Are Seasonal](why-homes-sit-empty-polk-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/polk-county-ga>
+- [Why Homes Sit Empty in Polk County, MN: 48.6% Are Seasonal](why-homes-sit-empty-polk-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/polk-county-mn>
+- [Why Homes Sit Empty in Polk County, TX: 40.6% Are Seasonal](why-homes-sit-empty-polk-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/polk-county-tx>
+- [Why Homes Sit Empty in Polk County, WI: 81.4% Are Seasonal](why-homes-sit-empty-polk-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/polk-county-wi>
+- [Why Homes Sit Empty in Pompano Beach, FL: 58.6% Are Seasonal](why-homes-sit-empty-pompano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pompano-beach-fl>
+- [Why Homes Sit Empty in Pope County, AR: 8.9% Are Seasonal](why-homes-sit-empty-pope-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pope-county-ar>
+- [Why Homes Sit Empty in Portage, MI: 15.9% Are Seasonal](why-homes-sit-empty-portage-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/portage-mi>
+- [Why Homes Sit Empty in Portland, OR: 12.1% Are Seasonal](why-homes-sit-empty-portland-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/portland-or>
+- [Why Homes Sit Empty in Pottawatomie County, OK: 4.3% Are Seasonal](why-homes-sit-empty-pottawatomie-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pottawatomie-county-ok>
+- [Why Homes Sit Empty in Pottawattamie County, IA: 2.7% Are Seasonal](why-homes-sit-empty-pottawattamie-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pottawattamie-county-ia>
+- [Why Homes Sit Empty in Potter County, PA: 86.2% Are Seasonal](why-homes-sit-empty-potter-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/potter-county-pa>
+- [Why Homes Sit Empty in Poweshiek County, IA: 51.8% Are Seasonal](why-homes-sit-empty-poweshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/poweshiek-county-ia>
+- [Why Homes Sit Empty in Pratt County, KS: 16.1% Are Seasonal](why-homes-sit-empty-pratt-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pratt-county-ks>
+- [Why Homes Sit Empty in Prescott, AZ: 74.2% Are Seasonal](why-homes-sit-empty-prescott-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/prescott-az>
+- [Why Homes Sit Empty in Pueblo County, CO: 25.2% Are Seasonal](why-homes-sit-empty-pueblo-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pueblo-county-co>
+- [Why Homes Sit Empty in Pulaski County, GA: 14.6% Are Seasonal](why-homes-sit-empty-pulaski-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pulaski-county-ga>
+- [Why Homes Sit Empty in Pulaski County, IN: 32.9% Are Seasonal](why-homes-sit-empty-pulaski-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pulaski-county-in>
+- [Why Homes Sit Empty in Pulaski County, VA: 28.2% Are Seasonal](why-homes-sit-empty-pulaski-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pulaski-county-va>
+- [Why Homes Sit Empty in Pullman, WA: 3.1% Are Seasonal](why-homes-sit-empty-pullman-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pullman-wa>
+- [Why Homes Sit Empty in Putnam County, GA: 81.4% Are Seasonal](why-homes-sit-empty-putnam-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/putnam-county-ga>
+- [Why Homes Sit Empty in Putnam County, IL: 61.1% Are Seasonal](why-homes-sit-empty-putnam-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/putnam-county-il>
+- [Why Homes Sit Empty in Putnam County, NY: 50.2% Are Seasonal](why-homes-sit-empty-putnam-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/putnam-county-ny>
+- [Why Homes Sit Empty in Putnam County, OH: 8.3% Are Seasonal](why-homes-sit-empty-putnam-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/putnam-county-oh>
+- [Why Homes Sit Empty in Putnam County, TN: 5.7% Are Seasonal](why-homes-sit-empty-putnam-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/putnam-county-tn>
+- [Why Homes Sit Empty in Pymatuning Central, PA: 92.3% Are Seasonal](why-homes-sit-empty-pymatuning-central-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/pymatuning-central-pa>
+- [Why Homes Sit Empty in Quay County, NM: 48.9% Are Seasonal](why-homes-sit-empty-quay-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/quay-county-nm>
+- [Why Homes Sit Empty in Queen Creek, AZ: 39.6% Are Seasonal](why-homes-sit-empty-queen-creek-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/queen-creek-az>
+- [Why Homes Sit Empty in Rabun County, GA: 73.5% Are Seasonal](why-homes-sit-empty-rabun-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rabun-county-ga>
+- [Why Homes Sit Empty in Racine, WI: 11.3% Are Seasonal](why-homes-sit-empty-racine-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/racine-wi>
+- [Why Homes Sit Empty in Raleigh, NC: 4.7% Are Seasonal](why-homes-sit-empty-raleigh-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/raleigh-nc>
+- [Why Homes Sit Empty in Ramsey County, MN: 10.2% Are Seasonal](why-homes-sit-empty-ramsey-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ramsey-county-mn>
+- [Why Homes Sit Empty in Randolph County, IN: 3.1% Are Seasonal](why-homes-sit-empty-randolph-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/randolph-county-in>
+- [Why Homes Sit Empty in Randolph County, NC: 6.1% Are Seasonal](why-homes-sit-empty-randolph-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/randolph-county-nc>
+- [Why Homes Sit Empty in Randolph County, WV: 37.0% Are Seasonal](why-homes-sit-empty-randolph-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/randolph-county-wv>
+- [Why Homes Sit Empty in Rankin County, MS: 7.0% Are Seasonal](why-homes-sit-empty-rankin-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rankin-county-ms>
+- [Why Homes Sit Empty in Rapid City, SD: 16.6% Are Seasonal](why-homes-sit-empty-rapid-city-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rapid-city-sd>
+- [Why Homes Sit Empty in Rapides Parish, LA: 9.7% Are Seasonal](why-homes-sit-empty-rapides-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rapides-parish-la>
+- [Why Homes Sit Empty in Ray County, MO: 7.7% Are Seasonal](why-homes-sit-empty-ray-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ray-county-mo>
+- [Why Homes Sit Empty in Red River County, TX: 21.0% Are Seasonal](why-homes-sit-empty-red-river-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/red-river-county-tx>
+- [Why Homes Sit Empty in Red River Parish, LA: 1.7% Are Seasonal](why-homes-sit-empty-red-river-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/red-river-parish-la>
+- [Why Homes Sit Empty in Redan, GA: 0.0% Are Seasonal](why-homes-sit-empty-redan-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/redan-ga>
+- [Why Homes Sit Empty in Redmond, WA: 13.6% Are Seasonal](why-homes-sit-empty-redmond-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/redmond-wa>
+- [Why Homes Sit Empty in Rehoboth Beach, DE: 94.4% Are Seasonal](why-homes-sit-empty-rehoboth-beach-de.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rehoboth-beach-de>
+- [Why Homes Sit Empty in Rensselaer County, NY: 19.0% Are Seasonal](why-homes-sit-empty-rensselaer-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rensselaer-county-ny>
+- [Why Homes Sit Empty in Republic County, KS: 15.6% Are Seasonal](why-homes-sit-empty-republic-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/republic-county-ks>
+- [Why Homes Sit Empty in Richardson, TX: 5.2% Are Seasonal](why-homes-sit-empty-richardson-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richardson-tx>
+- [Why Homes Sit Empty in Richland County, IL: 6.1% Are Seasonal](why-homes-sit-empty-richland-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richland-county-il>
+- [Why Homes Sit Empty in Richland County, OH: 7.8% Are Seasonal](why-homes-sit-empty-richland-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richland-county-oh>
+- [Why Homes Sit Empty in Richland County, WI: 61.1% Are Seasonal](why-homes-sit-empty-richland-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richland-county-wi>
+- [Why Homes Sit Empty in Richland Parish, LA: 12.9% Are Seasonal](why-homes-sit-empty-richland-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richland-parish-la>
+- [Why Homes Sit Empty in Richland, WA: 24.4% Are Seasonal](why-homes-sit-empty-richland-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richland-wa>
+- [Why Homes Sit Empty in Richmond, CA: 5.0% Are Seasonal](why-homes-sit-empty-richmond-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richmond-ca>
+- [Why Homes Sit Empty in Richmond County, VA: 38.8% Are Seasonal](why-homes-sit-empty-richmond-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richmond-county-va>
+- [Why Homes Sit Empty in Richmond, IN: 5.9% Are Seasonal](why-homes-sit-empty-richmond-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/richmond-in>
+- [Why Homes Sit Empty in Riley County, KS: 16.3% Are Seasonal](why-homes-sit-empty-riley-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/riley-county-ks>
+- [Why Homes Sit Empty in Rio Arriba County, NM: 38.6% Are Seasonal](why-homes-sit-empty-rio-arriba-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rio-arriba-county-nm>
+- [Why Homes Sit Empty in Rio Grande County, CO: 74.0% Are Seasonal](why-homes-sit-empty-rio-grande-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rio-grande-county-co>
+- [Why Homes Sit Empty in Ripley County, IN: 14.4% Are Seasonal](why-homes-sit-empty-ripley-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ripley-county-in>
+- [Why Homes Sit Empty in Roanoke city, VA: 8.3% Are Seasonal](why-homes-sit-empty-roanoke-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/roanoke-city-va>
+- [Why Homes Sit Empty in Rochester, MN: 8.7% Are Seasonal](why-homes-sit-empty-rochester-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rochester-mn>
+- [Why Homes Sit Empty in Rock Island County, IL: 4.1% Are Seasonal](why-homes-sit-empty-rock-island-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rock-island-county-il>
+- [Why Homes Sit Empty in Rock Springs, WY: 5.8% Are Seasonal](why-homes-sit-empty-rock-springs-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rock-springs-wy>
+- [Why Homes Sit Empty in Rockport, TX: 90.4% Are Seasonal](why-homes-sit-empty-rockport-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rockport-tx>
+- [Why Homes Sit Empty in Roscommon County, MI: 93.4% Are Seasonal](why-homes-sit-empty-roscommon-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/roscommon-county-mi>
+- [Why Homes Sit Empty in Roseville, MN: 14.0% Are Seasonal](why-homes-sit-empty-roseville-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/roseville-mn>
+- [Why Homes Sit Empty in Roswell, GA: 8.4% Are Seasonal](why-homes-sit-empty-roswell-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/roswell-ga>
+- [Why Homes Sit Empty in Routt County, CO: 73.9% Are Seasonal](why-homes-sit-empty-routt-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/routt-county-co>
+- [Why Homes Sit Empty in Rowan County, NC: 18.1% Are Seasonal](why-homes-sit-empty-rowan-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rowan-county-nc>
+- [Why Homes Sit Empty in Royal Oak, MI: 8.7% Are Seasonal](why-homes-sit-empty-royal-oak-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/royal-oak-mi>
+- [Why Homes Sit Empty in Ruidoso, NM: 82.9% Are Seasonal](why-homes-sit-empty-ruidoso-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ruidoso-nm>
+- [Why Homes Sit Empty in Rusk County, WI: 82.2% Are Seasonal](why-homes-sit-empty-rusk-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rusk-county-wi>
+- [Why Homes Sit Empty in Russell County, KS: 25.6% Are Seasonal](why-homes-sit-empty-russell-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/russell-county-ks>
+- [Why Homes Sit Empty in Rutherford County, TN: 4.1% Are Seasonal](why-homes-sit-empty-rutherford-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/rutherford-county-tn>
+- [Why Homes Sit Empty in Sabine County, TX: 67.0% Are Seasonal](why-homes-sit-empty-sabine-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sabine-county-tx>
+- [Why Homes Sit Empty in Sac County, IA: 31.4% Are Seasonal](why-homes-sit-empty-sac-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sac-county-ia>
+- [Why Homes Sit Empty in Salinas, CA: 7.9% Are Seasonal](why-homes-sit-empty-salinas-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/salinas-ca>
+- [Why Homes Sit Empty in Saline County, IL: 16.1% Are Seasonal](why-homes-sit-empty-saline-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/saline-county-il>
+- [Why Homes Sit Empty in Saline County, NE: 8.2% Are Seasonal](why-homes-sit-empty-saline-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/saline-county-ne>
+- [Why Homes Sit Empty in Salt Lake County, UT: 15.8% Are Seasonal](why-homes-sit-empty-salt-lake-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/salt-lake-county-ut>
+- [Why Homes Sit Empty in San Angelo, TX: 9.9% Are Seasonal](why-homes-sit-empty-san-angelo-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-angelo-tx>
+- [Why Homes Sit Empty in San Augustine County, TX: 69.3% Are Seasonal](why-homes-sit-empty-san-augustine-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-augustine-county-tx>
+- [Why Homes Sit Empty in San Bernardino County, CA: 53.9% Are Seasonal](why-homes-sit-empty-san-bernardino-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-bernardino-county-ca>
+- [Why Homes Sit Empty in San Francisco, CA: 16.9% Are Seasonal](why-homes-sit-empty-san-francisco-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-francisco-ca>
+- [Why Homes Sit Empty in San Jacinto County, TX: 49.0% Are Seasonal](why-homes-sit-empty-san-jacinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-jacinto-county-tx>
+- [Why Homes Sit Empty in San Jose, CA: 6.3% Are Seasonal](why-homes-sit-empty-san-jose-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-jose-ca>
+- [Why Homes Sit Empty in San Juan County, UT: 53.7% Are Seasonal](why-homes-sit-empty-san-juan-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-juan-county-ut>
+- [Why Homes Sit Empty in San Juan County, WA: 90.9% Are Seasonal](why-homes-sit-empty-san-juan-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/san-juan-county-wa>
+- [Why Homes Sit Empty in Sandusky, OH: 29.5% Are Seasonal](why-homes-sit-empty-sandusky-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sandusky-oh>
+- [Why Homes Sit Empty in Sanilac County, MI: 72.2% Are Seasonal](why-homes-sit-empty-sanilac-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sanilac-county-mi>
+- [Why Homes Sit Empty in Santa Clara County, CA: 9.9% Are Seasonal](why-homes-sit-empty-santa-clara-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/santa-clara-county-ca>
+- [Why Homes Sit Empty in Santa Clarita, CA: 7.7% Are Seasonal](why-homes-sit-empty-santa-clarita-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/santa-clarita-ca>
+- [Why Homes Sit Empty in Santa Rosa, CA: 12.5% Are Seasonal](why-homes-sit-empty-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/santa-rosa-ca>
+- [Why Homes Sit Empty in Santa Rosa County, FL: 43.8% Are Seasonal](why-homes-sit-empty-santa-rosa-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/santa-rosa-county-fl>
+- [Why Homes Sit Empty in Sarasota County, FL: 74.3% Are Seasonal](why-homes-sit-empty-sarasota-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sarasota-county-fl>
+- [Why Homes Sit Empty in Saratoga County, NY: 47.2% Are Seasonal](why-homes-sit-empty-saratoga-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/saratoga-county-ny>
+- [Why Homes Sit Empty in Saratoga Springs, NY: 55.6% Are Seasonal](why-homes-sit-empty-saratoga-springs-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/saratoga-springs-ny>
+- [Why Homes Sit Empty in Sarpy County, NE: 22.7% Are Seasonal](why-homes-sit-empty-sarpy-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sarpy-county-ne>
+- [Why Homes Sit Empty in Sauk County, WI: 58.7% Are Seasonal](why-homes-sit-empty-sauk-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sauk-county-wi>
+- [Why Homes Sit Empty in Saunders County, NE: 45.5% Are Seasonal](why-homes-sit-empty-saunders-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/saunders-county-ne>
+- [Why Homes Sit Empty in Sawyer County, WI: 91.2% Are Seasonal](why-homes-sit-empty-sawyer-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sawyer-county-wi>
+- [Why Homes Sit Empty in Schoolcraft County, MI: 86.4% Are Seasonal](why-homes-sit-empty-schoolcraft-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/schoolcraft-county-mi>
+- [Why Homes Sit Empty in Schuyler County, NY: 57.1% Are Seasonal](why-homes-sit-empty-schuyler-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/schuyler-county-ny>
+- [Why Homes Sit Empty in Scioto County, OH: 7.7% Are Seasonal](why-homes-sit-empty-scioto-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/scioto-county-oh>
+- [Why Homes Sit Empty in Scott County, AR: 15.3% Are Seasonal](why-homes-sit-empty-scott-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/scott-county-ar>
+- [Why Homes Sit Empty in Scott County, MS: 2.1% Are Seasonal](why-homes-sit-empty-scott-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/scott-county-ms>
+- [Why Homes Sit Empty in Scott County, TN: 22.2% Are Seasonal](why-homes-sit-empty-scott-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/scott-county-tn>
+- [Why Homes Sit Empty in Scotts Bluff County, NE: 14.4% Are Seasonal](why-homes-sit-empty-scotts-bluff-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/scotts-bluff-county-ne>
+- [Why Homes Sit Empty in Screven County, GA: 27.8% Are Seasonal](why-homes-sit-empty-screven-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/screven-county-ga>
+- [Why Homes Sit Empty in Sea Isle City, NJ: 90.7% Are Seasonal](why-homes-sit-empty-sea-isle-city-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sea-isle-city-nj>
+- [Why Homes Sit Empty in Sea Ranch, CA: 91.6% Are Seasonal](why-homes-sit-empty-sea-ranch-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sea-ranch-ca>
+- [Why Homes Sit Empty in Seabrook Island, SC: 84.7% Are Seasonal](why-homes-sit-empty-seabrook-island-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/seabrook-island-sc>
+- [Why Homes Sit Empty in Searcy County, AR: 35.2% Are Seasonal](why-homes-sit-empty-searcy-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/searcy-county-ar>
+- [Why Homes Sit Empty in Seaside, OR: 86.1% Are Seasonal](why-homes-sit-empty-seaside-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/seaside-or>
+- [Why Homes Sit Empty in Seattle, WA: 14.3% Are Seasonal](why-homes-sit-empty-seattle-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/seattle-wa>
+- [Why Homes Sit Empty in Selma, AL: 3.1% Are Seasonal](why-homes-sit-empty-selma-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/selma-al>
+- [Why Homes Sit Empty in Seminole County, OK: 10.2% Are Seasonal](why-homes-sit-empty-seminole-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/seminole-county-ok>
+- [Why Homes Sit Empty in Seneca County, OH: 5.4% Are Seasonal](why-homes-sit-empty-seneca-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/seneca-county-oh>
+- [Why Homes Sit Empty in Sevier County, AR: 15.8% Are Seasonal](why-homes-sit-empty-sevier-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sevier-county-ar>
+- [Why Homes Sit Empty in Sevier County, TN: 37.7% Are Seasonal](why-homes-sit-empty-sevier-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sevier-county-tn>
+- [Why Homes Sit Empty in Sevier County, UT: 48.8% Are Seasonal](why-homes-sit-empty-sevier-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sevier-county-ut>
+- [Why Homes Sit Empty in Shamokin, PA: 0.0% Are Seasonal](why-homes-sit-empty-shamokin-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shamokin-pa>
+- [Why Homes Sit Empty in Shaver Lake, CA: 89.8% Are Seasonal](why-homes-sit-empty-shaver-lake-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shaver-lake-ca>
+- [Why Homes Sit Empty in Shawnee County, KS: 1.5% Are Seasonal](why-homes-sit-empty-shawnee-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shawnee-county-ks>
+- [Why Homes Sit Empty in Sheboygan County, WI: 33.5% Are Seasonal](why-homes-sit-empty-sheboygan-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sheboygan-county-wi>
+- [Why Homes Sit Empty in Sheboygan, WI: 20.5% Are Seasonal](why-homes-sit-empty-sheboygan-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sheboygan-wi>
+- [Why Homes Sit Empty in Shelby County, IA: 10.7% Are Seasonal](why-homes-sit-empty-shelby-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shelby-county-ia>
+- [Why Homes Sit Empty in Shelby County, IL: 34.4% Are Seasonal](why-homes-sit-empty-shelby-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shelby-county-il>
+- [Why Homes Sit Empty in Shelby County, IN: 2.8% Are Seasonal](why-homes-sit-empty-shelby-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shelby-county-in>
+- [Why Homes Sit Empty in Shelby County, TN: 3.1% Are Seasonal](why-homes-sit-empty-shelby-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shelby-county-tn>
+- [Why Homes Sit Empty in Shelby, NC: 0.7% Are Seasonal](why-homes-sit-empty-shelby-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/shelby-nc>
+- [Why Homes Sit Empty in Sheridan County, NE: 23.0% Are Seasonal](why-homes-sit-empty-sheridan-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sheridan-county-ne>
+- [Why Homes Sit Empty in Sibley County, MN: 3.4% Are Seasonal](why-homes-sit-empty-sibley-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sibley-county-mn>
+- [Why Homes Sit Empty in Silver Bow County, MT: 18.8% Are Seasonal](why-homes-sit-empty-silver-bow-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/silver-bow-county-mt>
+- [Why Homes Sit Empty in Silver Spring, MD: 6.2% Are Seasonal](why-homes-sit-empty-silver-spring-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/silver-spring-md>
+- [Why Homes Sit Empty in Sioux City, IA: 7.6% Are Seasonal](why-homes-sit-empty-sioux-city-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sioux-city-ia>
+- [Why Homes Sit Empty in Sitka City and Borough, AK: 49.0% Are Seasonal](why-homes-sit-empty-sitka-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sitka-city-and-borough-ak>
+- [Why Homes Sit Empty in Smith County, MS: 4.9% Are Seasonal](why-homes-sit-empty-smith-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/smith-county-ms>
+- [Why Homes Sit Empty in Somerville, MA: 4.6% Are Seasonal](why-homes-sit-empty-somerville-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/somerville-ma>
+- [Why Homes Sit Empty in Sonoma County, CA: 47.5% Are Seasonal](why-homes-sit-empty-sonoma-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sonoma-county-ca>
+- [Why Homes Sit Empty in South Fulton, GA: 3.6% Are Seasonal](why-homes-sit-empty-south-fulton-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/south-fulton-ga>
+- [Why Homes Sit Empty in South Haven, MI: 75.0% Are Seasonal](why-homes-sit-empty-south-haven-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/south-haven-mi>
+- [Why Homes Sit Empty in South Yarmouth, MA: 85.3% Are Seasonal](why-homes-sit-empty-south-yarmouth-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/south-yarmouth-ma>
+- [Why Homes Sit Empty in Southeast Fairbanks Census Area, AK: 50.5% Are Seasonal](why-homes-sit-empty-southeast-fairbanks-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/southeast-fairbanks-census-area-ak>
+- [Why Homes Sit Empty in Southfield, MI: 1.2% Are Seasonal](why-homes-sit-empty-southfield-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/southfield-mi>
+- [Why Homes Sit Empty in Southold, NY: 90.7% Are Seasonal](why-homes-sit-empty-southold-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/southold-ny>
+- [Why Homes Sit Empty in Spanish Lake, MO: 3.4% Are Seasonal](why-homes-sit-empty-spanish-lake-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/spanish-lake-mo>
+- [Why Homes Sit Empty in Sparks, NV: 15.7% Are Seasonal](why-homes-sit-empty-sparks-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sparks-nv>
+- [Why Homes Sit Empty in Spartanburg County, SC: 9.0% Are Seasonal](why-homes-sit-empty-spartanburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/spartanburg-county-sc>
+- [Why Homes Sit Empty in Spring Valley, NV: 27.9% Are Seasonal](why-homes-sit-empty-spring-valley-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/spring-valley-nv>
+- [Why Homes Sit Empty in Springfield, IL: 2.5% Are Seasonal](why-homes-sit-empty-springfield-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/springfield-il>
+- [Why Homes Sit Empty in Springfield, OH: 2.2% Are Seasonal](why-homes-sit-empty-springfield-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/springfield-oh>
+- [Why Homes Sit Empty in St. Charles County, MO: 8.1% Are Seasonal](why-homes-sit-empty-st-charles-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-charles-county-mo>
+- [Why Homes Sit Empty in St. Charles Parish, LA: 9.3% Are Seasonal](why-homes-sit-empty-st-charles-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-charles-parish-la>
+- [Why Homes Sit Empty in St. Cloud, FL: 20.3% Are Seasonal](why-homes-sit-empty-st-cloud-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-cloud-fl>
+- [Why Homes Sit Empty in St. Cloud, MN: 3.2% Are Seasonal](why-homes-sit-empty-st-cloud-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-cloud-mn>
+- [Why Homes Sit Empty in St. George, UT: 69.1% Are Seasonal](why-homes-sit-empty-st-george-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-george-ut>
+- [Why Homes Sit Empty in St. Helen, MI: 91.3% Are Seasonal](why-homes-sit-empty-st-helen-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-helen-mi>
+- [Why Homes Sit Empty in St. John the Baptist Parish, LA: 12.0% Are Seasonal](why-homes-sit-empty-st-john-the-baptist-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-john-the-baptist-parish-la>
+- [Why Homes Sit Empty in St. Joseph County, MI: 58.3% Are Seasonal](why-homes-sit-empty-st-joseph-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-joseph-county-mi>
+- [Why Homes Sit Empty in St. Louis, MO: 2.8% Are Seasonal](why-homes-sit-empty-st-louis-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-louis-mo>
+- [Why Homes Sit Empty in St. Louis Park, MN: 3.6% Are Seasonal](why-homes-sit-empty-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-louis-park-mn>
+- [Why Homes Sit Empty in St. Mary Parish, LA: 13.7% Are Seasonal](why-homes-sit-empty-st-mary-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/st-mary-parish-la>
+- [Why Homes Sit Empty in Stafford County, KS: 28.2% Are Seasonal](why-homes-sit-empty-stafford-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stafford-county-ks>
+- [Why Homes Sit Empty in Starr County, TX: 30.6% Are Seasonal](why-homes-sit-empty-starr-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/starr-county-tx>
+- [Why Homes Sit Empty in Statesville, NC: 6.6% Are Seasonal](why-homes-sit-empty-statesville-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/statesville-nc>
+- [Why Homes Sit Empty in Staunton city, VA: 20.4% Are Seasonal](why-homes-sit-empty-staunton-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/staunton-city-va>
+- [Why Homes Sit Empty in Steamboat Springs, CO: 71.4% Are Seasonal](why-homes-sit-empty-steamboat-springs-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/steamboat-springs-co>
+- [Why Homes Sit Empty in Stephenson County, IL: 6.5% Are Seasonal](why-homes-sit-empty-stephenson-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stephenson-county-il>
+- [Why Homes Sit Empty in Sterling, AK: 72.1% Are Seasonal](why-homes-sit-empty-sterling-ak.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sterling-ak>
+- [Why Homes Sit Empty in Stevens County, WA: 63.2% Are Seasonal](why-homes-sit-empty-stevens-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stevens-county-wa>
+- [Why Homes Sit Empty in Stewart County, TN: 48.5% Are Seasonal](why-homes-sit-empty-stewart-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stewart-county-tn>
+- [Why Homes Sit Empty in Stone County, AR: 30.3% Are Seasonal](why-homes-sit-empty-stone-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stone-county-ar>
+- [Why Homes Sit Empty in Stonecrest, GA: 0.0% Are Seasonal](why-homes-sit-empty-stonecrest-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stonecrest-ga>
+- [Why Homes Sit Empty in Stow, OH: 7.3% Are Seasonal](why-homes-sit-empty-stow-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stow-oh>
+- [Why Homes Sit Empty in Stutsman County, ND: 14.2% Are Seasonal](why-homes-sit-empty-stutsman-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stutsman-county-nd>
+- [Why Homes Sit Empty in Sullivan County, TN: 16.6% Are Seasonal](why-homes-sit-empty-sullivan-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sullivan-county-tn>
+- [Why Homes Sit Empty in Sulphur, LA: 5.6% Are Seasonal](why-homes-sit-empty-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sulphur-la>
+- [Why Homes Sit Empty in Sumner County, KS: 5.2% Are Seasonal](why-homes-sit-empty-sumner-county-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sumner-county-ks>
+- [Why Homes Sit Empty in Sumter County, FL: 64.5% Are Seasonal](why-homes-sit-empty-sumter-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sumter-county-fl>
+- [Why Homes Sit Empty in Sumter, SC: 18.1% Are Seasonal](why-homes-sit-empty-sumter-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sumter-sc>
+- [Why Homes Sit Empty in Sun Lakes, AZ: 75.9% Are Seasonal](why-homes-sit-empty-sun-lakes-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sun-lakes-az>
+- [Why Homes Sit Empty in Sunrise, FL: 38.1% Are Seasonal](why-homes-sit-empty-sunrise-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sunrise-fl>
+- [Why Homes Sit Empty in Surf City, NJ: 97.5% Are Seasonal](why-homes-sit-empty-surf-city-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/surf-city-nj>
+- [Why Homes Sit Empty in Surfside Beach, SC: 72.5% Are Seasonal](why-homes-sit-empty-surfside-beach-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/surfside-beach-sc>
+- [Why Homes Sit Empty in Surry County, VA: 22.9% Are Seasonal](why-homes-sit-empty-surry-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/surry-county-va>
+- [Why Homes Sit Empty in Sussex County, NJ: 54.6% Are Seasonal](why-homes-sit-empty-sussex-county-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sussex-county-nj>
+- [Why Homes Sit Empty in Swain County, NC: 65.9% Are Seasonal](why-homes-sit-empty-swain-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/swain-county-nc>
+- [Why Homes Sit Empty in Switzerland County, IN: 44.1% Are Seasonal](why-homes-sit-empty-switzerland-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/switzerland-county-in>
+- [Why Homes Sit Empty in Talladega, AL: 3.2% Are Seasonal](why-homes-sit-empty-talladega-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/talladega-al>
+- [Why Homes Sit Empty in Talladega County, AL: 21.2% Are Seasonal](why-homes-sit-empty-talladega-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/talladega-county-al>
+- [Why Homes Sit Empty in Tallahassee, FL: 8.5% Are Seasonal](why-homes-sit-empty-tallahassee-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tallahassee-fl>
+- [Why Homes Sit Empty in Tama County, IA: 6.4% Are Seasonal](why-homes-sit-empty-tama-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tama-county-ia>
+- [Why Homes Sit Empty in Tamarac, FL: 33.2% Are Seasonal](why-homes-sit-empty-tamarac-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tamarac-fl>
+- [Why Homes Sit Empty in Tangipahoa Parish, LA: 14.3% Are Seasonal](why-homes-sit-empty-tangipahoa-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tangipahoa-parish-la>
+- [Why Homes Sit Empty in Tarrant County, TX: 5.2% Are Seasonal](why-homes-sit-empty-tarrant-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tarrant-county-tx>
+- [Why Homes Sit Empty in Tattnall County, GA: 20.9% Are Seasonal](why-homes-sit-empty-tattnall-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tattnall-county-ga>
+- [Why Homes Sit Empty in Taylor County, GA: 29.6% Are Seasonal](why-homes-sit-empty-taylor-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/taylor-county-ga>
+- [Why Homes Sit Empty in Tazewell County, IL: 3.4% Are Seasonal](why-homes-sit-empty-tazewell-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tazewell-county-il>
+- [Why Homes Sit Empty in Teller County, CO: 78.7% Are Seasonal](why-homes-sit-empty-teller-county-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/teller-county-co>
+- [Why Homes Sit Empty in Temple, TX: 11.2% Are Seasonal](why-homes-sit-empty-temple-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/temple-tx>
+- [Why Homes Sit Empty in Terrell County, GA: 8.9% Are Seasonal](why-homes-sit-empty-terrell-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/terrell-county-ga>
+- [Why Homes Sit Empty in Teton County, WY: 80.4% Are Seasonal](why-homes-sit-empty-teton-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/teton-county-wy>
+- [Why Homes Sit Empty in The Villages, FL: 70.0% Are Seasonal](why-homes-sit-empty-the-villages-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/the-villages-fl>
+- [Why Homes Sit Empty in The Woodlands, TX: 14.9% Are Seasonal](why-homes-sit-empty-the-woodlands-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/the-woodlands-tx>
+- [Why Homes Sit Empty in Thousand Oaks, CA: 15.8% Are Seasonal](why-homes-sit-empty-thousand-oaks-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/thousand-oaks-ca>
+- [Why Homes Sit Empty in Tillamook County, OR: 87.0% Are Seasonal](why-homes-sit-empty-tillamook-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tillamook-county-or>
+- [Why Homes Sit Empty in Tippah County, MS: 11.1% Are Seasonal](why-homes-sit-empty-tippah-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tippah-county-ms>
+- [Why Homes Sit Empty in Tonawanda Town, NY: 3.8% Are Seasonal](why-homes-sit-empty-tonawanda-town-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tonawanda-town-ny>
+- [Why Homes Sit Empty in Topsail Beach, NC: 86.8% Are Seasonal](why-homes-sit-empty-topsail-beach-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/topsail-beach-nc>
+- [Why Homes Sit Empty in Traverse County, MN: 53.0% Are Seasonal](why-homes-sit-empty-traverse-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/traverse-county-mn>
+- [Why Homes Sit Empty in Travis County, TX: 14.8% Are Seasonal](why-homes-sit-empty-travis-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/travis-county-tx>
+- [Why Homes Sit Empty in Trempealeau County, WI: 29.6% Are Seasonal](why-homes-sit-empty-trempealeau-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/trempealeau-county-wi>
+- [Why Homes Sit Empty in Truckee, CA: 94.1% Are Seasonal](why-homes-sit-empty-truckee-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/truckee-ca>
+- [Why Homes Sit Empty in Truth or Consequences, NM: 30.0% Are Seasonal](why-homes-sit-empty-truth-or-consequences-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/truth-or-consequences-nm>
+- [Why Homes Sit Empty in Tuckahoe, VA: 0.0% Are Seasonal](why-homes-sit-empty-tuckahoe-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tuckahoe-va>
+- [Why Homes Sit Empty in Tucker County, WV: 79.7% Are Seasonal](why-homes-sit-empty-tucker-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tucker-county-wv>
+- [Why Homes Sit Empty in Tucson, AZ: 18.8% Are Seasonal](why-homes-sit-empty-tucson-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tucson-az>
+- [Why Homes Sit Empty in Tulsa County, OK: 6.8% Are Seasonal](why-homes-sit-empty-tulsa-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tulsa-county-ok>
+- [Why Homes Sit Empty in Tuolumne County, CA: 82.5% Are Seasonal](why-homes-sit-empty-tuolumne-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tuolumne-county-ca>
+- [Why Homes Sit Empty in Tuscola County, MI: 44.9% Are Seasonal](why-homes-sit-empty-tuscola-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tuscola-county-mi>
+- [Why Homes Sit Empty in Tuskegee, AL: 9.1% Are Seasonal](why-homes-sit-empty-tuskegee-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tuskegee-al>
+- [Why Homes Sit Empty in Twin Falls County, ID: 16.3% Are Seasonal](why-homes-sit-empty-twin-falls-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/twin-falls-county-id>
+- [Why Homes Sit Empty in Tyler County, WV: 23.6% Are Seasonal](why-homes-sit-empty-tyler-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tyler-county-wv>
+- [Why Homes Sit Empty in Uintah County, UT: 22.4% Are Seasonal](why-homes-sit-empty-uintah-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/uintah-county-ut>
+- [Why Homes Sit Empty in Umatilla County, OR: 31.3% Are Seasonal](why-homes-sit-empty-umatilla-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/umatilla-county-or>
+- [Why Homes Sit Empty in Unicoi County, TN: 14.7% Are Seasonal](why-homes-sit-empty-unicoi-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/unicoi-county-tn>
+- [Why Homes Sit Empty in Union County, FL: 34.9% Are Seasonal](why-homes-sit-empty-union-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-fl>
+- [Why Homes Sit Empty in Union County, IL: 14.1% Are Seasonal](why-homes-sit-empty-union-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-il>
+- [Why Homes Sit Empty in Union County, NJ: 3.7% Are Seasonal](why-homes-sit-empty-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-nj>
+- [Why Homes Sit Empty in University CDP (Hillsborough County), FL](why-homes-sit-empty-university-cdp-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/university-cdp-hillsborough-county-fl>
+- [Why Homes Sit Empty in University CDP (Orange County), FL: 4.2% Are Seasonal](why-homes-sit-empty-university-cdp-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/university-cdp-orange-county-fl>
+- [Why Homes Sit Empty in Upshur County, TX: 14.7% Are Seasonal](why-homes-sit-empty-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/upshur-county-tx>
+- [Why Homes Sit Empty in Vance County, NC: 30.5% Are Seasonal](why-homes-sit-empty-vance-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vance-county-nc>
+- [Why Homes Sit Empty in Vashon, WA: 81.5% Are Seasonal](why-homes-sit-empty-vashon-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vashon-wa>
+- [Why Homes Sit Empty in Ventnor City, NJ: 90.3% Are Seasonal](why-homes-sit-empty-ventnor-city-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ventnor-city-nj>
+- [Why Homes Sit Empty in Ventura County, CA: 34.1% Are Seasonal](why-homes-sit-empty-ventura-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ventura-county-ca>
+- [Why Homes Sit Empty in Vermilion County, IL: 1.7% Are Seasonal](why-homes-sit-empty-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vermilion-county-il>
+- [Why Homes Sit Empty in Vermilion Parish, LA: 22.8% Are Seasonal](why-homes-sit-empty-vermilion-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vermilion-parish-la>
+- [Why Homes Sit Empty in Vernon County, WI: 61.2% Are Seasonal](why-homes-sit-empty-vernon-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vernon-county-wi>
+- [Why Homes Sit Empty in Vernon Parish, LA: 10.5% Are Seasonal](why-homes-sit-empty-vernon-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vernon-parish-la>
+- [Why Homes Sit Empty in Victorville, CA: 6.0% Are Seasonal](why-homes-sit-empty-victorville-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/victorville-ca>
+- [Why Homes Sit Empty in Vilas County, WI: 93.2% Are Seasonal](why-homes-sit-empty-vilas-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vilas-county-wi>
+- [Why Homes Sit Empty in Virginia Beach city, VA: 25.0% Are Seasonal](why-homes-sit-empty-virginia-beach-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/virginia-beach-city-va>
+- [Why Homes Sit Empty in Virginia Beach, VA: 25.0% Are Seasonal](why-homes-sit-empty-virginia-beach-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/virginia-beach-va>
+- [Why Homes Sit Empty in Wabash County, IL: 14.2% Are Seasonal](why-homes-sit-empty-wabash-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wabash-county-il>
+- [Why Homes Sit Empty in Waikoloa Beach Resort, HI: 72.5% Are Seasonal](why-homes-sit-empty-waikoloa-beach-resort-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waikoloa-beach-resort-hi>
+- [Why Homes Sit Empty in Wake County, NC: 6.0% Are Seasonal](why-homes-sit-empty-wake-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wake-county-nc>
+- [Why Homes Sit Empty in Wakulla County, FL: 58.6% Are Seasonal](why-homes-sit-empty-wakulla-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wakulla-county-fl>
+- [Why Homes Sit Empty in Walla Walla, WA: 13.4% Are Seasonal](why-homes-sit-empty-walla-walla-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/walla-walla-wa>
+- [Why Homes Sit Empty in Walsh County, ND: 13.4% Are Seasonal](why-homes-sit-empty-walsh-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/walsh-county-nd>
+- [Why Homes Sit Empty in Walton County, GA: 6.0% Are Seasonal](why-homes-sit-empty-walton-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/walton-county-ga>
+- [Why Homes Sit Empty in Walworth County, WI: 76.1% Are Seasonal](why-homes-sit-empty-walworth-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/walworth-county-wi>
+- [Why Homes Sit Empty in Ward County, ND: 14.9% Are Seasonal](why-homes-sit-empty-ward-county-nd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ward-county-nd>
+- [Why Homes Sit Empty in Warren County, KY: 9.0% Are Seasonal](why-homes-sit-empty-warren-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-ky>
+- [Why Homes Sit Empty in Warren County, MO: 63.1% Are Seasonal](why-homes-sit-empty-warren-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-mo>
+- [Why Homes Sit Empty in Warren, OH: 3.3% Are Seasonal](why-homes-sit-empty-warren-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-oh>
+- [Why Homes Sit Empty in Warwick, RI: 10.7% Are Seasonal](why-homes-sit-empty-warwick-ri.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warwick-ri>
+- [Why Homes Sit Empty in Wasco County, OR: 41.8% Are Seasonal](why-homes-sit-empty-wasco-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wasco-county-or>
+- [Why Homes Sit Empty in Washington County, AR: 7.9% Are Seasonal](why-homes-sit-empty-washington-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ar>
+- [Why Homes Sit Empty in Washington County, GA: 17.6% Are Seasonal](why-homes-sit-empty-washington-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ga>
+- [Why Homes Sit Empty in Washington County, MS: 2.2% Are Seasonal](why-homes-sit-empty-washington-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ms>
+- [Why Homes Sit Empty in Washington County, NY: 55.1% Are Seasonal](why-homes-sit-empty-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ny>
+- [Why Homes Sit Empty in Washington County, RI: 79.2% Are Seasonal](why-homes-sit-empty-washington-county-ri.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ri>
+- [Why Homes Sit Empty in Washington County, WI: 47.7% Are Seasonal](why-homes-sit-empty-washington-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-wi>
+- [Why Homes Sit Empty in Washington, UT: 58.0% Are Seasonal](why-homes-sit-empty-washington-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-ut>
+- [Why Homes Sit Empty in Water Mill, NY: 99.4% Are Seasonal](why-homes-sit-empty-water-mill-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/water-mill-ny>
+- [Why Homes Sit Empty in Waterloo, IA: 7.9% Are Seasonal](why-homes-sit-empty-waterloo-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waterloo-ia>
+- [Why Homes Sit Empty in Watertown, NY: 2.3% Are Seasonal](why-homes-sit-empty-watertown-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/watertown-ny>
+- [Why Homes Sit Empty in Waukegan, IL: 5.8% Are Seasonal](why-homes-sit-empty-waukegan-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waukegan-il>
+- [Why Homes Sit Empty in Waushara County, WI: 80.1% Are Seasonal](why-homes-sit-empty-waushara-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waushara-county-wi>
+- [Why Homes Sit Empty in Wayne County, GA: 11.2% Are Seasonal](why-homes-sit-empty-wayne-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-ga>
+- [Why Homes Sit Empty in Wayne County, IN: 8.3% Are Seasonal](why-homes-sit-empty-wayne-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-in>
+- [Why Homes Sit Empty in Wayne County, MI: 2.9% Are Seasonal](why-homes-sit-empty-wayne-county-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-mi>
+- [Why Homes Sit Empty in Waynesboro city, VA: 0.0% Are Seasonal](why-homes-sit-empty-waynesboro-city-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waynesboro-city-va>
+- [Why Homes Sit Empty in Waynesville, NC: 47.5% Are Seasonal](why-homes-sit-empty-waynesville-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waynesville-nc>
+- [Why Homes Sit Empty in Weakley County, TN: 6.6% Are Seasonal](why-homes-sit-empty-weakley-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/weakley-county-tn>
+- [Why Homes Sit Empty in Webster County, IA: 7.0% Are Seasonal](why-homes-sit-empty-webster-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/webster-county-ia>
+- [Why Homes Sit Empty in Webster County, WV: 58.9% Are Seasonal](why-homes-sit-empty-webster-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/webster-county-wv>
+- [Why Homes Sit Empty in Webster Parish, LA: 7.4% Are Seasonal](why-homes-sit-empty-webster-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/webster-parish-la>
+- [Why Homes Sit Empty in Weslaco, TX: 45.3% Are Seasonal](why-homes-sit-empty-weslaco-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/weslaco-tx>
+- [Why Homes Sit Empty in Wesley Chapel, FL: 24.8% Are Seasonal](why-homes-sit-empty-wesley-chapel-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wesley-chapel-fl>
+- [Why Homes Sit Empty in West Dennis, MA: 99.3% Are Seasonal](why-homes-sit-empty-west-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-dennis-ma>
+- [Why Homes Sit Empty in West Hartford, CT: 8.1% Are Seasonal](why-homes-sit-empty-west-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-hartford-ct>
+- [Why Homes Sit Empty in West Lafayette, IN: 2.9% Are Seasonal](why-homes-sit-empty-west-lafayette-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-lafayette-in>
+- [Why Homes Sit Empty in West Palm Beach, FL: 42.6% Are Seasonal](why-homes-sit-empty-west-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-palm-beach-fl>
+- [Why Homes Sit Empty in Western Connecticut Planning Region, CT](why-homes-sit-empty-western-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/western-connecticut-planning-region-ct>
+- [Why Homes Sit Empty in Westfield, IN: 4.1% Are Seasonal](why-homes-sit-empty-westfield-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/westfield-in>
+- [Why Homes Sit Empty in Westland, MI: 1.0% Are Seasonal](why-homes-sit-empty-westland-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/westland-mi>
+- [Why Homes Sit Empty in Weston County, WY: 17.9% Are Seasonal](why-homes-sit-empty-weston-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/weston-county-wy>
+- [Why Homes Sit Empty in Wetzel County, WV: 12.5% Are Seasonal](why-homes-sit-empty-wetzel-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wetzel-county-wv>
+- [Why Homes Sit Empty in Wheeling, WV: 5.9% Are Seasonal](why-homes-sit-empty-wheeling-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wheeling-wv>
+- [Why Homes Sit Empty in White County, AR: 14.4% Are Seasonal](why-homes-sit-empty-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/white-county-ar>
+- [Why Homes Sit Empty in White County, GA: 61.6% Are Seasonal](why-homes-sit-empty-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/white-county-ga>
+- [Why Homes Sit Empty in White County, IL: 8.4% Are Seasonal](why-homes-sit-empty-white-county-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/white-county-il>

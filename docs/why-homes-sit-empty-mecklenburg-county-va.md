@@ -1,0 +1,96 @@
+---
+title: "Why Homes Sit Empty in Mecklenburg County, VA: 68.5% Are Seasonal"
+description: "In Mecklenburg County, VA, 68.5% of vacant homes are kept for seasonal or occasional use. That is 2.1 times the U.S. share (32.6%). Mecklenburg County"
+---
+
+# Why Homes Sit Empty in Mecklenburg County, VA: 68.5% Are Seasonal
+
+In Mecklenburg County, VA, 68.5% of vacant homes are kept for seasonal or occasional use. That is 2.1 times the U.S. share (32.6%). Mecklenburg County has…
+
+## Why Homes Sit Empty in Mecklenburg County, VA
+
+In Mecklenburg County, VA, 68.5% of vacant homes are kept for seasonal or occasional use. That is 2.1 times the U.S. share (32.6%).
+
+Mecklenburg County has the 5th highest share of 120 Virginia counties.
+
+It also stands out on “For rent”: 1.5%, against 18.2% nationwide.
+
+It is higher than in about 90% of U.S. counties.
+
+## How it compares
+
+Mecklenburg County 68.5% Virginia 23.6% United States 32.6%
+
+## The full picture in Mecklenburg County
+
+The dark line marks the U.S. share.
+
+For rent 1.5% Rented, not moved in 0.1% For sale 0.5% Sold, not moved in 0.1% Seasonal or occasional use 68.5% Migrant workers 0.1% Other vacant 29.2% Group Vacant homes Share Virginia U.S.
+
+For rent 85 1.5% 17.5% 18.2%
+
+Rented, not moved in 7 0.1% 5.3% 3.5%
+
+For sale 28 0.5% 5.8% 5.5%
+
+Sold, not moved in 8 0.1% 5.2% 4.1%
+
+Seasonal or occasional use 3,937 68.5% 23.6% 32.6%
+
+Migrant workers 6 0.1% 0.2% 0.2%
+
+Other vacant 1,675 29.2% 42.4% 35.9%
+
+## Where Mecklenburg County falls among Virginia counties
+
+Each bar counts Virginia counties. The purple bar is where Mecklenburg County falls. The ends group the lowest and highest 1%.
+
+## Mecklenburg County breaks a Virginia pattern
+
+Across 133 Virginia counties with 1,000 or more residents, those with a higher share of residents 65 or older tend to have a higher share of vacant homes kept for seasonal use (correlation 0.62). Mecklenburg County's share of residents 65 or older is 26.9%. Going by that alone, you would expect its share of vacant homes kept for seasonal use to be about 38.5%. It is 68.5%, much higher than expected.
+
+↑ Share of vacant homes kept for seasonal use (0.0% to 74.5%) Share of residents 65 or older (10.4% to 38.0%) → Each dot is one of the Virginia counties. The purple dot is Mecklenburg County. Two things moving together does not mean one causes the other.
+
+## Mecklenburg County's statistical twins
+
+We compared Mecklenburg County with 132 other Virginia counties across up to 35 measures of housing, income, work and daily life. The closest match is Halifax County.
+
+County Residents Share of vacant homes kept for seasonal use
+
+Mecklenburg County 30,516 68.5%
+
+Halifax County 33,639 28.8%
+
+Patrick County 17,512 33.9%
+
+Accomack County 33,335 68.5%
+
+Floyd County 15,593 34.7%
+
+Brunswick County 15,841 44.5%
+
+## What else is unusual about Mecklenburg County
+
+Measure Mecklenburg County Against U.S. counties
+
+Share of households without internet 23.0% higher than about 97%
+
+Share of remote workers aged 25 to 44 26.0% lower than about 96%
+
+## Cities and towns in Mecklenburg County
+
+City or town Residents Share of vacant homes kept for seasonal use
+
+South Hill 4,786 43.7%
+
+Chase City 2,470 7.8%
+
+Clarksville 1,547 45.3%
+
+Bracey 1,242 95.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/why-homes-sit-empty/mecklenburg-county-va](https://www.aptologia.com/us/studies/why-homes-sit-empty/mecklenburg-county-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
