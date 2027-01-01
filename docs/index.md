@@ -9001,3 +9001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [What People Do for Work in Albany, OR: 39.0% In Management and Science](occupations-albany-or.md) — source: <https://www.aptologia.com/us/studies/occupations/albany-or>
 - [What People Do for Work in Albemarle County, VA](occupations-albemarle-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/albemarle-county-va>
 - [What People Do for Work in Albion, NY: 14.8% In Management and Science](occupations-albion-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/albion-ny>
+- [What People Do for Work in Albuquerque, NM: 47.3% In Management and Science](occupations-albuquerque-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/albuquerque-nm>
+- [What People Do for Work in Aldine, TX: 10.5% In Management and Science](occupations-aldine-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/aldine-tx>
+- [What People Do for Work in Aleutians East Borough, AK](occupations-aleutians-east-borough-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/aleutians-east-borough-ak>
+- [What People Do for Work in Alexander County, IL](occupations-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/alexander-county-il>
+- [What People Do for Work in Allegan County, MI: 33.6% In Management and Science](occupations-allegan-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/allegan-county-mi>
+- [What People Do for Work in Allegany County, NY](occupations-allegany-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/allegany-county-ny>
+- [What People Do for Work in Allen County, KY: 27.6% In Management and Science](occupations-allen-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/allen-county-ky>
+- [What People Do for Work in Allen County, OH: 31.0% In Management and Science](occupations-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/allen-county-oh>
+- [What People Do for Work in Allentown, PA: 25.3% In Management and Science](occupations-allentown-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/allentown-pa>
+- [What People Do for Work in Alpharetta, GA: 64.4% In Management and Science](occupations-alpharetta-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/alpharetta-ga>
+- [What People Do for Work in Alpine, UT: 58.2% In Management and Science](occupations-alpine-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/alpine-ut>
+- [What People Do for Work in Amador County, CA: 35.8% In Management and Science](occupations-amador-county-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/amador-county-ca>
+- [What People Do for Work in Amarillo, TX: 33.6% In Management and Science](occupations-amarillo-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/amarillo-tx>
+- [What People Do for Work in Amelia County, VA: 30.8% In Management and Science](occupations-amelia-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/amelia-county-va>
+- [What People Do for Work in American Falls, ID: 34.5% In Management and Science](occupations-american-falls-id.md) — source: <https://www.aptologia.com/us/studies/occupations/american-falls-id>
+- [What People Do for Work in Amherst County, VA: 37.1% In Management and Science](occupations-amherst-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/amherst-county-va>
+- [What People Do for Work in Amite City, LA: 19.5% In Management and Science](occupations-amite-city-la.md) — source: <https://www.aptologia.com/us/studies/occupations/amite-city-la>
+- [What People Do for Work in Amite County, MS: 23.4% In Management and Science](occupations-amite-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/amite-county-ms>
+- [What People Do for Work in Anaconda-Deer Lodge County, MT](occupations-anaconda-deer-lodge-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/anaconda-deer-lodge-county-mt>
+- [What People Do for Work in Anchorage, AK: 44.0% In Management and Science](occupations-anchorage-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/anchorage-ak>
+- [What People Do for Work in Anderson County, KS](occupations-anderson-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/anderson-county-ks>
+- [What People Do for Work in Anderson County, KY](occupations-anderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/anderson-county-ky>
+- [What People Do for Work in Anderson, IN: 27.4% In Management and Science](occupations-anderson-in.md) — source: <https://www.aptologia.com/us/studies/occupations/anderson-in>
+- [What People Do for Work in Andover, KS: 56.6% In Management and Science](occupations-andover-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/andover-ks>
+- [What People Do for Work in Andover, MN: 48.5% In Management and Science](occupations-andover-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/andover-mn>
+- [What People Do for Work in Andrews County, TX: 27.1% In Management and Science](occupations-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/andrews-county-tx>
+- [What People Do for Work in Angelina County, TX](occupations-angelina-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/angelina-county-tx>
+- [What People Do for Work in Anniston, AL: 28.3% In Management and Science](occupations-anniston-al.md) — source: <https://www.aptologia.com/us/studies/occupations/anniston-al>
+- [What People Do for Work in Antelope County, NE](occupations-antelope-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/antelope-county-ne>
+- [What People Do for Work in Anthony, NM: 22.9% In Management and Science](occupations-anthony-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/anthony-nm>
+- [What People Do for Work in Antrim County, MI: 33.0% In Management and Science](occupations-antrim-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/antrim-county-mi>
+- [What People Do for Work in Apache Junction, AZ](occupations-apache-junction-az.md) — source: <https://www.aptologia.com/us/studies/occupations/apache-junction-az>
+- [What People Do for Work in Applewood, CO: 68.2% In Management and Science](occupations-applewood-co.md) — source: <https://www.aptologia.com/us/studies/occupations/applewood-co>
+- [What People Do for Work in Arapahoe County, CO](occupations-arapahoe-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/arapahoe-county-co>
+- [What People Do for Work in Archuleta County, CO](occupations-archuleta-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/archuleta-county-co>
+- [What People Do for Work in Arenac County, MI: 29.3% In Management and Science](occupations-arenac-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/arenac-county-mi>
+- [What People Do for Work in Arial, SC: 15.2% In Management and Science](occupations-arial-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/arial-sc>
+- [What People Do for Work in Arkadelphia, AR: 30.3% In Management and Science](occupations-arkadelphia-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/arkadelphia-ar>
+- [What People Do for Work in Arkansas City, KS: 27.5% In Management and Science](occupations-arkansas-city-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/arkansas-city-ks>
+- [What People Do for Work in Arlington Heights, WA](occupations-arlington-heights-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/arlington-heights-wa>
+- [What People Do for Work in Arlington, TN: 54.1% In Management and Science](occupations-arlington-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/arlington-tn>
+- [What People Do for Work in Armstrong County, PA](occupations-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/armstrong-county-pa>
+- [What People Do for Work in Arnold, MO: 37.8% In Management and Science](occupations-arnold-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/arnold-mo>
+- [What People Do for Work in Arvada, CO: 54.4% In Management and Science](occupations-arvada-co.md) — source: <https://www.aptologia.com/us/studies/occupations/arvada-co>
+- [What People Do for Work in Asbury, IA: 55.7% In Management and Science](occupations-asbury-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/asbury-ia>
+- [What People Do for Work in Ashburn, GA: 7.8% In Management and Science](occupations-ashburn-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/ashburn-ga>
+- [What People Do for Work in Ashland County, OH: 31.3% In Management and Science](occupations-ashland-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/ashland-county-oh>
+- [What People Do for Work in Ashland, OR: 55.1% In Management and Science](occupations-ashland-or.md) — source: <https://www.aptologia.com/us/studies/occupations/ashland-or>
+- [What People Do for Work in Ashley County, AR: 25.5% In Management and Science](occupations-ashley-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/ashley-county-ar>
+- [What People Do for Work in Asotin County, WA: 34.9% In Management and Science](occupations-asotin-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/asotin-county-wa>
+- [What People Do for Work in Aspen Hill, MD: 46.0% In Management and Science](occupations-aspen-hill-md.md) — source: <https://www.aptologia.com/us/studies/occupations/aspen-hill-md>
+- [What People Do for Work in Assumption Parish, LA](occupations-assumption-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/assumption-parish-la>
+- [What People Do for Work in Atascosa County, TX](occupations-atascosa-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/atascosa-county-tx>
+- [What People Do for Work in Athens County, OH: 41.1% In Management and Science](occupations-athens-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/athens-county-oh>
+- [What People Do for Work in Atkinson County, GA](occupations-atkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/atkinson-county-ga>
+- [What People Do for Work in Atlanta, GA: 60.4% In Management and Science](occupations-atlanta-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/atlanta-ga>
+- [What People Do for Work in Atlantic City, NJ: 22.3% In Management and Science](occupations-atlantic-city-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/atlantic-city-nj>
+- [What People Do for Work in Atlantic County, NJ](occupations-atlantic-county-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/atlantic-county-nj>
+- [What People Do for Work in Auburn, NE: 26.7% In Management and Science](occupations-auburn-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/auburn-ne>
+- [What People Do for Work in Augusta-Richmond County, GA](occupations-augusta-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/augusta-richmond-county-ga>
+- [What People Do for Work in Aurora, CO: 37.9% In Management and Science](occupations-aurora-co.md) — source: <https://www.aptologia.com/us/studies/occupations/aurora-co>
+- [What People Do for Work in Austin, MN: 29.5% In Management and Science](occupations-austin-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/austin-mn>
+- [What People Do for Work in Austin, TX: 58.2% In Management and Science](occupations-austin-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/austin-tx>
+- [What People Do for Work in Avenue B and C, AZ: 13.2% In Management and Science](occupations-avenue-b-and-c-az.md) — source: <https://www.aptologia.com/us/studies/occupations/avenue-b-and-c-az>
+- [What People Do for Work in Avon Lake, OH: 55.9% In Management and Science](occupations-avon-lake-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/avon-lake-oh>
+- [What People Do for Work in Avondale Estates, GA](occupations-avondale-estates-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/avondale-estates-ga>
+- [What People Do for Work in Avondale, LA: 14.6% In Management and Science](occupations-avondale-la.md) — source: <https://www.aptologia.com/us/studies/occupations/avondale-la>
+- [What People Do for Work in Avoyelles Parish, LA](occupations-avoyelles-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/avoyelles-parish-la>
+- [What People Do for Work in Avra Valley, AZ: 13.0% In Management and Science](occupations-avra-valley-az.md) — source: <https://www.aptologia.com/us/studies/occupations/avra-valley-az>
+- [What People Do for Work in Badger, AK: 34.0% In Management and Science](occupations-badger-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/badger-ak>
+- [What People Do for Work in Bailey's Crossroads, VA](occupations-baileys-crossroads-va.md) — source: <https://www.aptologia.com/us/studies/occupations/baileys-crossroads-va>
+- [What People Do for Work in Baker County, OR: 37.1% In Management and Science](occupations-baker-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/baker-county-or>
+- [What People Do for Work in Baker, LA: 20.6% In Management and Science](occupations-baker-la.md) — source: <https://www.aptologia.com/us/studies/occupations/baker-la>
+- [What People Do for Work in Bakerstown, PA: 75.2% In Management and Science](occupations-bakerstown-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/bakerstown-pa>
+- [What People Do for Work in Baldwin County, AL: 37.5% In Management and Science](occupations-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/baldwin-county-al>
+- [What People Do for Work in Ballenger Creek, MD](occupations-ballenger-creek-md.md) — source: <https://www.aptologia.com/us/studies/occupations/ballenger-creek-md>
+- [What People Do for Work in Baltimore city, MD: 48.1% In Management and Science](occupations-baltimore-city-md.md) — source: <https://www.aptologia.com/us/studies/occupations/baltimore-city-md>
+- [What People Do for Work in Bamberg County, SC: 24.2% In Management and Science](occupations-bamberg-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/bamberg-county-sc>
+- [What People Do for Work in Bangor, ME: 42.9% In Management and Science](occupations-bangor-me.md) — source: <https://www.aptologia.com/us/studies/occupations/bangor-me>
+- [What People Do for Work in Bar Nunn, WY: 44.5% In Management and Science](occupations-bar-nunn-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/bar-nunn-wy>
+- [What People Do for Work in Barnstable Town, MA](occupations-barnstable-town-ma.md) — source: <https://www.aptologia.com/us/studies/occupations/barnstable-town-ma>
+- [What People Do for Work in Barre, VT: 43.1% In Management and Science](occupations-barre-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/barre-vt>
+- [What People Do for Work in Barry County, MO: 26.7% In Management and Science](occupations-barry-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/barry-county-mo>
+- [What People Do for Work in Bartholomew County, IN](occupations-bartholomew-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/bartholomew-county-in>
+- [What People Do for Work in Bartlett, TN: 42.7% In Management and Science](occupations-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/bartlett-tn>
+- [What People Do for Work in Barton County, KS: 35.3% In Management and Science](occupations-barton-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/barton-county-ks>
+- [What People Do for Work in Barton County, MO: 35.5% In Management and Science](occupations-barton-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/barton-county-mo>
+- [What People Do for Work in Basehor, KS: 52.5% In Management and Science](occupations-basehor-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/basehor-ks>
+- [What People Do for Work in Bastrop, LA: 17.7% In Management and Science](occupations-bastrop-la.md) — source: <https://www.aptologia.com/us/studies/occupations/bastrop-la>
+- [What People Do for Work in Bath County, KY: 25.7% In Management and Science](occupations-bath-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/bath-county-ky>
+- [What People Do for Work in Bath County, VA: 41.5% In Management and Science](occupations-bath-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/bath-county-va>
+- [What People Do for Work in Bay City, MI: 30.3% In Management and Science](occupations-bay-city-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/bay-city-mi>
+- [What People Do for Work in Bayside, WI: 70.9% In Management and Science](occupations-bayside-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/bayside-wi>
+- [What People Do for Work in Beadle County, SD: 31.6% In Management and Science](occupations-beadle-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/beadle-county-sd>
+- [What People Do for Work in Bear, DE: 40.2% In Management and Science](occupations-bear-de.md) — source: <https://www.aptologia.com/us/studies/occupations/bear-de>
+- [What People Do for Work in Bear Lake County, ID](occupations-bear-lake-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/bear-lake-county-id>
+- [What People Do for Work in Beatrice, NE: 26.1% In Management and Science](occupations-beatrice-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/beatrice-ne>
+- [What People Do for Work in Beaufort County, SC](occupations-beaufort-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/beaufort-county-sc>
+- [What People Do for Work in Beaufort, SC: 39.6% In Management and Science](occupations-beaufort-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/beaufort-sc>
+- [What People Do for Work in Beaver Lake, NE: 47.7% In Management and Science](occupations-beaver-lake-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/beaver-lake-ne>
+- [What People Do for Work in Beckham County, OK: 28.1% In Management and Science](occupations-beckham-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/beckham-county-ok>
+- [What People Do for Work in Beckley, WV: 36.3% In Management and Science](occupations-beckley-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/beckley-wv>
+- [What People Do for Work in Bedford County, VA: 42.4% In Management and Science](occupations-bedford-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/bedford-county-va>
+- [What People Do for Work in Bee County, TX: 32.9% In Management and Science](occupations-bee-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/bee-county-tx>
+- [What People Do for Work in Beecher, MI: 17.4% In Management and Science](occupations-beecher-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/beecher-mi>
+- [What People Do for Work in Bel Air North, MD: 56.8% In Management and Science](occupations-bel-air-north-md.md) — source: <https://www.aptologia.com/us/studies/occupations/bel-air-north-md>
+- [What People Do for Work in Bellaire, TX: 79.5% In Management and Science](occupations-bellaire-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/bellaire-tx>
+- [What People Do for Work in Belle Fourche, SD: 34.8% In Management and Science](occupations-belle-fourche-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/belle-fourche-sd>
+- [What People Do for Work in Belleville, IL: 36.8% In Management and Science](occupations-belleville-il.md) — source: <https://www.aptologia.com/us/studies/occupations/belleville-il>
+- [What People Do for Work in Bellevue, NE: 39.9% In Management and Science](occupations-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/bellevue-ne>
+- [What People Do for Work in Bellevue, WA: 71.4% In Management and Science](occupations-bellevue-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/bellevue-wa>
+- [What People Do for Work in Bennett County, SD: 42.6% In Management and Science](occupations-bennett-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/bennett-county-sd>
+- [What People Do for Work in Benson County, ND: 45.8% In Management and Science](occupations-benson-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/benson-county-nd>
+- [What People Do for Work in Bent County, CO: 33.5% In Management and Science](occupations-bent-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/bent-county-co>
+- [What People Do for Work in Benton County, AR: 43.0% In Management and Science](occupations-benton-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/benton-county-ar>
+- [What People Do for Work in Benton County, IN: 29.3% In Management and Science](occupations-benton-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/benton-county-in>
+- [What People Do for Work in Benton County, MN: 37.6% In Management and Science](occupations-benton-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/benton-county-mn>
+- [What People Do for Work in Benton County, MO: 31.9% In Management and Science](occupations-benton-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/benton-county-mo>
+- [What People Do for Work in Benton County, MS: 23.7% In Management and Science](occupations-benton-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/benton-county-ms>
+- [What People Do for Work in Bentonville, AR: 55.2% In Management and Science](occupations-bentonville-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/bentonville-ar>
+- [What People Do for Work in Berea, KY: 37.7% In Management and Science](occupations-berea-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/berea-ky>
+- [What People Do for Work in Berea, SC: 24.5% In Management and Science](occupations-berea-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/berea-sc>
+- [What People Do for Work in Bergenfield, NJ: 51.8% In Management and Science](occupations-bergenfield-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/bergenfield-nj>
+- [What People Do for Work in Berkeley County, SC](occupations-berkeley-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/berkeley-county-sc>
+- [What People Do for Work in Berrien County, GA: 29.8% In Management and Science](occupations-berrien-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/berrien-county-ga>
+- [What People Do for Work in Berry Hill, TN: 60.0% In Management and Science](occupations-berry-hill-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/berry-hill-tn>
+- [What People Do for Work in Bessemer, AL: 25.6% In Management and Science](occupations-bessemer-al.md) — source: <https://www.aptologia.com/us/studies/occupations/bessemer-al>
+- [What People Do for Work in Bethany, OK: 32.8% In Management and Science](occupations-bethany-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/bethany-ok>
+- [What People Do for Work in Bethel Census Area, AK](occupations-bethel-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/bethel-census-area-ak>
+- [What People Do for Work in Bethel Park, PA: 55.6% In Management and Science](occupations-bethel-park-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/bethel-park-pa>
+- [What People Do for Work in Bethesda, MD: 79.7% In Management and Science](occupations-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/occupations/bethesda-md>
+- [What People Do for Work in Bettendorf, IA: 52.5% In Management and Science](occupations-bettendorf-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/bettendorf-ia>
+- [What People Do for Work in Beulah, ND: 22.9% In Management and Science](occupations-beulah-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/beulah-nd>
+- [What People Do for Work in Bibb County, AL: 26.5% In Management and Science](occupations-bibb-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/bibb-county-al>
+- [What People Do for Work in Bibb County, GA: 37.7% In Management and Science](occupations-bibb-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/bibb-county-ga>
+- [What People Do for Work in Big Horn County, MT](occupations-big-horn-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/big-horn-county-mt>
+- [What People Do for Work in Big Horn County, WY](occupations-big-horn-county-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/big-horn-county-wy>
+- [What People Do for Work in Bigfork, MT: 45.5% In Management and Science](occupations-bigfork-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/bigfork-mt>
+- [What People Do for Work in Billings County, ND](occupations-billings-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/billings-county-nd>
+- [What People Do for Work in Binghamton, NY: 44.6% In Management and Science](occupations-binghamton-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/binghamton-ny>
+- [What People Do for Work in Birmingham, AL: 37.1% In Management and Science](occupations-birmingham-al.md) — source: <https://www.aptologia.com/us/studies/occupations/birmingham-al>
+- [What People Do for Work in Birmingham, MI: 68.1% In Management and Science](occupations-birmingham-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/birmingham-mi>
+- [What People Do for Work in Bismarck, ND: 43.5% In Management and Science](occupations-bismarck-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/bismarck-nd>
+- [What People Do for Work in Black River Falls, WI](occupations-black-river-falls-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/black-river-falls-wi>
+- [What People Do for Work in Blaine County, ID: 35.5% In Management and Science](occupations-blaine-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/blaine-county-id>
+- [What People Do for Work in Blair County, PA: 35.6% In Management and Science](occupations-blair-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/blair-county-pa>
+- [What People Do for Work in Blanchard, OK: 43.4% In Management and Science](occupations-blanchard-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/blanchard-ok>
+- [What People Do for Work in Blanco County, TX: 44.1% In Management and Science](occupations-blanco-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/blanco-county-tx>
+- [What People Do for Work in Bloomfield Hills, MI](occupations-bloomfield-hills-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/bloomfield-hills-mi>
+- [What People Do for Work in Bloomfield, NM: 28.5% In Management and Science](occupations-bloomfield-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/bloomfield-nm>
+- [What People Do for Work in Blount County, AL: 28.9% In Management and Science](occupations-blount-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/blount-county-al>
+- [What People Do for Work in Blue Springs, MO: 40.7% In Management and Science](occupations-blue-springs-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/blue-springs-mo>
+- [What People Do for Work in Bluffdale, UT: 47.0% In Management and Science](occupations-bluffdale-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/bluffdale-ut>
+- [What People Do for Work in Bluffton, SC: 46.2% In Management and Science](occupations-bluffton-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/bluffton-sc>
+- [What People Do for Work in Blythewood, SC: 55.1% In Management and Science](occupations-blythewood-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/blythewood-sc>
+- [What People Do for Work in Boca Raton, FL: 52.0% In Management and Science](occupations-boca-raton-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/boca-raton-fl>
+- [What People Do for Work in Bogalusa, LA: 23.0% In Management and Science](occupations-bogalusa-la.md) — source: <https://www.aptologia.com/us/studies/occupations/bogalusa-la>
+- [What People Do for Work in Boise County, ID: 45.8% In Management and Science](occupations-boise-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/boise-county-id>
+- [What People Do for Work in Bonners Ferry, ID: 28.5% In Management and Science](occupations-bonners-ferry-id.md) — source: <https://www.aptologia.com/us/studies/occupations/bonners-ferry-id>
+- [What People Do for Work in Boone County, IL: 33.8% In Management and Science](occupations-boone-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/boone-county-il>
+- [What People Do for Work in Boone County, MO: 50.7% In Management and Science](occupations-boone-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/boone-county-mo>
+- [What People Do for Work in Boone County, NE: 35.4% In Management and Science](occupations-boone-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/boone-county-ne>
+- [What People Do for Work in Boone County, WV: 32.3% In Management and Science](occupations-boone-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/boone-county-wv>
+- [What People Do for Work in Boston, MA: 56.9% In Management and Science](occupations-boston-ma.md) — source: <https://www.aptologia.com/us/studies/occupations/boston-ma>
+- [What People Do for Work in Bothell, WA: 63.2% In Management and Science](occupations-bothell-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/bothell-wa>
+- [What People Do for Work in Bottineau County, ND](occupations-bottineau-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/bottineau-county-nd>
+- [What People Do for Work in Bottineau, ND: 33.1% In Management and Science](occupations-bottineau-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/bottineau-nd>
+- [What People Do for Work in Boundary County, ID](occupations-boundary-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/boundary-county-id>
+- [What People Do for Work in Bountiful, UT: 51.2% In Management and Science](occupations-bountiful-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/bountiful-ut>
+- [What People Do for Work in Bourbon County, KY: 34.0% In Management and Science](occupations-bourbon-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/bourbon-county-ky>
+- [What People Do for Work in Bowling Green, OH: 37.0% In Management and Science](occupations-bowling-green-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/bowling-green-oh>
+- [What People Do for Work in Bowman County, ND: 44.1% In Management and Science](occupations-bowman-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/bowman-county-nd>
+- [What People Do for Work in Box Elder County, UT](occupations-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/box-elder-county-ut>
+- [What People Do for Work in Box Elder, SD: 30.4% In Management and Science](occupations-box-elder-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/box-elder-sd>
+- [What People Do for Work in Brackenridge, PA: 20.4% In Management and Science](occupations-brackenridge-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/brackenridge-pa>
+- [What People Do for Work in Bradford County, PA](occupations-bradford-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/bradford-county-pa>
+- [What People Do for Work in Bradley County, TN: 35.2% In Management and Science](occupations-bradley-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/bradley-county-tn>
+- [What People Do for Work in Brambleton, VA: 76.9% In Management and Science](occupations-brambleton-va.md) — source: <https://www.aptologia.com/us/studies/occupations/brambleton-va>
+- [What People Do for Work in Brandon, FL: 41.4% In Management and Science](occupations-brandon-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/brandon-fl>
+- [What People Do for Work in Brattleboro, VT: 47.8% In Management and Science](occupations-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/brattleboro-vt>
+- [What People Do for Work in Bremer County, IA: 42.4% In Management and Science](occupations-bremer-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/bremer-county-ia>
+- [What People Do for Work in Brentwood, MO: 65.6% In Management and Science](occupations-brentwood-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/brentwood-mo>
+- [What People Do for Work in Brewer, ME: 41.5% In Management and Science](occupations-brewer-me.md) — source: <https://www.aptologia.com/us/studies/occupations/brewer-me>
+- [What People Do for Work in Brewster County, TX](occupations-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/brewster-county-tx>
+- [What People Do for Work in Briar Chapel, NC: 70.2% In Management and Science](occupations-briar-chapel-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/briar-chapel-nc>
+- [What People Do for Work in Bridgeport, CT: 26.9% In Management and Science](occupations-bridgeport-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/bridgeport-ct>
+- [What People Do for Work in Brighton, AL: 12.3% In Management and Science](occupations-brighton-al.md) — source: <https://www.aptologia.com/us/studies/occupations/brighton-al>
+- [What People Do for Work in Bristol Bay Borough, AK](occupations-bristol-bay-borough-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/bristol-bay-borough-ak>
+- [What People Do for Work in Bristol County, MA: 40.1% In Management and Science](occupations-bristol-county-ma.md) — source: <https://www.aptologia.com/us/studies/occupations/bristol-county-ma>
+- [What People Do for Work in Bristol County, RI: 54.4% In Management and Science](occupations-bristol-county-ri.md) — source: <https://www.aptologia.com/us/studies/occupations/bristol-county-ri>
+- [What People Do for Work in Bristol, CT: 37.1% In Management and Science](occupations-bristol-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/bristol-ct>
+- [What People Do for Work in Bronx County, NY: 29.3% In Management and Science](occupations-bronx-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/bronx-county-ny>
+- [What People Do for Work in Brookhaven, MS: 36.8% In Management and Science](occupations-brookhaven-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/brookhaven-ms>
+- [What People Do for Work in Brookings, SD: 43.2% In Management and Science](occupations-brookings-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/brookings-sd>
+- [What People Do for Work in Brooklyn Park, MN: 41.0% In Management and Science](occupations-brooklyn-park-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/brooklyn-park-mn>
+- [What People Do for Work in Brooks County, GA: 28.5% In Management and Science](occupations-brooks-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/brooks-county-ga>
+- [What People Do for Work in Brookside, DE: 33.3% In Management and Science](occupations-brookside-de.md) — source: <https://www.aptologia.com/us/studies/occupations/brookside-de>
+- [What People Do for Work in Broome County, NY: 42.5% In Management and Science](occupations-broome-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/broome-county-ny>
+- [What People Do for Work in Broomfield, CO: 62.0% In Management and Science](occupations-broomfield-co.md) — source: <https://www.aptologia.com/us/studies/occupations/broomfield-co>
+- [What People Do for Work in Broomfield County, CO](occupations-broomfield-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/broomfield-county-co>
+- [What People Do for Work in Brown County, MN: 36.9% In Management and Science](occupations-brown-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/brown-county-mn>
+- [What People Do for Work in Brown County, TX: 32.8% In Management and Science](occupations-brown-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/brown-county-tx>
+- [What People Do for Work in Brownsville, TX: 32.4% In Management and Science](occupations-brownsville-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/brownsville-tx>
+- [What People Do for Work in Brunswick, ME: 52.8% In Management and Science](occupations-brunswick-me.md) — source: <https://www.aptologia.com/us/studies/occupations/brunswick-me>
+- [What People Do for Work in Brunswick, OH: 39.5% In Management and Science](occupations-brunswick-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/brunswick-oh>
+- [What People Do for Work in Bryan County, GA: 38.6% In Management and Science](occupations-bryan-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/bryan-county-ga>
+- [What People Do for Work in Bryan, TX: 39.0% In Management and Science](occupations-bryan-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/bryan-tx>
+- [What People Do for Work in Buchanan County, MO](occupations-buchanan-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/buchanan-county-mo>
+- [What People Do for Work in Buchanan County, VA](occupations-buchanan-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/buchanan-county-va>
+- [What People Do for Work in Buckeye, AZ: 39.6% In Management and Science](occupations-buckeye-az.md) — source: <https://www.aptologia.com/us/studies/occupations/buckeye-az>
+- [What People Do for Work in Bucks County, PA: 50.1% In Management and Science](occupations-bucks-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/bucks-county-pa>
+- [What People Do for Work in Buffalo County, SD: 31.1% In Management and Science](occupations-buffalo-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/buffalo-county-sd>
+- [What People Do for Work in Buffalo County, WI: 32.8% In Management and Science](occupations-buffalo-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/buffalo-county-wi>
+- [What People Do for Work in Buffalo, WY: 39.9% In Management and Science](occupations-buffalo-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/buffalo-wy>
+- [What People Do for Work in Bulloch County, GA: 36.9% In Management and Science](occupations-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/bulloch-county-ga>
+- [What People Do for Work in Buncombe County, NC](occupations-buncombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/buncombe-county-nc>
+- [What People Do for Work in Burke County, GA: 28.3% In Management and Science](occupations-burke-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/burke-county-ga>
+- [What People Do for Work in Burke, VA: 65.4% In Management and Science](occupations-burke-va.md) — source: <https://www.aptologia.com/us/studies/occupations/burke-va>
+- [What People Do for Work in Burley, ID: 27.1% In Management and Science](occupations-burley-id.md) — source: <https://www.aptologia.com/us/studies/occupations/burley-id>
+- [What People Do for Work in Burlington County, NJ](occupations-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/burlington-county-nj>
+- [What People Do for Work in Burlington, NC: 37.5% In Management and Science](occupations-burlington-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/burlington-nc>
+- [What People Do for Work in Burnham, IL: 15.2% In Management and Science](occupations-burnham-il.md) — source: <https://www.aptologia.com/us/studies/occupations/burnham-il>
+- [What People Do for Work in Butte-Silver Bow (balance), MT](occupations-butte-silver-bow-balance-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/butte-silver-bow-balance-mt>
+- [What People Do for Work in Butts County, GA: 29.9% In Management and Science](occupations-butts-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/butts-county-ga>
+- [What People Do for Work in Byram, MS: 50.4% In Management and Science](occupations-byram-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/byram-ms>
+- [What People Do for Work in Cabarrus County, NC](occupations-cabarrus-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/cabarrus-county-nc>
+- [What People Do for Work in Cabot, AR: 36.2% In Management and Science](occupations-cabot-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/cabot-ar>
+- [What People Do for Work in Caddo Parish, LA: 38.4% In Management and Science](occupations-caddo-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/caddo-parish-la>
+- [What People Do for Work in Calais, ME: 50.7% In Management and Science](occupations-calais-me.md) — source: <https://www.aptologia.com/us/studies/occupations/calais-me>
+- [What People Do for Work in Calcasieu Parish, LA](occupations-calcasieu-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/calcasieu-parish-la>
+- [What People Do for Work in Caldwell County, NC](occupations-caldwell-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/caldwell-county-nc>
+- [What People Do for Work in Caldwell County, TX](occupations-caldwell-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/caldwell-county-tx>
+- [What People Do for Work in Caldwell Parish, LA](occupations-caldwell-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/caldwell-parish-la>
+- [What People Do for Work in Calhoun County, IA: 38.4% In Management and Science](occupations-calhoun-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/calhoun-county-ia>
+- [What People Do for Work in Calhoun County, MI: 33.5% In Management and Science](occupations-calhoun-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/calhoun-county-mi>
+- [What People Do for Work in Calhoun County, WV: 28.7% In Management and Science](occupations-calhoun-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/calhoun-county-wv>
+- [What People Do for Work in Calumet County, WI: 39.9% In Management and Science](occupations-calumet-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/calumet-county-wi>
+- [What People Do for Work in Calvert County, MD: 51.1% In Management and Science](occupations-calvert-county-md.md) — source: <https://www.aptologia.com/us/studies/occupations/calvert-county-md>
+- [What People Do for Work in Camden, DE: 49.5% In Management and Science](occupations-camden-de.md) — source: <https://www.aptologia.com/us/studies/occupations/camden-de>
+- [What People Do for Work in Camden, ME: 56.7% In Management and Science](occupations-camden-me.md) — source: <https://www.aptologia.com/us/studies/occupations/camden-me>
+- [What People Do for Work in Cameron County, TX: 31.0% In Management and Science](occupations-cameron-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/cameron-county-tx>
+- [What People Do for Work in Cameron Parish, LA: 36.0% In Management and Science](occupations-cameron-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/cameron-parish-la>
+- [What People Do for Work in Campbellsville, KY: 32.2% In Management and Science](occupations-campbellsville-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/campbellsville-ky>
+- [What People Do for Work in Canadian County, OK](occupations-canadian-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/canadian-county-ok>
+- [What People Do for Work in Candler County, GA: 36.3% In Management and Science](occupations-candler-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/candler-county-ga>
+- [What People Do for Work in Candler-McAfee, GA: 42.2% In Management and Science](occupations-candler-mcafee-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/candler-mcafee-ga>
+- [What People Do for Work in Canterwood, WA: 68.0% In Management and Science](occupations-canterwood-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/canterwood-wa>
+- [What People Do for Work in Cape Girardeau, MO: 39.7% In Management and Science](occupations-cape-girardeau-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/cape-girardeau-mo>
+- [What People Do for Work in Carbon County, PA: 29.7% In Management and Science](occupations-carbon-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/carbon-county-pa>
+- [What People Do for Work in Caribou, ME: 39.2% In Management and Science](occupations-caribou-me.md) — source: <https://www.aptologia.com/us/studies/occupations/caribou-me>
+- [What People Do for Work in Carlisle, PA: 41.4% In Management and Science](occupations-carlisle-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/carlisle-pa>
+- [What People Do for Work in Carlsbad, NM: 30.8% In Management and Science](occupations-carlsbad-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/carlsbad-nm>
+- [What People Do for Work in Carroll County, MO: 36.8% In Management and Science](occupations-carroll-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/carroll-county-mo>
+- [What People Do for Work in Carroll County, NH: 38.1% In Management and Science](occupations-carroll-county-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/carroll-county-nh>
+- [What People Do for Work in Carroll, IA: 34.9% In Management and Science](occupations-carroll-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/carroll-ia>
+- [What People Do for Work in Carrollton, KY: 8.3% In Management and Science](occupations-carrollton-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/carrollton-ky>
+- [What People Do for Work in Carson City, NV: 35.9% In Management and Science](occupations-carson-city-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/carson-city-nv>
+- [What People Do for Work in Carter County, TN: 32.2% In Management and Science](occupations-carter-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/carter-county-tn>
+- [What People Do for Work in Carteret, NJ: 33.7% In Management and Science](occupations-carteret-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/carteret-nj>
+- [What People Do for Work in Carver County, MN: 52.7% In Management and Science](occupations-carver-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/carver-county-mn>
+- [What People Do for Work in Casper, WY: 41.5% In Management and Science](occupations-casper-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/casper-wy>
+- [What People Do for Work in Cass County, MI: 33.2% In Management and Science](occupations-cass-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/cass-county-mi>
+- [What People Do for Work in Cass County, MO: 39.5% In Management and Science](occupations-cass-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/cass-county-mo>
+- [What People Do for Work in Cassia County, ID: 31.7% In Management and Science](occupations-cassia-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/cassia-county-id>
+- [What People Do for Work in Castle Pines, CO: 61.5% In Management and Science](occupations-castle-pines-co.md) — source: <https://www.aptologia.com/us/studies/occupations/castle-pines-co>
+- [What People Do for Work in Castle Rock, CO: 55.1% In Management and Science](occupations-castle-rock-co.md) — source: <https://www.aptologia.com/us/studies/occupations/castle-rock-co>
+- [What People Do for Work in Castro County, TX: 35.7% In Management and Science](occupations-castro-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/castro-county-tx>
+- [What People Do for Work in Caswell County, NC: 32.3% In Management and Science](occupations-caswell-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/caswell-county-nc>
+- [What People Do for Work in Catahoula Parish, LA](occupations-catahoula-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/catahoula-parish-la>
+- [What People Do for Work in Catalina Foothills, AZ](occupations-catalina-foothills-az.md) — source: <https://www.aptologia.com/us/studies/occupations/catalina-foothills-az>
+- [What People Do for Work in Catawba County, NC: 36.1% In Management and Science](occupations-catawba-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/catawba-county-nc>
+- [What People Do for Work in Catonsville, MD: 56.7% In Management and Science](occupations-catonsville-md.md) — source: <https://www.aptologia.com/us/studies/occupations/catonsville-md>
+- [What People Do for Work in Catoosa County, GA: 36.1% In Management and Science](occupations-catoosa-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/catoosa-county-ga>
+- [What People Do for Work in Cavalier County, ND](occupations-cavalier-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/cavalier-county-nd>
+- [What People Do for Work in Cave Springs, AR: 55.1% In Management and Science](occupations-cave-springs-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/cave-springs-ar>
+- [What People Do for Work in Cayuga County, NY: 37.6% In Management and Science](occupations-cayuga-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/cayuga-county-ny>
+- [What People Do for Work in Cayuga Heights, NY: 79.1% In Management and Science](occupations-cayuga-heights-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/cayuga-heights-ny>
+- [What People Do for Work in Cedar Mill, OR: 68.9% In Management and Science](occupations-cedar-mill-or.md) — source: <https://www.aptologia.com/us/studies/occupations/cedar-mill-or>
+- [What People Do for Work in Centerville, UT: 53.5% In Management and Science](occupations-centerville-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/centerville-ut>
+- [What People Do for Work in Central City, NE: 35.1% In Management and Science](occupations-central-city-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/central-city-ne>
+- [What People Do for Work in Centreville, VA: 58.3% In Management and Science](occupations-centreville-va.md) — source: <https://www.aptologia.com/us/studies/occupations/centreville-va>
+- [What People Do for Work in Cerro Gordo County, IA](occupations-cerro-gordo-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/cerro-gordo-county-ia>
+- [What People Do for Work in Chamberlain, SD: 36.0% In Management and Science](occupations-chamberlain-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/chamberlain-sd>
+- [What People Do for Work in Champaign County, OH](occupations-champaign-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/champaign-county-oh>
+- [What People Do for Work in Charleston, WV: 56.2% In Management and Science](occupations-charleston-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/charleston-wv>
+- [What People Do for Work in Charlevoix County, MI](occupations-charlevoix-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/charlevoix-county-mi>
+- [What People Do for Work in Charlotte County, FL](occupations-charlotte-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/charlotte-county-fl>
+- [What People Do for Work in Charlottesville city, VA](occupations-charlottesville-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/charlottesville-city-va>
+- [What People Do for Work in Charlton County, GA](occupations-charlton-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/charlton-county-ga>
+- [What People Do for Work in Chase County, KS: 39.6% In Management and Science](occupations-chase-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/chase-county-ks>
+- [What People Do for Work in Chatham County, GA: 40.4% In Management and Science](occupations-chatham-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/chatham-county-ga>
+- [What People Do for Work in Chelsea, AL: 47.4% In Management and Science](occupations-chelsea-al.md) — source: <https://www.aptologia.com/us/studies/occupations/chelsea-al>
+- [What People Do for Work in Chemung County, NY: 38.4% In Management and Science](occupations-chemung-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/chemung-county-ny>
+- [What People Do for Work in Chena Ridge, AK: 63.7% In Management and Science](occupations-chena-ridge-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/chena-ridge-ak>
+- [What People Do for Work in Chenango County, NY](occupations-chenango-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/chenango-county-ny>
+- [What People Do for Work in Cherokee County, TX](occupations-cherokee-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/cherokee-county-tx>
+- [What People Do for Work in Cherryvale, KS: 17.9% In Management and Science](occupations-cherryvale-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/cherryvale-ks>
+- [What People Do for Work in Cherryvale, SC: 15.6% In Management and Science](occupations-cherryvale-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/cherryvale-sc>
+- [What People Do for Work in Chesapeake city, VA](occupations-chesapeake-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/chesapeake-city-va>
+- [What People Do for Work in Chesterbrook, PA: 73.5% In Management and Science](occupations-chesterbrook-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/chesterbrook-pa>
+- [What People Do for Work in Chickasha, OK: 28.9% In Management and Science](occupations-chickasha-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/chickasha-ok>
+- [What People Do for Work in Childress County, TX](occupations-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/childress-county-tx>
+- [What People Do for Work in China Grove, NC: 11.1% In Management and Science](occupations-china-grove-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/china-grove-nc>
+- [What People Do for Work in Chittenden County, VT](occupations-chittenden-county-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/chittenden-county-vt>
+- [What People Do for Work in Choctaw County, AL: 23.6% In Management and Science](occupations-choctaw-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/choctaw-county-al>
+- [What People Do for Work in Choctaw County, OK: 29.0% In Management and Science](occupations-choctaw-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/choctaw-county-ok>
+- [What People Do for Work in Christian County, KY](occupations-christian-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/christian-county-ky>
+- [What People Do for Work in Christiansburg, VA: 49.5% In Management and Science](occupations-christiansburg-va.md) — source: <https://www.aptologia.com/us/studies/occupations/christiansburg-va>
+- [What People Do for Work in Chula Vista, CA: 42.3% In Management and Science](occupations-chula-vista-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/chula-vista-ca>
+- [What People Do for Work in Churchill County, NV](occupations-churchill-county-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/churchill-county-nv>
+- [What People Do for Work in Churchill, PA: 72.9% In Management and Science](occupations-churchill-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/churchill-pa>
+- [What People Do for Work in Cimarron Hills, CO: 37.8% In Management and Science](occupations-cimarron-hills-co.md) — source: <https://www.aptologia.com/us/studies/occupations/cimarron-hills-co>
+- [What People Do for Work in Cincinnati, OH: 46.5% In Management and Science](occupations-cincinnati-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/cincinnati-oh>
+- [What People Do for Work in Claiborne County, MS](occupations-claiborne-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/claiborne-county-ms>
+- [What People Do for Work in Claiborne, LA: 43.4% In Management and Science](occupations-claiborne-la.md) — source: <https://www.aptologia.com/us/studies/occupations/claiborne-la>
+- [What People Do for Work in Claiborne Parish, LA](occupations-claiborne-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/claiborne-parish-la>
+- [What People Do for Work in Clare County, MI: 26.9% In Management and Science](occupations-clare-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/clare-county-mi>
+- [What People Do for Work in Claremore, OK: 32.7% In Management and Science](occupations-claremore-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/claremore-ok>
+- [What People Do for Work in Clark County, AR: 30.3% In Management and Science](occupations-clark-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/clark-county-ar>
+- [What People Do for Work in Clark County, IN: 36.0% In Management and Science](occupations-clark-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/clark-county-in>
+- [What People Do for Work in Clark County, NV: 33.6% In Management and Science](occupations-clark-county-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/clark-county-nv>
+- [What People Do for Work in Clark County, OH: 33.5% In Management and Science](occupations-clark-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/clark-county-oh>
+- [What People Do for Work in Clarke County, AL: 26.1% In Management and Science](occupations-clarke-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/clarke-county-al>
+- [What People Do for Work in Clarksdale, MS: 35.5% In Management and Science](occupations-clarksdale-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/clarksdale-ms>
+- [What People Do for Work in Clarkson Valley, MO](occupations-clarkson-valley-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/clarkson-valley-mo>
+- [What People Do for Work in Clarksville, TN: 35.6% In Management and Science](occupations-clarksville-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/clarksville-tn>
+- [What People Do for Work in Clay County, IL: 33.4% In Management and Science](occupations-clay-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/clay-county-il>
+- [What People Do for Work in Clay County, IN: 33.5% In Management and Science](occupations-clay-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/clay-county-in>
+- [What People Do for Work in Clay County, KS: 43.1% In Management and Science](occupations-clay-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/clay-county-ks>
+- [What People Do for Work in Clay County, TN: 28.2% In Management and Science](occupations-clay-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/clay-county-tn>
+- [What People Do for Work in Clay County, WV: 30.2% In Management and Science](occupations-clay-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/clay-county-wv>
+- [What People Do for Work in Claymont, DE: 44.0% In Management and Science](occupations-claymont-de.md) — source: <https://www.aptologia.com/us/studies/occupations/claymont-de>
+- [What People Do for Work in Clayton, MO: 76.6% In Management and Science](occupations-clayton-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/clayton-mo>
+- [What People Do for Work in Clear Lake, IA: 42.5% In Management and Science](occupations-clear-lake-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/clear-lake-ia>
+- [What People Do for Work in Clearwater County, ID](occupations-clearwater-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/clearwater-county-id>
+- [What People Do for Work in Cleburne County, AL](occupations-cleburne-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/cleburne-county-al>
+- [What People Do for Work in Clemmons, NC: 52.7% In Management and Science](occupations-clemmons-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/clemmons-nc>
+- [What People Do for Work in Clermont County, OH](occupations-clermont-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/clermont-county-oh>
+- [What People Do for Work in Cleveland County, AR](occupations-cleveland-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/cleveland-county-ar>
+- [What People Do for Work in Cleveland County, NC](occupations-cleveland-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/cleveland-county-nc>
+- [What People Do for Work in Cleveland, TN: 38.0% In Management and Science](occupations-cleveland-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/cleveland-tn>
+- [What People Do for Work in Clifton, CO: 24.5% In Management and Science](occupations-clifton-co.md) — source: <https://www.aptologia.com/us/studies/occupations/clifton-co>
+- [What People Do for Work in Clifton Gardens, NY](occupations-clifton-gardens-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/clifton-gardens-ny>
+- [What People Do for Work in Clifton, NJ: 42.0% In Management and Science](occupations-clifton-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/clifton-nj>
+- [What People Do for Work in Clinton County, IA: 33.3% In Management and Science](occupations-clinton-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-county-ia>
+- [What People Do for Work in Clinton County, IL: 42.0% In Management and Science](occupations-clinton-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-county-il>
+- [What People Do for Work in Clinton County, IN: 25.4% In Management and Science](occupations-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-county-in>
+- [What People Do for Work in Clinton County, MO: 32.8% In Management and Science](occupations-clinton-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-county-mo>
+- [What People Do for Work in Clinton County, NY: 36.3% In Management and Science](occupations-clinton-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-county-ny>
+- [What People Do for Work in Clinton, MS: 48.9% In Management and Science](occupations-clinton-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-ms>
+- [What People Do for Work in Clinton, OK: 31.6% In Management and Science](occupations-clinton-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-ok>
+- [What People Do for Work in Clinton, UT: 41.8% In Management and Science](occupations-clinton-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/clinton-ut>
+- [What People Do for Work in Clovis, NM: 31.1% In Management and Science](occupations-clovis-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/clovis-nm>
+- [What People Do for Work in Cochise County, AZ: 38.4% In Management and Science](occupations-cochise-county-az.md) — source: <https://www.aptologia.com/us/studies/occupations/cochise-county-az>
+- [What People Do for Work in Cochituate, MA: 81.0% In Management and Science](occupations-cochituate-ma.md) — source: <https://www.aptologia.com/us/studies/occupations/cochituate-ma>
+- [What People Do for Work in Cody, WY: 43.3% In Management and Science](occupations-cody-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/cody-wy>
+- [What People Do for Work in Coeur d'Alene, ID: 38.8% In Management and Science](occupations-coeur-dalene-id.md) — source: <https://www.aptologia.com/us/studies/occupations/coeur-dalene-id>
+- [What People Do for Work in Coffee County, AL: 31.4% In Management and Science](occupations-coffee-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/coffee-county-al>
+- [What People Do for Work in Coffee County, TN: 33.0% In Management and Science](occupations-coffee-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/coffee-county-tn>
+- [What People Do for Work in Coffey County, KS: 33.9% In Management and Science](occupations-coffey-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/coffey-county-ks>
+- [What People Do for Work in Cold Springs, NV: 27.6% In Management and Science](occupations-cold-springs-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/cold-springs-nv>
+- [What People Do for Work in Cole County, MO: 44.7% In Management and Science](occupations-cole-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/cole-county-mo>
+- [What People Do for Work in Colfax County, NM: 30.2% In Management and Science](occupations-colfax-county-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/colfax-county-nm>
+- [What People Do for Work in College Station, TX](occupations-college-station-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/college-station-tx>
+- [What People Do for Work in Collingsworth County, TX](occupations-collingsworth-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/collingsworth-county-tx>
+- [What People Do for Work in Colonial Heights city, VA](occupations-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/colonial-heights-city-va>
+- [What People Do for Work in Colorado County, TX](occupations-colorado-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/colorado-county-tx>
+- [What People Do for Work in Colorado Springs, CO](occupations-colorado-springs-co.md) — source: <https://www.aptologia.com/us/studies/occupations/colorado-springs-co>
+- [What People Do for Work in Colstrip, MT: 32.4% In Management and Science](occupations-colstrip-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/colstrip-mt>
+- [What People Do for Work in Columbia County, AR](occupations-columbia-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-county-ar>
+- [What People Do for Work in Columbia County, NY](occupations-columbia-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-county-ny>
+- [What People Do for Work in Columbia County, OR](occupations-columbia-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-county-or>
+- [What People Do for Work in Columbia County, WI](occupations-columbia-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-county-wi>
+- [What People Do for Work in Columbia Falls, MT: 36.6% In Management and Science](occupations-columbia-falls-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-falls-mt>
+- [What People Do for Work in Columbia Heights, MN](occupations-columbia-heights-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-heights-mn>
+- [What People Do for Work in Columbia, MD: 65.3% In Management and Science](occupations-columbia-md.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-md>
+- [What People Do for Work in Columbia, MS: 25.2% In Management and Science](occupations-columbia-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/columbia-ms>
+- [What People Do for Work in Columbiana County, OH](occupations-columbiana-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/columbiana-county-oh>
+- [What People Do for Work in Columbus County, NC](occupations-columbus-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/columbus-county-nc>
+- [What People Do for Work in Columbus, IN: 49.6% In Management and Science](occupations-columbus-in.md) — source: <https://www.aptologia.com/us/studies/occupations/columbus-in>
+- [What People Do for Work in Columbus, NE: 30.4% In Management and Science](occupations-columbus-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/columbus-ne>
+- [What People Do for Work in Columbus, OH: 43.9% In Management and Science](occupations-columbus-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/columbus-oh>
+- [What People Do for Work in Colusa County, CA: 28.6% In Management and Science](occupations-colusa-county-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/colusa-county-ca>
+- [What People Do for Work in Commack, NY: 61.5% In Management and Science](occupations-commack-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/commack-ny>
+- [What People Do for Work in Commerce City, CO: 38.5% In Management and Science](occupations-commerce-city-co.md) — source: <https://www.aptologia.com/us/studies/occupations/commerce-city-co>
+- [What People Do for Work in Conecuh County, AL: 30.8% In Management and Science](occupations-conecuh-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/conecuh-county-al>
+- [What People Do for Work in Conley, GA: 17.0% In Management and Science](occupations-conley-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/conley-ga>
+- [What People Do for Work in Conning Towers-Nautilus Park, CT](occupations-conning-towers-nautilus-park-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/conning-towers-nautilus-park-ct>
+- [What People Do for Work in Conway, AR: 47.3% In Management and Science](occupations-conway-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/conway-ar>
+- [What People Do for Work in Cook County, IL: 46.4% In Management and Science](occupations-cook-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/cook-county-il>
+- [What People Do for Work in Cooper County, MO: 38.0% In Management and Science](occupations-cooper-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/cooper-county-mo>
+- [What People Do for Work in Coosa County, AL: 24.9% In Management and Science](occupations-coosa-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/coosa-county-al>
+- [What People Do for Work in Copiah County, MS: 31.6% In Management and Science](occupations-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/copiah-county-ms>
+- [What People Do for Work in Coral Springs, FL: 42.4% In Management and Science](occupations-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/coral-springs-fl>
+- [What People Do for Work in Cordova, AK: 45.3% In Management and Science](occupations-cordova-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/cordova-ak>
+- [What People Do for Work in Cornelius, NC: 60.9% In Management and Science](occupations-cornelius-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/cornelius-nc>
+- [What People Do for Work in Corona, CA: 39.4% In Management and Science](occupations-corona-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/corona-ca>
+- [What People Do for Work in Corona de Tucson, AZ](occupations-corona-de-tucson-az.md) — source: <https://www.aptologia.com/us/studies/occupations/corona-de-tucson-az>
+- [What People Do for Work in Corrales, NM: 57.9% In Management and Science](occupations-corrales-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/corrales-nm>
+- [What People Do for Work in Cortland County, NY](occupations-cortland-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/cortland-county-ny>
+- [What People Do for Work in Coryell County, TX: 36.8% In Management and Science](occupations-coryell-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/coryell-county-tx>
+- [What People Do for Work in Cottage Grove, MN: 48.0% In Management and Science](occupations-cottage-grove-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/cottage-grove-mn>
+- [What People Do for Work in Cotton County, OK: 35.7% In Management and Science](occupations-cotton-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/cotton-county-ok>
+- [What People Do for Work in Covington city, VA: 18.5% In Management and Science](occupations-covington-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/covington-city-va>
+- [What People Do for Work in Covington County, AL](occupations-covington-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/covington-county-al>
+- [What People Do for Work in Covington, KY: 39.9% In Management and Science](occupations-covington-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/covington-ky>
+- [What People Do for Work in Covington, LA: 49.6% In Management and Science](occupations-covington-la.md) — source: <https://www.aptologia.com/us/studies/occupations/covington-la>
+- [What People Do for Work in Cranston, RI: 45.3% In Management and Science](occupations-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/occupations/cranston-ri>
+- [What People Do for Work in Crawford County, IA](occupations-crawford-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/crawford-county-ia>
+- [What People Do for Work in Crawford County, KS](occupations-crawford-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/crawford-county-ks>
+- [What People Do for Work in Crawford County, MI](occupations-crawford-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/crawford-county-mi>
+- [What People Do for Work in Crawfordsville, IN: 22.4% In Management and Science](occupations-crawfordsville-in.md) — source: <https://www.aptologia.com/us/studies/occupations/crawfordsville-in>
+- [What People Do for Work in Creek County, OK: 34.3% In Management and Science](occupations-creek-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/creek-county-ok>
+- [What People Do for Work in Creve Coeur, MO: 65.2% In Management and Science](occupations-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/creve-coeur-mo>
+- [What People Do for Work in Cricket, NC: 13.8% In Management and Science](occupations-cricket-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/cricket-nc>
+- [What People Do for Work in Crisp County, GA: 25.0% In Management and Science](occupations-crisp-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/crisp-county-ga>
+- [What People Do for Work in Crittenden County, AR](occupations-crittenden-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/crittenden-county-ar>
+- [What People Do for Work in Crockett County, TN](occupations-crockett-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/crockett-county-tn>
+- [What People Do for Work in Crofton, MD: 63.2% In Management and Science](occupations-crofton-md.md) — source: <https://www.aptologia.com/us/studies/occupations/crofton-md>
+- [What People Do for Work in Crook County, OR: 36.7% In Management and Science](occupations-crook-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/crook-county-or>
+- [What People Do for Work in Cross Lanes, WV: 34.5% In Management and Science](occupations-cross-lanes-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/cross-lanes-wv>
+- [What People Do for Work in Crouch Mesa, NM: 33.4% In Management and Science](occupations-crouch-mesa-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/crouch-mesa-nm>
+- [What People Do for Work in Crow Wing County, MN](occupations-crow-wing-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/crow-wing-county-mn>
+- [What People Do for Work in Crowley County, CO: 29.5% In Management and Science](occupations-crowley-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/crowley-county-co>
+- [What People Do for Work in Crystal, MN: 48.2% In Management and Science](occupations-crystal-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/crystal-mn>
+- [What People Do for Work in Cudahy, WI: 36.7% In Management and Science](occupations-cudahy-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/cudahy-wi>
+- [What People Do for Work in Cumberland Center, ME](occupations-cumberland-center-me.md) — source: <https://www.aptologia.com/us/studies/occupations/cumberland-center-me>
+- [What People Do for Work in Cumberland County, KY](occupations-cumberland-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/cumberland-county-ky>
+- [What People Do for Work in Cumberland County, NJ](occupations-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/cumberland-county-nj>
+- [What People Do for Work in Cumberland County, VA](occupations-cumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/cumberland-county-va>
+- [What People Do for Work in Cumberland Hill, RI](occupations-cumberland-hill-ri.md) — source: <https://www.aptologia.com/us/studies/occupations/cumberland-hill-ri>
+- [What People Do for Work in Cuming County, NE: 39.9% In Management and Science](occupations-cuming-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/cuming-county-ne>
+- [What People Do for Work in Currituck County, NC](occupations-currituck-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/currituck-county-nc>
+- [What People Do for Work in Cut Bank, MT: 28.4% In Management and Science](occupations-cut-bank-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/cut-bank-mt>
+- [What People Do for Work in Cuyahoga Falls, OH: 43.0% In Management and Science](occupations-cuyahoga-falls-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/cuyahoga-falls-oh>
+- [What People Do for Work in Cynthiana, KY: 22.6% In Management and Science](occupations-cynthiana-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/cynthiana-ky>
+- [What People Do for Work in Dade City North, FL: 7.2% In Management and Science](occupations-dade-city-north-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/dade-city-north-fl>
+- [What People Do for Work in Dade County, GA: 33.7% In Management and Science](occupations-dade-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/dade-county-ga>
+- [What People Do for Work in Dade County, MO: 29.1% In Management and Science](occupations-dade-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/dade-county-mo>
+- [What People Do for Work in Dakota City, NE: 17.6% In Management and Science](occupations-dakota-city-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/dakota-city-ne>
+- [What People Do for Work in Dakota County, MN: 47.7% In Management and Science](occupations-dakota-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/dakota-county-mn>
+- [What People Do for Work in Dale City, VA: 41.1% In Management and Science](occupations-dale-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/dale-city-va>
+- [What People Do for Work in Danbury, CT: 35.4% In Management and Science](occupations-danbury-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/danbury-ct>
+- [What People Do for Work in Dane County, WI: 56.1% In Management and Science](occupations-dane-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/dane-county-wi>
+- [What People Do for Work in Daniels Farm, CT: 61.1% In Management and Science](occupations-daniels-farm-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/daniels-farm-ct>
+- [What People Do for Work in Danielson, CT: 30.6% In Management and Science](occupations-danielson-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/danielson-ct>
+- [What People Do for Work in Dare County, NC: 42.0% In Management and Science](occupations-dare-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/dare-county-nc>
+- [What People Do for Work in Dauphin County, PA: 42.8% In Management and Science](occupations-dauphin-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/dauphin-county-pa>
+- [What People Do for Work in Dawson County, GA: 47.6% In Management and Science](occupations-dawson-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/dawson-county-ga>
+- [What People Do for Work in Dawson County, MT: 37.1% In Management and Science](occupations-dawson-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/dawson-county-mt>
+- [What People Do for Work in Dawson County, TX: 32.4% In Management and Science](occupations-dawson-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/dawson-county-tx>
+- [What People Do for Work in Day County, SD: 36.1% In Management and Science](occupations-day-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/day-county-sd>
+- [What People Do for Work in De Pere, WI: 40.7% In Management and Science](occupations-de-pere-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/de-pere-wi>
+- [What People Do for Work in De Soto, KS: 42.2% In Management and Science](occupations-de-soto-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/de-soto-ks>
+- [What People Do for Work in Deaf Smith County, TX](occupations-deaf-smith-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/deaf-smith-county-tx>
+- [What People Do for Work in Dearborn Heights, MI](occupations-dearborn-heights-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/dearborn-heights-mi>
+- [What People Do for Work in Decatur, AL: 31.2% In Management and Science](occupations-decatur-al.md) — source: <https://www.aptologia.com/us/studies/occupations/decatur-al>
+- [What People Do for Work in Decatur, GA: 74.7% In Management and Science](occupations-decatur-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/decatur-ga>
+- [What People Do for Work in Decatur, IL: 31.6% In Management and Science](occupations-decatur-il.md) — source: <https://www.aptologia.com/us/studies/occupations/decatur-il>
+- [What People Do for Work in Decorah, IA: 38.5% In Management and Science](occupations-decorah-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/decorah-ia>
+- [What People Do for Work in Deer Lodge, MT: 45.8% In Management and Science](occupations-deer-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/deer-lodge-mt>
+- [What People Do for Work in Deerwood, TX: 11.4% In Management and Science](occupations-deerwood-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/deerwood-tx>
+- [What People Do for Work in DeKalb County, AL: 28.7% In Management and Science](occupations-dekalb-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/dekalb-county-al>
+- [What People Do for Work in DeKalb County, IL: 34.9% In Management and Science](occupations-dekalb-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/dekalb-county-il>
+- [What People Do for Work in DeKalb County, MO: 35.3% In Management and Science](occupations-dekalb-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/dekalb-county-mo>
+- [What People Do for Work in DeKalb, IL: 32.6% In Management and Science](occupations-dekalb-il.md) — source: <https://www.aptologia.com/us/studies/occupations/dekalb-il>
+- [What People Do for Work in Del City, OK: 26.2% In Management and Science](occupations-del-city-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/del-city-ok>
+- [What People Do for Work in Delaware County, IA](occupations-delaware-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/delaware-county-ia>
+- [What People Do for Work in Delaware County, NY](occupations-delaware-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/delaware-county-ny>
+- [What People Do for Work in Dell Rapids, SD: 43.4% In Management and Science](occupations-dell-rapids-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/dell-rapids-sd>
+- [What People Do for Work in Delmar, DE: 32.7% In Management and Science](occupations-delmar-de.md) — source: <https://www.aptologia.com/us/studies/occupations/delmar-de>
+- [What People Do for Work in Delta County, TX: 31.9% In Management and Science](occupations-delta-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/delta-county-tx>
+- [What People Do for Work in Denison, IA: 17.4% In Management and Science](occupations-denison-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/denison-ia>
+- [What People Do for Work in Dentsville, SC: 33.4% In Management and Science](occupations-dentsville-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/dentsville-sc>
+- [What People Do for Work in Denver, CO: 55.7% In Management and Science](occupations-denver-co.md) — source: <https://www.aptologia.com/us/studies/occupations/denver-co>
+- [What People Do for Work in Derby, CT: 44.5% In Management and Science](occupations-derby-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/derby-ct>
+- [What People Do for Work in Deschutes County, OR](occupations-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/deschutes-county-or>
+- [What People Do for Work in Detroit Beach, MI: 13.4% In Management and Science](occupations-detroit-beach-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/detroit-beach-mi>
+- [What People Do for Work in Devils Lake, ND: 28.3% In Management and Science](occupations-devils-lake-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/devils-lake-nd>
+- [What People Do for Work in Dewey County, SD: 44.5% In Management and Science](occupations-dewey-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/dewey-county-sd>
+- [What People Do for Work in DeWitt, AR: 20.2% In Management and Science](occupations-dewitt-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/dewitt-ar>
+- [What People Do for Work in D'Iberville, MS: 35.4% In Management and Science](occupations-diberville-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/diberville-ms>
+- [What People Do for Work in Dickinson, ND: 35.6% In Management and Science](occupations-dickinson-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/dickinson-nd>
+- [What People Do for Work in Dillingham, AK: 39.8% In Management and Science](occupations-dillingham-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/dillingham-ak>
+- [What People Do for Work in Dillingham Census Area, AK](occupations-dillingham-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/dillingham-census-area-ak>
+- [What People Do for Work in Dixie County, FL: 25.1% In Management and Science](occupations-dixie-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/dixie-county-fl>
+- [What People Do for Work in Doddridge County, WV](occupations-doddridge-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/doddridge-county-wv>
+- [What People Do for Work in Dodge County, MN: 39.3% In Management and Science](occupations-dodge-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/dodge-county-mn>
+- [What People Do for Work in Dolores County, CO: 48.2% In Management and Science](occupations-dolores-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/dolores-county-co>
+- [What People Do for Work in Dothan, AL: 36.9% In Management and Science](occupations-dothan-al.md) — source: <https://www.aptologia.com/us/studies/occupations/dothan-al>
+- [What People Do for Work in Douglas County, GA: 38.4% In Management and Science](occupations-douglas-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/douglas-county-ga>
+- [What People Do for Work in Douglas County, KS: 48.7% In Management and Science](occupations-douglas-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/douglas-county-ks>
+- [What People Do for Work in Douglas County, MO: 26.7% In Management and Science](occupations-douglas-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/douglas-county-mo>
+- [What People Do for Work in Douglas County, OR: 32.0% In Management and Science](occupations-douglas-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/douglas-county-or>
+- [What People Do for Work in Dranesville, VA: 74.4% In Management and Science](occupations-dranesville-va.md) — source: <https://www.aptologia.com/us/studies/occupations/dranesville-va>
+- [What People Do for Work in Drew County, AR: 38.0% In Management and Science](occupations-drew-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/drew-county-ar>
+- [What People Do for Work in Drexel Heights, AZ: 32.9% In Management and Science](occupations-drexel-heights-az.md) — source: <https://www.aptologia.com/us/studies/occupations/drexel-heights-az>
+- [What People Do for Work in Drexel Hill, PA: 46.6% In Management and Science](occupations-drexel-hill-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/drexel-hill-pa>
+- [What People Do for Work in Driggs, ID: 39.0% In Management and Science](occupations-driggs-id.md) — source: <https://www.aptologia.com/us/studies/occupations/driggs-id>
+- [What People Do for Work in Druid Hills, GA: 81.2% In Management and Science](occupations-druid-hills-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/druid-hills-ga>
+- [What People Do for Work in Duchesne County, UT](occupations-duchesne-county-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/duchesne-county-ut>
+- [What People Do for Work in Duluth, GA: 50.4% In Management and Science](occupations-duluth-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/duluth-ga>
+- [What People Do for Work in Duluth, MN: 44.1% In Management and Science](occupations-duluth-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/duluth-mn>
+- [What People Do for Work in Dunbar, WV: 35.2% In Management and Science](occupations-dunbar-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/dunbar-wv>
+- [What People Do for Work in Duncan, OK: 30.7% In Management and Science](occupations-duncan-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/duncan-ok>
+- [What People Do for Work in Dunmore, PA: 44.9% In Management and Science](occupations-dunmore-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/dunmore-pa>
+- [What People Do for Work in Durango, CO: 49.7% In Management and Science](occupations-durango-co.md) — source: <https://www.aptologia.com/us/studies/occupations/durango-co>
+- [What People Do for Work in Durham County, NC: 57.5% In Management and Science](occupations-durham-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/durham-county-nc>
+- [What People Do for Work in Durham, NC: 58.4% In Management and Science](occupations-durham-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/durham-nc>
+- [What People Do for Work in Durham, NH: 36.8% In Management and Science](occupations-durham-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/durham-nh>
+- [What People Do for Work in Duvall, WA: 71.1% In Management and Science](occupations-duvall-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/duvall-wa>
+- [What People Do for Work in Eagle County, CO: 43.2% In Management and Science](occupations-eagle-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/eagle-county-co>
+- [What People Do for Work in Easley, SC: 44.9% In Management and Science](occupations-easley-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/easley-sc>
+- [What People Do for Work in East Bakersfield, CA](occupations-east-bakersfield-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/east-bakersfield-ca>
+- [What People Do for Work in East Brooklyn, CT: 27.1% In Management and Science](occupations-east-brooklyn-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/east-brooklyn-ct>
+- [What People Do for Work in East Feliciana Parish, LA](occupations-east-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/east-feliciana-parish-la>
+- [What People Do for Work in East Meadow, NY: 49.8% In Management and Science](occupations-east-meadow-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/east-meadow-ny>
+- [What People Do for Work in East Orange, NJ: 33.0% In Management and Science](occupations-east-orange-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/east-orange-nj>
+- [What People Do for Work in East Prairie, MO: 22.0% In Management and Science](occupations-east-prairie-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/east-prairie-mo>
+- [What People Do for Work in Eaton County, MI: 38.3% In Management and Science](occupations-eaton-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/eaton-county-mi>
+- [What People Do for Work in Eau Claire County, WI](occupations-eau-claire-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/eau-claire-county-wi>
+- [What People Do for Work in Eden Prairie, MN: 60.1% In Management and Science](occupations-eden-prairie-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/eden-prairie-mn>
+- [What People Do for Work in Edgecombe County, NC](occupations-edgecombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/edgecombe-county-nc>
+- [What People Do for Work in Edgewood, NM: 51.0% In Management and Science](occupations-edgewood-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/edgewood-nm>
+- [What People Do for Work in Edina, MN: 66.9% In Management and Science](occupations-edina-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/edina-mn>
+- [What People Do for Work in Edwards County, IL: 30.0% In Management and Science](occupations-edwards-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/edwards-county-il>
+- [What People Do for Work in Effingham County, GA](occupations-effingham-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/effingham-county-ga>
+- [What People Do for Work in El Reno, OK: 29.3% In Management and Science](occupations-el-reno-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/el-reno-ok>
+- [What People Do for Work in Elbert County, CO: 47.1% In Management and Science](occupations-elbert-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/elbert-county-co>
+- [What People Do for Work in Eleele, HI: 22.8% In Management and Science](occupations-eleele-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/eleele-hi>
+- [What People Do for Work in Elgin, OK: 53.9% In Management and Science](occupations-elgin-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/elgin-ok>
+- [What People Do for Work in Elizabeth City, NC: 32.8% In Management and Science](occupations-elizabeth-city-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/elizabeth-city-nc>
+- [What People Do for Work in Elizabethtown, KY: 38.5% In Management and Science](occupations-elizabethtown-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/elizabethtown-ky>
+- [What People Do for Work in Elizabethtown, NC: 17.1% In Management and Science](occupations-elizabethtown-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/elizabethtown-nc>
+- [What People Do for Work in Elk Grove, CA: 47.8% In Management and Science](occupations-elk-grove-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/elk-grove-ca>
+- [What People Do for Work in Elkhart, IN: 23.2% In Management and Science](occupations-elkhart-in.md) — source: <https://www.aptologia.com/us/studies/occupations/elkhart-in>
+- [What People Do for Work in Elkins, WV: 35.9% In Management and Science](occupations-elkins-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/elkins-wv>
+- [What People Do for Work in Ellinwood, KS: 27.2% In Management and Science](occupations-ellinwood-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/ellinwood-ks>
+- [What People Do for Work in Elm Grove, WI: 65.5% In Management and Science](occupations-elm-grove-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/elm-grove-wi>
+- [What People Do for Work in Elm Springs, AR: 56.2% In Management and Science](occupations-elm-springs-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/elm-springs-ar>
+- [What People Do for Work in Elmore County, AL: 39.2% In Management and Science](occupations-elmore-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/elmore-county-al>
+- [What People Do for Work in Elmwood, LA: 67.0% In Management and Science](occupations-elmwood-la.md) — source: <https://www.aptologia.com/us/studies/occupations/elmwood-la>
+- [What People Do for Work in Elmwood Park, NJ: 41.8% In Management and Science](occupations-elmwood-park-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/elmwood-park-nj>
+- [What People Do for Work in Elsmere, DE: 31.7% In Management and Science](occupations-elsmere-de.md) — source: <https://www.aptologia.com/us/studies/occupations/elsmere-de>
+- [What People Do for Work in Elsmere, KY: 28.8% In Management and Science](occupations-elsmere-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/elsmere-ky>
+- [What People Do for Work in Ely, NV: 23.6% In Management and Science](occupations-ely-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/ely-nv>
+- [What People Do for Work in Emporia city, VA: 18.7% In Management and Science](occupations-emporia-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/emporia-city-va>
+- [What People Do for Work in Emporia, KS: 29.0% In Management and Science](occupations-emporia-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/emporia-ks>
+- [What People Do for Work in Epworth, GA: 8.4% In Management and Science](occupations-epworth-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/epworth-ga>
+- [What People Do for Work in Erie, PA: 32.8% In Management and Science](occupations-erie-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/erie-pa>
+- [What People Do for Work in Escambia County, AL](occupations-escambia-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/escambia-county-al>
+- [What People Do for Work in Escambia County, FL](occupations-escambia-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/escambia-county-fl>
+- [What People Do for Work in Essex County, VT: 34.6% In Management and Science](occupations-essex-county-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/essex-county-vt>
+- [What People Do for Work in Essex Fells, NJ: 76.9% In Management and Science](occupations-essex-fells-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/essex-fells-nj>
+- [What People Do for Work in Essex Junction, VT: 47.8% In Management and Science](occupations-essex-junction-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/essex-junction-vt>
+- [What People Do for Work in Ester, AK: 57.8% In Management and Science](occupations-ester-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/ester-ak>
+- [What People Do for Work in Estherville, IA: 23.4% In Management and Science](occupations-estherville-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/estherville-ia>
+- [What People Do for Work in Eudora, KS: 47.1% In Management and Science](occupations-eudora-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/eudora-ks>
+- [What People Do for Work in Eufaula, AL: 28.6% In Management and Science](occupations-eufaula-al.md) — source: <https://www.aptologia.com/us/studies/occupations/eufaula-al>
+- [What People Do for Work in Eugene, OR: 44.8% In Management and Science](occupations-eugene-or.md) — source: <https://www.aptologia.com/us/studies/occupations/eugene-or>
+- [What People Do for Work in Evans, GA: 56.5% In Management and Science](occupations-evans-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/evans-ga>
+- [What People Do for Work in Evansville, IN: 30.3% In Management and Science](occupations-evansville-in.md) — source: <https://www.aptologia.com/us/studies/occupations/evansville-in>
+- [What People Do for Work in Eveleth, MN: 20.4% In Management and Science](occupations-eveleth-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/eveleth-mn>
+- [What People Do for Work in Exeter, NH: 54.3% In Management and Science](occupations-exeter-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/exeter-nh>
+- [What People Do for Work in Fairfax County, VA: 63.2% In Management and Science](occupations-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/fairfax-county-va>
+- [What People Do for Work in Fairfield County, SC](occupations-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/fairfield-county-sc>
+- [What People Do for Work in Fairfield, IA: 42.3% In Management and Science](occupations-fairfield-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/fairfield-ia>
+- [What People Do for Work in Fairhope, AL: 57.2% In Management and Science](occupations-fairhope-al.md) — source: <https://www.aptologia.com/us/studies/occupations/fairhope-al>
+- [What People Do for Work in Fairland, MD: 49.0% In Management and Science](occupations-fairland-md.md) — source: <https://www.aptologia.com/us/studies/occupations/fairland-md>
+- [What People Do for Work in Fairmont, WV: 42.5% In Management and Science](occupations-fairmont-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/fairmont-wv>
+- [What People Do for Work in Fairview, OK: 45.0% In Management and Science](occupations-fairview-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/fairview-ok>
+- [What People Do for Work in Fall River County, SD](occupations-fall-river-county-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/fall-river-county-sd>
+- [What People Do for Work in Falls County, TX: 30.9% In Management and Science](occupations-falls-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/falls-county-tx>
+- [What People Do for Work in Fannin County, GA: 27.6% In Management and Science](occupations-fannin-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/fannin-county-ga>
+- [What People Do for Work in Farm Loop, AK: 46.5% In Management and Science](occupations-farm-loop-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/farm-loop-ak>
+- [What People Do for Work in Farmingdale, ME: 58.6% In Management and Science](occupations-farmingdale-me.md) — source: <https://www.aptologia.com/us/studies/occupations/farmingdale-me>
+- [What People Do for Work in Fayette County, IA: 32.9% In Management and Science](occupations-fayette-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/fayette-county-ia>
+- [What People Do for Work in Fayette County, IL: 28.8% In Management and Science](occupations-fayette-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/fayette-county-il>
+- [What People Do for Work in Fayette County, IN: 28.7% In Management and Science](occupations-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/fayette-county-in>
+- [What People Do for Work in Fayette County, WV: 29.8% In Management and Science](occupations-fayette-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/fayette-county-wv>
+- [What People Do for Work in Feather Sound, FL: 71.5% In Management and Science](occupations-feather-sound-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/feather-sound-fl>
+- [What People Do for Work in Federal Heights, CO](occupations-federal-heights-co.md) — source: <https://www.aptologia.com/us/studies/occupations/federal-heights-co>
+- [What People Do for Work in Fernley, NV: 24.2% In Management and Science](occupations-fernley-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/fernley-nv>
+- [What People Do for Work in Ferry County, WA: 40.7% In Management and Science](occupations-ferry-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/ferry-county-wa>
+- [What People Do for Work in Findlay, OH: 34.9% In Management and Science](occupations-findlay-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/findlay-oh>
+- [What People Do for Work in Finney County, KS: 29.8% In Management and Science](occupations-finney-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/finney-county-ks>
+- [What People Do for Work in Firebaugh, CA: 9.9% In Management and Science](occupations-firebaugh-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/firebaugh-ca>
+- [What People Do for Work in Fisher County, TX: 35.7% In Management and Science](occupations-fisher-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/fisher-county-tx>
+- [What People Do for Work in Fishhook, AK: 33.9% In Management and Science](occupations-fishhook-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/fishhook-ak>
+- [What People Do for Work in Flagler County, FL: 38.9% In Management and Science](occupations-flagler-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/flagler-county-fl>
+- [What People Do for Work in Flagstaff, AZ: 43.8% In Management and Science](occupations-flagstaff-az.md) — source: <https://www.aptologia.com/us/studies/occupations/flagstaff-az>
+- [What People Do for Work in Flanders, NY: 17.8% In Management and Science](occupations-flanders-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/flanders-ny>
+- [What People Do for Work in Flandreau, SD: 23.7% In Management and Science](occupations-flandreau-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/flandreau-sd>
+- [What People Do for Work in Florence, AL: 36.4% In Management and Science](occupations-florence-al.md) — source: <https://www.aptologia.com/us/studies/occupations/florence-al>
+- [What People Do for Work in Florence County, WI](occupations-florence-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/florence-county-wi>
+- [What People Do for Work in Flowood, MS: 60.0% In Management and Science](occupations-flowood-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/flowood-ms>
+- [What People Do for Work in Floyd County, IN: 41.2% In Management and Science](occupations-floyd-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/floyd-county-in>
+- [What People Do for Work in Floyd County, TX: 31.1% In Management and Science](occupations-floyd-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/floyd-county-tx>
+- [What People Do for Work in Fluvanna County, VA](occupations-fluvanna-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/fluvanna-county-va>
+- [What People Do for Work in Foley, AL: 28.5% In Management and Science](occupations-foley-al.md) — source: <https://www.aptologia.com/us/studies/occupations/foley-al>
+- [What People Do for Work in Follansbee, WV: 29.4% In Management and Science](occupations-follansbee-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/follansbee-wv>
+- [What People Do for Work in Fond du Lac County, WI](occupations-fond-du-lac-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/fond-du-lac-county-wi>
+- [What People Do for Work in Fond du Lac, WI: 28.4% In Management and Science](occupations-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/fond-du-lac-wi>
+- [What People Do for Work in Forest County, WI: 32.7% In Management and Science](occupations-forest-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/forest-county-wi>
+- [What People Do for Work in Forest Grove, OR: 41.9% In Management and Science](occupations-forest-grove-or.md) — source: <https://www.aptologia.com/us/studies/occupations/forest-grove-or>
+- [What People Do for Work in Forest Lake, MN: 44.3% In Management and Science](occupations-forest-lake-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/forest-lake-mn>
+- [What People Do for Work in Forest Park, GA: 13.9% In Management and Science](occupations-forest-park-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/forest-park-ga>
+- [What People Do for Work in Fort Carson, CO: 36.3% In Management and Science](occupations-fort-carson-co.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-carson-co>
+- [What People Do for Work in Fort Collins, CO: 52.3% In Management and Science](occupations-fort-collins-co.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-collins-co>
+- [What People Do for Work in Fort Gibson, OK: 50.5% In Management and Science](occupations-fort-gibson-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-gibson-ok>
+- [What People Do for Work in Fort Kent, ME: 44.3% In Management and Science](occupations-fort-kent-me.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-kent-me>
+- [What People Do for Work in Fort Knox, KY: 44.5% In Management and Science](occupations-fort-knox-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-knox-ky>
+- [What People Do for Work in Fort Leonard Wood, MO](occupations-fort-leonard-wood-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-leonard-wood-mo>
+- [What People Do for Work in Fort McKinley, OH: 17.0% In Management and Science](occupations-fort-mckinley-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-mckinley-oh>
+- [What People Do for Work in Fort Mohave, AZ: 28.8% In Management and Science](occupations-fort-mohave-az.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-mohave-az>
+- [What People Do for Work in Fort Myers, FL: 34.6% In Management and Science](occupations-fort-myers-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-myers-fl>
+- [What People Do for Work in Fort Thomas, KY: 55.3% In Management and Science](occupations-fort-thomas-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-thomas-ky>
+- [What People Do for Work in Fort Washington, MD](occupations-fort-washington-md.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-washington-md>
+- [What People Do for Work in Fort Worth, TX: 38.3% In Management and Science](occupations-fort-worth-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/fort-worth-tx>
+- [What People Do for Work in Foster County, ND: 38.6% In Management and Science](occupations-foster-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/foster-county-nd>
+- [What People Do for Work in Fountain, CO: 40.2% In Management and Science](occupations-fountain-co.md) — source: <https://www.aptologia.com/us/studies/occupations/fountain-co>
+- [What People Do for Work in Fountain Hills, AZ: 50.1% In Management and Science](occupations-fountain-hills-az.md) — source: <https://www.aptologia.com/us/studies/occupations/fountain-hills-az>
+- [What People Do for Work in Four Corners, FL: 35.1% In Management and Science](occupations-four-corners-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/four-corners-fl>
+- [What People Do for Work in Franklin County, AR](occupations-franklin-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-ar>
+- [What People Do for Work in Franklin County, IA](occupations-franklin-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-ia>
+- [What People Do for Work in Franklin County, IL](occupations-franklin-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-il>
+- [What People Do for Work in Franklin County, KS](occupations-franklin-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-ks>
+- [What People Do for Work in Franklin County, KY](occupations-franklin-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-ky>
+- [What People Do for Work in Franklin County, MO](occupations-franklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-mo>
+- [What People Do for Work in Franklin County, MS](occupations-franklin-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-ms>
+- [What People Do for Work in Franklin County, NY](occupations-franklin-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-ny>
+- [What People Do for Work in Franklin County, PA](occupations-franklin-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-pa>
+- [What People Do for Work in Franklin County, VA](occupations-franklin-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-county-va>
+- [What People Do for Work in Franklin, IN: 42.7% In Management and Science](occupations-franklin-in.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-in>
+- [What People Do for Work in Franklin, NH: 25.6% In Management and Science](occupations-franklin-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-nh>
+- [What People Do for Work in Franklin Park, PA: 70.4% In Management and Science](occupations-franklin-park-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-park-pa>
+- [What People Do for Work in Franklin, TN: 58.3% In Management and Science](occupations-franklin-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/franklin-tn>
+- [What People Do for Work in Frazer, PA: 76.8% In Management and Science](occupations-frazer-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/frazer-pa>
+- [What People Do for Work in Fredericksburg, VA: 47.4% In Management and Science](occupations-fredericksburg-va.md) — source: <https://www.aptologia.com/us/studies/occupations/fredericksburg-va>
+- [What People Do for Work in Fremont County, ID: 28.8% In Management and Science](occupations-fremont-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/fremont-county-id>
+- [What People Do for Work in Fremont County, WY: 35.6% In Management and Science](occupations-fremont-county-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/fremont-county-wy>
+- [What People Do for Work in Fresno, CA: 35.3% In Management and Science](occupations-fresno-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/fresno-ca>
+- [What People Do for Work in Fullerton, PA: 25.4% In Management and Science](occupations-fullerton-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/fullerton-pa>
+- [What People Do for Work in Fuquay-Varina, NC: 57.7% In Management and Science](occupations-fuquay-varina-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/fuquay-varina-nc>
+- [What People Do for Work in Furnas County, NE: 37.3% In Management and Science](occupations-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/furnas-county-ne>
+- [What People Do for Work in Gadsden County, FL: 30.3% In Management and Science](occupations-gadsden-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/gadsden-county-fl>
+- [What People Do for Work in Gahanna, OH: 54.1% In Management and Science](occupations-gahanna-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/gahanna-oh>
+- [What People Do for Work in Gaithersburg, MD: 53.3% In Management and Science](occupations-gaithersburg-md.md) — source: <https://www.aptologia.com/us/studies/occupations/gaithersburg-md>
+- [What People Do for Work in Galax city, VA: 33.6% In Management and Science](occupations-galax-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/galax-city-va>
+- [What People Do for Work in Gallatin County, KY](occupations-gallatin-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/gallatin-county-ky>
+- [What People Do for Work in Gallup, NM: 39.7% In Management and Science](occupations-gallup-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/gallup-nm>
+- [What People Do for Work in Galveston County, TX](occupations-galveston-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/galveston-county-tx>
+- [What People Do for Work in Garden City, ID: 36.4% In Management and Science](occupations-garden-city-id.md) — source: <https://www.aptologia.com/us/studies/occupations/garden-city-id>
+- [What People Do for Work in Garden City, KS: 28.5% In Management and Science](occupations-garden-city-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/garden-city-ks>
+- [What People Do for Work in Garden City, MI: 29.4% In Management and Science](occupations-garden-city-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/garden-city-mi>
+- [What People Do for Work in Garden Grove, CA: 32.0% In Management and Science](occupations-garden-grove-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/garden-grove-ca>
+- [What People Do for Work in Gardendale, AL: 46.2% In Management and Science](occupations-gardendale-al.md) — source: <https://www.aptologia.com/us/studies/occupations/gardendale-al>
+- [What People Do for Work in Gardnerville Ranchos, NV](occupations-gardnerville-ranchos-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/gardnerville-ranchos-nv>
+- [What People Do for Work in Garfield County, CO](occupations-garfield-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/garfield-county-co>
+- [What People Do for Work in Garfield Heights, OH](occupations-garfield-heights-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/garfield-heights-oh>
+- [What People Do for Work in Garland, UT: 24.3% In Management and Science](occupations-garland-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/garland-ut>
+- [What People Do for Work in Gary, IN: 25.0% In Management and Science](occupations-gary-in.md) — source: <https://www.aptologia.com/us/studies/occupations/gary-in>
+- [What People Do for Work in Gastonia, NC: 35.9% In Management and Science](occupations-gastonia-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/gastonia-nc>
+- [What People Do for Work in Gautier, MS: 31.7% In Management and Science](occupations-gautier-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/gautier-ms>
+- [What People Do for Work in Geauga County, OH: 43.3% In Management and Science](occupations-geauga-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/geauga-county-oh>
+- [What People Do for Work in Genesee County, NY: 33.9% In Management and Science](occupations-genesee-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/genesee-county-ny>
+- [What People Do for Work in Geneva, NE: 33.2% In Management and Science](occupations-geneva-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/geneva-ne>
+- [What People Do for Work in Gering, NE: 34.3% In Management and Science](occupations-gering-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/gering-ne>
+- [What People Do for Work in Germantown, MD: 54.3% In Management and Science](occupations-germantown-md.md) — source: <https://www.aptologia.com/us/studies/occupations/germantown-md>
+- [What People Do for Work in Germantown, TN: 67.3% In Management and Science](occupations-germantown-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/germantown-tn>
+- [What People Do for Work in Gibson County, IN: 29.6% In Management and Science](occupations-gibson-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/gibson-county-in>
+- [What People Do for Work in Gibson County, TN: 31.1% In Management and Science](occupations-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/gibson-county-tn>
+- [What People Do for Work in Gilmer County, GA: 32.1% In Management and Science](occupations-gilmer-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/gilmer-county-ga>
+- [What People Do for Work in Gilmer County, WV: 38.6% In Management and Science](occupations-gilmer-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/gilmer-county-wv>
+- [What People Do for Work in Gladeville, TN: 56.6% In Management and Science](occupations-gladeville-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/gladeville-tn>
+- [What People Do for Work in Gladwin, MI: 17.8% In Management and Science](occupations-gladwin-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/gladwin-mi>
+- [What People Do for Work in Glassport, PA: 18.2% In Management and Science](occupations-glassport-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/glassport-pa>
+- [What People Do for Work in Glastonbury Center, CT](occupations-glastonbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/glastonbury-center-ct>
+- [What People Do for Work in Glen Cove, NY: 42.2% In Management and Science](occupations-glen-cove-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/glen-cove-ny>
+- [What People Do for Work in Glencoe, IL: 75.3% In Management and Science](occupations-glencoe-il.md) — source: <https://www.aptologia.com/us/studies/occupations/glencoe-il>
+- [What People Do for Work in Glencoe, MN: 19.3% In Management and Science](occupations-glencoe-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/glencoe-mn>
+- [What People Do for Work in Glendale, MO: 79.4% In Management and Science](occupations-glendale-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/glendale-mo>
+- [What People Do for Work in Gluckstadt, MS: 70.8% In Management and Science](occupations-gluckstadt-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/gluckstadt-ms>
+- [What People Do for Work in Goddard, KS: 42.7% In Management and Science](occupations-goddard-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/goddard-ks>
+- [What People Do for Work in Goldsby, OK: 50.4% In Management and Science](occupations-goldsby-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/goldsby-ok>
+- [What People Do for Work in Goliad County, TX: 31.0% In Management and Science](occupations-goliad-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/goliad-county-tx>
+- [What People Do for Work in Goochland County, VA](occupations-goochland-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/goochland-county-va>
+- [What People Do for Work in Goodlettsville, TN: 43.2% In Management and Science](occupations-goodlettsville-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/goodlettsville-tn>
+- [What People Do for Work in Goose Creek, SC: 34.8% In Management and Science](occupations-goose-creek-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/goose-creek-sc>
+- [What People Do for Work in Goshen, IN: 31.2% In Management and Science](occupations-goshen-in.md) — source: <https://www.aptologia.com/us/studies/occupations/goshen-in>
+- [What People Do for Work in Grady County, GA: 30.7% In Management and Science](occupations-grady-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/grady-county-ga>
+- [What People Do for Work in Grafton, WV: 20.2% In Management and Science](occupations-grafton-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/grafton-wv>
+- [What People Do for Work in Graham County, AZ: 30.4% In Management and Science](occupations-graham-county-az.md) — source: <https://www.aptologia.com/us/studies/occupations/graham-county-az>
+- [What People Do for Work in Grainger County, TN](occupations-grainger-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/grainger-county-tn>
+- [What People Do for Work in Granby, MO: 18.1% In Management and Science](occupations-granby-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/granby-mo>
+- [What People Do for Work in Grand Forks, ND: 38.7% In Management and Science](occupations-grand-forks-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/grand-forks-nd>
+- [What People Do for Work in Grand Isle County, VT](occupations-grand-isle-county-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/grand-isle-county-vt>
+- [What People Do for Work in Grandview Heights, OH](occupations-grandview-heights-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/grandview-heights-oh>
+- [What People Do for Work in Granger, IN: 56.8% In Management and Science](occupations-granger-in.md) — source: <https://www.aptologia.com/us/studies/occupations/granger-in>
+- [What People Do for Work in Granite County, MT: 36.6% In Management and Science](occupations-granite-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/granite-county-mt>
+- [What People Do for Work in Grant County, KS: 21.2% In Management and Science](occupations-grant-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-ks>
+- [What People Do for Work in Grant County, MN: 35.7% In Management and Science](occupations-grant-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-mn>
+- [What People Do for Work in Grant County, NM: 41.1% In Management and Science](occupations-grant-county-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-nm>
+- [What People Do for Work in Grant County, WA: 31.4% In Management and Science](occupations-grant-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-wa>
+- [What People Do for Work in Grant County, WI: 34.3% In Management and Science](occupations-grant-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/grant-county-wi>
+- [What People Do for Work in Grants, NM: 29.4% In Management and Science](occupations-grants-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/grants-nm>
+- [What People Do for Work in Grants Pass, OR: 31.6% In Management and Science](occupations-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/occupations/grants-pass-or>
+- [What People Do for Work in Grantsville, UT: 34.5% In Management and Science](occupations-grantsville-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/grantsville-ut>
+- [What People Do for Work in Granville County, NC](occupations-granville-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/granville-county-nc>
+- [What People Do for Work in Graves County, KY: 31.3% In Management and Science](occupations-graves-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/graves-county-ky>
+- [What People Do for Work in Graymoor-Devondale, KY](occupations-graymoor-devondale-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/graymoor-devondale-ky>
+- [What People Do for Work in Grays Harbor County, WA](occupations-grays-harbor-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/grays-harbor-county-wa>
+- [What People Do for Work in Green Bay, WI: 33.4% In Management and Science](occupations-green-bay-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/green-bay-wi>
+- [What People Do for Work in Green County, KY: 27.2% In Management and Science](occupations-green-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/green-county-ky>
+- [What People Do for Work in Green, OH: 45.9% In Management and Science](occupations-green-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/green-oh>
+- [What People Do for Work in Green River, WY: 31.3% In Management and Science](occupations-green-river-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/green-river-wy>
+- [What People Do for Work in Green Valley, AZ: 44.2% In Management and Science](occupations-green-valley-az.md) — source: <https://www.aptologia.com/us/studies/occupations/green-valley-az>
+- [What People Do for Work in Greenbrier County, WV](occupations-greenbrier-county-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/greenbrier-county-wv>
+- [What People Do for Work in Greene County, AR: 32.3% In Management and Science](occupations-greene-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/greene-county-ar>
+- [What People Do for Work in Greene County, IN: 32.1% In Management and Science](occupations-greene-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/greene-county-in>
+- [What People Do for Work in Greene County, OH: 48.6% In Management and Science](occupations-greene-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/greene-county-oh>
+- [What People Do for Work in Greene County, VA: 40.5% In Management and Science](occupations-greene-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/greene-county-va>
+- [What People Do for Work in Greenup County, KY: 38.4% In Management and Science](occupations-greenup-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/greenup-county-ky>
+- [What People Do for Work in Greenville, DE: 78.9% In Management and Science](occupations-greenville-de.md) — source: <https://www.aptologia.com/us/studies/occupations/greenville-de>
+- [What People Do for Work in Greenville, SC: 52.6% In Management and Science](occupations-greenville-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/greenville-sc>
+- [What People Do for Work in Greenwood, AR: 49.2% In Management and Science](occupations-greenwood-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/greenwood-ar>
+- [What People Do for Work in Greenwood County, KS](occupations-greenwood-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/greenwood-county-ks>
+- [What People Do for Work in Greenwood, SC: 28.6% In Management and Science](occupations-greenwood-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/greenwood-sc>
+- [What People Do for Work in Greenwood Village, CO](occupations-greenwood-village-co.md) — source: <https://www.aptologia.com/us/studies/occupations/greenwood-village-co>
+- [What People Do for Work in Greer, SC: 48.9% In Management and Science](occupations-greer-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/greer-sc>
+- [What People Do for Work in Grenada, MS: 29.6% In Management and Science](occupations-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/grenada-ms>
+- [What People Do for Work in Griffin, GA: 22.9% In Management and Science](occupations-griffin-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/griffin-ga>
+- [What People Do for Work in Grimes County, TX: 38.6% In Management and Science](occupations-grimes-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/grimes-county-tx>
+- [What People Do for Work in Grinnell, IA: 41.6% In Management and Science](occupations-grinnell-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/grinnell-ia>
+- [What People Do for Work in Groton, CT: 52.0% In Management and Science](occupations-groton-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/groton-ct>
+- [What People Do for Work in Grove City, OH: 45.4% In Management and Science](occupations-grove-city-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/grove-city-oh>
+- [What People Do for Work in Grundy County, IA: 42.4% In Management and Science](occupations-grundy-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/grundy-county-ia>
+- [What People Do for Work in Grundy County, MO: 29.2% In Management and Science](occupations-grundy-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/grundy-county-mo>
+- [What People Do for Work in Guadalupe, AZ: 20.7% In Management and Science](occupations-guadalupe-az.md) — source: <https://www.aptologia.com/us/studies/occupations/guadalupe-az>
+- [What People Do for Work in Guilford County, NC](occupations-guilford-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/guilford-county-nc>
+- [What People Do for Work in Gunnison County, CO](occupations-gunnison-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/gunnison-county-co>
+- [What People Do for Work in Guthrie County, IA: 39.3% In Management and Science](occupations-guthrie-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/guthrie-county-ia>
+- [What People Do for Work in Guymon, OK: 18.3% In Management and Science](occupations-guymon-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/guymon-ok>
+- [What People Do for Work in Hackensack, NJ: 44.9% In Management and Science](occupations-hackensack-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/hackensack-nj>
+- [What People Do for Work in Halawa, HI: 40.6% In Management and Science](occupations-halawa-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/halawa-hi>
+- [What People Do for Work in Hale County, TX: 30.4% In Management and Science](occupations-hale-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hale-county-tx>
+- [What People Do for Work in Hamilton, MT: 28.9% In Management and Science](occupations-hamilton-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/hamilton-mt>
+- [What People Do for Work in Hampden, ME: 49.8% In Management and Science](occupations-hampden-me.md) — source: <https://www.aptologia.com/us/studies/occupations/hampden-me>
+- [What People Do for Work in Hampton city, VA: 37.3% In Management and Science](occupations-hampton-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/hampton-city-va>
+- [What People Do for Work in Hampton County, SC: 21.4% In Management and Science](occupations-hampton-county-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/hampton-county-sc>
+- [What People Do for Work in Hampton, VA: 37.3% In Management and Science](occupations-hampton-va.md) — source: <https://www.aptologia.com/us/studies/occupations/hampton-va>
+- [What People Do for Work in Hanahan, SC: 48.9% In Management and Science](occupations-hanahan-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/hanahan-sc>
+- [What People Do for Work in Hancock County, IA: 31.9% In Management and Science](occupations-hancock-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/hancock-county-ia>
+- [What People Do for Work in Hancock County, IL: 35.6% In Management and Science](occupations-hancock-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/hancock-county-il>
+- [What People Do for Work in Hanover County, VA: 49.5% In Management and Science](occupations-hanover-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/hanover-county-va>
+- [What People Do for Work in Hanover, NH: 75.7% In Management and Science](occupations-hanover-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/hanover-nh>
+- [What People Do for Work in Hanover Park, IL: 30.9% In Management and Science](occupations-hanover-park-il.md) — source: <https://www.aptologia.com/us/studies/occupations/hanover-park-il>
+- [What People Do for Work in Haralson County, GA](occupations-haralson-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/haralson-county-ga>
+- [What People Do for Work in Harbor Bluffs, FL: 65.9% In Management and Science](occupations-harbor-bluffs-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/harbor-bluffs-fl>
+- [What People Do for Work in Hardeman County, TN](occupations-hardeman-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/hardeman-county-tn>
+- [What People Do for Work in Hardin County, IL: 37.4% In Management and Science](occupations-hardin-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/hardin-county-il>
+- [What People Do for Work in Hardin County, TN: 27.7% In Management and Science](occupations-hardin-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/hardin-county-tn>
+- [What People Do for Work in Harlan County, KY: 33.8% In Management and Science](occupations-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/harlan-county-ky>
+- [What People Do for Work in Harlingen, TX: 34.1% In Management and Science](occupations-harlingen-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/harlingen-tx>
+- [What People Do for Work in Harris County, TX: 39.4% In Management and Science](occupations-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/harris-county-tx>
+- [What People Do for Work in Harrison, AR: 27.3% In Management and Science](occupations-harrison-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/harrison-ar>
+- [What People Do for Work in Harrison County, IN](occupations-harrison-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/harrison-county-in>
+- [What People Do for Work in Harrison County, MO](occupations-harrison-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/harrison-county-mo>
+- [What People Do for Work in Harrison County, OH](occupations-harrison-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/harrison-county-oh>
+- [What People Do for Work in Harrison, NJ: 54.5% In Management and Science](occupations-harrison-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/harrison-nj>
+- [What People Do for Work in Harrisonburg, VA: 37.7% In Management and Science](occupations-harrisonburg-va.md) — source: <https://www.aptologia.com/us/studies/occupations/harrisonburg-va>
+- [What People Do for Work in Hart County, GA: 29.8% In Management and Science](occupations-hart-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/hart-county-ga>
+- [What People Do for Work in Hartford, CT: 29.0% In Management and Science](occupations-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/occupations/hartford-ct>
+- [What People Do for Work in Hartford, SD: 37.2% In Management and Science](occupations-hartford-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/hartford-sd>
+- [What People Do for Work in Hartsville/Trousdale County, TN](occupations-hartsville-trousdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/hartsville-trousdale-county-tn>
+- [What People Do for Work in Harvey County, KS: 35.7% In Management and Science](occupations-harvey-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/harvey-county-ks>
+- [What People Do for Work in Harvey, LA: 31.7% In Management and Science](occupations-harvey-la.md) — source: <https://www.aptologia.com/us/studies/occupations/harvey-la>
+- [What People Do for Work in Hastings, MN: 39.2% In Management and Science](occupations-hastings-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/hastings-mn>
+- [What People Do for Work in Hauula, HI: 45.1% In Management and Science](occupations-hauula-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/hauula-hi>
+- [What People Do for Work in Hawaiian Ocean View, HI](occupations-hawaiian-ocean-view-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/hawaiian-ocean-view-hi>
+- [What People Do for Work in Hawthorn Woods, IL: 72.9% In Management and Science](occupations-hawthorn-woods-il.md) — source: <https://www.aptologia.com/us/studies/occupations/hawthorn-woods-il>
+- [What People Do for Work in Hawthorne, NJ: 46.9% In Management and Science](occupations-hawthorne-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/hawthorne-nj>
+- [What People Do for Work in Hawthorne, NV: 25.5% In Management and Science](occupations-hawthorne-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/hawthorne-nv>
+- [What People Do for Work in Hazelwood, MO: 38.4% In Management and Science](occupations-hazelwood-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/hazelwood-mo>
+- [What People Do for Work in Hazlehurst, MS: 15.1% In Management and Science](occupations-hazlehurst-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/hazlehurst-ms>
+- [What People Do for Work in Hazleton, PA: 16.0% In Management and Science](occupations-hazleton-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/hazleton-pa>
+- [What People Do for Work in Heavener, OK: 14.1% In Management and Science](occupations-heavener-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/heavener-ok>
+- [What People Do for Work in Heber-Overgaard, AZ](occupations-heber-overgaard-az.md) — source: <https://www.aptologia.com/us/studies/occupations/heber-overgaard-az>
+- [What People Do for Work in Heber, UT: 40.3% In Management and Science](occupations-heber-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/heber-ut>
+- [What People Do for Work in Helena Valley Northeast, MT](occupations-helena-valley-northeast-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/helena-valley-northeast-mt>
+- [What People Do for Work in Helena Valley Northwest, MT](occupations-helena-valley-northwest-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/helena-valley-northwest-mt>
+- [What People Do for Work in Hemphill County, TX](occupations-hemphill-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hemphill-county-tx>
+- [What People Do for Work in Henderson County, KY](occupations-henderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/henderson-county-ky>
+- [What People Do for Work in Henderson County, TN](occupations-henderson-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/henderson-county-tn>
+- [What People Do for Work in Hendersonville, TN: 51.2% In Management and Science](occupations-hendersonville-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/hendersonville-tn>
+- [What People Do for Work in Hennepin County, MN](occupations-hennepin-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/hennepin-county-mn>
+- [What People Do for Work in Henniker, NH: 27.2% In Management and Science](occupations-henniker-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/henniker-nh>
+- [What People Do for Work in Henrico County, VA: 48.0% In Management and Science](occupations-henrico-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/henrico-county-va>
+- [What People Do for Work in Henry County, GA: 37.2% In Management and Science](occupations-henry-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/henry-county-ga>
+- [What People Do for Work in Henry County, IA: 32.4% In Management and Science](occupations-henry-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/henry-county-ia>
+- [What People Do for Work in Henry County, IN: 31.4% In Management and Science](occupations-henry-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/henry-county-in>
+- [What People Do for Work in Henry County, VA: 35.0% In Management and Science](occupations-henry-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/henry-county-va>
+- [What People Do for Work in Hermiston, OR: 23.1% In Management and Science](occupations-hermiston-or.md) — source: <https://www.aptologia.com/us/studies/occupations/hermiston-or>
+- [What People Do for Work in Herndon, VA: 53.1% In Management and Science](occupations-herndon-va.md) — source: <https://www.aptologia.com/us/studies/occupations/herndon-va>
+- [What People Do for Work in Hettinger County, ND](occupations-hettinger-county-nd.md) — source: <https://www.aptologia.com/us/studies/occupations/hettinger-county-nd>
+- [What People Do for Work in Heyburn, ID: 25.4% In Management and Science](occupations-heyburn-id.md) — source: <https://www.aptologia.com/us/studies/occupations/heyburn-id>
+- [What People Do for Work in Hialeah, FL: 24.1% In Management and Science](occupations-hialeah-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/hialeah-fl>
+- [What People Do for Work in Hiawatha, IA: 36.1% In Management and Science](occupations-hiawatha-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/hiawatha-ia>
+- [What People Do for Work in Hickam Housing, HI: 51.1% In Management and Science](occupations-hickam-housing-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/hickam-housing-hi>
+- [What People Do for Work in Hickman County, KY: 31.0% In Management and Science](occupations-hickman-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/hickman-county-ky>
+- [What People Do for Work in Hickman, NE: 49.7% In Management and Science](occupations-hickman-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/hickman-ne>
+- [What People Do for Work in Hickory County, MO: 28.3% In Management and Science](occupations-hickory-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/hickory-county-mo>
+- [What People Do for Work in Hickory, NC: 41.5% In Management and Science](occupations-hickory-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/hickory-nc>
+- [What People Do for Work in Hidalgo County, TX: 28.4% In Management and Science](occupations-hidalgo-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hidalgo-county-tx>
+- [What People Do for Work in Hidden Springs, ID: 57.0% In Management and Science](occupations-hidden-springs-id.md) — source: <https://www.aptologia.com/us/studies/occupations/hidden-springs-id>
+- [What People Do for Work in Highland County, VA](occupations-highland-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/highland-county-va>
+- [What People Do for Work in Highland Park, TX: 72.2% In Management and Science](occupations-highland-park-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/highland-park-tx>
+- [What People Do for Work in Highlands County, FL](occupations-highlands-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/highlands-county-fl>
+- [What People Do for Work in Hill County, MT: 34.4% In Management and Science](occupations-hill-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/hill-county-mt>
+- [What People Do for Work in Hillsborough County, FL](occupations-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/hillsborough-county-fl>
+- [What People Do for Work in Hillsborough, NJ: 61.8% In Management and Science](occupations-hillsborough-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/hillsborough-nj>
+- [What People Do for Work in Hillsdale County, MI](occupations-hillsdale-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/hillsdale-county-mi>
+- [What People Do for Work in Hinsdale, IL: 70.0% In Management and Science](occupations-hinsdale-il.md) — source: <https://www.aptologia.com/us/studies/occupations/hinsdale-il>
+- [What People Do for Work in Hobart, IN: 30.8% In Management and Science](occupations-hobart-in.md) — source: <https://www.aptologia.com/us/studies/occupations/hobart-in>
+- [What People Do for Work in Hocking County, OH: 29.6% In Management and Science](occupations-hocking-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/hocking-county-oh>
+- [What People Do for Work in Hodgeman County, KS](occupations-hodgeman-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/hodgeman-county-ks>
+- [What People Do for Work in Hoke County, NC: 35.7% In Management and Science](occupations-hoke-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/hoke-county-nc>
+- [What People Do for Work in Holiday City South, NJ](occupations-holiday-city-south-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/holiday-city-south-nj>
+- [What People Do for Work in Holland, MI: 37.8% In Management and Science](occupations-holland-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/holland-mi>
+- [What People Do for Work in Holmes County, MS: 23.4% In Management and Science](occupations-holmes-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/holmes-county-ms>
+- [What People Do for Work in Holmes County, OH: 24.5% In Management and Science](occupations-holmes-county-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/holmes-county-oh>
+- [What People Do for Work in Holt County, NE: 41.2% In Management and Science](occupations-holt-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/holt-county-ne>
+- [What People Do for Work in Holt, MI: 45.8% In Management and Science](occupations-holt-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/holt-mi>
+- [What People Do for Work in Holualoa, HI: 45.6% In Management and Science](occupations-holualoa-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/holualoa-hi>
+- [What People Do for Work in Homeland Park, SC: 9.5% In Management and Science](occupations-homeland-park-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/homeland-park-sc>
+- [What People Do for Work in Hood River County, OR](occupations-hood-river-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/hood-river-county-or>
+- [What People Do for Work in Hoover, AL: 58.6% In Management and Science](occupations-hoover-al.md) — source: <https://www.aptologia.com/us/studies/occupations/hoover-al>
+- [What People Do for Work in Hope Valley, RI: 54.7% In Management and Science](occupations-hope-valley-ri.md) — source: <https://www.aptologia.com/us/studies/occupations/hope-valley-ri>
+- [What People Do for Work in Hopewell city, VA: 25.9% In Management and Science](occupations-hopewell-city-va.md) — source: <https://www.aptologia.com/us/studies/occupations/hopewell-city-va>
+- [What People Do for Work in Hopewell, VA: 25.9% In Management and Science](occupations-hopewell-va.md) — source: <https://www.aptologia.com/us/studies/occupations/hopewell-va>
+- [What People Do for Work in Hopkins County, TX: 33.0% In Management and Science](occupations-hopkins-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hopkins-county-tx>
+- [What People Do for Work in Hopkinsville, KY: 29.0% In Management and Science](occupations-hopkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/hopkinsville-ky>
+- [What People Do for Work in Horizon West, FL: 54.8% In Management and Science](occupations-horizon-west-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/horizon-west-fl>
+- [What People Do for Work in Horsham, PA: 41.7% In Management and Science](occupations-horsham-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/horsham-pa>
+- [What People Do for Work in Hot Springs, SD: 45.3% In Management and Science](occupations-hot-springs-sd.md) — source: <https://www.aptologia.com/us/studies/occupations/hot-springs-sd>
+- [What People Do for Work in Hot Springs Village, AR](occupations-hot-springs-village-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/hot-springs-village-ar>
+- [What People Do for Work in Houghton County, MI](occupations-houghton-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/houghton-county-mi>
+- [What People Do for Work in Houston County, MN: 41.2% In Management and Science](occupations-houston-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/houston-county-mn>
+- [What People Do for Work in Howard County, TX: 34.0% In Management and Science](occupations-howard-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/howard-county-tx>
+- [What People Do for Work in Hudson, NH: 45.2% In Management and Science](occupations-hudson-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/hudson-nh>
+- [What People Do for Work in Hudspeth County, TX](occupations-hudspeth-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hudspeth-county-tx>
+- [What People Do for Work in Hueytown, AL: 32.2% In Management and Science](occupations-hueytown-al.md) — source: <https://www.aptologia.com/us/studies/occupations/hueytown-al>
+- [What People Do for Work in Huguley, AL: 19.5% In Management and Science](occupations-huguley-al.md) — source: <https://www.aptologia.com/us/studies/occupations/huguley-al>
+- [What People Do for Work in Hunterdon County, NJ](occupations-hunterdon-county-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/hunterdon-county-nj>
+- [What People Do for Work in Huntertown, IN: 55.3% In Management and Science](occupations-huntertown-in.md) — source: <https://www.aptologia.com/us/studies/occupations/huntertown-in>
+- [What People Do for Work in Huntington, IN: 26.9% In Management and Science](occupations-huntington-in.md) — source: <https://www.aptologia.com/us/studies/occupations/huntington-in>
+- [What People Do for Work in Huntington Station, NY](occupations-huntington-station-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/huntington-station-ny>
+- [What People Do for Work in Huntsville, AL: 50.8% In Management and Science](occupations-huntsville-al.md) — source: <https://www.aptologia.com/us/studies/occupations/huntsville-al>
+- [What People Do for Work in Huntsville, AR: 22.1% In Management and Science](occupations-huntsville-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/huntsville-ar>
+- [What People Do for Work in Hutchinson County, TX](occupations-hutchinson-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/hutchinson-county-tx>
+- [What People Do for Work in Hyde County, NC: 36.6% In Management and Science](occupations-hyde-county-nc.md) — source: <https://www.aptologia.com/us/studies/occupations/hyde-county-nc>
+- [What People Do for Work in Idaho County, ID: 35.1% In Management and Science](occupations-idaho-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/idaho-county-id>
+- [What People Do for Work in Imperial, NE: 37.1% In Management and Science](occupations-imperial-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/imperial-ne>
+- [What People Do for Work in Incline Village, NV](occupations-incline-village-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/incline-village-nv>
+- [What People Do for Work in Independence, KY: 42.4% In Management and Science](occupations-independence-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/independence-ky>
+- [What People Do for Work in Independence, MN: 71.9% In Management and Science](occupations-independence-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/independence-mn>
+- [What People Do for Work in Indian River County, FL](occupations-indian-river-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/indian-river-county-fl>
+- [What People Do for Work in Ingham County, MI: 44.5% In Management and Science](occupations-ingham-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/ingham-county-mi>
+- [What People Do for Work in Inwood, FL: 14.3% In Management and Science](occupations-inwood-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/inwood-fl>
+- [What People Do for Work in Inyo County, CA: 39.9% In Management and Science](occupations-inyo-county-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/inyo-county-ca>
+- [What People Do for Work in Iowa City, IA: 46.9% In Management and Science](occupations-iowa-city-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/iowa-city-ia>
+- [What People Do for Work in Iowa County, WI: 36.2% In Management and Science](occupations-iowa-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/iowa-county-wi>
+- [What People Do for Work in Iron County, MO: 34.7% In Management and Science](occupations-iron-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/iron-county-mo>
+- [What People Do for Work in Iron County, UT: 34.5% In Management and Science](occupations-iron-county-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/iron-county-ut>
+- [What People Do for Work in Iron County, WI: 34.2% In Management and Science](occupations-iron-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/iron-county-wi>
+- [What People Do for Work in Iroquois County, IL](occupations-iroquois-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/iroquois-county-il>
+- [What People Do for Work in Itawamba County, MS](occupations-itawamba-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/itawamba-county-ms>
+- [What People Do for Work in Jackson County, AR: 26.8% In Management and Science](occupations-jackson-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-ar>
+- [What People Do for Work in Jackson County, FL: 38.6% In Management and Science](occupations-jackson-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-fl>
+- [What People Do for Work in Jackson County, IA: 34.1% In Management and Science](occupations-jackson-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-ia>
+- [What People Do for Work in Jackson County, IL: 41.5% In Management and Science](occupations-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-il>
+- [What People Do for Work in Jackson County, MI: 35.3% In Management and Science](occupations-jackson-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-mi>
+- [What People Do for Work in Jackson County, OR: 40.4% In Management and Science](occupations-jackson-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-or>
+- [What People Do for Work in Jackson County, TN: 30.3% In Management and Science](occupations-jackson-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-tn>
+- [What People Do for Work in Jackson County, TX: 28.3% In Management and Science](occupations-jackson-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-tx>
+- [What People Do for Work in Jackson County, WI: 29.0% In Management and Science](occupations-jackson-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-county-wi>
+- [What People Do for Work in Jackson, MI: 26.1% In Management and Science](occupations-jackson-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-mi>
+- [What People Do for Work in Jackson, MO: 42.5% In Management and Science](occupations-jackson-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-mo>
+- [What People Do for Work in Jackson, MS: 32.3% In Management and Science](occupations-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-ms>
+- [What People Do for Work in Jackson Parish, LA: 31.2% In Management and Science](occupations-jackson-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-parish-la>
+- [What People Do for Work in Jackson, WY: 46.2% In Management and Science](occupations-jackson-wy.md) — source: <https://www.aptologia.com/us/studies/occupations/jackson-wy>
+- [What People Do for Work in Jacksonville, AL: 31.5% In Management and Science](occupations-jacksonville-al.md) — source: <https://www.aptologia.com/us/studies/occupations/jacksonville-al>
+- [What People Do for Work in James Island, SC: 53.1% In Management and Science](occupations-james-island-sc.md) — source: <https://www.aptologia.com/us/studies/occupations/james-island-sc>
+- [What People Do for Work in Jasper County, IA: 35.6% In Management and Science](occupations-jasper-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/jasper-county-ia>
+- [What People Do for Work in Jasper County, IN: 31.7% In Management and Science](occupations-jasper-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/jasper-county-in>
+- [What People Do for Work in Jasper County, MO: 35.3% In Management and Science](occupations-jasper-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/jasper-county-mo>
+- [What People Do for Work in Jasper County, MS: 27.1% In Management and Science](occupations-jasper-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/jasper-county-ms>
+- [What People Do for Work in Jefferson County, ID](occupations-jefferson-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-id>
+- [What People Do for Work in Jefferson County, IN](occupations-jefferson-county-in.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-in>
+- [What People Do for Work in Jefferson County, MS](occupations-jefferson-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-ms>
+- [What People Do for Work in Jefferson County, NY](occupations-jefferson-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-ny>
+- [What People Do for Work in Jefferson County, WI](occupations-jefferson-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-county-wi>
+- [What People Do for Work in Jefferson Davis County, MS](occupations-jefferson-davis-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-davis-county-ms>
+- [What People Do for Work in Jefferson Parish, LA](occupations-jefferson-parish-la.md) — source: <https://www.aptologia.com/us/studies/occupations/jefferson-parish-la>
+- [What People Do for Work in Jeffersontown, KY: 43.9% In Management and Science](occupations-jeffersontown-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/jeffersontown-ky>
+- [What People Do for Work in Jeffersonville, IN: 34.8% In Management and Science](occupations-jeffersonville-in.md) — source: <https://www.aptologia.com/us/studies/occupations/jeffersonville-in>
+- [What People Do for Work in Jersey City, NJ: 56.6% In Management and Science](occupations-jersey-city-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/jersey-city-nj>
+- [What People Do for Work in Johnson City, TN: 48.2% In Management and Science](occupations-johnson-city-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-city-tn>
+- [What People Do for Work in Johnson County, AR: 33.0% In Management and Science](occupations-johnson-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-county-ar>
+- [What People Do for Work in Johnson County, GA: 26.3% In Management and Science](occupations-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-county-ga>
+- [What People Do for Work in Johnson County, IL: 32.5% In Management and Science](occupations-johnson-county-il.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-county-il>
+- [What People Do for Work in Johnson Lane, NV: 34.9% In Management and Science](occupations-johnson-lane-nv.md) — source: <https://www.aptologia.com/us/studies/occupations/johnson-lane-nv>
+- [What People Do for Work in Johnstown, PA: 28.5% In Management and Science](occupations-johnstown-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/johnstown-pa>
+- [What People Do for Work in Joliet, IL: 30.8% In Management and Science](occupations-joliet-il.md) — source: <https://www.aptologia.com/us/studies/occupations/joliet-il>
+- [What People Do for Work in Jones County, IA: 36.7% In Management and Science](occupations-jones-county-ia.md) — source: <https://www.aptologia.com/us/studies/occupations/jones-county-ia>
+- [What People Do for Work in Jones, OK: 48.6% In Management and Science](occupations-jones-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/jones-ok>
+- [What People Do for Work in Jonesboro, AR: 39.7% In Management and Science](occupations-jonesboro-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/jonesboro-ar>
+- [What People Do for Work in Josephine County, OR](occupations-josephine-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/josephine-county-or>
+- [What People Do for Work in Juab County, UT: 39.3% In Management and Science](occupations-juab-county-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/juab-county-ut>
+- [What People Do for Work in Judith Basin County, MT](occupations-judith-basin-county-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/judith-basin-county-mt>
+- [What People Do for Work in Junction City, KS: 31.6% In Management and Science](occupations-junction-city-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/junction-city-ks>
+- [What People Do for Work in Juneau, AK: 44.4% In Management and Science](occupations-juneau-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/juneau-ak>
+- [What People Do for Work in Juneau City and Borough, AK](occupations-juneau-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/juneau-city-and-borough-ak>
+- [What People Do for Work in Juneau County, WI: 29.1% In Management and Science](occupations-juneau-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/juneau-county-wi>
+- [What People Do for Work in Juneau, WI: 18.1% In Management and Science](occupations-juneau-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/juneau-wi>
+- [What People Do for Work in Juniata County, PA: 30.1% In Management and Science](occupations-juniata-county-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/juniata-county-pa>
+- [What People Do for Work in Kailua CDP (Hawaii County), HI](occupations-kailua-cdp-hawaii-county-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/kailua-cdp-hawaii-county-hi>
+- [What People Do for Work in Kailua CDP (Honolulu County), HI](occupations-kailua-cdp-honolulu-county-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/kailua-cdp-honolulu-county-hi>
+- [What People Do for Work in Kalkaska County, MI](occupations-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/occupations/kalkaska-county-mi>
+- [What People Do for Work in Kandiyohi County, MN](occupations-kandiyohi-county-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/kandiyohi-county-mn>
+- [What People Do for Work in Kapolei, HI: 40.5% In Management and Science](occupations-kapolei-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/kapolei-hi>
+- [What People Do for Work in Karns, TN: 54.4% In Management and Science](occupations-karns-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/karns-tn>
+- [What People Do for Work in Kaukauna, WI: 33.0% In Management and Science](occupations-kaukauna-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/kaukauna-wi>
+- [What People Do for Work in Kaysville, UT: 53.2% In Management and Science](occupations-kaysville-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/kaysville-ut>
+- [What People Do for Work in Kearney County, NE: 37.9% In Management and Science](occupations-kearney-county-ne.md) — source: <https://www.aptologia.com/us/studies/occupations/kearney-county-ne>
+- [What People Do for Work in Kearns metro township, UT](occupations-kearns-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/occupations/kearns-metro-township-ut>
+- [What People Do for Work in Keene, NH: 41.5% In Management and Science](occupations-keene-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/keene-nh>
+- [What People Do for Work in Kemper County, MS: 32.3% In Management and Science](occupations-kemper-county-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/kemper-county-ms>
+- [What People Do for Work in Ken Caryl, CO: 53.0% In Management and Science](occupations-ken-caryl-co.md) — source: <https://www.aptologia.com/us/studies/occupations/ken-caryl-co>
+- [What People Do for Work in Kenai, AK: 30.8% In Management and Science](occupations-kenai-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/kenai-ak>
+- [What People Do for Work in Kenmore, WA: 63.6% In Management and Science](occupations-kenmore-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/kenmore-wa>
+- [What People Do for Work in Kennebec County, ME](occupations-kennebec-county-me.md) — source: <https://www.aptologia.com/us/studies/occupations/kennebec-county-me>
+- [What People Do for Work in Kennewick, WA: 32.8% In Management and Science](occupations-kennewick-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/kennewick-wa>
+- [What People Do for Work in Kenosha County, WI: 38.8% In Management and Science](occupations-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/kenosha-county-wi>
+- [What People Do for Work in Kenosha, WI: 36.5% In Management and Science](occupations-kenosha-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/kenosha-wi>
+- [What People Do for Work in Kenova, WV: 37.7% In Management and Science](occupations-kenova-wv.md) — source: <https://www.aptologia.com/us/studies/occupations/kenova-wv>
+- [What People Do for Work in Kensington, CA: 83.2% In Management and Science](occupations-kensington-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/kensington-ca>
+- [What People Do for Work in Kent County, MD: 41.8% In Management and Science](occupations-kent-county-md.md) — source: <https://www.aptologia.com/us/studies/occupations/kent-county-md>
+- [What People Do for Work in Kent County, RI: 43.5% In Management and Science](occupations-kent-county-ri.md) — source: <https://www.aptologia.com/us/studies/occupations/kent-county-ri>
+- [What People Do for Work in Kenton County, KY: 44.3% In Management and Science](occupations-kenton-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/kenton-county-ky>
+- [What People Do for Work in Kern County, CA: 29.9% In Management and Science](occupations-kern-county-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/kern-county-ca>
+- [What People Do for Work in Keystone, FL: 66.0% In Management and Science](occupations-keystone-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/keystone-fl>
+- [What People Do for Work in King Arthur Park, MT](occupations-king-arthur-park-mt.md) — source: <https://www.aptologia.com/us/studies/occupations/king-arthur-park-mt>
+- [What People Do for Work in King County, WA: 58.5% In Management and Science](occupations-king-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/king-county-wa>
+- [What People Do for Work in King of Prussia, PA](occupations-king-of-prussia-pa.md) — source: <https://www.aptologia.com/us/studies/occupations/king-of-prussia-pa>
+- [What People Do for Work in King William County, VA](occupations-king-william-county-va.md) — source: <https://www.aptologia.com/us/studies/occupations/king-william-county-va>
+- [What People Do for Work in Kingfisher County, OK](occupations-kingfisher-county-ok.md) — source: <https://www.aptologia.com/us/studies/occupations/kingfisher-county-ok>
+- [What People Do for Work in Kingman County, KS: 38.7% In Management and Science](occupations-kingman-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/kingman-county-ks>
+- [What People Do for Work in Kings County, NY: 48.3% In Management and Science](occupations-kings-county-ny.md) — source: <https://www.aptologia.com/us/studies/occupations/kings-county-ny>
+- [What People Do for Work in Kingsland, GA: 40.3% In Management and Science](occupations-kingsland-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/kingsland-ga>
+- [What People Do for Work in Kiowa County, KS: 36.8% In Management and Science](occupations-kiowa-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/kiowa-county-ks>
+- [What People Do for Work in Kit Carson County, CO](occupations-kit-carson-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/kit-carson-county-co>
+- [What People Do for Work in Kittitas County, WA](occupations-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/kittitas-county-wa>
+- [What People Do for Work in Klamath County, OR: 38.2% In Management and Science](occupations-klamath-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/klamath-county-or>
+- [What People Do for Work in Knox County, KY: 29.3% In Management and Science](occupations-knox-county-ky.md) — source: <https://www.aptologia.com/us/studies/occupations/knox-county-ky>
+- [What People Do for Work in Knox County, TX: 31.7% In Management and Science](occupations-knox-county-tx.md) — source: <https://www.aptologia.com/us/studies/occupations/knox-county-tx>
+- [What People Do for Work in Kodiak Island Borough, AK](occupations-kodiak-island-borough-ak.md) — source: <https://www.aptologia.com/us/studies/occupations/kodiak-island-borough-ak>
+- [What People Do for Work in Kohler, WI: 60.3% In Management and Science](occupations-kohler-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/kohler-wi>
+- [What People Do for Work in Kokomo, IN: 27.0% In Management and Science](occupations-kokomo-in.md) — source: <https://www.aptologia.com/us/studies/occupations/kokomo-in>
+- [What People Do for Work in Kootenai County, ID](occupations-kootenai-county-id.md) — source: <https://www.aptologia.com/us/studies/occupations/kootenai-county-id>
+- [What People Do for Work in Kosciusko, MS: 28.4% In Management and Science](occupations-kosciusko-ms.md) — source: <https://www.aptologia.com/us/studies/occupations/kosciusko-ms>
+- [What People Do for Work in La Cienega, NM: 30.7% In Management and Science](occupations-la-cienega-nm.md) — source: <https://www.aptologia.com/us/studies/occupations/la-cienega-nm>
+- [What People Do for Work in La Follette, TN: 10.1% In Management and Science](occupations-la-follette-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/la-follette-tn>
+- [What People Do for Work in La Plata County, CO](occupations-la-plata-county-co.md) — source: <https://www.aptologia.com/us/studies/occupations/la-plata-county-co>
+- [What People Do for Work in La Porte, IN: 30.2% In Management and Science](occupations-la-porte-in.md) — source: <https://www.aptologia.com/us/studies/occupations/la-porte-in>
+- [What People Do for Work in Labette County, KS: 37.7% In Management and Science](occupations-labette-county-ks.md) — source: <https://www.aptologia.com/us/studies/occupations/labette-county-ks>
+- [What People Do for Work in Laclede County, MO: 26.5% In Management and Science](occupations-laclede-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/laclede-county-mo>
+- [What People Do for Work in Laconia, NH: 40.3% In Management and Science](occupations-laconia-nh.md) — source: <https://www.aptologia.com/us/studies/occupations/laconia-nh>
+- [What People Do for Work in Lafayette County, AR](occupations-lafayette-county-ar.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-county-ar>
+- [What People Do for Work in Lafayette County, FL](occupations-lafayette-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-county-fl>
+- [What People Do for Work in Lafayette County, MO](occupations-lafayette-county-mo.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-county-mo>
+- [What People Do for Work in Lafayette County, WI](occupations-lafayette-county-wi.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-county-wi>
+- [What People Do for Work in Lafayette, LA: 45.9% In Management and Science](occupations-lafayette-la.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-la>
+- [What People Do for Work in Lafayette, TN: 20.9% In Management and Science](occupations-lafayette-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/lafayette-tn>
+- [What People Do for Work in Lagrange, IN: 17.2% In Management and Science](occupations-lagrange-in.md) — source: <https://www.aptologia.com/us/studies/occupations/lagrange-in>
+- [What People Do for Work in Lahaina, HI: 23.8% In Management and Science](occupations-lahaina-hi.md) — source: <https://www.aptologia.com/us/studies/occupations/lahaina-hi>
+- [What People Do for Work in Lake Charles, LA: 39.3% In Management and Science](occupations-lake-charles-la.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-charles-la>
+- [What People Do for Work in Lake County, CA: 31.6% In Management and Science](occupations-lake-county-ca.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-county-ca>
+- [What People Do for Work in Lake County, FL: 36.9% In Management and Science](occupations-lake-county-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-county-fl>
+- [What People Do for Work in Lake County, OR: 35.9% In Management and Science](occupations-lake-county-or.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-county-or>
+- [What People Do for Work in Lake County, TN: 24.5% In Management and Science](occupations-lake-county-tn.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-county-tn>
+- [What People Do for Work in Lake Montezuma, AZ: 19.4% In Management and Science](occupations-lake-montezuma-az.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-montezuma-az>
+- [What People Do for Work in Lake Stevens, WA: 45.2% In Management and Science](occupations-lake-stevens-wa.md) — source: <https://www.aptologia.com/us/studies/occupations/lake-stevens-wa>
+- [What People Do for Work in Lakeland, FL: 40.2% In Management and Science](occupations-lakeland-fl.md) — source: <https://www.aptologia.com/us/studies/occupations/lakeland-fl>
+- [What People Do for Work in Lakeview Estates, GA](occupations-lakeview-estates-ga.md) — source: <https://www.aptologia.com/us/studies/occupations/lakeview-estates-ga>
+- [What People Do for Work in Lakeville, MN: 51.7% In Management and Science](occupations-lakeville-mn.md) — source: <https://www.aptologia.com/us/studies/occupations/lakeville-mn>
+- [What People Do for Work in Lakewood, OH: 58.5% In Management and Science](occupations-lakewood-oh.md) — source: <https://www.aptologia.com/us/studies/occupations/lakewood-oh>
+- [What People Do for Work in Lamar County, AL: 23.7% In Management and Science](occupations-lamar-county-al.md) — source: <https://www.aptologia.com/us/studies/occupations/lamar-county-al>
+- [What People Do for Work in Lambertville, NJ: 75.1% In Management and Science](occupations-lambertville-nj.md) — source: <https://www.aptologia.com/us/studies/occupations/lambertville-nj>
+- [What People Do for Work in Lamoille County, VT](occupations-lamoille-county-vt.md) — source: <https://www.aptologia.com/us/studies/occupations/lamoille-county-vt>

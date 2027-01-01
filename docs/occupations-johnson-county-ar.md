@@ -1,0 +1,94 @@
+---
+title: "What People Do for Work in Johnson County, AR: 33.0% In Management and Science"
+description: "In Johnson County, AR, 33.0% of workers are in management, business, science or arts jobs. That is 9.6 percentage points below the U.S. share (42.6%)."
+---
+
+# What People Do for Work in Johnson County, AR: 33.0% In Management and Science
+
+In Johnson County, AR, 33.0% of workers are in management, business, science or arts jobs. That is 9.6 percentage points below the U.S. share (42.6%). It…
+
+## What People Do for Work in Johnson County, AR
+
+In Johnson County, AR, 33.0% of workers are in management, business, science or arts jobs. That is 9.6 percentage points below the U.S. share (42.6%).
+
+It also stands out on “Production and transportation”: 27.3%, against 12.9% nationwide.
+
+Johnson County has the 24th highest share of 75 Arkansas counties.
+
+## How it compares
+
+Johnson County 33.0% Arkansas 37.2% United States 42.6%
+
+## The full picture in Johnson County
+
+The dark line marks the U.S. share.
+
+Management, science and arts 33.0% Service 13.9% Sales and office 14.9% Construction, farming, repair 10.9% Production and transportation 27.3% Group Workers Share Arkansas U.S.
+
+Management, science and arts 3,338 33.0% 37.2% 42.6%
+
+Service 1,403 13.9% 15.9% 16.3%
+
+Sales and office 1,510 14.9% 20.4% 19.7%
+
+Construction, farming, repair 1,100 10.9% 10.1% 8.5%
+
+Production and transportation 2,764 27.3% 16.4% 12.9%
+
+## Where Johnson County falls among Arkansas counties
+
+Each bar counts Arkansas counties. The purple bar is where Johnson County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 75 Arkansas counties with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in management, science and arts (correlation 0.75). Johnson County's share of adults with a bachelor's degree is 17.8%. Going by that alone, you would expect its share of workers in management, science and arts to be about 31.5%. It is 33.0%, close to what you would expect.
+
+↑ Share of workers in management, science and arts (20.6% to 46.0%) Share of adults with a bachelor's degree (7.2% to 37.9%) → Each dot is one of the Arkansas counties. The purple dot is Johnson County. Two things moving together does not mean one causes the other.
+
+## Johnson County's statistical twins
+
+We compared Johnson County with 74 other Arkansas counties across up to 35 measures of housing, income, work and daily life. The closest match is Franklin County.
+
+County Residents Share of workers in management, science and arts
+
+Johnson County 26,003 33.0%
+
+Franklin County 17,326 30.2%
+
+Independence County 38,175 30.0%
+
+Union County 37,900 31.1%
+
+Polk County 19,361 32.9%
+
+Howard County 12,583 27.8%
+
+## What else is unusual about Johnson County
+
+Measure Johnson County Against U.S. counties
+
+Share of households without internet 22.7% higher than about 97%
+
+Share of commuters traveling an hour or more 2.6% lower than about 97%
+
+## Cities and towns in Johnson County
+
+City or town Residents Share of workers in management, science and arts
+
+Clarksville 9,526 31.3%
+
+Lamar 1,783 30.9%
+
+Coal Hill 892 24.4%
+
+Hartman 678 21.9%
+
+Knoxville 663 14.1%
+
+Ozone 194 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/occupations/johnson-county-ar](https://www.aptologia.com/us/studies/occupations/johnson-county-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
