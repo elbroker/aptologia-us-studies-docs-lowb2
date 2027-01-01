@@ -1,0 +1,98 @@
+---
+title: "People Without Health Insurance in Major County, OK: 8.2% Are Uninsured"
+description: "In Major County, OK, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%). Major County has the 4th lowest shar"
+---
+
+# People Without Health Insurance in Major County, OK: 8.2% Are Uninsured
+
+In Major County, OK, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%). Major County has the 4th lowest share of
+
+In Major County, OK, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%). Major County has the 4th lowest share of 77…
+
+## People Without Health Insurance in Major County, OK
+
+In Major County, OK, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%).
+
+Major County has the 4th lowest share of 77 Oklahoma counties.
+
+## How it compares
+
+Major County 8.2% Oklahoma 12.9% United States 8.4%
+
+## The full picture in Major County
+
+The dark line marks the U.S. share.
+
+Insured 91.8% Uninsured, under 19 2.6% Uninsured, 19–25 0.9% Uninsured, 26–34 0.7% Uninsured, 35–44 1.3% Uninsured, 45–54 0.9% Uninsured, 55–64 1.7% Uninsured, 65 and older 0.1% Group Civilian residents Share Oklahoma U.S.
+
+Insured 6,915 91.8% 87.1% 91.6%
+
+Uninsured, under 19 193 2.6% 2.1% 1.3%
+
+Uninsured, 19–25 66 0.9% 2.1% 1.2%
+
+Uninsured, 26–34 56 0.7% 2.7% 1.8%
+
+Uninsured, 35–44 95 1.3% 2.4% 1.6%
+
+Uninsured, 45–54 70 0.9% 1.9% 1.3%
+
+Uninsured, 55–64 128 1.7% 1.5% 1.0%
+
+Uninsured, 65 and older 9 0.1% 0.1% 0.1%
+
+## Where Major County falls among Oklahoma counties
+
+Each bar counts Oklahoma counties. The purple bar is where Major County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 77 Oklahoma counties with 1,000 or more residents, those with a higher share of households with only a smartphone tend to have a higher share of residents without health insurance (correlation 0.61). Major County's share of households with only a smartphone is 14.7%. Going by that alone, you would expect its share of residents without health insurance to be about 11.8%. It is 8.2%.
+
+↑ Share of residents without health insurance (5.8% to 22.4%) Share of households with only a smartphone (8.3% to 27.6%) → Each dot is one of the Oklahoma counties. The purple dot is Major County. Two things moving together does not mean one causes the other.
+
+## Major County's statistical twins
+
+We compared Major County with 76 other Oklahoma counties across up to 35 measures of housing, income, work and daily life. The closest match is Pawnee County.
+
+County Residents Share of residents without health insurance
+
+Major County 7,628 8.2%
+
+Pawnee County 15,795 12.3%
+
+Cotton County 5,485 8.7%
+
+Washita County 10,815 11.4%
+
+Osage County 45,997 10.5%
+
+Noble County 10,897 5.8%
+
+## What else is unusual about Major County
+
+Measure Major County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 11.1% lower than about 99%
+
+Share of workers who work from home 2.1% lower than about 99%
+
+Share of one-person households 20.6% lower than about 97%
+
+## Cities and towns in Major County
+
+City or town Residents Share of residents without health insurance
+
+Fairview 2,687 8.3%
+
+Ringwood 525 17.0%
+
+Cleo Springs 336 11.0%
+
+Ames 220 14.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/major-county-ok](https://www.aptologia.com/us/studies/people-without-health-insurance/major-county-ok)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

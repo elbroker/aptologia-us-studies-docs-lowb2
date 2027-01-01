@@ -1,0 +1,102 @@
+---
+title: "People Without Health Insurance in Milford Mill, MD: 8.2% Are Uninsured"
+description: "In Milford Mill, MD, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%). Milford Mill has the 79th highest sh"
+---
+
+# People Without Health Insurance in Milford Mill, MD: 8.2% Are Uninsured
+
+In Milford Mill, MD, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%). Milford Mill has the 79th highest share o
+
+In Milford Mill, MD, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%). Milford Mill has the 79th highest share of…
+
+## People Without Health Insurance in Milford Mill, MD
+
+In Milford Mill, MD, 8.2% of residents have no health insurance. That is about the same as the U.S. share (8.4%).
+
+Milford Mill has the 79th highest share of 381 Maryland cities and towns.
+
+## How it compares
+
+Milford Mill 8.2% Baltimore County 5.4% Maryland 6.3% United States 8.4%
+
+## The full picture in Milford Mill
+
+The dark line marks the U.S. share.
+
+Insured 91.8% Uninsured, under 19 2.0% Uninsured, 19–25 0.7% Uninsured, 26–34 2.4% Uninsured, 35–44 1.4% Uninsured, 45–54 1.1% Uninsured, 55–64 0.6% Uninsured, 65 and older under 0.1% Group Civilian residents Share Maryland U.S.
+
+Insured 28,124 91.8% 93.7% 91.6%
+
+Uninsured, under 19 627 2.0% 1.1% 1.3%
+
+Uninsured, 19–25 202 0.7% 0.8% 1.2%
+
+Uninsured, 26–34 727 2.4% 1.3% 1.8%
+
+Uninsured, 35–44 434 1.4% 1.3% 1.6%
+
+Uninsured, 45–54 341 1.1% 0.9% 1.3%
+
+Uninsured, 55–64 172 0.6% 0.7% 1.0%
+
+Uninsured, 65 and older 12 under 0.1% 0.2% 0.1%
+
+## Where Milford Mill falls among Maryland cities and towns
+
+Each bar counts Maryland cities and towns. The purple bar is where Milford Mill falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 334 Maryland cities and towns with 1,000 or more residents, those with a higher share of households with only a smartphone tend to have a higher share of residents without health insurance (correlation 0.45). Milford Mill's share of households with only a smartphone is 8.4%. Going by that alone, you would expect its share of residents without health insurance to be about 6.8%. It is 8.2%, close to what you would expect.
+
+↑ Share of residents without health insurance (0.0% to 28.2%) Share of households with only a smartphone (0.0% to 24.8%) → Each dot is one of the Maryland cities and towns; 167 of 334 are drawn. The purple dot is Milford Mill. Two things moving together does not mean one causes the other.
+
+## Milford Mill's statistical twins
+
+We compared Milford Mill with 333 other Maryland cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Walker Mill.
+
+City or town Residents Share of residents without health insurance
+
+Milford Mill 30,829 8.2%
+
+Walker Mill 10,931 4.9%
+
+Westminster 20,445 4.6%
+
+Parkville 30,549 5.9%
+
+Glen Burnie 72,590 7.8%
+
+Overlea 13,035 4.4%
+
+## Highest and lowest in Baltimore County
+
+City or town Share of residents without health insurance
+
+Baltimore Highlands 15.2%
+
+Lansdowne 13.7%
+
+Owings Mills 9.8%
+
+Lochearn 9.0%
+
+Milford Mill 8.2%
+
+White Marsh 2.6%
+
+Towson 2.5%
+
+Honeygo 2.0%
+
+Garrison 1.9%
+
+Hampton 0.9%
+
+31 cities and towns in Baltimore County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/milford-mill-md](https://www.aptologia.com/us/studies/people-without-health-insurance/milford-mill-md)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

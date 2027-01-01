@@ -1,0 +1,116 @@
+---
+title: "People Without Health Insurance in Hilton Head Island, SC: 10.2% Are Uninsured"
+description: "In Hilton Head Island, SC, 10.2% of residents have no health insurance. That is 1.8 percentage points above the U.S. share (8.4%). Hilton Head Island "
+---
+
+# People Without Health Insurance in Hilton Head Island, SC: 10.2% Are Uninsured
+
+In Hilton Head Island, SC, 10.2% of residents have no health insurance. That is 1.8 percentage points above the U.S. share (8.4%). Hilton Head Island has t
+
+In Hilton Head Island, SC, 10.2% of residents have no health insurance. That is 1.8 percentage points above the U.S. share (8.4%). Hilton Head Island has the…
+
+## People Without Health Insurance in Hilton Head Island, SC
+
+In Hilton Head Island, SC, 10.2% of residents have no health insurance. That is 1.8 percentage points above the U.S. share (8.4%).
+
+Hilton Head Island has the 152nd highest share of 333 South Carolina cities and towns.
+
+## How it compares
+
+Hilton Head Island 10.2% Beaufort County 8.5% South Carolina 9.6% United States 8.4%
+
+## The full picture in Hilton Head Island
+
+The dark line marks the U.S. share.
+
+Insured 89.8% Uninsured, under 19 1.5% Uninsured, 19–25 0.6% Uninsured, 26–34 1.4% Uninsured, 35–44 2.2% Uninsured, 45–54 2.7% Uninsured, 55–64 1.8% Uninsured, 65 and older under 0.1% Group Civilian residents Share South Carolina U.S.
+
+Insured 33,860 89.8% 90.4% 91.6%
+
+Uninsured, under 19 581 1.5% 1.3% 1.3%
+
+Uninsured, 19–25 226 0.6% 1.5% 1.2%
+
+Uninsured, 26–34 510 1.4% 2.1% 1.8%
+
+Uninsured, 35–44 813 2.2% 1.9% 1.6%
+
+Uninsured, 45–54 1,020 2.7% 1.5% 1.3%
+
+Uninsured, 55–64 676 1.8% 1.2% 1.0%
+
+Uninsured, 65 and older 7 under 0.1% 0.1% 0.1%
+
+## Where Hilton Head Island falls among South Carolina cities and towns
+
+Each bar counts South Carolina cities and towns. The purple bar is where Hilton Head Island falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 268 South Carolina cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a lower share of residents without health insurance (correlation -0.47). Hilton Head Island's share of workers in management, science and arts is 43.1%. Going by that alone, you would expect its share of residents without health insurance to be about 8.5%. It is 10.2%, close to what you would expect.
+
+↑ Share of residents without health insurance (1.2% to 35.8%) Share of workers in management, science and arts (7.5% to 72.8%) → Each dot is one of the South Carolina cities and towns; 134 of 268 are drawn. The purple dot is Hilton Head Island. Two things moving together does not mean one causes the other.
+
+## Hilton Head Island's statistical twins
+
+We compared Hilton Head Island with 267 other South Carolina cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Litchfield Beach.
+
+City or town Residents Share of residents without health insurance
+
+Hilton Head Island 37,911 10.2%
+
+Litchfield Beach 9,044 3.2%
+
+Edisto Beach 1,092 4.6%
+
+North Myrtle Beach 19,855 8.4%
+
+Surfside Beach 4,270 10.4%
+
+Murrells Inlet 10,044 11.3%
+
+## What else is unusual about Hilton Head Island
+
+Measure Hilton Head Island Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 13.5% lower than about 99%
+
+Share of homes heated with electricity 92.8% higher than about 97%
+
+Median age 59.8 years higher than about 97%
+
+Share of residents who came from another state 6.0% higher than about 94%
+
+Share of homes in buildings with 10 or more units 24.6% higher than about 94%
+
+## Highest and lowest in Beaufort County
+
+City or town Share of residents without health insurance
+
+Seabrook 16.1%
+
+Hilton Head Island 10.2%
+
+Burton 8.6%
+
+Beaufort 7.5%
+
+Port Royal 7.3%
+
+Sheldon 4.5%
+
+Shell Point 4.4%
+
+Laurel Bay 4.0%
+
+Fripp Island 3.9%
+
+Daufuskie Island 2.7%
+
+11 cities and towns in Beaufort County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/hilton-head-island-sc](https://www.aptologia.com/us/studies/people-without-health-insurance/hilton-head-island-sc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
