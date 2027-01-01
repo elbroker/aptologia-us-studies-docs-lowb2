@@ -1,0 +1,108 @@
+---
+title: "Rent Burden in ZIP Code 23456 (Virginia Beach, VA): 52.3% Spend 30% or More"
+description: "In ZIP Code 23456 (Virginia Beach, VA), 52.3% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%). It als"
+---
+
+# Rent Burden in ZIP Code 23456 (Virginia Beach, VA): 52.3% Spend 30% or More
+
+In ZIP Code 23456 (Virginia Beach, VA), 52.3% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%). It also…
+
+## Rent Burden in ZIP Code 23456 (Virginia Beach, VA)
+
+In ZIP Code 23456 (Virginia Beach, VA), 52.3% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%).
+
+It also stands out on “50% or more”: 18.3%, against 25.9% nationwide.
+
+ZIP 23456 has the 105th highest share of 297 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 23456 52.3% Virginia Beach city 54.6% Virginia 48.5% United States 51.1%
+
+## The full picture in ZIP 23456
+
+The dark line marks the U.S. share.
+
+Under 20% of income 21.1% 20–29.9% 26.7% 30–34.9% 12.5% 35–49.9% 21.4% 50% or more 18.3% Group Renter households Share Virginia U.S.
+
+Under 20% of income 448 21.1% 26.2% 24.8%
+
+20–29.9% 567 26.7% 25.3% 24.1%
+
+30–34.9% 266 12.5% 9.1% 9.2%
+
+35–49.9% 455 21.4% 15.3% 16.0%
+
+50% or more 390 18.3% 24.1% 25.9%
+
+## Where ZIP 23456 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 23456 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 482 Virginia ZIP codes with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.43). ZIP 23456's income gap between owners and renters is 1.51 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 40.6%. It is 52.3%.
+
+↑ Share of renters spending 30% or more on rent (4.0% to 87.4%) Income gap between owners and renters (0.73 times to 4.43 times) → Each dot is one of the Virginia ZIP codes; 241 of 482 are drawn. The purple dot is ZIP 23456. Two things moving together does not mean one causes the other.
+
+## ZIP 23456's statistical twins
+
+We compared ZIP 23456 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 23322.
+
+ZIP code Residents Share of renters spending 30% or more on rent
+
+ZIP 23456 61,911 52.3%
+
+ZIP 23322 66,956 49.2%
+
+ZIP 22405 36,890 38.4%
+
+ZIP 23323 43,043 59.3%
+
+ZIP 23838 17,686 64.1%
+
+ZIP 23662 12,639 66.4%
+
+## What else is unusual about ZIP 23456
+
+Measure ZIP 23456 Against U.S. ZIP codes
+
+Share of homes with four or more bedrooms 59.0% higher than about 99%
+
+Share of adults who are veterans 17.7% higher than about 99%
+
+Share of homeowners with no mortgage 22.5% lower than about 98%
+
+Share of one-person households 12.8% lower than about 97%
+
+Share of households without internet 1.5% lower than about 95%
+
+Share of households without a car 1.0% lower than about 94%
+
+## Highest and lowest in Virginia Beach city
+
+ZIP code Share of renters spending 30% or more on rent
+
+ZIP 23462 62.4%
+
+ZIP 23452 57.3%
+
+ZIP 23464 53.8%
+
+ZIP 23455 53.4%
+
+ZIP 23451 52.7%
+
+ZIP 23456 52.3%
+
+ZIP 23454 50.0%
+
+ZIP 23453 42.2%
+
+8 ZIP codes in Virginia Beach city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/23456](https://www.aptologia.com/us/studies/rent-burden/23456)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

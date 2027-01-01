@@ -1,0 +1,100 @@
+---
+title: "Rent Burden in ZIP Code 29910 (Bluffton, SC): 54.4% Spend 30% or More"
+description: "In ZIP Code 29910 (Bluffton, SC), 54.4% of renters spend 30% or more of income on rent. That is 3.3 percentage points above the U.S. share (51.1%). It"
+---
+
+# Rent Burden in ZIP Code 29910 (Bluffton, SC): 54.4% Spend 30% or More
+
+In ZIP Code 29910 (Bluffton, SC), 54.4% of renters spend 30% or more of income on rent. That is 3.3 percentage points above the U.S. share (51.1%). It also
+
+## Rent Burden in ZIP Code 29910 (Bluffton, SC)
+
+In ZIP Code 29910 (Bluffton, SC), 54.4% of renters spend 30% or more of income on rent. That is 3.3 percentage points above the U.S. share (51.1%).
+
+It also stands out on “Under 20% of income”: 14.8%, against 24.8% nationwide.
+
+ZIP 29910 has the 70th highest share of 187 South Carolina ZIP codes.
+
+## How it compares
+
+ZIP 29910 54.4% Beaufort County 52.9% South Carolina 52.1% United States 51.1%
+
+## The full picture in ZIP 29910
+
+The dark line marks the U.S. share.
+
+Under 20% of income 14.8% 20–29.9% 30.8% 30–34.9% 7.3% 35–49.9% 21.7% 50% or more 25.5% Group Renter households Share South Carolina U.S.
+
+Under 20% of income 664 14.8% 24.6% 24.8%
+
+20–29.9% 1,387 30.8% 23.2% 24.1%
+
+30–34.9% 327 7.3% 9.3% 9.2%
+
+35–49.9% 977 21.7% 16.6% 16.0%
+
+50% or more 1,146 25.5% 26.3% 25.9%
+
+## Where ZIP 29910 falls among South Carolina ZIP codes
+
+Each bar counts South Carolina ZIP codes. The purple bar is where ZIP 29910 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 276 South Carolina ZIP codes with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.46). ZIP 29910's income gap between owners and renters is 1.54 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 46.8%. It is 54.4%.
+
+↑ Share of renters spending 30% or more on rent (11.2% to 89.5%) Income gap between owners and renters (0.75 times to 4.79 times) → Each dot is one of the South Carolina ZIP codes; 138 of 276 are drawn. The purple dot is ZIP 29910. Two things moving together does not mean one causes the other.
+
+## ZIP 29910's statistical twins
+
+We compared ZIP 29910 with 352 other South Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 29907.
+
+ZIP code Residents Share of renters spending 30% or more on rent
+
+ZIP 29910 53,019 54.4%
+
+ZIP 29907 15,190 58.0%
+
+ZIP 29412 39,256 58.8%
+
+ZIP 29579 56,915 46.7%
+
+ZIP 29036 26,620 46.7%
+
+ZIP 29429 4,479 –
+
+## What else is unusual about ZIP 29910
+
+Measure ZIP 29910 Against U.S. ZIP codes
+
+Share of homes built since 2010 39.5% higher than about 99%
+
+Share of residents who came from another state 7.3% higher than about 96%
+
+## Highest and lowest in Beaufort County
+
+ZIP code Share of renters spending 30% or more on rent
+
+ZIP 29902 60.5%
+
+ZIP 29907 58.0%
+
+ZIP 29928 55.0%
+
+ZIP 29910 54.4%
+
+ZIP 29909 52.2%
+
+ZIP 29906 51.3%
+
+ZIP 29926 48.8%
+
+ZIP 29935 43.8%
+
+8 ZIP codes in Beaufort County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/29910](https://www.aptologia.com/us/studies/rent-burden/29910)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
