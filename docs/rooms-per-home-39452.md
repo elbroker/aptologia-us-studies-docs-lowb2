@@ -1,0 +1,84 @@
+---
+title: "Rooms per Home in ZIP Code 39452 (Lucedale, MS): 10.4% Have 9 or More Rooms"
+description: "In ZIP Code 39452 (Lucedale, MS), 10.4% of homes have nine or more rooms. That is 2.0 percentage points below the U.S. share (12.5%). It also stands o"
+---
+
+# Rooms per Home in ZIP Code 39452 (Lucedale, MS): 10.4% Have 9 or More Rooms
+
+In ZIP Code 39452 (Lucedale, MS), 10.4% of homes have nine or more rooms. That is 2.0 percentage points below the U.S. share (12.5%). It also stands out on
+
+## Rooms per Home in ZIP Code 39452 (Lucedale, MS)
+
+In ZIP Code 39452 (Lucedale, MS), 10.4% of homes have nine or more rooms. That is 2.0 percentage points below the U.S. share (12.5%).
+
+It also stands out on “5 rooms”: 27.4%, against 18.4% nationwide.
+
+ZIP 39452 has the 136th highest share of 320 Mississippi ZIP codes.
+
+## How it compares
+
+ZIP 39452 10.4% George County 10.9% Mississippi 10.8% United States 12.5%
+
+## The full picture in ZIP 39452
+
+The dark line marks the U.S. share.
+
+1–2 rooms 2.4% 3 rooms 4.9% 4 rooms 14.7% 5 rooms 27.4% 6 rooms 19.6% 7 rooms 13.2% 8 rooms 7.4% 9 or more 10.4% Group Homes Share Mississippi U.S.
+
+1–2 rooms 297 2.4% 3.2% 5.8%
+
+3 rooms 609 4.9% 6.2% 9.2%
+
+4 rooms 1,818 14.7% 14.2% 15.8%
+
+5 rooms 3,397 27.4% 22.0% 18.4%
+
+6 rooms 2,427 19.6% 20.4% 17.4%
+
+7 rooms 1,629 13.2% 13.9% 11.9%
+
+8 rooms 910 7.4% 9.3% 9.0%
+
+9 or more 1,290 10.4% 10.8% 12.5%
+
+## Where ZIP 39452 falls among Mississippi ZIP codes
+
+Each bar counts Mississippi ZIP codes. The purple bar is where ZIP 39452 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 247 Mississippi ZIP codes with 1,000 or more residents, those with a higher share of renters paying $2,000 or more tend to have a higher share of homes with nine or more rooms (correlation 0.45). ZIP 39452's share of renters paying $2,000 or more is 0.0%. Going by that alone, you would expect its share of homes with nine or more rooms to be about 9.3%. It is 10.4%, close to what you would expect.
+
+↑ Share of homes with nine or more rooms (1.6% to 25.2%) Share of renters paying $2,000 or more (0.0% to 41.1%) → Each dot is one of the Mississippi ZIP codes. The purple dot is ZIP 39452. Two things moving together does not mean one causes the other.
+
+## ZIP 39452's statistical twins
+
+We compared ZIP 39452 with 324 other Mississippi ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 39466.
+
+ZIP code Residents Share of homes with nine or more rooms
+
+ZIP 39452 29,181 10.4%
+
+ZIP 39466 28,025 8.8%
+
+ZIP 39573 10,931 15.8%
+
+ZIP 39426 18,737 12.3%
+
+ZIP 39470 13,926 6.7%
+
+ZIP 39476 6,600 7.1%
+
+## What else is unusual about ZIP 39452
+
+Measure ZIP 39452 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 30.7% lower than about 97%
+
+Share of commuters traveling an hour or more 21.4% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/39452](https://www.aptologia.com/us/studies/rooms-per-home/39452)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
