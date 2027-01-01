@@ -19001,3 +19001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Rent Burden in Cockeysville, MD: 52.8% Spend 30% or More](rent-burden-cockeysville-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cockeysville-md>
 - [Rent Burden in Codington County, SD: 36.2% Spend 30% or More](rent-burden-codington-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/codington-county-sd>
 - [Rent Burden in Coffee County, AL: 38.9% Spend 30% or More](rent-burden-coffee-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coffee-county-al>
+- [Rent Burden in Coffee County, GA: 46.5% Spend 30% or More](rent-burden-coffee-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coffee-county-ga>
+- [Rent Burden in Coffee County, TN: 39.0% Spend 30% or More](rent-burden-coffee-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coffee-county-tn>
+- [Rent Burden in Coffey County, KS: 39.5% Spend 30% or More](rent-burden-coffey-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coffey-county-ks>
+- [Rent Burden in Colbert County, AL: 40.6% Spend 30% or More](rent-burden-colbert-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/colbert-county-al>
+- [Rent Burden in Colleton County, SC: 55.1% Spend 30% or More](rent-burden-colleton-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/colleton-county-sc>
+- [Rent Burden in Colonial Heights city, VA: 55.5% Spend 30% or More](rent-burden-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/colonial-heights-city-va>
+- [Rent Burden in Colorado County, TX: 29.6% Spend 30% or More](rent-burden-colorado-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/colorado-county-tx>
+- [Rent Burden in Colorado Springs, CO: 54.3% Spend 30% or More](rent-burden-colorado-springs-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/colorado-springs-co>
+- [Rent Burden in Columbia County, AR: 31.1% Spend 30% or More](rent-burden-columbia-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/columbia-county-ar>
+- [Rent Burden in Columbia County, FL: 47.7% Spend 30% or More](rent-burden-columbia-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/columbia-county-fl>
+- [Rent Burden in Columbia County, GA: 49.7% Spend 30% or More](rent-burden-columbia-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/columbia-county-ga>
+- [Rent Burden in Columbia County, PA: 42.0% Spend 30% or More](rent-burden-columbia-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/columbia-county-pa>
+- [Rent Burden in Columbia Heights, MN: 60.4% Spend 30% or More](rent-burden-columbia-heights-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/columbia-heights-mn>
+- [Rent Burden in Commerce City, CO: 57.5% Spend 30% or More](rent-burden-commerce-city-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/commerce-city-co>
+- [Rent Burden in Concord, NC: 51.7% Spend 30% or More](rent-burden-concord-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/concord-nc>
+- [Rent Burden in Conning Towers-Nautilus Park, CT: 47.5% Spend 30% or More](rent-burden-conning-towers-nautilus-park-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/conning-towers-nautilus-park-ct>
+- [Rent Burden in Converse County, WY: 35.6% Spend 30% or More](rent-burden-converse-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/converse-county-wy>
+- [Rent Burden in Conway, AR: 46.9% Spend 30% or More](rent-burden-conway-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/conway-ar>
+- [Rent Burden in Coolidge, AZ: 45.4% Spend 30% or More](rent-burden-coolidge-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coolidge-az>
+- [Rent Burden in Coon Rapids, MN: 56.8% Spend 30% or More](rent-burden-coon-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coon-rapids-mn>
+- [Rent Burden in Cooper County, MO: 36.9% Spend 30% or More](rent-burden-cooper-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cooper-county-mo>
+- [Rent Burden in Coos County, NH: 44.3% Spend 30% or More](rent-burden-coos-county-nh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coos-county-nh>
+- [Rent Burden in Copiague, NY: 60.1% Spend 30% or More](rent-burden-copiague-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/copiague-ny>
+- [Rent Burden in Coralville, IA: 55.1% Spend 30% or More](rent-burden-coralville-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coralville-ia>
+- [Rent Burden in Corbin, KY: 40.7% Spend 30% or More](rent-burden-corbin-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/corbin-ky>
+- [Rent Burden in Cottonwood County, MN: 30.0% Spend 30% or More](rent-burden-cottonwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cottonwood-county-mn>
+- [Rent Burden in Council Bluffs, IA: 45.3% Spend 30% or More](rent-burden-council-bluffs-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/council-bluffs-ia>
+- [Rent Burden in Covington city, VA: 46.8% Spend 30% or More](rent-burden-covington-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/covington-city-va>
+- [Rent Burden in Covington, KY: 49.2% Spend 30% or More](rent-burden-covington-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/covington-ky>
+- [Rent Burden in Coweta, OK: 47.9% Spend 30% or More](rent-burden-coweta-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/coweta-ok>
+- [Rent Burden in Cowley County, KS: 50.9% Spend 30% or More](rent-burden-cowley-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cowley-county-ks>
+- [Rent Burden in Cowlitz County, WA: 49.3% Spend 30% or More](rent-burden-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cowlitz-county-wa>
+- [Rent Burden in Craighead County, AR: 51.0% Spend 30% or More](rent-burden-craighead-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/craighead-county-ar>
+- [Rent Burden in Crawford County, IA: 33.5% Spend 30% or More](rent-burden-crawford-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/crawford-county-ia>
+- [Rent Burden in Crawford County, IL: 36.1% Spend 30% or More](rent-burden-crawford-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/crawford-county-il>
+- [Rent Burden in Crawford County, PA: 45.4% Spend 30% or More](rent-burden-crawford-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/crawford-county-pa>
+- [Rent Burden in Crawford County, WI: 31.8% Spend 30% or More](rent-burden-crawford-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/crawford-county-wi>
+- [Rent Burden in Creve Coeur, MO: 45.7% Spend 30% or More](rent-burden-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/creve-coeur-mo>
+- [Rent Burden in Cross Lanes, WV: 41.2% Spend 30% or More](rent-burden-cross-lanes-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cross-lanes-wv>
+- [Rent Burden in Cullman, AL: 40.3% Spend 30% or More](rent-burden-cullman-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cullman-al>
+- [Rent Burden in Cumberland County, PA: 41.7% Spend 30% or More](rent-burden-cumberland-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cumberland-county-pa>
+- [Rent Burden in Cumberland County, VA: 26.9% Spend 30% or More](rent-burden-cumberland-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cumberland-county-va>
+- [Rent Burden in Curry County, NM: 48.2% Spend 30% or More](rent-burden-curry-county-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/curry-county-nm>
+- [Rent Burden in Curry County, OR: 48.2% Spend 30% or More](rent-burden-curry-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/curry-county-or>
+- [Rent Burden in Custer County, MT: 39.5% Spend 30% or More](rent-burden-custer-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/custer-county-mt>
+- [Rent Burden in Custer County, OK: 49.5% Spend 30% or More](rent-burden-custer-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/custer-county-ok>
+- [Rent Burden in Cynthiana, KY: 45.2% Spend 30% or More](rent-burden-cynthiana-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/cynthiana-ky>
+- [Rent Burden in Dakota Ridge, CO: 55.8% Spend 30% or More](rent-burden-dakota-ridge-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dakota-ridge-co>
+- [Rent Burden in Daleville, AL: 38.9% Spend 30% or More](rent-burden-daleville-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/daleville-al>
+- [Rent Burden in Dalton, GA: 46.9% Spend 30% or More](rent-burden-dalton-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dalton-ga>
+- [Rent Burden in Danvers, MA: 48.8% Spend 30% or More](rent-burden-danvers-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/danvers-ma>
+- [Rent Burden in Darke County, OH: 40.9% Spend 30% or More](rent-burden-darke-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/darke-county-oh>
+- [Rent Burden in Darlington, SC: 71.3% Spend 30% or More](rent-burden-darlington-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/darlington-sc>
+- [Rent Burden in Davie County, NC: 45.2% Spend 30% or More](rent-burden-davie-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/davie-county-nc>
+- [Rent Burden in Davison County, SD: 38.8% Spend 30% or More](rent-burden-davison-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/davison-county-sd>
+- [Rent Burden in Dawes County, NE: 51.4% Spend 30% or More](rent-burden-dawes-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dawes-county-ne>
+- [Rent Burden in Dawson County, GA: 51.9% Spend 30% or More](rent-burden-dawson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dawson-county-ga>
+- [Rent Burden in Dayton, NV: 33.5% Spend 30% or More](rent-burden-dayton-nv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dayton-nv>
+- [Rent Burden in Dayton, TN: 37.5% Spend 30% or More](rent-burden-dayton-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dayton-tn>
+- [Rent Burden in Daytona Beach, FL: 59.6% Spend 30% or More](rent-burden-daytona-beach-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/daytona-beach-fl>
+- [Rent Burden in De Soto, MO: 20.3% Spend 30% or More](rent-burden-de-soto-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/de-soto-mo>
+- [Rent Burden in Deaf Smith County, TX: 35.2% Spend 30% or More](rent-burden-deaf-smith-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/deaf-smith-county-tx>
+- [Rent Burden in Dearborn County, IN: 37.2% Spend 30% or More](rent-burden-dearborn-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dearborn-county-in>
+- [Rent Burden in Decatur County, GA: 39.4% Spend 30% or More](rent-burden-decatur-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/decatur-county-ga>
+- [Rent Burden in Decatur County, IN: 35.7% Spend 30% or More](rent-burden-decatur-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/decatur-county-in>
+- [Rent Burden in Decatur, GA: 44.7% Spend 30% or More](rent-burden-decatur-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/decatur-ga>
+- [Rent Burden in Deer Park, NY: 55.6% Spend 30% or More](rent-burden-deer-park-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/deer-park-ny>
+- [Rent Burden in Delafield, WI: 57.4% Spend 30% or More](rent-burden-delafield-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/delafield-wi>
+- [Rent Burden in Delaware County, IA: 46.7% Spend 30% or More](rent-burden-delaware-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/delaware-county-ia>
+- [Rent Burden in Delaware County, IN: 50.2% Spend 30% or More](rent-burden-delaware-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/delaware-county-in>
+- [Rent Burden in Delray Beach, FL: 59.6% Spend 30% or More](rent-burden-delray-beach-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/delray-beach-fl>
+- [Rent Burden in Delta, CO: 62.4% Spend 30% or More](rent-burden-delta-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/delta-co>
+- [Rent Burden in Delta County, MI: 40.8% Spend 30% or More](rent-burden-delta-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/delta-county-mi>
+- [Rent Burden in Deltona, FL: 53.4% Spend 30% or More](rent-burden-deltona-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/deltona-fl>
+- [Rent Burden in Deming, NM: 49.4% Spend 30% or More](rent-burden-deming-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/deming-nm>
+- [Rent Burden in Denham Springs, LA: 33.7% Spend 30% or More](rent-burden-denham-springs-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/denham-springs-la>
+- [Rent Burden in Des Moines, IA: 48.8% Spend 30% or More](rent-burden-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/des-moines-ia>
+- [Rent Burden in Deschutes County, OR: 50.2% Spend 30% or More](rent-burden-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/deschutes-county-or>
+- [Rent Burden in Dickinson County, IA: 39.5% Spend 30% or More](rent-burden-dickinson-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dickinson-county-ia>
+- [Rent Burden in Dickson County, TN: 32.7% Spend 30% or More](rent-burden-dickson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dickson-county-tn>
+- [Rent Burden in Dillon County, SC: 45.9% Spend 30% or More](rent-burden-dillon-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dillon-county-sc>
+- [Rent Burden in Dodge City, KS: 27.6% Spend 30% or More](rent-burden-dodge-city-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dodge-city-ks>
+- [Rent Burden in Dodge County, MN: 41.6% Spend 30% or More](rent-burden-dodge-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dodge-county-mn>
+- [Rent Burden in Dodge County, WI: 34.8% Spend 30% or More](rent-burden-dodge-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dodge-county-wi>
+- [Rent Burden in Doña Ana County, NM: 54.4% Spend 30% or More](rent-burden-dona-ana-county-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dona-ana-county-nm>
+- [Rent Burden in Doral, FL: 68.3% Spend 30% or More](rent-burden-doral-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/doral-fl>
+- [Rent Burden in Doraville, GA: 72.5% Spend 30% or More](rent-burden-doraville-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/doraville-ga>
+- [Rent Burden in Dorchester County, MD: 56.0% Spend 30% or More](rent-burden-dorchester-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dorchester-county-md>
+- [Rent Burden in Douglas, AZ: 45.6% Spend 30% or More](rent-burden-douglas-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/douglas-az>
+- [Rent Burden in Douglas County, CO: 51.3% Spend 30% or More](rent-burden-douglas-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/douglas-county-co>
+- [Rent Burden in Douglas County, IL: 32.5% Spend 30% or More](rent-burden-douglas-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/douglas-county-il>
+- [Rent Burden in Douglas County, KS: 51.5% Spend 30% or More](rent-burden-douglas-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/douglas-county-ks>
+- [Rent Burden in Douglas County, MO: 40.9% Spend 30% or More](rent-burden-douglas-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/douglas-county-mo>
+- [Rent Burden in Douglas County, NE: 49.5% Spend 30% or More](rent-burden-douglas-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/douglas-county-ne>
+- [Rent Burden in Douglas County, OR: 51.2% Spend 30% or More](rent-burden-douglas-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/douglas-county-or>
+- [Rent Burden in Downers Grove, IL: 51.8% Spend 30% or More](rent-burden-downers-grove-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/downers-grove-il>
+- [Rent Burden in Dublin, OH: 35.4% Spend 30% or More](rent-burden-dublin-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dublin-oh>
+- [Rent Burden in Duchesne County, UT: 32.3% Spend 30% or More](rent-burden-duchesne-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/duchesne-county-ut>
+- [Rent Burden in Duluth, GA: 52.7% Spend 30% or More](rent-burden-duluth-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/duluth-ga>
+- [Rent Burden in Duluth, MN: 54.0% Spend 30% or More](rent-burden-duluth-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/duluth-mn>
+- [Rent Burden in Dundalk, MD: 60.9% Spend 30% or More](rent-burden-dundalk-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dundalk-md>
+- [Rent Burden in Dunklin County, MO: 39.4% Spend 30% or More](rent-burden-dunklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dunklin-county-mo>
+- [Rent Burden in DuPont, WA: 35.7% Spend 30% or More](rent-burden-dupont-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dupont-wa>
+- [Rent Burden in Durham County, NC: 48.4% Spend 30% or More](rent-burden-durham-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/durham-county-nc>
+- [Rent Burden in Duval County, TX: 33.1% Spend 30% or More](rent-burden-duval-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/duval-county-tx>
+- [Rent Burden in Dyer County, TN: 41.9% Spend 30% or More](rent-burden-dyer-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/dyer-county-tn>
+- [Rent Burden in Eagle County, CO: 64.7% Spend 30% or More](rent-burden-eagle-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/eagle-county-co>
+- [Rent Burden in East Highland Park, VA: 61.1% Spend 30% or More](rent-burden-east-highland-park-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/east-highland-park-va>
+- [Rent Burden in East Los Angeles, CA: 50.2% Spend 30% or More](rent-burden-east-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/east-los-angeles-ca>
+- [Rent Burden in East Orange, NJ: 58.0% Spend 30% or More](rent-burden-east-orange-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/east-orange-nj>
+- [Rent Burden in East Patchogue, NY: 70.3% Spend 30% or More](rent-burden-east-patchogue-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/east-patchogue-ny>
+- [Rent Burden in East Point, GA: 58.9% Spend 30% or More](rent-burden-east-point-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/east-point-ga>
+- [Rent Burden in Eastland County, TX: 43.9% Spend 30% or More](rent-burden-eastland-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/eastland-county-tx>
+- [Rent Burden in Eastman, GA: 41.7% Spend 30% or More](rent-burden-eastman-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/eastman-ga>
+- [Rent Burden in Easton, PA: 48.6% Spend 30% or More](rent-burden-easton-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/easton-pa>
+- [Rent Burden in Eau Claire County, WI: 39.5% Spend 30% or More](rent-burden-eau-claire-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/eau-claire-county-wi>
+- [Rent Burden in Ector County, TX: 52.3% Spend 30% or More](rent-burden-ector-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ector-county-tx>
+- [Rent Burden in Edgecombe County, NC: 48.4% Spend 30% or More](rent-burden-edgecombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/edgecombe-county-nc>
+- [Rent Burden in Edgefield County, SC: 50.7% Spend 30% or More](rent-burden-edgefield-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/edgefield-county-sc>
+- [Rent Burden in Edina, MN: 49.3% Spend 30% or More](rent-burden-edina-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/edina-mn>
+- [Rent Burden in El Paso County, CO: 54.8% Spend 30% or More](rent-burden-el-paso-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/el-paso-county-co>
+- [Rent Burden in Elizabethtown, KY: 40.6% Spend 30% or More](rent-burden-elizabethtown-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/elizabethtown-ky>
+- [Rent Burden in Elkhart County, IN: 47.9% Spend 30% or More](rent-burden-elkhart-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/elkhart-county-in>
+- [Rent Burden in Elko, NV: 34.3% Spend 30% or More](rent-burden-elko-nv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/elko-nv>
+- [Rent Burden in Elkton, MD: 69.4% Spend 30% or More](rent-burden-elkton-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/elkton-md>
+- [Rent Burden in Ellicott City, MD: 53.5% Spend 30% or More](rent-burden-ellicott-city-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ellicott-city-md>
+- [Rent Burden in Ellis County, TX: 50.5% Spend 30% or More](rent-burden-ellis-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ellis-county-tx>
+- [Rent Burden in Ellsworth, ME: 62.1% Spend 30% or More](rent-burden-ellsworth-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ellsworth-me>
+- [Rent Burden in Elmhurst, IL: 47.7% Spend 30% or More](rent-burden-elmhurst-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/elmhurst-il>
+- [Rent Burden in Elmwood Park, NJ: 49.9% Spend 30% or More](rent-burden-elmwood-park-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/elmwood-park-nj>
+- [Rent Burden in Emery County, UT: 44.5% Spend 30% or More](rent-burden-emery-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/emery-county-ut>
+- [Rent Burden in Emmet County, MI: 44.2% Spend 30% or More](rent-burden-emmet-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/emmet-county-mi>
+- [Rent Burden in Emmett, ID: 50.6% Spend 30% or More](rent-burden-emmett-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/emmett-id>
+- [Rent Burden in Englewood, NJ: 59.0% Spend 30% or More](rent-burden-englewood-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/englewood-nj>
+- [Rent Burden in Enterprise, NV: 53.1% Spend 30% or More](rent-burden-enterprise-nv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/enterprise-nv>
+- [Rent Burden in Erath County, TX: 56.4% Spend 30% or More](rent-burden-erath-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/erath-county-tx>
+- [Rent Burden in Erie, CO: 38.4% Spend 30% or More](rent-burden-erie-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/erie-co>
+- [Rent Burden in Erie County, OH: 42.6% Spend 30% or More](rent-burden-erie-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/erie-county-oh>
+- [Rent Burden in Escambia County, AL: 43.5% Spend 30% or More](rent-burden-escambia-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/escambia-county-al>
+- [Rent Burden in Española, NM: 46.5% Spend 30% or More](rent-burden-espanola-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/espanola-nm>
+- [Rent Burden in Essex Junction, VT: 61.3% Spend 30% or More](rent-burden-essex-junction-vt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/essex-junction-vt>
+- [Rent Burden in Eugene, OR: 59.1% Spend 30% or More](rent-burden-eugene-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/eugene-or>
+- [Rent Burden in Eunice, LA: 59.5% Spend 30% or More](rent-burden-eunice-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/eunice-la>
+- [Rent Burden in Evanston, IL: 53.1% Spend 30% or More](rent-burden-evanston-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/evanston-il>
+- [Rent Burden in Fair Oaks, VA: 48.2% Spend 30% or More](rent-burden-fair-oaks-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fair-oaks-va>
+- [Rent Burden in Fairbanks North Star Borough, AK: 45.9% Spend 30% or More](rent-burden-fairbanks-north-star-borough-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fairbanks-north-star-borough-ak>
+- [Rent Burden in Fairfax County, VA: 45.5% Spend 30% or More](rent-burden-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fairfax-county-va>
+- [Rent Burden in Fairfield County, SC: 61.7% Spend 30% or More](rent-burden-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fairfield-county-sc>
+- [Rent Burden in Falfurrias, TX: 27.6% Spend 30% or More](rent-burden-falfurrias-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/falfurrias-tx>
+- [Rent Burden in Farmington, ME: 50.4% Spend 30% or More](rent-burden-farmington-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/farmington-me>
+- [Rent Burden in Farmington, MO: 41.2% Spend 30% or More](rent-burden-farmington-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/farmington-mo>
+- [Rent Burden in Fayette County, KY: 49.7% Spend 30% or More](rent-burden-fayette-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fayette-county-ky>
+- [Rent Burden in Fayetteville, GA: 65.3% Spend 30% or More](rent-burden-fayetteville-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fayetteville-ga>
+- [Rent Burden in Fayetteville, NC: 52.5% Spend 30% or More](rent-burden-fayetteville-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fayetteville-nc>
+- [Rent Burden in Fergus County, MT: 39.6% Spend 30% or More](rent-burden-fergus-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fergus-county-mt>
+- [Rent Burden in Ferndale, MD: 42.3% Spend 30% or More](rent-burden-ferndale-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ferndale-md>
+- [Rent Burden in Finney County, KS: 32.8% Spend 30% or More](rent-burden-finney-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/finney-county-ks>
+- [Rent Burden in Five Corners, WA: 39.6% Spend 30% or More](rent-burden-five-corners-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/five-corners-wa>
+- [Rent Burden in Florence County, SC: 50.9% Spend 30% or More](rent-burden-florence-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/florence-county-sc>
+- [Rent Burden in Florida Ridge, FL: 36.7% Spend 30% or More](rent-burden-florida-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/florida-ridge-fl>
+- [Rent Burden in Florissant, MO: 45.4% Spend 30% or More](rent-burden-florissant-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/florissant-mo>
+- [Rent Burden in Floyd County, IA: 43.9% Spend 30% or More](rent-burden-floyd-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/floyd-county-ia>
+- [Rent Burden in Floyd County, IN: 46.5% Spend 30% or More](rent-burden-floyd-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/floyd-county-in>
+- [Rent Burden in Floyd County, VA: 37.6% Spend 30% or More](rent-burden-floyd-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/floyd-county-va>
+- [Rent Burden in Fond du Lac, WI: 45.1% Spend 30% or More](rent-burden-fond-du-lac-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fond-du-lac-wi>
+- [Rent Burden in Ford County, IL: 44.0% Spend 30% or More](rent-burden-ford-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ford-county-il>
+- [Rent Burden in Forest Acres, SC: 48.8% Spend 30% or More](rent-burden-forest-acres-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/forest-acres-sc>
+- [Rent Burden in Forest Grove, OR: 58.6% Spend 30% or More](rent-burden-forest-grove-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/forest-grove-or>
+- [Rent Burden in Forest Park, GA: 67.2% Spend 30% or More](rent-burden-forest-park-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/forest-park-ga>
+- [Rent Burden in Forsyth County, GA: 45.7% Spend 30% or More](rent-burden-forsyth-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/forsyth-county-ga>
+- [Rent Burden in Fort Belvoir, VA: 71.1% Spend 30% or More](rent-burden-fort-belvoir-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fort-belvoir-va>
+- [Rent Burden in Fort Knox, KY: 22.7% Spend 30% or More](rent-burden-fort-knox-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fort-knox-ky>
+- [Rent Burden in Fort Payne, AL: 44.9% Spend 30% or More](rent-burden-fort-payne-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fort-payne-al>
+- [Rent Burden in Fort Scott, KS: 40.9% Spend 30% or More](rent-burden-fort-scott-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fort-scott-ks>
+- [Rent Burden in Fort Valley, GA: 42.9% Spend 30% or More](rent-burden-fort-valley-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fort-valley-ga>
+- [Rent Burden in Fortuna Foothills, AZ: 53.9% Spend 30% or More](rent-burden-fortuna-foothills-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fortuna-foothills-az>
+- [Rent Burden in Fountain County, IN: 28.8% Spend 30% or More](rent-burden-fountain-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fountain-county-in>
+- [Rent Burden in Four Square Mile, CO: 49.0% Spend 30% or More](rent-burden-four-square-mile-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/four-square-mile-co>
+- [Rent Burden in Franconia, VA: 28.6% Spend 30% or More](rent-burden-franconia-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franconia-va>
+- [Rent Burden in Franklin County, ID: 36.3% Spend 30% or More](rent-burden-franklin-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-county-id>
+- [Rent Burden in Franklin County, NY: 37.5% Spend 30% or More](rent-burden-franklin-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-county-ny>
+- [Rent Burden in Franklin County, PA: 40.7% Spend 30% or More](rent-burden-franklin-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-county-pa>
+- [Rent Burden in Franklin County, TX: 39.4% Spend 30% or More](rent-burden-franklin-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-county-tx>
+- [Rent Burden in Franklin County, VA: 31.3% Spend 30% or More](rent-burden-franklin-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-county-va>
+- [Rent Burden in Franklin Parish, LA: 45.4% Spend 30% or More](rent-burden-franklin-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-parish-la>
+- [Rent Burden in Franklin Square, NY: 49.7% Spend 30% or More](rent-burden-franklin-square-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-square-ny>
+- [Rent Burden in Franklin, TN: 47.1% Spend 30% or More](rent-burden-franklin-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/franklin-tn>
+- [Rent Burden in Frederick County, MD: 48.5% Spend 30% or More](rent-burden-frederick-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/frederick-county-md>
+- [Rent Burden in Frederick County, VA: 44.2% Spend 30% or More](rent-burden-frederick-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/frederick-county-va>
+- [Rent Burden in Freeborn County, MN: 44.9% Spend 30% or More](rent-burden-freeborn-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/freeborn-county-mn>
+- [Rent Burden in Freeport, NY: 52.1% Spend 30% or More](rent-burden-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/freeport-ny>
+- [Rent Burden in Freestone County, TX: 52.1% Spend 30% or More](rent-burden-freestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/freestone-county-tx>
+- [Rent Burden in Fremont County, CO: 45.1% Spend 30% or More](rent-burden-fremont-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fremont-county-co>
+- [Rent Burden in Fremont County, ID: 34.7% Spend 30% or More](rent-burden-fremont-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fremont-county-id>
+- [Rent Burden in Fresno County, CA: 55.5% Spend 30% or More](rent-burden-fresno-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fresno-county-ca>
+- [Rent Burden in Frio County, TX: 42.1% Spend 30% or More](rent-burden-frio-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/frio-county-tx>
+- [Rent Burden in Frisco, TX: 45.1% Spend 30% or More](rent-burden-frisco-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/frisco-tx>
+- [Rent Burden in Fullerton, PA: 50.7% Spend 30% or More](rent-burden-fullerton-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fullerton-pa>
+- [Rent Burden in Fulton County, OH: 30.8% Spend 30% or More](rent-burden-fulton-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fulton-county-oh>
+- [Rent Burden in Fuquay-Varina, NC: 40.9% Spend 30% or More](rent-burden-fuquay-varina-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/fuquay-varina-nc>
+- [Rent Burden in Gaffney, SC: 46.6% Spend 30% or More](rent-burden-gaffney-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gaffney-sc>
+- [Rent Burden in Gaines County, TX: 30.9% Spend 30% or More](rent-burden-gaines-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gaines-county-tx>
+- [Rent Burden in Gallatin County, KY: 37.3% Spend 30% or More](rent-burden-gallatin-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gallatin-county-ky>
+- [Rent Burden in Gallatin, TN: 53.0% Spend 30% or More](rent-burden-gallatin-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gallatin-tn>
+- [Rent Burden in Gallup, NM: 48.3% Spend 30% or More](rent-burden-gallup-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gallup-nm>
+- [Rent Burden in Galveston County, TX: 54.9% Spend 30% or More](rent-burden-galveston-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/galveston-county-tx>
+- [Rent Burden in Garden City, ID: 54.1% Spend 30% or More](rent-burden-garden-city-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/garden-city-id>
+- [Rent Burden in Garden City, MI: 42.2% Spend 30% or More](rent-burden-garden-city-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/garden-city-mi>
+- [Rent Burden in Garden Home-Whitford, OR: 41.8% Spend 30% or More](rent-burden-garden-home-whitford-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/garden-home-whitford-or>
+- [Rent Burden in Gardere, LA: 53.6% Spend 30% or More](rent-burden-gardere-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gardere-la>
+- [Rent Burden in Gardner, KS: 39.6% Spend 30% or More](rent-burden-gardner-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gardner-ks>
+- [Rent Burden in Garfield County, UT: 26.5% Spend 30% or More](rent-burden-garfield-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/garfield-county-ut>
+- [Rent Burden in Garrett County, MD: 35.0% Spend 30% or More](rent-burden-garrett-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/garrett-county-md>
+- [Rent Burden in Gatesville, TX: 32.9% Spend 30% or More](rent-burden-gatesville-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gatesville-tx>
+- [Rent Burden in Gem County, ID: 40.6% Spend 30% or More](rent-burden-gem-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gem-county-id>
+- [Rent Burden in Genesee County, NY: 44.9% Spend 30% or More](rent-burden-genesee-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/genesee-county-ny>
+- [Rent Burden in Geneseo, NY: 74.3% Spend 30% or More](rent-burden-geneseo-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/geneseo-ny>
+- [Rent Burden in Georgetown County, SC: 58.7% Spend 30% or More](rent-burden-georgetown-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/georgetown-county-sc>
+- [Rent Burden in Georgetown, DE: 71.4% Spend 30% or More](rent-burden-georgetown-de.md) — source: <https://www.aptologia.com/us/studies/rent-burden/georgetown-de>
+- [Rent Burden in Germantown, WI: 52.2% Spend 30% or More](rent-burden-germantown-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/germantown-wi>
+- [Rent Burden in Giles County, TN: 37.0% Spend 30% or More](rent-burden-giles-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/giles-county-tn>
+- [Rent Burden in Gillespie County, TX: 53.6% Spend 30% or More](rent-burden-gillespie-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gillespie-county-tx>
+- [Rent Burden in Gillette, WY: 52.6% Spend 30% or More](rent-burden-gillette-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gillette-wy>
+- [Rent Burden in Gladstone, MO: 43.1% Spend 30% or More](rent-burden-gladstone-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gladstone-mo>
+- [Rent Burden in Glasgow Village, MO: 77.0% Spend 30% or More](rent-burden-glasgow-village-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/glasgow-village-mo>
+- [Rent Burden in Glassboro, NJ: 52.2% Spend 30% or More](rent-burden-glassboro-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/glassboro-nj>
+- [Rent Burden in Glastonbury Center, CT: 60.3% Spend 30% or More](rent-burden-glastonbury-center-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/glastonbury-center-ct>
+- [Rent Burden in Glen Burnie, MD: 49.6% Spend 30% or More](rent-burden-glen-burnie-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/glen-burnie-md>
+- [Rent Burden in Glen Cove, NY: 65.8% Spend 30% or More](rent-burden-glen-cove-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/glen-cove-ny>
+- [Rent Burden in Glenview, IL: 56.5% Spend 30% or More](rent-burden-glenview-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/glenview-il>
+- [Rent Burden in Gloucester, MA: 55.1% Spend 30% or More](rent-burden-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gloucester-ma>
+- [Rent Burden in Golden Valley, MN: 47.6% Spend 30% or More](rent-burden-golden-valley-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/golden-valley-mn>
+- [Rent Burden in Gonzales, LA: 38.6% Spend 30% or More](rent-burden-gonzales-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gonzales-la>
+- [Rent Burden in Goose Creek, SC: 45.3% Spend 30% or More](rent-burden-goose-creek-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/goose-creek-sc>
+- [Rent Burden in Grady County, GA: 41.6% Spend 30% or More](rent-burden-grady-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grady-county-ga>
+- [Rent Burden in Grady County, OK: 35.3% Spend 30% or More](rent-burden-grady-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grady-county-ok>
+- [Rent Burden in Graham, WA: 40.2% Spend 30% or More](rent-burden-graham-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/graham-wa>
+- [Rent Burden in Grand County, CO: 42.9% Spend 30% or More](rent-burden-grand-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grand-county-co>
+- [Rent Burden in Grand Junction, CO: 47.2% Spend 30% or More](rent-burden-grand-junction-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grand-junction-co>
+- [Rent Burden in Grand Rapids, MI: 49.1% Spend 30% or More](rent-burden-grand-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grand-rapids-mi>
+- [Rent Burden in Grand Rapids, MN: 60.6% Spend 30% or More](rent-burden-grand-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grand-rapids-mn>
+- [Rent Burden in Grant County, NM: 44.9% Spend 30% or More](rent-burden-grant-county-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grant-county-nm>
+- [Rent Burden in Grant County, WA: 43.0% Spend 30% or More](rent-burden-grant-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grant-county-wa>
+- [Rent Burden in Grant County, WI: 44.8% Spend 30% or More](rent-burden-grant-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grant-county-wi>
+- [Rent Burden in Grant Parish, LA: 43.3% Spend 30% or More](rent-burden-grant-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grant-parish-la>
+- [Rent Burden in Grants Pass, OR: 56.5% Spend 30% or More](rent-burden-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grants-pass-or>
+- [Rent Burden in Gratiot County, MI: 46.9% Spend 30% or More](rent-burden-gratiot-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/gratiot-county-mi>
+- [Rent Burden in Grayson County, KY: 33.8% Spend 30% or More](rent-burden-grayson-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grayson-county-ky>
+- [Rent Burden in Grayson County, VA: 52.4% Spend 30% or More](rent-burden-grayson-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grayson-county-va>
+- [Rent Burden in Great Bend, KS: 41.8% Spend 30% or More](rent-burden-great-bend-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/great-bend-ks>
+- [Rent Burden in Green Lake County, WI: 43.9% Spend 30% or More](rent-burden-green-lake-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/green-lake-county-wi>
+- [Rent Burden in Green River, WY: 38.5% Spend 30% or More](rent-burden-green-river-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/green-river-wy>
+- [Rent Burden in Greene County, AR: 49.2% Spend 30% or More](rent-burden-greene-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greene-county-ar>
+- [Rent Burden in Greene County, MO: 46.2% Spend 30% or More](rent-burden-greene-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greene-county-mo>
+- [Rent Burden in Greene County, MS: 65.8% Spend 30% or More](rent-burden-greene-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greene-county-ms>
+- [Rent Burden in Greene County, OH: 40.9% Spend 30% or More](rent-burden-greene-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greene-county-oh>
+- [Rent Burden in Greene County, PA: 39.0% Spend 30% or More](rent-burden-greene-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greene-county-pa>
+- [Rent Burden in Greene County, TN: 42.1% Spend 30% or More](rent-burden-greene-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greene-county-tn>
+- [Rent Burden in Greene County, VA: 32.9% Spend 30% or More](rent-burden-greene-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greene-county-va>
+- [Rent Burden in Greeneville, TN: 57.5% Spend 30% or More](rent-burden-greeneville-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greeneville-tn>
+- [Rent Burden in Greensboro, NC: 54.7% Spend 30% or More](rent-burden-greensboro-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greensboro-nc>
+- [Rent Burden in Greensville County, VA: 48.1% Spend 30% or More](rent-burden-greensville-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greensville-county-va>
+- [Rent Burden in Greenville, NC: 52.6% Spend 30% or More](rent-burden-greenville-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greenville-nc>
+- [Rent Burden in Greenwood, IN: 41.4% Spend 30% or More](rent-burden-greenwood-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greenwood-in>
+- [Rent Burden in Greer, SC: 40.1% Spend 30% or More](rent-burden-greer-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/greer-sc>
+- [Rent Burden in Griffith, IN: 36.9% Spend 30% or More](rent-burden-griffith-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/griffith-in>
+- [Rent Burden in Grimes County, TX: 44.9% Spend 30% or More](rent-burden-grimes-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grimes-county-tx>
+- [Rent Burden in Grimes, IA: 27.9% Spend 30% or More](rent-burden-grimes-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grimes-ia>
+- [Rent Burden in Grinnell, IA: 45.0% Spend 30% or More](rent-burden-grinnell-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/grinnell-ia>
+- [Rent Burden in Guernsey County, OH: 46.6% Spend 30% or More](rent-burden-guernsey-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/guernsey-county-oh>
+- [Rent Burden in Guthrie County, IA: 43.1% Spend 30% or More](rent-burden-guthrie-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/guthrie-county-ia>
+- [Rent Burden in Guttenberg, NJ: 63.8% Spend 30% or More](rent-burden-guttenberg-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/guttenberg-nj>
+- [Rent Burden in Hale County, TX: 45.1% Spend 30% or More](rent-burden-hale-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hale-county-tx>
+- [Rent Burden in Halifax County, NC: 49.4% Spend 30% or More](rent-burden-halifax-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/halifax-county-nc>
+- [Rent Burden in Hall County, NE: 46.8% Spend 30% or More](rent-burden-hall-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hall-county-ne>
+- [Rent Burden in Hamilton County, IA: 31.6% Spend 30% or More](rent-burden-hamilton-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hamilton-county-ia>
+- [Rent Burden in Hamilton County, IL: 21.0% Spend 30% or More](rent-burden-hamilton-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hamilton-county-il>
+- [Rent Burden in Hamilton County, TN: 45.2% Spend 30% or More](rent-burden-hamilton-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hamilton-county-tn>
+- [Rent Burden in Hamilton County, TX: 58.2% Spend 30% or More](rent-burden-hamilton-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hamilton-county-tx>
+- [Rent Burden in Hamilton, OH: 45.4% Spend 30% or More](rent-burden-hamilton-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hamilton-oh>
+- [Rent Burden in Hampden County, MA: 54.0% Spend 30% or More](rent-burden-hampden-county-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hampden-county-ma>
+- [Rent Burden in Hampton County, SC: 56.2% Spend 30% or More](rent-burden-hampton-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hampton-county-sc>
+- [Rent Burden in Hamtramck, MI: 51.1% Spend 30% or More](rent-burden-hamtramck-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hamtramck-mi>
+- [Rent Burden in Hancock County, IN: 40.4% Spend 30% or More](rent-burden-hancock-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hancock-county-in>
+- [Rent Burden in Hancock County, KY: 36.2% Spend 30% or More](rent-burden-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hancock-county-ky>
+- [Rent Burden in Hancock County, ME: 50.9% Spend 30% or More](rent-burden-hancock-county-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hancock-county-me>
+- [Rent Burden in Hancock County, MS: 50.2% Spend 30% or More](rent-burden-hancock-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hancock-county-ms>
+- [Rent Burden in Hancock County, WV: 48.1% Spend 30% or More](rent-burden-hancock-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hancock-county-wv>
+- [Rent Burden in Hannibal, MO: 43.2% Spend 30% or More](rent-burden-hannibal-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hannibal-mo>
+- [Rent Burden in Hanover, PA: 46.2% Spend 30% or More](rent-burden-hanover-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hanover-pa>
+- [Rent Burden in Hanover Park, IL: 47.8% Spend 30% or More](rent-burden-hanover-park-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hanover-park-il>
+- [Rent Burden in Happy Valley, OR: 56.9% Spend 30% or More](rent-burden-happy-valley-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/happy-valley-or>
+- [Rent Burden in Hardin County, KY: 36.6% Spend 30% or More](rent-burden-hardin-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hardin-county-ky>
+- [Rent Burden in Hardy County, WV: 30.0% Spend 30% or More](rent-burden-hardy-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hardy-county-wv>
+- [Rent Burden in Harlan County, KY: 48.3% Spend 30% or More](rent-burden-harlan-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/harlan-county-ky>
+- [Rent Burden in Harris County, TX: 53.8% Spend 30% or More](rent-burden-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/harris-county-tx>
+- [Rent Burden in Harrison, AR: 51.2% Spend 30% or More](rent-burden-harrison-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/harrison-ar>
+- [Rent Burden in Harrison County, MO: 46.5% Spend 30% or More](rent-burden-harrison-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/harrison-county-mo>
+- [Rent Burden in Harrisonburg city, VA: 46.4% Spend 30% or More](rent-burden-harrisonburg-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/harrisonburg-city-va>
+- [Rent Burden in Harrisonburg, VA: 46.4% Spend 30% or More](rent-burden-harrisonburg-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/harrisonburg-va>
+- [Rent Burden in Harrisonville, MO: 34.3% Spend 30% or More](rent-burden-harrisonville-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/harrisonville-mo>
+- [Rent Burden in Hartford, CT: 59.4% Spend 30% or More](rent-burden-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hartford-ct>
+- [Rent Burden in Hartford, WI: 47.8% Spend 30% or More](rent-burden-hartford-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hartford-wi>
+- [Rent Burden in Hawkins County, TN: 37.9% Spend 30% or More](rent-burden-hawkins-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hawkins-county-tn>
+- [Rent Burden in Hawthorne, NJ: 47.8% Spend 30% or More](rent-burden-hawthorne-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hawthorne-nj>
+- [Rent Burden in Hazleton, PA: 60.1% Spend 30% or More](rent-burden-hazleton-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hazleton-pa>
+- [Rent Burden in Heber, UT: 48.9% Spend 30% or More](rent-burden-heber-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/heber-ut>
+- [Rent Burden in Hempstead County, AR: 62.0% Spend 30% or More](rent-burden-hempstead-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hempstead-county-ar>
+- [Rent Burden in Hendersonville, NC: 59.9% Spend 30% or More](rent-burden-hendersonville-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hendersonville-nc>
+- [Rent Burden in Hendricks County, IN: 47.4% Spend 30% or More](rent-burden-hendricks-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hendricks-county-in>
+- [Rent Burden in Hendry County, FL: 60.4% Spend 30% or More](rent-burden-hendry-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hendry-county-fl>
+- [Rent Burden in Henrico County, VA: 51.6% Spend 30% or More](rent-burden-henrico-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/henrico-county-va>
+- [Rent Burden in Henry County, IA: 38.9% Spend 30% or More](rent-burden-henry-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/henry-county-ia>
+- [Rent Burden in Henry County, TN: 36.9% Spend 30% or More](rent-burden-henry-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/henry-county-tn>
+- [Rent Burden in Hermitage, PA: 45.9% Spend 30% or More](rent-burden-hermitage-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hermitage-pa>
+- [Rent Burden in Hickam Housing, HI: 73.5% Spend 30% or More](rent-burden-hickam-housing-hi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hickam-housing-hi>
+- [Rent Burden in Hickman County, TN: 38.4% Spend 30% or More](rent-burden-hickman-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hickman-county-tn>
+- [Rent Burden in Hickory, NC: 40.3% Spend 30% or More](rent-burden-hickory-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hickory-nc>
+- [Rent Burden in High Point, NC: 45.7% Spend 30% or More](rent-burden-high-point-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/high-point-nc>
+- [Rent Burden in Highland County, OH: 39.7% Spend 30% or More](rent-burden-highland-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/highland-county-oh>
+- [Rent Burden in Hillsboro, OR: 46.1% Spend 30% or More](rent-burden-hillsboro-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hillsboro-or>
+- [Rent Burden in Hillsborough County, FL: 57.9% Spend 30% or More](rent-burden-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hillsborough-county-fl>
+- [Rent Burden in Hillsborough County, NH: 48.2% Spend 30% or More](rent-burden-hillsborough-county-nh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hillsborough-county-nh>
+- [Rent Burden in Hocking County, OH: 52.4% Spend 30% or More](rent-burden-hocking-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hocking-county-oh>
+- [Rent Burden in Hockley County, TX: 40.9% Spend 30% or More](rent-burden-hockley-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hockley-county-tx>
+- [Rent Burden in Holloman AFB, NM: 39.0% Spend 30% or More](rent-burden-holloman-afb-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/holloman-afb-nm>
+- [Rent Burden in Holmes County, OH: 35.4% Spend 30% or More](rent-burden-holmes-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/holmes-county-oh>
+- [Rent Burden in Homestead, FL: 64.1% Spend 30% or More](rent-burden-homestead-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/homestead-fl>
+- [Rent Burden in Homewood, AL: 54.6% Spend 30% or More](rent-burden-homewood-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/homewood-al>
+- [Rent Burden in Honolulu County, HI: 57.7% Spend 30% or More](rent-burden-honolulu-county-hi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/honolulu-county-hi>
+- [Rent Burden in Hood County, TX: 46.0% Spend 30% or More](rent-burden-hood-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hood-county-tx>
+- [Rent Burden in Hood River County, OR: 49.3% Spend 30% or More](rent-burden-hood-river-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hood-river-county-or>
+- [Rent Burden in Hope, AR: 60.9% Spend 30% or More](rent-burden-hope-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hope-ar>
+- [Rent Burden in Hope Mills, NC: 46.3% Spend 30% or More](rent-burden-hope-mills-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hope-mills-nc>
+- [Rent Burden in Hopewell, VA: 53.4% Spend 30% or More](rent-burden-hopewell-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hopewell-va>
+- [Rent Burden in Hopkins County, TX: 44.5% Spend 30% or More](rent-burden-hopkins-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hopkins-county-tx>
+- [Rent Burden in Hopkins, MN: 47.5% Spend 30% or More](rent-burden-hopkins-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hopkins-mn>
+- [Rent Burden in Hopkinsville, KY: 44.7% Spend 30% or More](rent-burden-hopkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hopkinsville-ky>
+- [Rent Burden in Horsham, PA: 43.3% Spend 30% or More](rent-burden-horsham-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/horsham-pa>
+- [Rent Burden in Houma, LA: 55.6% Spend 30% or More](rent-burden-houma-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/houma-la>
+- [Rent Burden in Houston County, AL: 46.0% Spend 30% or More](rent-burden-houston-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/houston-county-al>
+- [Rent Burden in Houston County, GA: 48.3% Spend 30% or More](rent-burden-houston-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/houston-county-ga>
+- [Rent Burden in Houston County, MN: 48.7% Spend 30% or More](rent-burden-houston-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/houston-county-mn>
+- [Rent Burden in Houston County, TN: 23.0% Spend 30% or More](rent-burden-houston-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/houston-county-tn>
+- [Rent Burden in Howard County, MD: 47.7% Spend 30% or More](rent-burden-howard-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/howard-county-md>
+- [Rent Burden in Howard County, MO: 41.6% Spend 30% or More](rent-burden-howard-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/howard-county-mo>
+- [Rent Burden in Hubbard County, MN: 47.1% Spend 30% or More](rent-burden-hubbard-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hubbard-county-mn>
+- [Rent Burden in Hudson County, NJ: 46.4% Spend 30% or More](rent-burden-hudson-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hudson-county-nj>
+- [Rent Burden in Hudson, NY: 69.8% Spend 30% or More](rent-burden-hudson-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hudson-ny>
+- [Rent Burden in Humphreys County, TN: 44.8% Spend 30% or More](rent-burden-humphreys-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/humphreys-county-tn>
+- [Rent Burden in Hunt County, TX: 50.0% Spend 30% or More](rent-burden-hunt-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hunt-county-tx>
+- [Rent Burden in Hunterdon County, NJ: 47.3% Spend 30% or More](rent-burden-hunterdon-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hunterdon-county-nj>
+- [Rent Burden in Huntington Station, NY: 43.7% Spend 30% or More](rent-burden-huntington-station-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/huntington-station-ny>
+- [Rent Burden in Hutchinson County, TX: 40.5% Spend 30% or More](rent-burden-hutchinson-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hutchinson-county-tx>
+- [Rent Burden in Hutchinson, MN: 43.1% Spend 30% or More](rent-burden-hutchinson-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/hutchinson-mn>
+- [Rent Burden in Iberville Parish, LA: 46.0% Spend 30% or More](rent-burden-iberville-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/iberville-parish-la>
+- [Rent Burden in Idaho Falls, ID: 42.2% Spend 30% or More](rent-burden-idaho-falls-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/idaho-falls-id>
+- [Rent Burden in Independence, KY: 38.2% Spend 30% or More](rent-burden-independence-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/independence-ky>
+- [Rent Burden in Indian River County, FL: 56.6% Spend 30% or More](rent-burden-indian-river-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/indian-river-county-fl>
+- [Rent Burden in Indian Trail, NC: 47.2% Spend 30% or More](rent-burden-indian-trail-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/indian-trail-nc>
+- [Rent Burden in Indiana County, PA: 49.1% Spend 30% or More](rent-burden-indiana-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/indiana-county-pa>
+- [Rent Burden in Indiana, PA: 61.3% Spend 30% or More](rent-burden-indiana-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/indiana-pa>
+- [Rent Burden in Indianola, MS: 62.2% Spend 30% or More](rent-burden-indianola-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/indianola-ms>
+- [Rent Burden in Inyo County, CA: 35.5% Spend 30% or More](rent-burden-inyo-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/inyo-county-ca>
+- [Rent Burden in Iron County, MI: 48.3% Spend 30% or More](rent-burden-iron-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/iron-county-mi>
+- [Rent Burden in Iron County, UT: 54.5% Spend 30% or More](rent-burden-iron-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/iron-county-ut>
+- [Rent Burden in Irondale, AL: 45.8% Spend 30% or More](rent-burden-irondale-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/irondale-al>
+- [Rent Burden in Irondequoit, NY: 57.5% Spend 30% or More](rent-burden-irondequoit-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/irondequoit-ny>
+- [Rent Burden in Irwin, PA: 22.1% Spend 30% or More](rent-burden-irwin-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/irwin-pa>
+- [Rent Burden in Isabella County, MI: 51.9% Spend 30% or More](rent-burden-isabella-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/isabella-county-mi>
+- [Rent Burden in Isanti County, MN: 49.9% Spend 30% or More](rent-burden-isanti-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/isanti-county-mn>
+- [Rent Burden in Issaquah, WA: 39.3% Spend 30% or More](rent-burden-issaquah-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/issaquah-wa>
+- [Rent Burden in Itasca, IL: 24.6% Spend 30% or More](rent-burden-itasca-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/itasca-il>
+- [Rent Burden in Ives Estates, FL: 74.1% Spend 30% or More](rent-burden-ives-estates-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ives-estates-fl>
+- [Rent Burden in Jackson County, FL: 52.9% Spend 30% or More](rent-burden-jackson-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-fl>
+- [Rent Burden in Jackson County, GA: 40.9% Spend 30% or More](rent-burden-jackson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-ga>
+- [Rent Burden in Jackson County, IL: 50.2% Spend 30% or More](rent-burden-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-il>
+- [Rent Burden in Jackson County, KY: 44.6% Spend 30% or More](rent-burden-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-ky>
+- [Rent Burden in Jackson County, NC: 42.2% Spend 30% or More](rent-burden-jackson-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-nc>
+- [Rent Burden in Jackson County, TX: 38.4% Spend 30% or More](rent-burden-jackson-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-tx>
+- [Rent Burden in Jackson County, WI: 38.8% Spend 30% or More](rent-burden-jackson-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-wi>
+- [Rent Burden in Jackson County, WV: 47.0% Spend 30% or More](rent-burden-jackson-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-county-wv>
+- [Rent Burden in Jackson, MO: 37.2% Spend 30% or More](rent-burden-jackson-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-mo>
+- [Rent Burden in Jackson, MS: 60.3% Spend 30% or More](rent-burden-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jackson-ms>
+- [Rent Burden in Jacksonville, AR: 49.9% Spend 30% or More](rent-burden-jacksonville-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jacksonville-ar>
+- [Rent Burden in Jasper County, GA: 42.4% Spend 30% or More](rent-burden-jasper-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jasper-county-ga>
+- [Rent Burden in Jasper County, IN: 43.8% Spend 30% or More](rent-burden-jasper-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jasper-county-in>
+- [Rent Burden in Jasper County, MS: 38.9% Spend 30% or More](rent-burden-jasper-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jasper-county-ms>
+- [Rent Burden in Jasper County, SC: 47.8% Spend 30% or More](rent-burden-jasper-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jasper-county-sc>
+- [Rent Burden in Jefferson County, CO: 52.9% Spend 30% or More](rent-burden-jefferson-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-county-co>
+- [Rent Burden in Jefferson County, FL: 45.7% Spend 30% or More](rent-burden-jefferson-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-county-fl>
+- [Rent Burden in Jefferson County, MO: 39.4% Spend 30% or More](rent-burden-jefferson-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-county-mo>
+- [Rent Burden in Jefferson County, MT: 30.0% Spend 30% or More](rent-burden-jefferson-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-county-mt>
+- [Rent Burden in Jefferson County, NE: 39.2% Spend 30% or More](rent-burden-jefferson-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-county-ne>
+- [Rent Burden in Jefferson County, OR: 43.8% Spend 30% or More](rent-burden-jefferson-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-county-or>
+- [Rent Burden in Jefferson County, WI: 38.9% Spend 30% or More](rent-burden-jefferson-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-county-wi>
+- [Rent Burden in Jefferson, LA: 59.8% Spend 30% or More](rent-burden-jefferson-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-la>
+- [Rent Burden in Jefferson Parish, LA: 54.4% Spend 30% or More](rent-burden-jefferson-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jefferson-parish-la>
+- [Rent Burden in Jeffersonville, IN: 44.3% Spend 30% or More](rent-burden-jeffersonville-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jeffersonville-in>
+- [Rent Burden in Jersey County, IL: 40.0% Spend 30% or More](rent-burden-jersey-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jersey-county-il>
+- [Rent Burden in Jesup, GA: 40.6% Spend 30% or More](rent-burden-jesup-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jesup-ga>
+- [Rent Burden in Jim Wells County, TX: 62.8% Spend 30% or More](rent-burden-jim-wells-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jim-wells-county-tx>
+- [Rent Burden in Johnson City, TN: 49.6% Spend 30% or More](rent-burden-johnson-city-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/johnson-city-tn>
+- [Rent Burden in Johnson County, GA: 60.2% Spend 30% or More](rent-burden-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/johnson-county-ga>
+- [Rent Burden in Johnson County, IA: 56.2% Spend 30% or More](rent-burden-johnson-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/johnson-county-ia>
+- [Rent Burden in Johnson County, KS: 42.1% Spend 30% or More](rent-burden-johnson-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/johnson-county-ks>
+- [Rent Burden in Johnson County, TN: 36.9% Spend 30% or More](rent-burden-johnson-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/johnson-county-tn>
+- [Rent Burden in Johnson County, WY: 39.5% Spend 30% or More](rent-burden-johnson-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/johnson-county-wy>
+- [Rent Burden in Johnstown, PA: 43.0% Spend 30% or More](rent-burden-johnstown-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/johnstown-pa>
+- [Rent Burden in Jones County, NC: 40.3% Spend 30% or More](rent-burden-jones-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jones-county-nc>
+- [Rent Burden in Jones County, TX: 41.5% Spend 30% or More](rent-burden-jones-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/jones-county-tx>
+- [Rent Burden in Juab County, UT: 27.4% Spend 30% or More](rent-burden-juab-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/juab-county-ut>
+- [Rent Burden in Junction City, KS: 36.8% Spend 30% or More](rent-burden-junction-city-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/junction-city-ks>
+- [Rent Burden in Junction City, OR: 31.5% Spend 30% or More](rent-burden-junction-city-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/junction-city-or>
+- [Rent Burden in Juneau City and Borough, AK: 36.1% Spend 30% or More](rent-burden-juneau-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/juneau-city-and-borough-ak>
+- [Rent Burden in Kalamazoo County, MI: 52.1% Spend 30% or More](rent-burden-kalamazoo-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kalamazoo-county-mi>
+- [Rent Burden in Kalispell, MT: 53.9% Spend 30% or More](rent-burden-kalispell-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kalispell-mt>
+- [Rent Burden in Kalkaska County, MI: 36.5% Spend 30% or More](rent-burden-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kalkaska-county-mi>
+- [Rent Burden in Kandiyohi County, MN: 41.5% Spend 30% or More](rent-burden-kandiyohi-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kandiyohi-county-mn>
+- [Rent Burden in Kankakee County, IL: 47.1% Spend 30% or More](rent-burden-kankakee-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kankakee-county-il>
+- [Rent Burden in Kansas City, KS: 47.4% Spend 30% or More](rent-burden-kansas-city-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kansas-city-ks>
+- [Rent Burden in Karnes County, TX: 41.3% Spend 30% or More](rent-burden-karnes-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/karnes-county-tx>
+- [Rent Burden in Kauai County, HI: 52.0% Spend 30% or More](rent-burden-kauai-county-hi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kauai-county-hi>
+- [Rent Burden in Kaukauna, WI: 39.0% Spend 30% or More](rent-burden-kaukauna-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kaukauna-wi>
+- [Rent Burden in Kay County, OK: 39.5% Spend 30% or More](rent-burden-kay-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kay-county-ok>
+- [Rent Burden in Kenai Peninsula Borough, AK: 48.9% Spend 30% or More](rent-burden-kenai-peninsula-borough-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kenai-peninsula-borough-ak>
+- [Rent Burden in Kendall County, IL: 52.4% Spend 30% or More](rent-burden-kendall-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kendall-county-il>
+- [Rent Burden in Kendall, FL: 60.7% Spend 30% or More](rent-burden-kendall-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kendall-fl>
+- [Rent Burden in Kenner, LA: 55.7% Spend 30% or More](rent-burden-kenner-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kenner-la>
+- [Rent Burden in Kent County, DE: 52.5% Spend 30% or More](rent-burden-kent-county-de.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kent-county-de>
+- [Rent Burden in Kent County, MI: 49.0% Spend 30% or More](rent-burden-kent-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kent-county-mi>
+- [Rent Burden in Kent, WA: 54.9% Spend 30% or More](rent-burden-kent-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kent-wa>
+- [Rent Burden in Kern County, CA: 56.4% Spend 30% or More](rent-burden-kern-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kern-county-ca>
+- [Rent Burden in Kewaunee County, WI: 35.3% Spend 30% or More](rent-burden-kewaunee-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kewaunee-county-wi>
+- [Rent Burden in King of Prussia, PA: 39.9% Spend 30% or More](rent-burden-king-of-prussia-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/king-of-prussia-pa>
+- [Rent Burden in Kingman, AZ: 47.6% Spend 30% or More](rent-burden-kingman-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kingman-az>
+- [Rent Burden in Kingston, PA: 37.4% Spend 30% or More](rent-burden-kingston-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kingston-pa>
+- [Rent Burden in Kirkland, WA: 43.7% Spend 30% or More](rent-burden-kirkland-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kirkland-wa>
+- [Rent Burden in Kirtland AFB, NM: 40.6% Spend 30% or More](rent-burden-kirtland-afb-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kirtland-afb-nm>
+- [Rent Burden in Kissimmee, FL: 69.8% Spend 30% or More](rent-burden-kissimmee-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kissimmee-fl>
+- [Rent Burden in Kittery, ME: 39.1% Spend 30% or More](rent-burden-kittery-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kittery-me>
+- [Rent Burden in Kleberg County, TX: 47.6% Spend 30% or More](rent-burden-kleberg-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kleberg-county-tx>
+- [Rent Burden in Klickitat County, WA: 56.4% Spend 30% or More](rent-burden-klickitat-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/klickitat-county-wa>
+- [Rent Burden in Knightdale, NC: 44.6% Spend 30% or More](rent-burden-knightdale-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/knightdale-nc>
+- [Rent Burden in Knott County, KY: 49.3% Spend 30% or More](rent-burden-knott-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/knott-county-ky>
+- [Rent Burden in Knox County, IN: 37.8% Spend 30% or More](rent-burden-knox-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/knox-county-in>
+- [Rent Burden in Kodiak Island Borough, AK: 37.8% Spend 30% or More](rent-burden-kodiak-island-borough-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/kodiak-island-borough-ak>
+- [Rent Burden in Koochiching County, MN: 31.7% Spend 30% or More](rent-burden-koochiching-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/koochiching-county-mn>
+- [Rent Burden in La Crosse County, WI: 43.6% Spend 30% or More](rent-burden-la-crosse-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/la-crosse-county-wi>
+- [Rent Burden in La Crosse, WI: 47.2% Spend 30% or More](rent-burden-la-crosse-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/la-crosse-wi>
+- [Rent Burden in La Paz County, AZ: 28.3% Spend 30% or More](rent-burden-la-paz-county-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/la-paz-county-az>
+- [Rent Burden in Lacey, WA: 57.9% Spend 30% or More](rent-burden-lacey-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lacey-wa>
+- [Rent Burden in Lackawanna County, PA: 48.4% Spend 30% or More](rent-burden-lackawanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lackawanna-county-pa>
+- [Rent Burden in Ladson, SC: 55.4% Spend 30% or More](rent-burden-ladson-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ladson-sc>
+- [Rent Burden in LaFayette, GA: 35.3% Spend 30% or More](rent-burden-lafayette-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lafayette-ga>
+- [Rent Burden in Lafayette, LA: 50.6% Spend 30% or More](rent-burden-lafayette-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lafayette-la>
+- [Rent Burden in Lafayette Parish, LA: 51.7% Spend 30% or More](rent-burden-lafayette-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lafayette-parish-la>
+- [Rent Burden in Lafourche Parish, LA: 55.8% Spend 30% or More](rent-burden-lafourche-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lafourche-parish-la>
+- [Rent Burden in LaGrange, GA: 58.7% Spend 30% or More](rent-burden-lagrange-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lagrange-ga>
+- [Rent Burden in Laguna Woods, CA: 75.7% Spend 30% or More](rent-burden-laguna-woods-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/laguna-woods-ca>
+- [Rent Burden in Lake County, IL: 49.3% Spend 30% or More](rent-burden-lake-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lake-county-il>
+- [Rent Burden in Lake County, SD: 47.5% Spend 30% or More](rent-burden-lake-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lake-county-sd>
+- [Rent Burden in Lake Hiawatha, NJ: 27.7% Spend 30% or More](rent-burden-lake-hiawatha-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lake-hiawatha-nj>
+- [Rent Burden in Lake Oswego, OR: 47.2% Spend 30% or More](rent-burden-lake-oswego-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lake-oswego-or>
+- [Rent Burden in Lakeland, TN: 52.9% Spend 30% or More](rent-burden-lakeland-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lakeland-tn>
+- [Rent Burden in Lakeland Village, CA: 70.1% Spend 30% or More](rent-burden-lakeland-village-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lakeland-village-ca>
+- [Rent Burden in Lakewood, CO: 55.2% Spend 30% or More](rent-burden-lakewood-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lakewood-co>
+- [Rent Burden in Lakewood, WA: 52.8% Spend 30% or More](rent-burden-lakewood-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lakewood-wa>
+- [Rent Burden in Lamar, CO: 64.6% Spend 30% or More](rent-burden-lamar-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lamar-co>
+- [Rent Burden in Lancaster, CA: 61.3% Spend 30% or More](rent-burden-lancaster-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lancaster-ca>
+- [Rent Burden in LaPorte County, IN: 47.0% Spend 30% or More](rent-burden-laporte-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/laporte-county-in>
+- [Rent Burden in Laramie County, WY: 47.4% Spend 30% or More](rent-burden-laramie-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/laramie-county-wy>
+- [Rent Burden in Largo, FL: 60.7% Spend 30% or More](rent-burden-largo-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/largo-fl>
+- [Rent Burden in Larimer County, CO: 55.4% Spend 30% or More](rent-burden-larimer-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/larimer-county-co>
+- [Rent Burden in Las Vegas, NM: 56.0% Spend 30% or More](rent-burden-las-vegas-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/las-vegas-nm>
+- [Rent Burden in Las Vegas, NV: 58.6% Spend 30% or More](rent-burden-las-vegas-nv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/las-vegas-nv>
+- [Rent Burden in Latah County, ID: 53.2% Spend 30% or More](rent-burden-latah-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/latah-county-id>
+- [Rent Burden in Laurel, MT: 29.7% Spend 30% or More](rent-burden-laurel-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/laurel-mt>
+- [Rent Burden in Lavaca County, TX: 41.8% Spend 30% or More](rent-burden-lavaca-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lavaca-county-tx>
+- [Rent Burden in Lawrence County, AL: 38.0% Spend 30% or More](rent-burden-lawrence-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lawrence-county-al>
+- [Rent Burden in Lawrence County, AR: 43.5% Spend 30% or More](rent-burden-lawrence-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lawrence-county-ar>
+- [Rent Burden in Lawrence County, IL: 34.5% Spend 30% or More](rent-burden-lawrence-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lawrence-county-il>
+- [Rent Burden in Lawrence County, SD: 33.9% Spend 30% or More](rent-burden-lawrence-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lawrence-county-sd>
+- [Rent Burden in Lawrence County, TN: 47.3% Spend 30% or More](rent-burden-lawrence-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lawrence-county-tn>
+- [Rent Burden in Lawrence, KS: 52.3% Spend 30% or More](rent-burden-lawrence-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lawrence-ks>
+- [Rent Burden in Lawrenceburg, TN: 51.5% Spend 30% or More](rent-burden-lawrenceburg-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lawrenceburg-tn>
+- [Rent Burden in League City, TX: 51.0% Spend 30% or More](rent-burden-league-city-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/league-city-tx>
+- [Rent Burden in Leawood, KS: 46.3% Spend 30% or More](rent-burden-leawood-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/leawood-ks>
+- [Rent Burden in Lebanon, MO: 45.1% Spend 30% or More](rent-burden-lebanon-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lebanon-mo>
+- [Rent Burden in Lebanon, OR: 57.3% Spend 30% or More](rent-burden-lebanon-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lebanon-or>
+- [Rent Burden in Lee County, AL: 57.3% Spend 30% or More](rent-burden-lee-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lee-county-al>
+- [Rent Burden in Lee County, FL: 60.0% Spend 30% or More](rent-burden-lee-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lee-county-fl>
+- [Rent Burden in Lee County, GA: 41.6% Spend 30% or More](rent-burden-lee-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lee-county-ga>
+- [Rent Burden in Lee County, IA: 49.2% Spend 30% or More](rent-burden-lee-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lee-county-ia>
+- [Rent Burden in Lehi, UT: 36.7% Spend 30% or More](rent-burden-lehi-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lehi-ut>
+- [Rent Burden in Leominster, MA: 48.9% Spend 30% or More](rent-burden-leominster-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/leominster-ma>
+- [Rent Burden in Leon County, FL: 59.0% Spend 30% or More](rent-burden-leon-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/leon-county-fl>
+- [Rent Burden in Levittown, NY: 48.2% Spend 30% or More](rent-burden-levittown-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/levittown-ny>
+- [Rent Burden in Lewis and Clark County, MT: 40.5% Spend 30% or More](rent-burden-lewis-and-clark-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lewis-and-clark-county-mt>
+- [Rent Burden in Lewis County, NY: 42.3% Spend 30% or More](rent-burden-lewis-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lewis-county-ny>
+- [Rent Burden in Lewis County, TN: 38.9% Spend 30% or More](rent-burden-lewis-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lewis-county-tn>
+- [Rent Burden in Lewiston, ME: 51.7% Spend 30% or More](rent-burden-lewiston-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lewiston-me>
+- [Rent Burden in Lexington city, VA: 47.3% Spend 30% or More](rent-burden-lexington-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lexington-city-va>
+- [Rent Burden in Lexington-Fayette, KY: 49.7% Spend 30% or More](rent-burden-lexington-fayette-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lexington-fayette-ky>
+- [Rent Burden in Lexington, NE: 27.2% Spend 30% or More](rent-burden-lexington-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lexington-ne>
+- [Rent Burden in Lexington, SC: 46.9% Spend 30% or More](rent-burden-lexington-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lexington-sc>
+- [Rent Burden in Licking County, OH: 41.4% Spend 30% or More](rent-burden-licking-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/licking-county-oh>
+- [Rent Burden in Lima, OH: 41.6% Spend 30% or More](rent-burden-lima-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lima-oh>
+- [Rent Burden in Limestone County, AL: 40.8% Spend 30% or More](rent-burden-limestone-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/limestone-county-al>
+- [Rent Burden in Lincoln County, ME: 35.9% Spend 30% or More](rent-burden-lincoln-county-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-me>
+- [Rent Burden in Lincoln County, MO: 37.2% Spend 30% or More](rent-burden-lincoln-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-mo>
+- [Rent Burden in Lincoln County, MS: 45.7% Spend 30% or More](rent-burden-lincoln-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-ms>
+- [Rent Burden in Lincoln County, MT: 45.5% Spend 30% or More](rent-burden-lincoln-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-mt>
+- [Rent Burden in Lincoln County, NE: 44.1% Spend 30% or More](rent-burden-lincoln-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-ne>
+- [Rent Burden in Lincoln County, OK: 43.8% Spend 30% or More](rent-burden-lincoln-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-ok>
+- [Rent Burden in Lincoln County, TN: 41.1% Spend 30% or More](rent-burden-lincoln-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-tn>
+- [Rent Burden in Lincoln County, WI: 51.9% Spend 30% or More](rent-burden-lincoln-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-county-wi>
+- [Rent Burden in Lincoln Parish, LA: 66.7% Spend 30% or More](rent-burden-lincoln-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lincoln-parish-la>
+- [Rent Burden in Linden, NJ: 52.5% Spend 30% or More](rent-burden-linden-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/linden-nj>
+- [Rent Burden in Linn County, MO: 34.7% Spend 30% or More](rent-burden-linn-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/linn-county-mo>
+- [Rent Burden in Linn County, OR: 53.4% Spend 30% or More](rent-burden-linn-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/linn-county-or>
+- [Rent Burden in Little Chute, WI: 25.1% Spend 30% or More](rent-burden-little-chute-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/little-chute-wi>
+- [Rent Burden in Little River County, AR: 43.0% Spend 30% or More](rent-burden-little-river-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/little-river-county-ar>
+- [Rent Burden in Livingston County, IL: 35.4% Spend 30% or More](rent-burden-livingston-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/livingston-county-il>
+- [Rent Burden in Livingston County, MO: 32.7% Spend 30% or More](rent-burden-livingston-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/livingston-county-mo>
+- [Rent Burden in Logan County, CO: 49.3% Spend 30% or More](rent-burden-logan-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/logan-county-co>
+- [Rent Burden in Logan County, OK: 53.2% Spend 30% or More](rent-burden-logan-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/logan-county-ok>
+- [Rent Burden in Logan County, WV: 44.4% Spend 30% or More](rent-burden-logan-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/logan-county-wv>
+- [Rent Burden in Loganville, GA: 73.6% Spend 30% or More](rent-burden-loganville-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/loganville-ga>
+- [Rent Burden in Lone Tree, CO: 37.9% Spend 30% or More](rent-burden-lone-tree-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lone-tree-co>
+- [Rent Burden in Long Beach, CA: 55.6% Spend 30% or More](rent-burden-long-beach-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/long-beach-ca>
+- [Rent Burden in Long Beach, NY: 54.4% Spend 30% or More](rent-burden-long-beach-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/long-beach-ny>
+- [Rent Burden in Long Hill CDP (Southeastern Connecticut County), CT](rent-burden-long-hill-cdp-southeastern-connecticut-county-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/long-hill-cdp-southeastern-connecticut-county-ct>
+- [Rent Burden in Longview, TX: 51.4% Spend 30% or More](rent-burden-longview-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/longview-tx>
+- [Rent Burden in Longview, WA: 54.3% Spend 30% or More](rent-burden-longview-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/longview-wa>
+- [Rent Burden in Lorain, OH: 54.8% Spend 30% or More](rent-burden-lorain-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lorain-oh>
+- [Rent Burden in Los Alamos, NM: 29.8% Spend 30% or More](rent-burden-los-alamos-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/los-alamos-nm>
+- [Rent Burden in Los Angeles, CA: 59.3% Spend 30% or More](rent-burden-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/los-angeles-ca>
+- [Rent Burden in Loudoun County, VA: 44.1% Spend 30% or More](rent-burden-loudoun-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/loudoun-county-va>
+- [Rent Burden in Louisa County, IA: 30.8% Spend 30% or More](rent-burden-louisa-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/louisa-county-ia>
+- [Rent Burden in Louisville/Jefferson County metro government (balance), KY](rent-burden-louisville-jefferson-county-metro-government-balance-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/louisville-jefferson-county-metro-government-balance-ky>
+- [Rent Burden in Lowell, AR: 27.1% Spend 30% or More](rent-burden-lowell-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lowell-ar>
+- [Rent Burden in Lowell, MA: 52.4% Spend 30% or More](rent-burden-lowell-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lowell-ma>
+- [Rent Burden in Lowndes County, AL: 53.8% Spend 30% or More](rent-burden-lowndes-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lowndes-county-al>
+- [Rent Burden in Lycoming County, PA: 47.2% Spend 30% or More](rent-burden-lycoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lycoming-county-pa>
+- [Rent Burden in Lynchburg city, VA: 51.6% Spend 30% or More](rent-burden-lynchburg-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lynchburg-city-va>
+- [Rent Burden in Lynnwood, WA: 61.3% Spend 30% or More](rent-burden-lynnwood-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lynnwood-wa>
+- [Rent Burden in Lyon County, MN: 42.5% Spend 30% or More](rent-burden-lyon-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/lyon-county-mn>
+- [Rent Burden in Mableton, GA: 57.2% Spend 30% or More](rent-burden-mableton-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mableton-ga>
+- [Rent Burden in Mackinac County, MI: 36.9% Spend 30% or More](rent-burden-mackinac-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mackinac-county-mi>
+- [Rent Burden in Macomb County, MI: 50.8% Spend 30% or More](rent-burden-macomb-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/macomb-county-mi>
+- [Rent Burden in Macon County, AL: 51.8% Spend 30% or More](rent-burden-macon-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/macon-county-al>
+- [Rent Burden in Macon County, GA: 54.8% Spend 30% or More](rent-burden-macon-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/macon-county-ga>
+- [Rent Burden in Madison, AL: 37.6% Spend 30% or More](rent-burden-madison-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-al>
+- [Rent Burden in Madison County, AL: 44.2% Spend 30% or More](rent-burden-madison-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-county-al>
+- [Rent Burden in Madison County, AR: 38.0% Spend 30% or More](rent-burden-madison-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-county-ar>
+- [Rent Burden in Madison County, IA: 36.3% Spend 30% or More](rent-burden-madison-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-county-ia>
+- [Rent Burden in Madison County, IN: 49.0% Spend 30% or More](rent-burden-madison-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-county-in>
+- [Rent Burden in Madison County, NY: 46.0% Spend 30% or More](rent-burden-madison-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-county-ny>
+- [Rent Burden in Madison County, TX: 38.5% Spend 30% or More](rent-burden-madison-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-county-tx>
+- [Rent Burden in Madison Heights, MI: 41.4% Spend 30% or More](rent-burden-madison-heights-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/madison-heights-mi>
+- [Rent Burden in Magoffin County, KY: 57.0% Spend 30% or More](rent-burden-magoffin-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/magoffin-county-ky>
+- [Rent Burden in Malden, MA: 51.2% Spend 30% or More](rent-burden-malden-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/malden-ma>
+- [Rent Burden in Manchester, CT: 55.9% Spend 30% or More](rent-burden-manchester-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/manchester-ct>
+- [Rent Burden in Manchester, MO: 42.2% Spend 30% or More](rent-burden-manchester-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/manchester-mo>
+- [Rent Burden in Manchester, NH: 50.0% Spend 30% or More](rent-burden-manchester-nh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/manchester-nh>
+- [Rent Burden in Mandan, ND: 45.6% Spend 30% or More](rent-burden-mandan-nd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mandan-nd>
+- [Rent Burden in Manitowoc County, WI: 31.1% Spend 30% or More](rent-burden-manitowoc-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/manitowoc-county-wi>
+- [Rent Burden in Mankato, MN: 49.8% Spend 30% or More](rent-burden-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mankato-mn>
+- [Rent Burden in Maplewood, MN: 54.6% Spend 30% or More](rent-burden-maplewood-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/maplewood-mn>
+- [Rent Burden in Maplewood, MO: 26.6% Spend 30% or More](rent-burden-maplewood-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/maplewood-mo>
+- [Rent Burden in Marathon County, WI: 42.0% Spend 30% or More](rent-burden-marathon-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marathon-county-wi>
+- [Rent Burden in Marengo County, AL: 54.2% Spend 30% or More](rent-burden-marengo-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marengo-county-al>
+- [Rent Burden in Maricopa County, AZ: 52.6% Spend 30% or More](rent-burden-maricopa-county-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/maricopa-county-az>
+- [Rent Burden in Maries County, MO: 31.2% Spend 30% or More](rent-burden-maries-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/maries-county-mo>
+- [Rent Burden in Marin County, CA: 55.6% Spend 30% or More](rent-burden-marin-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marin-county-ca>
+- [Rent Burden in Marion County, AL: 46.4% Spend 30% or More](rent-burden-marion-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-al>
+- [Rent Burden in Marion County, AR: 41.6% Spend 30% or More](rent-burden-marion-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-ar>
+- [Rent Burden in Marion County, GA: 42.7% Spend 30% or More](rent-burden-marion-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-ga>
+- [Rent Burden in Marion County, KS: 36.5% Spend 30% or More](rent-burden-marion-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-ks>
+- [Rent Burden in Marion County, KY: 40.3% Spend 30% or More](rent-burden-marion-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-ky>
+- [Rent Burden in Marion County, MO: 41.3% Spend 30% or More](rent-burden-marion-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-mo>
+- [Rent Burden in Marion County, MS: 40.4% Spend 30% or More](rent-burden-marion-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-ms>
+- [Rent Burden in Marion County, OH: 47.9% Spend 30% or More](rent-burden-marion-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-oh>
+- [Rent Burden in Marion County, OR: 53.5% Spend 30% or More](rent-burden-marion-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-or>
+- [Rent Burden in Marion County, TN: 41.4% Spend 30% or More](rent-burden-marion-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-tn>
+- [Rent Burden in Marion County, WV: 43.7% Spend 30% or More](rent-burden-marion-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marion-county-wv>
+- [Rent Burden in Marshall County, KS: 49.6% Spend 30% or More](rent-burden-marshall-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marshall-county-ks>
+- [Rent Burden in Marshall County, MS: 60.6% Spend 30% or More](rent-burden-marshall-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marshall-county-ms>
+- [Rent Burden in Marshall County, OK: 37.9% Spend 30% or More](rent-burden-marshall-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marshall-county-ok>
+- [Rent Burden in Marshfield, MO: 27.1% Spend 30% or More](rent-burden-marshfield-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marshfield-mo>
+- [Rent Burden in Marshfield, WI: 33.0% Spend 30% or More](rent-burden-marshfield-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marshfield-wi>
+- [Rent Burden in Martha Lake, WA: 48.5% Spend 30% or More](rent-burden-martha-lake-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/martha-lake-wa>
+- [Rent Burden in Martin, TN: 48.4% Spend 30% or More](rent-burden-martin-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/martin-tn>
+- [Rent Burden in Martinez, GA: 52.3% Spend 30% or More](rent-burden-martinez-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/martinez-ga>
+- [Rent Burden in Marysville, WA: 54.6% Spend 30% or More](rent-burden-marysville-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/marysville-wa>
+- [Rent Burden in Mason City, IA: 37.2% Spend 30% or More](rent-burden-mason-city-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mason-city-ia>
+- [Rent Burden in Mason County, WA: 46.6% Spend 30% or More](rent-burden-mason-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mason-county-wa>
+- [Rent Burden in Massac County, IL: 50.7% Spend 30% or More](rent-burden-massac-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/massac-county-il>
+- [Rent Burden in Massillon, OH: 43.5% Spend 30% or More](rent-burden-massillon-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/massillon-oh>
+- [Rent Burden in Matanuska-Susitna Borough, AK: 52.7% Spend 30% or More](rent-burden-matanuska-susitna-borough-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/matanuska-susitna-borough-ak>
+- [Rent Burden in Matawan, NJ: 29.4% Spend 30% or More](rent-burden-matawan-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/matawan-nj>
+- [Rent Burden in Mauldin, SC: 42.1% Spend 30% or More](rent-burden-mauldin-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mauldin-sc>
+- [Rent Burden in McClain County, OK: 50.3% Spend 30% or More](rent-burden-mcclain-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcclain-county-ok>
+- [Rent Burden in McCracken County, KY: 43.6% Spend 30% or More](rent-burden-mccracken-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mccracken-county-ky>
+- [Rent Burden in McDonald County, MO: 35.7% Spend 30% or More](rent-burden-mcdonald-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcdonald-county-mo>
+- [Rent Burden in McDonough, GA: 67.5% Spend 30% or More](rent-burden-mcdonough-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcdonough-ga>
+- [Rent Burden in McLennan County, TX: 56.8% Spend 30% or More](rent-burden-mclennan-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mclennan-county-tx>
+- [Rent Burden in McLeod County, MN: 39.7% Spend 30% or More](rent-burden-mcleod-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcleod-county-mn>
+- [Rent Burden in McMinn County, TN: 44.8% Spend 30% or More](rent-burden-mcminn-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcminn-county-tn>
+- [Rent Burden in McMinnville, OR: 58.0% Spend 30% or More](rent-burden-mcminnville-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcminnville-or>
+- [Rent Burden in McNair, VA: 41.5% Spend 30% or More](rent-burden-mcnair-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcnair-va>
+- [Rent Burden in McPherson, KS: 38.0% Spend 30% or More](rent-burden-mcpherson-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mcpherson-ks>
+- [Rent Burden in Meade County, KY: 38.8% Spend 30% or More](rent-burden-meade-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/meade-county-ky>
+- [Rent Burden in Meade County, SD: 38.1% Spend 30% or More](rent-burden-meade-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/meade-county-sd>
+- [Rent Burden in Mechanicsville, VA: 49.0% Spend 30% or More](rent-burden-mechanicsville-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mechanicsville-va>
+- [Rent Burden in Mecklenburg County, NC: 49.4% Spend 30% or More](rent-burden-mecklenburg-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mecklenburg-county-nc>
+- [Rent Burden in Mecosta County, MI: 52.1% Spend 30% or More](rent-burden-mecosta-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mecosta-county-mi>
+- [Rent Burden in Medina County, OH: 44.6% Spend 30% or More](rent-burden-medina-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/medina-county-oh>
+- [Rent Burden in Mehlville, MO: 42.5% Spend 30% or More](rent-burden-mehlville-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mehlville-mo>
+- [Rent Burden in Meigs County, OH: 47.8% Spend 30% or More](rent-burden-meigs-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/meigs-county-oh>
+- [Rent Burden in Melrose, MA: 50.3% Spend 30% or More](rent-burden-melrose-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/melrose-ma>
+- [Rent Burden in Menard County, IL: 54.9% Spend 30% or More](rent-burden-menard-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/menard-county-il>
+- [Rent Burden in Mendocino County, CA: 54.9% Spend 30% or More](rent-burden-mendocino-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mendocino-county-ca>
+- [Rent Burden in Menifee, CA: 70.6% Spend 30% or More](rent-burden-menifee-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/menifee-ca>
+- [Rent Burden in Menominee County, MI: 46.3% Spend 30% or More](rent-burden-menominee-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/menominee-county-mi>
+- [Rent Burden in Menomonie, WI: 40.8% Spend 30% or More](rent-burden-menomonie-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/menomonie-wi>
+- [Rent Burden in Mentor, OH: 41.9% Spend 30% or More](rent-burden-mentor-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mentor-oh>
+- [Rent Burden in Merced County, CA: 51.9% Spend 30% or More](rent-burden-merced-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/merced-county-ca>
+- [Rent Burden in Mercer County, OH: 36.6% Spend 30% or More](rent-burden-mercer-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mercer-county-oh>
+- [Rent Burden in Mercer County, PA: 45.7% Spend 30% or More](rent-burden-mercer-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mercer-county-pa>
+- [Rent Burden in Meridian, MS: 54.6% Spend 30% or More](rent-burden-meridian-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/meridian-ms>
+- [Rent Burden in Merrick County, NE: 36.2% Spend 30% or More](rent-burden-merrick-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/merrick-county-ne>
+- [Rent Burden in Merrimack County, NH: 44.8% Spend 30% or More](rent-burden-merrimack-county-nh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/merrimack-county-nh>
+- [Rent Burden in Mesquite, NV: 46.6% Spend 30% or More](rent-burden-mesquite-nv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mesquite-nv>
+- [Rent Burden in Metairie, LA: 49.6% Spend 30% or More](rent-burden-metairie-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/metairie-la>
+- [Rent Burden in Methuen, MA: 48.4% Spend 30% or More](rent-burden-methuen-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/methuen-ma>
+- [Rent Burden in Miami County, KS: 44.9% Spend 30% or More](rent-burden-miami-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/miami-county-ks>
+- [Rent Burden in Miami County, OH: 43.0% Spend 30% or More](rent-burden-miami-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/miami-county-oh>
+- [Rent Burden in Middlesex County, MA: 47.1% Spend 30% or More](rent-burden-middlesex-county-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/middlesex-county-ma>
+- [Rent Burden in Middleton, WI: 39.6% Spend 30% or More](rent-burden-middleton-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/middleton-wi>
+- [Rent Burden in Midland, MI: 50.4% Spend 30% or More](rent-burden-midland-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/midland-mi>
+- [Rent Burden in Midvale, UT: 54.0% Spend 30% or More](rent-burden-midvale-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/midvale-ut>
+- [Rent Burden in Midwest City, OK: 47.5% Spend 30% or More](rent-burden-midwest-city-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/midwest-city-ok>
+- [Rent Burden in Miles City, MT: 40.0% Spend 30% or More](rent-burden-miles-city-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/miles-city-mt>
+- [Rent Burden in Milford, CT: 51.5% Spend 30% or More](rent-burden-milford-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/milford-ct>
+- [Rent Burden in Milford Mill, MD: 55.7% Spend 30% or More](rent-burden-milford-mill-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/milford-mill-md>
+- [Rent Burden in Mill Valley, CA: 39.3% Spend 30% or More](rent-burden-mill-valley-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mill-valley-ca>
+- [Rent Burden in Millbrook, AL: 43.5% Spend 30% or More](rent-burden-millbrook-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/millbrook-al>
+- [Rent Burden in Mille Lacs County, MN: 42.0% Spend 30% or More](rent-burden-mille-lacs-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mille-lacs-county-mn>
+- [Rent Burden in Miller County, GA: 53.8% Spend 30% or More](rent-burden-miller-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/miller-county-ga>
+- [Rent Burden in Miller County, MO: 29.8% Spend 30% or More](rent-burden-miller-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/miller-county-mo>
+- [Rent Burden in Millsboro, DE: 52.0% Spend 30% or More](rent-burden-millsboro-de.md) — source: <https://www.aptologia.com/us/studies/rent-burden/millsboro-de>
+- [Rent Burden in Milton, GA: 32.9% Spend 30% or More](rent-burden-milton-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/milton-ga>
+- [Rent Burden in Milwaukee County, WI: 48.4% Spend 30% or More](rent-burden-milwaukee-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/milwaukee-county-wi>
+- [Rent Burden in Mineral County, WV: 49.0% Spend 30% or More](rent-burden-mineral-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mineral-county-wv>
+- [Rent Burden in Minnehaha County, SD: 41.2% Spend 30% or More](rent-burden-minnehaha-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/minnehaha-county-sd>
+- [Rent Burden in Minnetonka, MN: 45.9% Spend 30% or More](rent-burden-minnetonka-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/minnetonka-mn>
+- [Rent Burden in Minot, ND: 37.5% Spend 30% or More](rent-burden-minot-nd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/minot-nd>
+- [Rent Burden in Mission, KS: 40.0% Spend 30% or More](rent-burden-mission-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mission-ks>
+- [Rent Burden in Mississippi County, MO: 46.0% Spend 30% or More](rent-burden-mississippi-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mississippi-county-mo>
+- [Rent Burden in Missouri City, TX: 64.0% Spend 30% or More](rent-burden-missouri-city-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/missouri-city-tx>
+- [Rent Burden in Mitchell County, GA: 51.4% Spend 30% or More](rent-burden-mitchell-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mitchell-county-ga>
+- [Rent Burden in Mitchell County, KS: 30.4% Spend 30% or More](rent-burden-mitchell-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mitchell-county-ks>
+- [Rent Burden in Mitchell, SD: 40.1% Spend 30% or More](rent-burden-mitchell-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mitchell-sd>
+- [Rent Burden in Mobile County, AL: 55.6% Spend 30% or More](rent-burden-mobile-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mobile-county-al>
+- [Rent Burden in Modesto, CA: 57.4% Spend 30% or More](rent-burden-modesto-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/modesto-ca>
+- [Rent Burden in Molalla, OR: 40.8% Spend 30% or More](rent-burden-molalla-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/molalla-or>
+- [Rent Burden in Moncks Corner, SC: 58.6% Spend 30% or More](rent-burden-moncks-corner-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/moncks-corner-sc>
+- [Rent Burden in Monroe County, AR: 37.7% Spend 30% or More](rent-burden-monroe-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/monroe-county-ar>
+- [Rent Burden in Monroe County, IL: 46.9% Spend 30% or More](rent-burden-monroe-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/monroe-county-il>
+- [Rent Burden in Monroe County, TN: 52.0% Spend 30% or More](rent-burden-monroe-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/monroe-county-tn>
+- [Rent Burden in Monroe, LA: 65.1% Spend 30% or More](rent-burden-monroe-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/monroe-la>
+- [Rent Burden in Monroe, MI: 61.3% Spend 30% or More](rent-burden-monroe-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/monroe-mi>
+- [Rent Burden in Monroe, NC: 49.1% Spend 30% or More](rent-burden-monroe-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/monroe-nc>
+- [Rent Burden in Montcalm County, MI: 44.2% Spend 30% or More](rent-burden-montcalm-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montcalm-county-mi>
+- [Rent Burden in Montgomery County, AL: 53.4% Spend 30% or More](rent-burden-montgomery-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montgomery-county-al>
+- [Rent Burden in Montgomery County, AR: 58.0% Spend 30% or More](rent-burden-montgomery-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montgomery-county-ar>
+- [Rent Burden in Montgomery County, IL: 45.6% Spend 30% or More](rent-burden-montgomery-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montgomery-county-il>
+- [Rent Burden in Montgomery County, MO: 32.9% Spend 30% or More](rent-burden-montgomery-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montgomery-county-mo>
+- [Rent Burden in Montour County, PA: 38.2% Spend 30% or More](rent-burden-montour-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montour-county-pa>
+- [Rent Burden in Montrose, CO: 53.1% Spend 30% or More](rent-burden-montrose-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montrose-co>
+- [Rent Burden in Montrose County, CO: 49.2% Spend 30% or More](rent-burden-montrose-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/montrose-county-co>
+- [Rent Burden in Moody, AL: 39.4% Spend 30% or More](rent-burden-moody-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/moody-al>
+- [Rent Burden in Moorhead, MN: 53.9% Spend 30% or More](rent-burden-moorhead-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/moorhead-mn>
+- [Rent Burden in Moraine, OH: 69.0% Spend 30% or More](rent-burden-moraine-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/moraine-oh>
+- [Rent Burden in Morehead, KY: 58.3% Spend 30% or More](rent-burden-morehead-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morehead-ky>
+- [Rent Burden in Morgan County, AL: 45.1% Spend 30% or More](rent-burden-morgan-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morgan-county-al>
+- [Rent Burden in Morgan County, GA: 44.0% Spend 30% or More](rent-burden-morgan-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morgan-county-ga>
+- [Rent Burden in Morgan County, IL: 33.2% Spend 30% or More](rent-burden-morgan-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morgan-county-il>
+- [Rent Burden in Morris County, NJ: 45.2% Spend 30% or More](rent-burden-morris-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morris-county-nj>
+- [Rent Burden in Morristown, NJ: 37.4% Spend 30% or More](rent-burden-morristown-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morristown-nj>
+- [Rent Burden in Morristown, TN: 44.9% Spend 30% or More](rent-burden-morristown-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morristown-tn>
+- [Rent Burden in Morrisville, NC: 24.8% Spend 30% or More](rent-burden-morrisville-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morrisville-nc>
+- [Rent Burden in Morrow County, OH: 41.5% Spend 30% or More](rent-burden-morrow-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/morrow-county-oh>
+- [Rent Burden in Moses Lake, WA: 48.2% Spend 30% or More](rent-burden-moses-lake-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/moses-lake-wa>
+- [Rent Burden in Mount Joy, PA: 33.9% Spend 30% or More](rent-burden-mount-joy-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mount-joy-pa>
+- [Rent Burden in Mount Vista, WA: 41.5% Spend 30% or More](rent-burden-mount-vista-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mount-vista-wa>
+- [Rent Burden in Mountlake Terrace, WA: 47.8% Spend 30% or More](rent-burden-mountlake-terrace-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mountlake-terrace-wa>
+- [Rent Burden in Mundelein, IL: 44.9% Spend 30% or More](rent-burden-mundelein-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mundelein-il>
+- [Rent Burden in Murfreesboro, TN: 53.2% Spend 30% or More](rent-burden-murfreesboro-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/murfreesboro-tn>
+- [Rent Burden in Muscatine County, IA: 45.3% Spend 30% or More](rent-burden-muscatine-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/muscatine-county-ia>
+- [Rent Burden in Muskego, WI: 51.0% Spend 30% or More](rent-burden-muskego-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/muskego-wi>
+- [Rent Burden in Muskegon County, MI: 52.5% Spend 30% or More](rent-burden-muskegon-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/muskegon-county-mi>
+- [Rent Burden in Muskingum County, OH: 45.9% Spend 30% or More](rent-burden-muskingum-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/muskingum-county-oh>
+- [Rent Burden in Mustang, OK: 41.1% Spend 30% or More](rent-burden-mustang-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/mustang-ok>
+- [Rent Burden in Napa County, CA: 54.8% Spend 30% or More](rent-burden-napa-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/napa-county-ca>
+- [Rent Burden in Napili-Honokowai, HI: 57.2% Spend 30% or More](rent-burden-napili-honokowai-hi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/napili-honokowai-hi>
+- [Rent Burden in Nashville, NC: 28.4% Spend 30% or More](rent-burden-nashville-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nashville-nc>
+- [Rent Burden in Naugatuck, CT: 42.2% Spend 30% or More](rent-burden-naugatuck-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/naugatuck-ct>
+- [Rent Burden in Naugatuck Valley Planning Region, CT: 53.5% Spend 30% or More](rent-burden-naugatuck-valley-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/naugatuck-valley-planning-region-ct>
+- [Rent Burden in Navarre, FL: 40.1% Spend 30% or More](rent-burden-navarre-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/navarre-fl>
+- [Rent Burden in Nemaha County, NE: 37.8% Spend 30% or More](rent-burden-nemaha-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nemaha-county-ne>
+- [Rent Burden in Neosho County, KS: 49.1% Spend 30% or More](rent-burden-neosho-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/neosho-county-ks>
+- [Rent Burden in Neshoba County, MS: 45.8% Spend 30% or More](rent-burden-neshoba-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/neshoba-county-ms>
+- [Rent Burden in Nevada County, CA: 57.4% Spend 30% or More](rent-burden-nevada-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nevada-county-ca>
+- [Rent Burden in New Albany, MS: 52.4% Spend 30% or More](rent-burden-new-albany-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-albany-ms>
+- [Rent Burden in New Bedford, MA: 52.6% Spend 30% or More](rent-burden-new-bedford-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-bedford-ma>
+- [Rent Burden in New Berlin, WI: 37.6% Spend 30% or More](rent-burden-new-berlin-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-berlin-wi>
+- [Rent Burden in New Braunfels, TX: 51.8% Spend 30% or More](rent-burden-new-braunfels-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-braunfels-tx>
+- [Rent Burden in New Britain, CT: 55.2% Spend 30% or More](rent-burden-new-britain-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-britain-ct>
+- [Rent Burden in New Castle, IN: 38.7% Spend 30% or More](rent-burden-new-castle-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-castle-in>
+- [Rent Burden in New Castle, PA: 56.8% Spend 30% or More](rent-burden-new-castle-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-castle-pa>
+- [Rent Burden in New Iberia, LA: 51.6% Spend 30% or More](rent-burden-new-iberia-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-iberia-la>
+- [Rent Burden in New Kensington, PA: 32.5% Spend 30% or More](rent-burden-new-kensington-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-kensington-pa>
+- [Rent Burden in New Kent County, VA: 38.9% Spend 30% or More](rent-burden-new-kent-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-kent-county-va>
+- [Rent Burden in New London, CT: 53.2% Spend 30% or More](rent-burden-new-london-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-london-ct>
+- [Rent Burden in New London, WI: 52.0% Spend 30% or More](rent-burden-new-london-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-london-wi>
+- [Rent Burden in New Madrid County, MO: 42.6% Spend 30% or More](rent-burden-new-madrid-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-madrid-county-mo>
+- [Rent Burden in New Milford, CT: 54.7% Spend 30% or More](rent-burden-new-milford-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/new-milford-ct>
+- [Rent Burden in Newark, DE: 66.2% Spend 30% or More](rent-burden-newark-de.md) — source: <https://www.aptologia.com/us/studies/rent-burden/newark-de>
+- [Rent Burden in Newburgh, NY: 59.4% Spend 30% or More](rent-burden-newburgh-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/newburgh-ny>
+- [Rent Burden in Newington, CT: 40.9% Spend 30% or More](rent-burden-newington-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/newington-ct>
+- [Rent Burden in Newport East, RI: 45.4% Spend 30% or More](rent-burden-newport-east-ri.md) — source: <https://www.aptologia.com/us/studies/rent-burden/newport-east-ri>
+- [Rent Burden in Newport, KY: 45.3% Spend 30% or More](rent-burden-newport-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/newport-ky>
+- [Rent Burden in Newton County, GA: 55.6% Spend 30% or More](rent-burden-newton-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/newton-county-ga>
+- [Rent Burden in Newton, NJ: 61.3% Spend 30% or More](rent-burden-newton-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/newton-nj>
+- [Rent Burden in Nicholasville, KY: 43.9% Spend 30% or More](rent-burden-nicholasville-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nicholasville-ky>
+- [Rent Burden in Noble County, IN: 43.3% Spend 30% or More](rent-burden-noble-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/noble-county-in>
+- [Rent Burden in Noble County, OK: 47.1% Spend 30% or More](rent-burden-noble-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/noble-county-ok>
+- [Rent Burden in Noblesville, IN: 42.4% Spend 30% or More](rent-burden-noblesville-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/noblesville-in>
+- [Rent Burden in Nogales, AZ: 45.5% Spend 30% or More](rent-burden-nogales-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nogales-az>
+- [Rent Burden in Nolan County, TX: 44.7% Spend 30% or More](rent-burden-nolan-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nolan-county-tx>
+- [Rent Burden in Nome Census Area, AK: 30.5% Spend 30% or More](rent-burden-nome-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nome-census-area-ak>
+- [Rent Burden in Norfolk, NE: 38.7% Spend 30% or More](rent-burden-norfolk-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/norfolk-ne>
+- [Rent Burden in Normal, IL: 58.5% Spend 30% or More](rent-burden-normal-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/normal-il>
+- [Rent Burden in North Adams, MA: 63.7% Spend 30% or More](rent-burden-north-adams-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-adams-ma>
+- [Rent Burden in North Charleston, SC: 55.4% Spend 30% or More](rent-burden-north-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-charleston-sc>
+- [Rent Burden in North Haven, CT: 45.2% Spend 30% or More](rent-burden-north-haven-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-haven-ct>
+- [Rent Burden in North Laurel, MD: 39.1% Spend 30% or More](rent-burden-north-laurel-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-laurel-md>
+- [Rent Burden in North Liberty, IA: 37.7% Spend 30% or More](rent-burden-north-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-liberty-ia>
+- [Rent Burden in North Logan, UT: 57.4% Spend 30% or More](rent-burden-north-logan-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-logan-ut>
+- [Rent Burden in North Mankato, MN: 30.1% Spend 30% or More](rent-burden-north-mankato-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-mankato-mn>
+- [Rent Burden in North Plainfield, NJ: 56.0% Spend 30% or More](rent-burden-north-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-plainfield-nj>
+- [Rent Burden in North Richland Hills, TX: 50.4% Spend 30% or More](rent-burden-north-richland-hills-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-richland-hills-tx>
+- [Rent Burden in North Salt Lake, UT: 45.6% Spend 30% or More](rent-burden-north-salt-lake-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/north-salt-lake-ut>
+- [Rent Burden in Northampton County, PA: 50.0% Spend 30% or More](rent-burden-northampton-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/northampton-county-pa>
+- [Rent Burden in Northampton, MA: 57.6% Spend 30% or More](rent-burden-northampton-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/northampton-ma>
+- [Rent Burden in Norwich, CT: 56.2% Spend 30% or More](rent-burden-norwich-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/norwich-ct>
+- [Rent Burden in Novi, MI: 38.7% Spend 30% or More](rent-burden-novi-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/novi-mi>
+- [Rent Burden in Nueces County, TX: 52.4% Spend 30% or More](rent-burden-nueces-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/nueces-county-tx>
+- [Rent Burden in Oak Grove, KY: 51.0% Spend 30% or More](rent-burden-oak-grove-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oak-grove-ky>
+- [Rent Burden in Oak Grove, OR: 55.7% Spend 30% or More](rent-burden-oak-grove-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oak-grove-or>
+- [Rent Burden in Oak Harbor, WA: 53.3% Spend 30% or More](rent-burden-oak-harbor-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oak-harbor-wa>
+- [Rent Burden in Oak Hills Place, LA: 58.6% Spend 30% or More](rent-burden-oak-hills-place-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oak-hills-place-la>
+- [Rent Burden in Oak Lawn, IL: 48.7% Spend 30% or More](rent-burden-oak-lawn-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oak-lawn-il>
+- [Rent Burden in Oakville, MO: 50.8% Spend 30% or More](rent-burden-oakville-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oakville-mo>
+- [Rent Burden in O'Brien County, IA: 31.9% Spend 30% or More](rent-burden-obrien-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/obrien-county-ia>
+- [Rent Burden in Ocean Pointe, HI: 61.2% Spend 30% or More](rent-burden-ocean-pointe-hi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ocean-pointe-hi>
+- [Rent Burden in Ocean Springs, MS: 54.9% Spend 30% or More](rent-burden-ocean-springs-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ocean-springs-ms>
+- [Rent Burden in Oconto County, WI: 41.8% Spend 30% or More](rent-burden-oconto-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oconto-county-wi>
+- [Rent Burden in Ogle County, IL: 38.0% Spend 30% or More](rent-burden-ogle-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ogle-county-il>
+- [Rent Burden in Oglethorpe County, GA: 49.2% Spend 30% or More](rent-burden-oglethorpe-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oglethorpe-county-ga>
+- [Rent Burden in Ohio County, KY: 32.0% Spend 30% or More](rent-burden-ohio-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ohio-county-ky>
+- [Rent Burden in Okanogan County, WA: 39.2% Spend 30% or More](rent-burden-okanogan-county-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/okanogan-county-wa>
+- [Rent Burden in Okemos, MI: 48.0% Spend 30% or More](rent-burden-okemos-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/okemos-mi>
+- [Rent Burden in Okfuskee County, OK: 34.9% Spend 30% or More](rent-burden-okfuskee-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/okfuskee-county-ok>
+- [Rent Burden in Okmulgee County, OK: 46.3% Spend 30% or More](rent-burden-okmulgee-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/okmulgee-county-ok>
+- [Rent Burden in Olathe, KS: 43.5% Spend 30% or More](rent-burden-olathe-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/olathe-ks>
+- [Rent Burden in Old Orchard Beach, ME: 50.7% Spend 30% or More](rent-burden-old-orchard-beach-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/old-orchard-beach-me>
+- [Rent Burden in Omaha, NE: 50.0% Spend 30% or More](rent-burden-omaha-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/omaha-ne>
+- [Rent Burden in Ontario, CA: 62.7% Spend 30% or More](rent-burden-ontario-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ontario-ca>
+- [Rent Burden in Ontario, OR: 37.6% Spend 30% or More](rent-burden-ontario-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ontario-or>
+- [Rent Burden in Opelika, AL: 56.2% Spend 30% or More](rent-burden-opelika-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/opelika-al>
+- [Rent Burden in Orange Beach, AL: 32.1% Spend 30% or More](rent-burden-orange-beach-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/orange-beach-al>
+- [Rent Burden in Orange County, NY: 57.2% Spend 30% or More](rent-burden-orange-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/orange-county-ny>
+- [Rent Burden in Orange County, TX: 48.5% Spend 30% or More](rent-burden-orange-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/orange-county-tx>
+- [Rent Burden in Orangeburg County, SC: 54.4% Spend 30% or More](rent-burden-orangeburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/orangeburg-county-sc>
+- [Rent Burden in Oro Valley, AZ: 46.8% Spend 30% or More](rent-burden-oro-valley-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oro-valley-az>
+- [Rent Burden in Orono, ME: 60.2% Spend 30% or More](rent-burden-orono-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/orono-me>
+- [Rent Burden in Osceola County, IA: 53.3% Spend 30% or More](rent-burden-osceola-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/osceola-county-ia>
+- [Rent Burden in Osceola County, MI: 42.7% Spend 30% or More](rent-burden-osceola-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/osceola-county-mi>
+- [Rent Burden in Ossining, NY: 61.5% Spend 30% or More](rent-burden-ossining-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ossining-ny>
+- [Rent Burden in Otero County, CO: 46.3% Spend 30% or More](rent-burden-otero-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/otero-county-co>
+- [Rent Burden in Otsego County, NY: 44.0% Spend 30% or More](rent-burden-otsego-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/otsego-county-ny>
+- [Rent Burden in Ottumwa, IA: 48.6% Spend 30% or More](rent-burden-ottumwa-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ottumwa-ia>
+- [Rent Burden in Ouachita Parish, LA: 58.4% Spend 30% or More](rent-burden-ouachita-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ouachita-parish-la>
+- [Rent Burden in Owings Mills, MD: 48.8% Spend 30% or More](rent-burden-owings-mills-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/owings-mills-md>
+- [Rent Burden in Owyhee County, ID: 36.8% Spend 30% or More](rent-burden-owyhee-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/owyhee-county-id>
+- [Rent Burden in Oxford, AL: 37.9% Spend 30% or More](rent-burden-oxford-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oxford-al>
+- [Rent Burden in Oxford County, ME: 54.2% Spend 30% or More](rent-burden-oxford-county-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oxford-county-me>
+- [Rent Burden in Oxford, OH: 63.8% Spend 30% or More](rent-burden-oxford-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oxford-oh>
+- [Rent Burden in Oxford, PA: 70.2% Spend 30% or More](rent-burden-oxford-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/oxford-pa>
+- [Rent Burden in Ozaukee County, WI: 43.4% Spend 30% or More](rent-burden-ozaukee-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ozaukee-county-wi>
+- [Rent Burden in Page County, IA: 40.6% Spend 30% or More](rent-burden-page-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/page-county-ia>
+- [Rent Burden in Pahrump, NV: 55.6% Spend 30% or More](rent-burden-pahrump-nv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pahrump-nv>
+- [Rent Burden in Palatine, IL: 53.3% Spend 30% or More](rent-burden-palatine-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/palatine-il>
+- [Rent Burden in Palm Beach County, FL: 62.3% Spend 30% or More](rent-burden-palm-beach-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/palm-beach-county-fl>
+- [Rent Burden in Palo Pinto County, TX: 49.2% Spend 30% or More](rent-burden-palo-pinto-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/palo-pinto-county-tx>
+- [Rent Burden in Palos Hills, IL: 62.6% Spend 30% or More](rent-burden-palos-hills-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/palos-hills-il>
+- [Rent Burden in Panola County, MS: 51.7% Spend 30% or More](rent-burden-panola-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/panola-county-ms>
+- [Rent Burden in Panola County, TX: 40.4% Spend 30% or More](rent-burden-panola-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/panola-county-tx>
+- [Rent Burden in Paragould, AR: 50.2% Spend 30% or More](rent-burden-paragould-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/paragould-ar>
+- [Rent Burden in Park County, MT: 51.0% Spend 30% or More](rent-burden-park-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/park-county-mt>
+- [Rent Burden in Parke County, IN: 37.6% Spend 30% or More](rent-burden-parke-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/parke-county-in>
+- [Rent Burden in Parker, CO: 57.6% Spend 30% or More](rent-burden-parker-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/parker-co>
+- [Rent Burden in Parker County, TX: 53.1% Spend 30% or More](rent-burden-parker-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/parker-county-tx>
+- [Rent Burden in Parkersburg, WV: 48.0% Spend 30% or More](rent-burden-parkersburg-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/parkersburg-wv>
+- [Rent Burden in Parkland, WA: 62.4% Spend 30% or More](rent-burden-parkland-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/parkland-wa>
+- [Rent Burden in Parkville, MD: 55.8% Spend 30% or More](rent-burden-parkville-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/parkville-md>
+- [Rent Burden in Pasadena, MD: 51.7% Spend 30% or More](rent-burden-pasadena-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pasadena-md>
+- [Rent Burden in Pasadena, TX: 52.6% Spend 30% or More](rent-burden-pasadena-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pasadena-tx>
+- [Rent Burden in Pasco County, FL: 54.6% Spend 30% or More](rent-burden-pasco-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pasco-county-fl>
+- [Rent Burden in Passaic County, NJ: 57.0% Spend 30% or More](rent-burden-passaic-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/passaic-county-nj>
+- [Rent Burden in Payette, ID: 32.9% Spend 30% or More](rent-burden-payette-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/payette-id>
+- [Rent Burden in Payne County, OK: 57.0% Spend 30% or More](rent-burden-payne-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/payne-county-ok>
+- [Rent Burden in Payson, AZ: 46.2% Spend 30% or More](rent-burden-payson-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/payson-az>
+- [Rent Burden in Payson, UT: 43.4% Spend 30% or More](rent-burden-payson-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/payson-ut>
+- [Rent Burden in Peach County, GA: 45.2% Spend 30% or More](rent-burden-peach-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/peach-county-ga>
+- [Rent Burden in Pearl City, HI: 53.8% Spend 30% or More](rent-burden-pearl-city-hi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pearl-city-hi>
+- [Rent Burden in Pella, IA: 40.2% Spend 30% or More](rent-burden-pella-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pella-ia>
+- [Rent Burden in Pembroke Pines, FL: 65.7% Spend 30% or More](rent-burden-pembroke-pines-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pembroke-pines-fl>
+- [Rent Burden in Pender County, NC: 50.2% Spend 30% or More](rent-burden-pender-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pender-county-nc>
+- [Rent Burden in Pennington County, MN: 35.5% Spend 30% or More](rent-burden-pennington-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pennington-county-mn>
+- [Rent Burden in Pennington County, SD: 48.7% Spend 30% or More](rent-burden-pennington-county-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pennington-county-sd>
+- [Rent Burden in Peoria County, IL: 47.2% Spend 30% or More](rent-burden-peoria-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/peoria-county-il>
+- [Rent Burden in Perry County, AR: 26.9% Spend 30% or More](rent-burden-perry-county-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/perry-county-ar>
+- [Rent Burden in Perry County, IL: 49.3% Spend 30% or More](rent-burden-perry-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/perry-county-il>
+- [Rent Burden in Perry County, KY: 59.8% Spend 30% or More](rent-burden-perry-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/perry-county-ky>
+- [Rent Burden in Perry County, TN: 40.7% Spend 30% or More](rent-burden-perry-county-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/perry-county-tn>
+- [Rent Burden in Perry, GA: 51.8% Spend 30% or More](rent-burden-perry-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/perry-ga>
+- [Rent Burden in Perry Hall, MD: 49.6% Spend 30% or More](rent-burden-perry-hall-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/perry-hall-md>
+- [Rent Burden in Petal, MS: 47.2% Spend 30% or More](rent-burden-petal-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/petal-ms>
+- [Rent Burden in Petersburg city, VA: 51.1% Spend 30% or More](rent-burden-petersburg-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/petersburg-city-va>
+- [Rent Burden in Pharr, TX: 42.7% Spend 30% or More](rent-burden-pharr-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pharr-tx>
+- [Rent Burden in Phelps County, MO: 50.2% Spend 30% or More](rent-burden-phelps-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/phelps-county-mo>
+- [Rent Burden in Phoenix, AZ: 51.8% Spend 30% or More](rent-burden-phoenix-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/phoenix-az>
+- [Rent Burden in Pickaway County, OH: 43.0% Spend 30% or More](rent-burden-pickaway-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pickaway-county-oh>
+- [Rent Burden in Pickens County, AL: 40.4% Spend 30% or More](rent-burden-pickens-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pickens-county-al>
+- [Rent Burden in Pierce County, WI: 39.1% Spend 30% or More](rent-burden-pierce-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pierce-county-wi>
+- [Rent Burden in Pigeon Forge, TN: 39.7% Spend 30% or More](rent-burden-pigeon-forge-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pigeon-forge-tn>
+- [Rent Burden in Pike County, PA: 50.4% Spend 30% or More](rent-burden-pike-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pike-county-pa>
+- [Rent Burden in Pinal County, AZ: 46.8% Spend 30% or More](rent-burden-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pinal-county-az>
+- [Rent Burden in Pineville, LA: 62.9% Spend 30% or More](rent-burden-pineville-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pineville-la>
+- [Rent Burden in Pinole, CA: 76.3% Spend 30% or More](rent-burden-pinole-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pinole-ca>
+- [Rent Burden in Pipestone County, MN: 47.6% Spend 30% or More](rent-burden-pipestone-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pipestone-county-mn>
+- [Rent Burden in Piscataquis County, ME: 37.9% Spend 30% or More](rent-burden-piscataquis-county-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/piscataquis-county-me>
+- [Rent Burden in Pitt County, NC: 50.6% Spend 30% or More](rent-burden-pitt-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pitt-county-nc>
+- [Rent Burden in Pittsylvania County, VA: 48.0% Spend 30% or More](rent-burden-pittsylvania-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pittsylvania-county-va>
+- [Rent Burden in Plainfield, IN: 43.5% Spend 30% or More](rent-burden-plainfield-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/plainfield-in>
+- [Rent Burden in Plantation, FL: 64.9% Spend 30% or More](rent-burden-plantation-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/plantation-fl>
+- [Rent Burden in Platte County, MO: 41.5% Spend 30% or More](rent-burden-platte-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/platte-county-mo>
+- [Rent Burden in Platte County, WY: 33.9% Spend 30% or More](rent-burden-platte-county-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/platte-county-wy>
+- [Rent Burden in Platteville, WI: 58.3% Spend 30% or More](rent-burden-platteville-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/platteville-wi>
+- [Rent Burden in Pleasant Grove, UT: 35.1% Spend 30% or More](rent-burden-pleasant-grove-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pleasant-grove-ut>
+- [Rent Burden in Plumas County, CA: 45.2% Spend 30% or More](rent-burden-plumas-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/plumas-county-ca>
+- [Rent Burden in Plymouth County, MA: 54.8% Spend 30% or More](rent-burden-plymouth-county-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/plymouth-county-ma>
+- [Rent Burden in Plymouth, IN: 27.8% Spend 30% or More](rent-burden-plymouth-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/plymouth-in>
+- [Rent Burden in Plymouth, MN: 42.3% Spend 30% or More](rent-burden-plymouth-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/plymouth-mn>
+- [Rent Burden in Pocatello, ID: 47.7% Spend 30% or More](rent-burden-pocatello-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pocatello-id>
+- [Rent Burden in Polk County, OR: 51.8% Spend 30% or More](rent-burden-polk-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/polk-county-or>
+- [Rent Burden in Polk County, TX: 46.4% Spend 30% or More](rent-burden-polk-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/polk-county-tx>
+- [Rent Burden in Pompano Beach, FL: 62.3% Spend 30% or More](rent-burden-pompano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pompano-beach-fl>
+- [Rent Burden in Pondera County, MT: 36.0% Spend 30% or More](rent-burden-pondera-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pondera-county-mt>
+- [Rent Burden in Pontiac, MI: 55.1% Spend 30% or More](rent-burden-pontiac-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pontiac-mi>
+- [Rent Burden in Pontotoc County, MS: 50.6% Spend 30% or More](rent-burden-pontotoc-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pontotoc-county-ms>
+- [Rent Burden in Pooler, GA: 54.3% Spend 30% or More](rent-burden-pooler-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pooler-ga>
+- [Rent Burden in Pope County, MN: 66.5% Spend 30% or More](rent-burden-pope-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pope-county-mn>
+- [Rent Burden in Portage, IN: 56.6% Spend 30% or More](rent-burden-portage-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/portage-in>
+- [Rent Burden in Portage, MI: 42.9% Spend 30% or More](rent-burden-portage-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/portage-mi>
+- [Rent Burden in Portland, TN: 56.0% Spend 30% or More](rent-burden-portland-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/portland-tn>
+- [Rent Burden in Portsmouth city, VA: 59.7% Spend 30% or More](rent-burden-portsmouth-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/portsmouth-city-va>
+- [Rent Burden in Portsmouth, NH: 50.4% Spend 30% or More](rent-burden-portsmouth-nh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/portsmouth-nh>
+- [Rent Burden in Portsmouth, OH: 59.5% Spend 30% or More](rent-burden-portsmouth-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/portsmouth-oh>
+- [Rent Burden in Posey County, IN: 40.5% Spend 30% or More](rent-burden-posey-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/posey-county-in>
+- [Rent Burden in Potsdam, NY: 74.2% Spend 30% or More](rent-burden-potsdam-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/potsdam-ny>
+- [Rent Burden in Pottawattamie County, IA: 44.8% Spend 30% or More](rent-burden-pottawattamie-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pottawattamie-county-ia>
+- [Rent Burden in Pottsville, PA: 56.4% Spend 30% or More](rent-burden-pottsville-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pottsville-pa>
+- [Rent Burden in Prairie View, TX: 87.4% Spend 30% or More](rent-burden-prairie-view-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/prairie-view-tx>
+- [Rent Burden in Prairieville, LA: 51.1% Spend 30% or More](rent-burden-prairieville-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/prairieville-la>
+- [Rent Burden in Pratt County, KS: 47.4% Spend 30% or More](rent-burden-pratt-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pratt-county-ks>
+- [Rent Burden in Preble County, OH: 37.4% Spend 30% or More](rent-burden-preble-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/preble-county-oh>
+- [Rent Burden in Prince George County, VA: 44.8% Spend 30% or More](rent-burden-prince-george-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/prince-george-county-va>
+- [Rent Burden in Prince George's County, MD: 52.9% Spend 30% or More](rent-burden-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/prince-georges-county-md>
+- [Rent Burden in Prince of Wales-Hyder Census Area, AK: 30.2% Spend 30% or More](rent-burden-prince-of-wales-hyder-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/prince-of-wales-hyder-census-area-ak>
+- [Rent Burden in Prineville, OR: 55.0% Spend 30% or More](rent-burden-prineville-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/prineville-or>
+- [Rent Burden in Providence, RI: 48.0% Spend 30% or More](rent-burden-providence-ri.md) — source: <https://www.aptologia.com/us/studies/rent-burden/providence-ri>
+- [Rent Burden in Provo, UT: 49.7% Spend 30% or More](rent-burden-provo-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/provo-ut>
+- [Rent Burden in Pueblo West, CO: 48.2% Spend 30% or More](rent-burden-pueblo-west-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pueblo-west-co>
+- [Rent Burden in Pukalani, HI: 50.1% Spend 30% or More](rent-burden-pukalani-hi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pukalani-hi>
+- [Rent Burden in Pulaski County, IN: 44.4% Spend 30% or More](rent-burden-pulaski-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pulaski-county-in>
+- [Rent Burden in Pulaski County, KY: 50.0% Spend 30% or More](rent-burden-pulaski-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/pulaski-county-ky>
+- [Rent Burden in Purcell, OK: 56.1% Spend 30% or More](rent-burden-purcell-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/purcell-ok>
+- [Rent Burden in Putnam County, GA: 63.6% Spend 30% or More](rent-burden-putnam-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/putnam-county-ga>
+- [Rent Burden in Putnam County, OH: 33.6% Spend 30% or More](rent-burden-putnam-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/putnam-county-oh>
+- [Rent Burden in Putnam, CT: 38.2% Spend 30% or More](rent-burden-putnam-ct.md) — source: <https://www.aptologia.com/us/studies/rent-burden/putnam-ct>
+- [Rent Burden in Puyallup, WA: 49.5% Spend 30% or More](rent-burden-puyallup-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/puyallup-wa>
+- [Rent Burden in Rabun County, GA: 47.6% Spend 30% or More](rent-burden-rabun-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rabun-county-ga>
+- [Rent Burden in Radford city, VA: 54.6% Spend 30% or More](rent-burden-radford-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/radford-city-va>
+- [Rent Burden in Rahway, NJ: 56.7% Spend 30% or More](rent-burden-rahway-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rahway-nj>
+- [Rent Burden in Ramsey County, MN: 51.0% Spend 30% or More](rent-burden-ramsey-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ramsey-county-mn>
+- [Rent Burden in Randolph County, AL: 47.1% Spend 30% or More](rent-burden-randolph-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/randolph-county-al>
+- [Rent Burden in Randolph County, MO: 45.7% Spend 30% or More](rent-burden-randolph-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/randolph-county-mo>
+- [Rent Burden in Randolph County, NC: 43.7% Spend 30% or More](rent-burden-randolph-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/randolph-county-nc>
+- [Rent Burden in Randolph County, WV: 45.0% Spend 30% or More](rent-burden-randolph-county-wv.md) — source: <https://www.aptologia.com/us/studies/rent-burden/randolph-county-wv>
+- [Rent Burden in Rapid City, SD: 50.4% Spend 30% or More](rent-burden-rapid-city-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rapid-city-sd>
+- [Rent Burden in Rapides Parish, LA: 54.2% Spend 30% or More](rent-burden-rapides-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rapides-parish-la>
+- [Rent Burden in Rayne, LA: 47.6% Spend 30% or More](rent-burden-rayne-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rayne-la>
+- [Rent Burden in Reading, MA: 27.8% Spend 30% or More](rent-burden-reading-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/reading-ma>
+- [Rent Burden in Red Bank, TN: 50.9% Spend 30% or More](rent-burden-red-bank-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/red-bank-tn>
+- [Rent Burden in Red Oak, TX: 80.7% Spend 30% or More](rent-burden-red-oak-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/red-oak-tx>
+- [Rent Burden in Redan, GA: 68.9% Spend 30% or More](rent-burden-redan-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/redan-ga>
+- [Rent Burden in Redwood County, MN: 47.5% Spend 30% or More](rent-burden-redwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/redwood-county-mn>
+- [Rent Burden in Reeves County, TX: 55.6% Spend 30% or More](rent-burden-reeves-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/reeves-county-tx>
+- [Rent Burden in Refugio County, TX: 61.5% Spend 30% or More](rent-burden-refugio-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/refugio-county-tx>
+- [Rent Burden in Richland County, IL: 46.2% Spend 30% or More](rent-burden-richland-county-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/richland-county-il>
+- [Rent Burden in Richland County, MT: 28.2% Spend 30% or More](rent-burden-richland-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/richland-county-mt>
+- [Rent Burden in Rifle, CO: 39.3% Spend 30% or More](rent-burden-rifle-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rifle-co>
+- [Rent Burden in Rio Blanco County, CO: 28.6% Spend 30% or More](rent-burden-rio-blanco-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rio-blanco-county-co>
+- [Rent Burden in Ripley County, MO: 63.5% Spend 30% or More](rent-burden-ripley-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ripley-county-mo>
+- [Rent Burden in River Falls, WI: 33.0% Spend 30% or More](rent-burden-river-falls-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/river-falls-wi>
+- [Rent Burden in River Ridge, LA: 64.4% Spend 30% or More](rent-burden-river-ridge-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/river-ridge-la>
+- [Rent Burden in River Road, OR: 59.9% Spend 30% or More](rent-burden-river-road-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/river-road-or>
+- [Rent Burden in Riverdale, IL: 74.6% Spend 30% or More](rent-burden-riverdale-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/riverdale-il>
+- [Rent Burden in Riverton, WY: 36.3% Spend 30% or More](rent-burden-riverton-wy.md) — source: <https://www.aptologia.com/us/studies/rent-burden/riverton-wy>
+- [Rent Burden in Roanoke city, VA: 45.3% Spend 30% or More](rent-burden-roanoke-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roanoke-city-va>
+- [Rent Burden in Roanoke County, VA: 42.3% Spend 30% or More](rent-burden-roanoke-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roanoke-county-va>
+- [Rent Burden in Robbinsdale, MN: 61.9% Spend 30% or More](rent-burden-robbinsdale-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/robbinsdale-mn>
+- [Rent Burden in Rochester Hills, MI: 41.1% Spend 30% or More](rent-burden-rochester-hills-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rochester-hills-mi>
+- [Rent Burden in Rochester, MN: 48.0% Spend 30% or More](rent-burden-rochester-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rochester-mn>
+- [Rent Burden in Rochester, NH: 46.3% Spend 30% or More](rent-burden-rochester-nh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rochester-nh>
+- [Rent Burden in Rockbridge County, VA: 42.6% Spend 30% or More](rent-burden-rockbridge-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rockbridge-county-va>
+- [Rent Burden in Rockingham County, NC: 50.9% Spend 30% or More](rent-burden-rockingham-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rockingham-county-nc>
+- [Rent Burden in Rockingham County, NH: 50.3% Spend 30% or More](rent-burden-rockingham-county-nh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rockingham-county-nh>
+- [Rent Burden in Rockingham County, VA: 43.2% Spend 30% or More](rent-burden-rockingham-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rockingham-county-va>
+- [Rent Burden in Roessleville, NY: 30.7% Spend 30% or More](rent-burden-roessleville-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roessleville-ny>
+- [Rent Burden in Roma, TX: 75.6% Spend 30% or More](rent-burden-roma-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roma-tx>
+- [Rent Burden in Rome, GA: 52.2% Spend 30% or More](rent-burden-rome-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rome-ga>
+- [Rent Burden in Romeoville, IL: 61.7% Spend 30% or More](rent-burden-romeoville-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/romeoville-il>
+- [Rent Burden in Roscommon County, MI: 48.3% Spend 30% or More](rent-burden-roscommon-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roscommon-county-mi>
+- [Rent Burden in Roseburg, OR: 54.6% Spend 30% or More](rent-burden-roseburg-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roseburg-or>
+- [Rent Burden in Rosemont, IL: 25.1% Spend 30% or More](rent-burden-rosemont-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rosemont-il>
+- [Rent Burden in Roseville, MI: 54.4% Spend 30% or More](rent-burden-roseville-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roseville-mi>
+- [Rent Burden in Ross County, OH: 47.7% Spend 30% or More](rent-burden-ross-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ross-county-oh>
+- [Rent Burden in Roswell, NM: 49.6% Spend 30% or More](rent-burden-roswell-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/roswell-nm>
+- [Rent Burden in Rowan County, KY: 46.6% Spend 30% or More](rent-burden-rowan-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rowan-county-ky>
+- [Rent Burden in Rush County, IN: 44.6% Spend 30% or More](rent-burden-rush-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rush-county-in>
+- [Rent Burden in Russell County, AL: 54.4% Spend 30% or More](rent-burden-russell-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/russell-county-al>
+- [Rent Burden in Russell County, KS: 28.8% Spend 30% or More](rent-burden-russell-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/russell-county-ks>
+- [Rent Burden in Rutherford County, NC: 46.8% Spend 30% or More](rent-burden-rutherford-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rutherford-county-nc>
+- [Rent Burden in Rutherford, NJ: 31.4% Spend 30% or More](rent-burden-rutherford-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/rutherford-nj>
+- [Rent Burden in Saco, ME: 50.3% Spend 30% or More](rent-burden-saco-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/saco-me>
+- [Rent Burden in Saginaw County, MI: 55.0% Spend 30% or More](rent-burden-saginaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/saginaw-county-mi>
+- [Rent Burden in Salem County, NJ: 54.9% Spend 30% or More](rent-burden-salem-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/salem-county-nj>
+- [Rent Burden in Salem, MA: 54.9% Spend 30% or More](rent-burden-salem-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/salem-ma>
+- [Rent Burden in Salem, VA: 50.8% Spend 30% or More](rent-burden-salem-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/salem-va>
+- [Rent Burden in Salina, KS: 41.6% Spend 30% or More](rent-burden-salina-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/salina-ks>
+- [Rent Burden in Saline County, MO: 49.5% Spend 30% or More](rent-burden-saline-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/saline-county-mo>
+- [Rent Burden in Saline County, NE: 33.7% Spend 30% or More](rent-burden-saline-county-ne.md) — source: <https://www.aptologia.com/us/studies/rent-burden/saline-county-ne>
+- [Rent Burden in Sallisaw, OK: 44.8% Spend 30% or More](rent-burden-sallisaw-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sallisaw-ok>
+- [Rent Burden in Salt Lake City, UT: 51.1% Spend 30% or More](rent-burden-salt-lake-city-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/salt-lake-city-ut>
+- [Rent Burden in Salt Lake County, UT: 48.8% Spend 30% or More](rent-burden-salt-lake-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/salt-lake-county-ut>
+- [Rent Burden in Saluda County, SC: 47.2% Spend 30% or More](rent-burden-saluda-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/saluda-county-sc>
+- [Rent Burden in Sampson County, NC: 46.8% Spend 30% or More](rent-burden-sampson-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sampson-county-nc>
+- [Rent Burden in San Bernardino, CA: 63.0% Spend 30% or More](rent-burden-san-bernardino-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/san-bernardino-ca>
+- [Rent Burden in San Diego, CA: 54.7% Spend 30% or More](rent-burden-san-diego-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/san-diego-ca>
+- [Rent Burden in San Joaquin County, CA: 53.9% Spend 30% or More](rent-burden-san-joaquin-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/san-joaquin-county-ca>
+- [Rent Burden in San Juan County, NM: 42.4% Spend 30% or More](rent-burden-san-juan-county-nm.md) — source: <https://www.aptologia.com/us/studies/rent-burden/san-juan-county-nm>
+- [Rent Burden in San Luis Obispo County, CA: 57.6% Spend 30% or More](rent-burden-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/san-luis-obispo-county-ca>
+- [Rent Burden in San Marcos, TX: 66.5% Spend 30% or More](rent-burden-san-marcos-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/san-marcos-tx>
+- [Rent Burden in San Tan Valley, AZ: 44.7% Spend 30% or More](rent-burden-san-tan-valley-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/san-tan-valley-az>
+- [Rent Burden in Sanders County, MT: 56.2% Spend 30% or More](rent-burden-sanders-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sanders-county-mt>
+- [Rent Burden in Sandpoint, ID: 52.1% Spend 30% or More](rent-burden-sandpoint-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sandpoint-id>
+- [Rent Burden in Sanford, ME: 45.5% Spend 30% or More](rent-burden-sanford-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sanford-me>
+- [Rent Burden in Sanpete County, UT: 42.5% Spend 30% or More](rent-burden-sanpete-county-ut.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sanpete-county-ut>
+- [Rent Burden in Santa Clara, CA: 36.6% Spend 30% or More](rent-burden-santa-clara-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/santa-clara-ca>
+- [Rent Burden in Santa Clara County, CA: 45.0% Spend 30% or More](rent-burden-santa-clara-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/santa-clara-county-ca>
+- [Rent Burden in Santa Clarita, CA: 60.1% Spend 30% or More](rent-burden-santa-clarita-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/santa-clarita-ca>
+- [Rent Burden in Santa Cruz County, AZ: 49.9% Spend 30% or More](rent-burden-santa-cruz-county-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/santa-cruz-county-az>
+- [Rent Burden in Santa Rosa, CA: 54.9% Spend 30% or More](rent-burden-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/santa-rosa-ca>
+- [Rent Burden in Sarasota County, FL: 59.3% Spend 30% or More](rent-burden-sarasota-county-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sarasota-county-fl>
+- [Rent Burden in Saratoga County, NY: 41.1% Spend 30% or More](rent-burden-saratoga-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/saratoga-county-ny>
+- [Rent Burden in Saratoga Springs, NY: 41.1% Spend 30% or More](rent-burden-saratoga-springs-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/saratoga-springs-ny>
+- [Rent Burden in Savannah, GA: 54.9% Spend 30% or More](rent-burden-savannah-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/savannah-ga>
+- [Rent Burden in Sawyer County, WI: 35.0% Spend 30% or More](rent-burden-sawyer-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/sawyer-county-wi>
+- [Rent Burden in Schererville, IN: 45.0% Spend 30% or More](rent-burden-schererville-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/schererville-in>
+- [Rent Burden in Schoharie County, NY: 47.2% Spend 30% or More](rent-burden-schoharie-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/schoharie-county-ny>
+- [Rent Burden in Schuyler County, NY: 50.0% Spend 30% or More](rent-burden-schuyler-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/schuyler-county-ny>
+- [Rent Burden in Schuylkill County, PA: 42.2% Spend 30% or More](rent-burden-schuylkill-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/schuylkill-county-pa>
+- [Rent Burden in Scott County, KY: 41.4% Spend 30% or More](rent-burden-scott-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/scott-county-ky>

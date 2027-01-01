@@ -1,0 +1,98 @@
+---
+title: "Rent Burden in Mercer County, PA: 45.7% Spend 30% or More"
+description: "In Mercer County, PA, 45.7% of renters spend 30% or more of income on rent. That is 5.4 percentage points below the U.S. share (51.1%). Mercer County "
+---
+
+# Rent Burden in Mercer County, PA: 45.7% Spend 30% or More
+
+In Mercer County, PA, 45.7% of renters spend 30% or more of income on rent. That is 5.4 percentage points below the U.S. share (51.1%). Mercer County has t
+
+In Mercer County, PA, 45.7% of renters spend 30% or more of income on rent. That is 5.4 percentage points below the U.S. share (51.1%). Mercer County has the…
+
+## Rent Burden in Mercer County, PA
+
+In Mercer County, PA, 45.7% of renters spend 30% or more of income on rent. That is 5.4 percentage points below the U.S. share (51.1%).
+
+Mercer County has the 28th highest share of 65 Pennsylvania counties.
+
+## How it compares
+
+Mercer County 45.7% Pennsylvania 48.2% United States 51.1%
+
+## The full picture in Mercer County
+
+The dark line marks the U.S. share.
+
+Under 20% of income 28.5% 20–29.9% 25.8% 30–34.9% 8.5% 35–49.9% 15.2% 50% or more 22.0% Group Renter households Share Pennsylvania U.S.
+
+Under 20% of income 3,259 28.5% 27.5% 24.8%
+
+20–29.9% 2,941 25.8% 24.3% 24.1%
+
+30–34.9% 968 8.5% 8.7% 9.2%
+
+35–49.9% 1,734 15.2% 14.7% 16.0%
+
+50% or more 2,517 22.0% 24.9% 25.9%
+
+## Where Mercer County falls among Pennsylvania counties
+
+Each bar counts Pennsylvania counties. The purple bar is where Mercer County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 67 Pennsylvania counties with 1,000 or more residents, those with a higher share of commuters who leave before 6 a.m. tend to have a lower share of renters spending 30% or more on rent (correlation -0.58). Mercer County's share of commuters who leave before 6 a.m. is 15.4%. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 46.1%. It is 45.7%, close to what you would expect.
+
+↑ Share of renters spending 30% or more on rent (25.8% to 57.0%) Share of commuters who leave before 6 a.m. (9.1% to 29.0%) → Each dot is one of the Pennsylvania counties. The purple dot is Mercer County. Two things moving together does not mean one causes the other.
+
+## Mercer County's statistical twins
+
+We compared Mercer County with 66 other Pennsylvania counties across up to 35 measures of housing, income, work and daily life. The closest match is Blair County.
+
+County Residents Share of renters spending 30% or more on rent
+
+Mercer County 109,257 45.7%
+
+Blair County 121,277 46.4%
+
+Lawrence County 85,024 51.0%
+
+Cambria County 131,538 42.5%
+
+Fayette County 125,997 43.5%
+
+Crawford County 82,716 45.4%
+
+## What else is unusual about Mercer County
+
+Measure Mercer County Against U.S. counties
+
+Share of homes built since 2010 3.2% lower than about 94%
+
+## Cities and towns in Mercer County
+
+City or town Residents Share of renters spending 30% or more on rent
+
+Hermitage 16,041 45.9%
+
+Sharon 12,936 47.8%
+
+Grove City 7,830 39.1%
+
+Greenville 5,523 38.8%
+
+Farrell 4,199 56.8%
+
+Sharpsville 4,187 54.6%
+
+Mercer 2,006 35.9%
+
+Reynolds Heights 1,845 58.5%
+
+Wheatland 819 51.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/mercer-county-pa](https://www.aptologia.com/us/studies/rent-burden/mercer-county-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
