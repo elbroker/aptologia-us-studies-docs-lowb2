@@ -1,0 +1,116 @@
+---
+title: "Year Homes Were Built in ZIP Code 66061 (Olathe, KS): 19.3% Built Since 2010"
+description: "In ZIP Code 66061 (Olathe, KS), 19.3% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%). It also stands"
+---
+
+# Year Homes Were Built in ZIP Code 66061 (Olathe, KS): 19.3% Built Since 2010
+
+In ZIP Code 66061 (Olathe, KS), 19.3% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%). It also stands out
+
+In ZIP Code 66061 (Olathe, KS), 19.3% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%). It also stands out on…
+
+## Year Homes Were Built in ZIP Code 66061 (Olathe, KS)
+
+In ZIP Code 66061 (Olathe, KS), 19.3% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 3.1%, against 11.7% nationwide.
+
+ZIP 66061 has the 31st highest share of 329 Kansas ZIP codes.
+
+## How it compares
+
+ZIP 66061 19.3% Johnson County 14.4% Kansas 9.3% United States 11.4%
+
+## The full picture in ZIP 66061
+
+The dark line marks the U.S. share.
+
+2020 or later 4.2% 2010–2019 15.0% 2000–2009 22.4% 1990–1999 13.0% 1980–1989 13.6% 1970–1979 13.5% 1960–1969 7.9% 1950–1959 5.5% 1940–1949 1.9% 1939 or earlier 3.1% Group Homes Share Kansas U.S.
+
+2020 or later 1,075 4.2% 1.4% 2.0%
+
+2010–2019 3,802 15.0% 7.8% 9.4%
+
+2000–2009 5,665 22.4% 11.5% 13.6%
+
+1990–1999 3,300 13.0% 11.6% 12.4%
+
+1980–1989 3,435 13.6% 11.7% 12.9%
+
+1970–1979 3,416 13.5% 13.9% 14.2%
+
+1960–1969 1,996 7.9% 9.7% 9.9%
+
+1950–1959 1,383 5.5% 11.8% 9.5%
+
+1940–1949 484 1.9% 5.1% 4.4%
+
+1939 or earlier 773 3.1% 15.4% 11.7%
+
+## Where ZIP 66061 falls among Kansas ZIP codes
+
+Each bar counts Kansas ZIP codes. The purple bar is where ZIP 66061 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 324 Kansas ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes built since 2010 (correlation 0.65). ZIP 66061's median home value is $360,500. Going by that alone, you would expect its share of homes built since 2010 to be about 15.3%. It is 19.3%.
+
+↑ Share of homes built since 2010 (0.1% to 38.1%) Median home value ($67,800 to $652,300) → Each dot is one of the Kansas ZIP codes; 162 of 324 are drawn. The purple dot is ZIP 66061. Two things moving together does not mean one causes the other.
+
+## ZIP 66061's statistical twins
+
+We compared ZIP 66061 with 330 other Kansas ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 66062.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 66061 67,967 19.3%
+
+ZIP 66062 78,841 11.6%
+
+ZIP 66030 26,328 18.8%
+
+ZIP 66012 10,425 13.7%
+
+ZIP 67002 17,221 24.1%
+
+ZIP 66025 8,083 18.5%
+
+## What else is unusual about ZIP 66061
+
+Measure ZIP 66061 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 24.8% lower than about 96%
+
+Share of commuters traveling an hour or more 1.6% lower than about 96%
+
+## Highest and lowest in Johnson County
+
+ZIP code Share of homes built since 2010
+
+ZIP 66227 47.3%
+
+ZIP 66221 38.1%
+
+ZIP 66085 35.8%
+
+ZIP 66219 31.9%
+
+ZIP 66223 24.1%
+
+ZIP 66205 4.4%
+
+ZIP 66212 4.3%
+
+ZIP 66021 3.8%
+
+ZIP 66209 3.0%
+
+ZIP 66203 2.5%
+
+30 ZIP codes in Johnson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/66061](https://www.aptologia.com/us/studies/year-homes-were-built/66061)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

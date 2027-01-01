@@ -1,0 +1,106 @@
+---
+title: "Year Homes Were Built in ZIP Code 45103 (Batavia, OH): 15.7% Built Since 2010"
+description: "In ZIP Code 45103 (Batavia, OH), 15.7% of homes were built in 2010 or later. That is 4.3 percentage points above the U.S. share (11.4%). It also stand"
+---
+
+# Year Homes Were Built in ZIP Code 45103 (Batavia, OH): 15.7% Built Since 2010
+
+In ZIP Code 45103 (Batavia, OH), 15.7% of homes were built in 2010 or later. That is 4.3 percentage points above the U.S. share (11.4%). It also stands out
+
+## Year Homes Were Built in ZIP Code 45103 (Batavia, OH)
+
+In ZIP Code 45103 (Batavia, OH), 15.7% of homes were built in 2010 or later. That is 4.3 percentage points above the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 5.8%, against 11.7% nationwide.
+
+ZIP 45103 has the 70th highest share of 908 Ohio ZIP codes.
+
+## How it compares
+
+ZIP 45103 15.7% Clermont County 10.9% Ohio 6.8% United States 11.4%
+
+## The full picture in ZIP 45103
+
+The dark line marks the U.S. share.
+
+2020 or later 2.9% 2010–2019 12.8% 2000–2009 16.0% 1990–1999 17.2% 1980–1989 16.5% 1970–1979 13.5% 1960–1969 5.9% 1950–1959 8.3% 1940–1949 1.1% 1939 or earlier 5.8% Group Homes Share Ohio U.S.
+
+2020 or later 438 2.9% 1.1% 2.0%
+
+2010–2019 1,899 12.8% 5.6% 9.4%
+
+2000–2009 2,376 16.0% 9.7% 13.6%
+
+1990–1999 2,555 17.2% 11.1% 12.4%
+
+1980–1989 2,462 16.5% 9.1% 12.9%
+
+1970–1979 2,007 13.5% 14.0% 14.2%
+
+1960–1969 881 5.9% 11.7% 9.9%
+
+1950–1959 1,242 8.3% 13.1% 9.5%
+
+1940–1949 164 1.1% 5.6% 4.4%
+
+1939 or earlier 863 5.8% 19.0% 11.7%
+
+## Where ZIP 45103 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 45103 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 917 Ohio ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes built since 2010 (correlation 0.48). ZIP 45103's median home value is $264,200. Going by that alone, you would expect its share of homes built since 2010 to be about 8.4%. It is 15.7%.
+
+↑ Share of homes built since 2010 (0.0% to 31.7%) Median home value ($61,400 to $495,000) → Each dot is one of the Ohio ZIP codes; 230 of 917 are drawn. The purple dot is ZIP 45103. Two things moving together does not mean one causes the other.
+
+## ZIP 45103's statistical twins
+
+We compared ZIP 45103 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 45102.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 45103 36,938 15.7%
+
+ZIP 45102 25,448 15.9%
+
+ZIP 45245 20,045 13.9%
+
+ZIP 43123 67,626 16.1%
+
+ZIP 45342 36,152 5.9%
+
+ZIP 45014 45,773 4.5%
+
+## Highest and lowest in Clermont County
+
+ZIP code Share of homes built since 2010
+
+ZIP 45102 15.9%
+
+ZIP 45103 15.7%
+
+ZIP 45245 13.9%
+
+ZIP 45140 12.8%
+
+ZIP 45157 12.3%
+
+ZIP 45153 6.6%
+
+ZIP 45176 6.3%
+
+ZIP 45120 4.9%
+
+ZIP 45122 4.4%
+
+ZIP 45106 3.4%
+
+11 ZIP codes in Clermont County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/45103](https://www.aptologia.com/us/studies/year-homes-were-built/45103)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,106 @@
+---
+title: "Year Homes Were Built in ZIP Code 51104 (Sioux City, IA)"
+description: "In ZIP Code 51104 (Sioux City, IA), 2.8% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). It also stands out on “1"
+---
+
+# Year Homes Were Built in ZIP Code 51104 (Sioux City, IA)
+
+In ZIP Code 51104 (Sioux City, IA), 2.8% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). It also stands out on “1939 o
+
+In ZIP Code 51104 (Sioux City, IA), 2.8% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). It also stands out on “1939 or…
+
+In ZIP Code 51104 (Sioux City, IA), 2.8% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 29.6%, against 11.7% nationwide.
+
+It is the lowest of the 9 ZIP codes measured in Woodbury County.
+
+ZIP 51104 has the 70th lowest share of 435 Iowa ZIP codes.
+
+## How it compares
+
+ZIP 51104 2.8% Woodbury County 6.3% Iowa 10.9% United States 11.4%
+
+## The full picture in ZIP 51104
+
+The dark line marks the U.S. share.
+
+2020 or later 0.8% 2010–2019 2.0% 2000–2009 3.4% 1990–1999 8.4% 1980–1989 8.0% 1970–1979 15.2% 1960–1969 10.5% 1950–1959 13.6% 1940–1949 8.4% 1939 or earlier 29.6% Group Homes Share Iowa U.S.
+
+2020 or later 72 0.8% 1.7% 2.0%
+
+2010–2019 181 2.0% 9.2% 9.4%
+
+2000–2009 311 3.4% 10.8% 13.6%
+
+1990–1999 765 8.4% 9.6% 12.4%
+
+1980–1989 729 8.0% 7.1% 12.9%
+
+1970–1979 1,390 15.2% 14.0% 14.2%
+
+1960–1969 957 10.5% 9.7% 9.9%
+
+1950–1959 1,241 13.6% 9.7% 9.5%
+
+1940–1949 770 8.4% 4.6% 4.4%
+
+1939 or earlier 2,702 29.6% 23.5% 11.7%
+
+## Where ZIP 51104 falls among Iowa ZIP codes
+
+Each bar counts Iowa ZIP codes. The purple bar is where ZIP 51104 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 460 Iowa ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes built since 2010 (correlation 0.65). ZIP 51104's median home value is $211,100. Going by that alone, you would expect its share of homes built since 2010 to be about 9.1%. It is 2.8%.
+
+↑ Share of homes built since 2010 (0.4% to 45.6%) Median home value ($84,800 to $417,500) → Each dot is one of the Iowa ZIP codes; 230 of 460 are drawn. The purple dot is ZIP 51104. Two things moving together does not mean one causes the other.
+
+## ZIP 51104's statistical twins
+
+We compared ZIP 51104 with 464 other Iowa ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 51106.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 51104 23,197 2.8%
+
+ZIP 51106 28,592 7.7%
+
+ZIP 52353 9,241 2.2%
+
+ZIP 52804 26,835 5.0%
+
+ZIP 52577 14,585 7.1%
+
+ZIP 52641 12,428 8.3%
+
+## Highest and lowest in Woodbury County
+
+ZIP code Share of homes built since 2010
+
+ZIP 51054 24.2%
+
+ZIP 51101 9.9%
+
+ZIP 51030 8.1%
+
+ZIP 51106 7.7%
+
+ZIP 51055 7.7%
+
+ZIP 51039 7.6%
+
+ZIP 51105 7.5%
+
+ZIP 51103 3.4%
+
+ZIP 51104 2.8%
+
+9 ZIP codes in Woodbury County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/51104](https://www.aptologia.com/us/studies/year-homes-were-built/51104)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

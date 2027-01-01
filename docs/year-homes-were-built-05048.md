@@ -1,0 +1,116 @@
+---
+title: "Year Homes Were Built in ZIP Code 05048 (Hartland, VT): 3.6% Built Since 2010"
+description: "In ZIP Code 05048 (Hartland, VT), 3.6% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). It also stands out on “193"
+---
+
+# Year Homes Were Built in ZIP Code 05048 (Hartland, VT): 3.6% Built Since 2010
+
+In ZIP Code 05048 (Hartland, VT), 3.6% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). It also stands out on “1939 or…
+
+## Year Homes Were Built in ZIP Code 05048 (Hartland, VT)
+
+In ZIP Code 05048 (Hartland, VT), 3.6% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 25.4%, against 11.7% nationwide.
+
+ZIP 05048 has the 39th lowest share of 163 Vermont ZIP codes.
+
+## How it compares
+
+ZIP 05048 3.6% Windsor County 4.2% Vermont 7.5% United States 11.4%
+
+## The full picture in ZIP 05048
+
+The dark line marks the U.S. share.
+
+2020 or later 0.0% 2010–2019 3.6% 2000–2009 5.0% 1990–1999 13.9% 1980–1989 16.8% 1970–1979 8.8% 1960–1969 13.8% 1950–1959 5.7% 1940–1949 7.0% 1939 or earlier 25.4% Group Homes Share Vermont U.S.
+
+2020 or later 0 0.0% 0.9% 2.0%
+
+2010–2019 42 3.6% 6.6% 9.4%
+
+2000–2009 59 5.0% 10.3% 13.6%
+
+1990–1999 163 13.9% 10.2% 12.4%
+
+1980–1989 198 16.8% 15.9% 12.9%
+
+1970–1979 104 8.8% 15.0% 14.2%
+
+1960–1969 162 13.8% 8.2% 9.9%
+
+1950–1959 67 5.7% 5.5% 9.5%
+
+1940–1949 82 7.0% 3.0% 4.4%
+
+1939 or earlier 299 25.4% 24.4% 11.7%
+
+## Where ZIP 05048 falls among Vermont ZIP codes
+
+Each bar counts Vermont ZIP codes. The purple bar is where ZIP 05048 falls. The ends group the lowest and highest 1%.
+
+## ZIP 05048's statistical twins
+
+We compared ZIP 05048 with 135 other Vermont ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 05346.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 05048 2,506 3.6%
+
+ZIP 05346 5,177 3.4%
+
+ZIP 05473 1,423 8.9%
+
+ZIP 05660 1,882 3.9%
+
+ZIP 05472 1,938 4.1%
+
+ZIP 05773 2,279 6.8%
+
+## What else is unusual about ZIP 05048
+
+Measure ZIP 05048 Against U.S. ZIP codes
+
+Share of households that moved in since 2020 5.8% lower than about 99%
+
+Share of remote workers aged 25 to 44 8.0% lower than about 99%
+
+Share of commuters traveling an hour or more 0.7% lower than about 99%
+
+Share of households that rent 5.3% lower than about 98%
+
+Median age 56.8 years higher than about 96%
+
+Share of households without internet 1.7% lower than about 94%
+
+## Highest and lowest in Windsor County
+
+ZIP code Share of homes built since 2010
+
+ZIP 05065 12.6%
+
+ZIP 05767 7.1%
+
+ZIP 05091 7.0%
+
+ZIP 05151 6.8%
+
+ZIP 05035 6.4%
+
+ZIP 05153 1.9%
+
+ZIP 05772 1.5%
+
+ZIP 05156 0.2%
+
+ZIP 05037 0.0%
+
+ZIP 05059 0.0%
+
+20 ZIP codes in Windsor County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/05048](https://www.aptologia.com/us/studies/year-homes-were-built/05048)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
