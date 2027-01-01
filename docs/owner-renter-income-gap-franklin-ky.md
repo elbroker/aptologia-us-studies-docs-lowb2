@@ -1,0 +1,70 @@
+---
+title: "The Owner–Renter Income Gap in Franklin, KY: 1.93 times"
+description: "In Franklin, KY, the typical homeowner earns 1.93 times what the typical renter earns. That is about the same as the U.S. figure (1.89 times). Homeown"
+---
+
+# The Owner–Renter Income Gap in Franklin, KY: 1.93 times
+
+In Franklin, KY, the typical homeowner earns 1.93 times what the typical renter earns. That is about the same as the U.S. figure (1.89 times). Homeowners…
+
+## The Owner–Renter Income Gap in Franklin, KY
+
+In Franklin, KY, the typical homeowner earns 1.93 times what the typical renter earns. That is about the same as the U.S. figure (1.89 times).
+
+Homeowners there have a median household income of $73,395; renters, $38,125.
+
+Franklin has the 82nd lowest income gap between owners and renters of 202 Kentucky cities and towns.
+
+## How it compares
+
+Franklin 1.93 times Simpson County 2.21 times Kentucky 1.98 times United States 1.89 times
+
+## Owners and renters
+
+Group Franklin Kentucky U.S.
+
+Homeowners $73,395 $78,998 $100,009
+
+Renters $38,125 $39,858 $52,966
+
+## Where Franklin falls among Kentucky cities and towns
+
+Each bar counts Kentucky cities and towns. The purple bar is where Franklin falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 217 Kentucky cities and towns with 1,000 or more residents, those with a higher share of households without a car tend to have a higher income gap between owners and renters (correlation 0.43). Franklin's share of households without a car is 4.3%. Going by that alone, you would expect its income gap between owners and renters to be about 1.97 times. It is 1.93 times, close to what you would expect.
+
+↑ Income gap between owners and renters (0.79 times to 4.36 times) Share of households without a car (0.0% to 26.5%) → Each dot is one of the Kentucky cities and towns. The purple dot is Franklin. Two things moving together does not mean one causes the other.
+
+## Franklin's statistical twins
+
+We compared Franklin with 242 other Kentucky cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Hopkinsville.
+
+City or town Residents Income gap between owners and renters
+
+Franklin 10,360 1.93 times
+
+Hopkinsville 30,906 1.67 times
+
+Lebanon 6,430 1.68 times
+
+Cadiz 2,677 1.88 times
+
+Lewisport 2,057 1.14 times
+
+Henderson 27,852 2.10 times
+
+## What else is unusual about Franklin
+
+Measure Franklin Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 17.6% lower than about 99%
+
+Share of workers in education and health care 14.0% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/owner-renter-income-gap/franklin-ky](https://www.aptologia.com/us/studies/owner-renter-income-gap/franklin-ky)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
