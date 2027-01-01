@@ -1,0 +1,70 @@
+---
+title: "When Residents Moved In in Orleans County, VT: 19.2% Moved In Since 2020"
+description: "In Orleans County, VT, 19.2% of households moved in since 2020. That is 5.6 percentage points below the U.S. share (24.8%). Orleans County has the 6th"
+---
+
+# When Residents Moved In in Orleans County, VT: 19.2% Moved In Since 2020
+
+In Orleans County, VT, 19.2% of households moved in since 2020. That is 5.6 percentage points below the U.S. share (24.8%). Orleans County has the 6th…
+
+## When Residents Moved In in Orleans County, VT
+
+In Orleans County, VT, 19.2% of households moved in since 2020. That is 5.6 percentage points below the U.S. share (24.8%).
+
+Orleans County has the 6th highest share of 14 Vermont counties.
+
+It also stands out on “1989 or earlier”: 14.9%, against 9.5% nationwide.
+
+## How it compares
+
+Orleans County 19.2% Vermont 20.8% United States 24.8%
+
+## The full picture in Orleans County
+
+The dark line marks the U.S. share.
+
+2023 or later 3.0% 2020–2022 16.3% 2010–2019 35.9% 2000–2009 19.2% 1990–1999 10.8% 1989 or earlier 14.9% Group Occupied homes Share Vermont U.S.
+
+2023 or later 359 3.0% 3.5% 4.6%
+
+2020–2022 1,963 16.3% 17.3% 20.2%
+
+2010–2019 4,336 35.9% 36.9% 39.6%
+
+2000–2009 2,314 19.2% 17.5% 16.4%
+
+1990–1999 1,298 10.8% 11.1% 9.6%
+
+1989 or earlier 1,802 14.9% 13.8% 9.5%
+
+## What else is unusual about Orleans County
+
+Measure Orleans County Against U.S. counties
+
+Share of homes heated with electricity 3.8% lower than about 99%
+
+Share of vacant homes kept for seasonal use 83.3% higher than about 96%
+
+## Cities and towns in Orleans County
+
+City or town Residents Share of households that moved in since 2020
+
+Newport 4,394 23.4%
+
+Orleans 809 34.4%
+
+Derby Line 783 22.9%
+
+Barton 730 29.7%
+
+Derby Center 693 11.4%
+
+North Troy 506 17.0%
+
+Newport Center 280 49.4%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/orleans-county-vt](https://www.aptologia.com/us/studies/when-residents-moved-in/orleans-county-vt)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
