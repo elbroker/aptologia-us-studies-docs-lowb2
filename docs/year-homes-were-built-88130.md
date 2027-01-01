@@ -1,0 +1,84 @@
+---
+title: "Year Homes Were Built in ZIP Code 88130 (Portales, NM): 7.3% Built Since 2010"
+description: "In ZIP Code 88130 (Portales, NM), 7.3% of homes were built in 2010 or later. That is 4.1 percentage points below the U.S. share (11.4%). It also stand"
+---
+
+# Year Homes Were Built in ZIP Code 88130 (Portales, NM): 7.3% Built Since 2010
+
+In ZIP Code 88130 (Portales, NM), 7.3% of homes were built in 2010 or later. That is 4.1 percentage points below the U.S. share (11.4%). It also stands out
+
+## Year Homes Were Built in ZIP Code 88130 (Portales, NM)
+
+In ZIP Code 88130 (Portales, NM), 7.3% of homes were built in 2010 or later. That is 4.1 percentage points below the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 5.5%, against 11.7% nationwide.
+
+ZIP 88130 has the 89th highest share of 183 New Mexico ZIP codes.
+
+## How it compares
+
+ZIP 88130 7.3% Roosevelt County 7.3% New Mexico 9.8% United States 11.4%
+
+## The full picture in ZIP 88130
+
+The dark line marks the U.S. share.
+
+2020 or later 0.8% 2010–2019 6.5% 2000–2009 11.2% 1990–1999 13.4% 1980–1989 13.2% 1970–1979 19.1% 1960–1969 13.6% 1950–1959 11.3% 1940–1949 5.4% 1939 or earlier 5.5% Group Homes Share New Mexico U.S.
+
+2020 or later 64 0.8% 1.4% 2.0%
+
+2010–2019 524 6.5% 8.4% 9.4%
+
+2000–2009 902 11.2% 15.5% 13.6%
+
+1990–1999 1,077 13.4% 15.8% 12.4%
+
+1980–1989 1,057 13.2% 16.2% 12.9%
+
+1970–1979 1,534 19.1% 16.9% 14.2%
+
+1960–1969 1,093 13.6% 9.0% 9.9%
+
+1950–1959 907 11.3% 8.9% 9.5%
+
+1940–1949 433 5.4% 3.5% 4.4%
+
+1939 or earlier 439 5.5% 4.4% 11.7%
+
+## Where ZIP 88130 falls among New Mexico ZIP codes
+
+Each bar counts New Mexico ZIP codes. The purple bar is where ZIP 88130 falls. The ends group the lowest and highest 1%.
+
+## ZIP 88130's statistical twins
+
+We compared ZIP 88130 with 178 other New Mexico ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 88101.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 88130 17,842 7.3%
+
+ZIP 88101 44,846 14.8%
+
+ZIP 88030 24,413 5.5%
+
+ZIP 88203 28,753 2.7%
+
+ZIP 88201 27,524 7.7%
+
+ZIP 88045 3,303 6.7%
+
+## What else is unusual about ZIP 88130
+
+Measure ZIP 88130 Against U.S. ZIP codes
+
+Share of commuters traveling an hour or more 1.2% lower than about 97%
+
+Median age 30.0 years lower than about 96%
+
+Share of residents who came from another state 6.2% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/88130](https://www.aptologia.com/us/studies/year-homes-were-built/88130)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

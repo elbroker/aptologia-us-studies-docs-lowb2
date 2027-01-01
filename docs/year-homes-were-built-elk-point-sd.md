@@ -1,0 +1,102 @@
+---
+title: "Year Homes Were Built in Elk Point, SD: 6.0% Built Since 2010"
+description: "In Elk Point, SD, 6.0% of homes were built in 2010 or later. That is 5.5 percentage points below the U.S. share (11.4%). It also stands out on “1990–1"
+---
+
+# Year Homes Were Built in Elk Point, SD: 6.0% Built Since 2010
+
+In Elk Point, SD, 6.0% of homes were built in 2010 or later. That is 5.5 percentage points below the U.S. share (11.4%). It also stands out on “1990–1999”…
+
+## Year Homes Were Built in Elk Point, SD
+
+In Elk Point, SD, 6.0% of homes were built in 2010 or later. That is 5.5 percentage points below the U.S. share (11.4%).
+
+It also stands out on “1990–1999”: 24.3%, against 12.4% nationwide.
+
+Elk Point has the 27th lowest share of 70 South Dakota cities and towns.
+
+## How it compares
+
+Elk Point 6.0% Union County 17.3% South Dakota 15.5% United States 11.4%
+
+## The full picture in Elk Point
+
+The dark line marks the U.S. share.
+
+2020 or later 1.5% 2010–2019 4.5% 2000–2009 21.6% 1990–1999 24.3% 1980–1989 3.5% 1970–1979 15.3% 1960–1969 4.9% 1950–1959 2.4% 1940–1949 4.5% 1939 or earlier 17.5% Group Homes Share South Dakota U.S.
+
+2020 or later 15 1.5% 2.3% 2.0%
+
+2010–2019 46 4.5% 13.1% 9.4%
+
+2000–2009 221 21.6% 14.2% 13.6%
+
+1990–1999 248 24.3% 11.5% 12.4%
+
+1980–1989 36 3.5% 9.1% 12.9%
+
+1970–1979 156 15.3% 14.5% 14.2%
+
+1960–1969 50 4.9% 7.6% 9.9%
+
+1950–1959 24 2.4% 8.0% 9.5%
+
+1940–1949 46 4.5% 3.9% 4.4%
+
+1939 or earlier 179 17.5% 15.8% 11.7%
+
+## Where Elk Point falls among South Dakota cities and towns
+
+Each bar counts South Dakota cities and towns. The purple bar is where Elk Point falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 73 South Dakota cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes built since 2010 (correlation 0.62). Elk Point's median home value is $248,500. Going by that alone, you would expect its share of homes built since 2010 to be about 14.6%. It is 6.0%.
+
+↑ Share of homes built since 2010 (0.0% to 50.2%) Median home value ($33,100 to $565,600) → Each dot is one of the South Dakota cities and towns. The purple dot is Elk Point. Two things moving together does not mean one causes the other.
+
+## Elk Point's statistical twins
+
+We compared Elk Point with 74 other South Dakota cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Lennox.
+
+City or town Residents Share of homes built since 2010
+
+Elk Point 2,537 6.0%
+
+Lennox 2,468 7.8%
+
+Blackhawk 2,934 5.5%
+
+Belle Fourche 5,804 9.6%
+
+Aberdeen 28,189 13.7%
+
+Parker 1,280 10.3%
+
+## What else is unusual about Elk Point
+
+Measure Elk Point Against U.S. cities and towns
+
+Income gap between owners and renters 4.63 times higher than about 99%
+
+Share of commuters who leave before 6 a.m. 4.9% lower than about 94%
+
+## Highest and lowest in Union County
+
+City or town Share of homes built since 2010
+
+Dakota Dunes 27.3%
+
+North Sioux City 26.6%
+
+Beresford 17.2%
+
+Elk Point 6.0%
+
+4 cities and towns in Union County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/elk-point-sd](https://www.aptologia.com/us/studies/year-homes-were-built/elk-point-sd)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

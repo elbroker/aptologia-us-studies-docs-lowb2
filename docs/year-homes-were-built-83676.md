@@ -1,0 +1,106 @@
+---
+title: "Year Homes Were Built in ZIP Code 83676 (Wilder, ID): 21.7% Built Since 2010"
+description: "In ZIP Code 83676 (Wilder, ID), 21.7% of homes were built in 2010 or later. That is 10.2 percentage points above the U.S. share (11.4%). It also stand"
+---
+
+# Year Homes Were Built in ZIP Code 83676 (Wilder, ID): 21.7% Built Since 2010
+
+In ZIP Code 83676 (Wilder, ID), 21.7% of homes were built in 2010 or later. That is 10.2 percentage points above the U.S. share (11.4%). It also stands out
+
+## Year Homes Were Built in ZIP Code 83676 (Wilder, ID)
+
+In ZIP Code 83676 (Wilder, ID), 21.7% of homes were built in 2010 or later. That is 10.2 percentage points above the U.S. share (11.4%).
+
+It also stands out on “2010–2019”: 19.5%, against 9.4% nationwide.
+
+It is higher than in about 91% of U.S. ZIP codes.
+
+ZIP 83676 has the 27th highest share of 162 Idaho ZIP codes.
+
+## How it compares
+
+ZIP 83676 21.7% Canyon County 23.6% Idaho 18.1% United States 11.4%
+
+## The full picture in ZIP 83676
+
+The dark line marks the U.S. share.
+
+2020 or later 2.1% 2010–2019 19.5% 2000–2009 21.5% 1990–1999 8.1% 1980–1989 9.6% 1970–1979 17.5% 1960–1969 3.9% 1950–1959 3.7% 1940–1949 4.0% 1939 or earlier 10.1% Group Homes Share Idaho U.S.
+
+2020 or later 40 2.1% 3.9% 2.0%
+
+2010–2019 369 19.5% 14.2% 9.4%
+
+2000–2009 405 21.5% 18.3% 13.6%
+
+1990–1999 153 8.1% 15.2% 12.4%
+
+1980–1989 181 9.6% 9.4% 12.9%
+
+1970–1979 331 17.5% 15.6% 14.2%
+
+1960–1969 74 3.9% 6.2% 9.9%
+
+1950–1959 69 3.7% 5.9% 9.5%
+
+1940–1949 76 4.0% 3.5% 4.4%
+
+1939 or earlier 190 10.1% 7.9% 11.7%
+
+## Where ZIP 83676 falls among Idaho ZIP codes
+
+Each bar counts Idaho ZIP codes. The purple bar is where ZIP 83676 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 115 Idaho ZIP codes with 1,000 or more residents, those with a higher share of renters paying $2,000 or more tend to have a higher share of homes built since 2010 (correlation 0.68). ZIP 83676's share of renters paying $2,000 or more is 2.9%. Going by that alone, you would expect its share of homes built since 2010 to be about 11.4%. It is 21.7%.
+
+↑ Share of homes built since 2010 (1.3% to 39.8%) Share of renters paying $2,000 or more (0.0% to 47.5%) → Each dot is one of the Idaho ZIP codes. The purple dot is ZIP 83676. Two things moving together does not mean one causes the other.
+
+## ZIP 83676's statistical twins
+
+We compared ZIP 83676 with 158 other Idaho ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 83660.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 83676 5,105 21.7%
+
+ZIP 83660 6,434 10.4%
+
+ZIP 83338 21,944 16.4%
+
+ZIP 83628 5,006 14.6%
+
+ZIP 83617 19,058 10.1%
+
+ZIP 83316 10,456 10.3%
+
+## Highest and lowest in Canyon County
+
+ZIP code Share of homes built since 2010
+
+ZIP 83644 36.6%
+
+ZIP 83607 31.3%
+
+ZIP 83687 30.1%
+
+ZIP 83686 22.1%
+
+ZIP 83676 21.7%
+
+ZIP 83605 18.3%
+
+ZIP 83651 16.4%
+
+ZIP 83660 10.4%
+
+ZIP 83626 8.8%
+
+9 ZIP codes in Canyon County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/83676](https://www.aptologia.com/us/studies/year-homes-were-built/83676)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
