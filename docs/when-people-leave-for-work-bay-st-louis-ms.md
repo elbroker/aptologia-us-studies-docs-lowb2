@@ -1,0 +1,94 @@
+---
+title: "When People Leave for Work in Bay St. Louis, MS: 10.6% Leave Before 6 a.m."
+description: "In Bay St. Louis, MS, 10.6% of commuters leave home before 6 a.m.. That is 3.8 percentage points below the U.S. share (14.4%). It is the lowest of the"
+---
+
+# When People Leave for Work in Bay St. Louis, MS: 10.6% Leave Before 6 a.m.
+
+In Bay St. Louis, MS, 10.6% of commuters leave home before 6 a.m.. That is 3.8 percentage points below the U.S. share (14.4%). It is the lowest of the 5…
+
+## When People Leave for Work in Bay St. Louis, MS
+
+In Bay St. Louis, MS, 10.6% of commuters leave home before 6 a.m.. That is 3.8 percentage points below the U.S. share (14.4%).
+
+It is the lowest of the 5 cities and towns measured in Hancock County.
+
+It also stands out on “7:00–7:59”: 38.3%, against 26.3% nationwide.
+
+Bay St. Louis has the 34th lowest share of 167 Mississippi cities and towns.
+
+## How it compares
+
+Bay St. Louis 10.6% Hancock County 19.1% Mississippi 16.4% United States 14.4%
+
+## The full picture in Bay St. Louis
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 3.6% 5:00–5:59 7.0% 6:00–6:59 21.8% 7:00–7:59 38.3% 8:00–8:59 12.6% 9:00–9:59 5.8% 10 a.m.–3:59 p.m. 8.0% 4 p.m.–midnight 3.0% Group Workers Share Mississippi U.S.
+
+Midnight–4:59 a.m. 138 3.6% 6.6% 5.5%
+
+5:00–5:59 272 7.0% 9.9% 8.9%
+
+6:00–6:59 845 21.8% 23.6% 18.1%
+
+7:00–7:59 1,486 38.3% 29.7% 26.3%
+
+8:00–8:59 490 12.6% 11.2% 16.9%
+
+9:00–9:59 225 5.8% 4.0% 6.8%
+
+10 a.m.–3:59 p.m. 309 8.0% 8.7% 11.4%
+
+4 p.m.–midnight 116 3.0% 6.4% 6.2%
+
+## Where Bay St. Louis falls among Mississippi cities and towns
+
+Each bar counts Mississippi cities and towns. The purple bar is where Bay St. Louis falls. The ends group the lowest and highest 1%.
+
+## Bay St. Louis's statistical twins
+
+We compared Bay St. Louis with 193 other Mississippi cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Ocean Springs.
+
+City or town Residents Share of commuters who leave before 6 a.m.
+
+Bay St. Louis 10,188 10.6%
+
+Ocean Springs 18,646 14.5%
+
+Diamondhead 9,338 16.7%
+
+Pass Christian 6,097 7.9%
+
+Vancleave 5,078 31.7%
+
+Long Beach 17,009 11.7%
+
+## What else is unusual about Bay St. Louis
+
+Measure Bay St. Louis Against U.S. cities and towns
+
+Share of residents who came from another state 7.5% higher than about 96%
+
+## Highest and lowest in Hancock County
+
+City or town Share of commuters who leave before 6 a.m.
+
+Kiln 39.6%
+
+Pearlington 33.0%
+
+Waveland 21.1%
+
+Diamondhead 16.7%
+
+Bay St. Louis 10.6%
+
+5 cities and towns in Hancock County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/bay-st-louis-ms](https://www.aptologia.com/us/studies/when-people-leave-for-work/bay-st-louis-ms)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
