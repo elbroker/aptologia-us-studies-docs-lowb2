@@ -1,0 +1,80 @@
+---
+title: "Why Homes Sit Empty in Bristol, VA: 5.7% Are Seasonal"
+description: "In Bristol, VA, 5.7% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%). It also stands out on “Ot"
+---
+
+# Why Homes Sit Empty in Bristol, VA: 5.7% Are Seasonal
+
+In Bristol, VA, 5.7% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%). It also stands out on “Other…
+
+## Why Homes Sit Empty in Bristol, VA
+
+In Bristol, VA, 5.7% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%).
+
+It also stands out on “Other vacant”: 51.7%, against 35.9% nationwide.
+
+Bristol has the 18th lowest share of 64 Virginia cities and towns.
+
+## How it compares
+
+Bristol 5.7% Bristol city 5.7% Virginia 23.6% United States 32.6%
+
+## The full picture in Bristol
+
+The dark line marks the U.S. share.
+
+For rent 24.2% Rented, not moved in 4.2% For sale 8.8% Sold, not moved in 5.5% Seasonal or occasional use 5.7% Migrant workers 0.0% Other vacant 51.7% Group Vacant homes Share Virginia U.S.
+
+For rent 343 24.2% 17.5% 18.2%
+
+Rented, not moved in 59 4.2% 5.3% 3.5%
+
+For sale 124 8.8% 5.8% 5.5%
+
+Sold, not moved in 78 5.5% 5.2% 4.1%
+
+Seasonal or occasional use 80 5.7% 23.6% 32.6%
+
+Migrant workers 0 0.0% 0.2% 0.2%
+
+Other vacant 731 51.7% 42.4% 35.9%
+
+## Where Bristol falls among Virginia cities and towns
+
+Each bar counts Virginia cities and towns. The purple bar is where Bristol falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 237 Virginia cities and towns with 1,000 or more residents, those with a higher share of residents 65 or older tend to have a higher share of vacant homes kept for seasonal use (correlation 0.40). Bristol's share of residents 65 or older is 23.7%. Going by that alone, you would expect its share of vacant homes kept for seasonal use to be about 22.2%. It is 5.7%.
+
+↑ Share of vacant homes kept for seasonal use (0.0% to 97.5%) Share of residents 65 or older (2.5% to 42.0%) → Each dot is one of the Virginia cities and towns. The purple dot is Bristol. Two things moving together does not mean one causes the other.
+
+## Bristol's statistical twins
+
+We compared Bristol with 378 other Virginia cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Pulaski.
+
+City or town Residents Share of vacant homes kept for seasonal use
+
+Bristol 16,849 5.7%
+
+Pulaski 8,893 9.8%
+
+Roanoke 98,355 8.3%
+
+Danville 42,214 6.1%
+
+Bedford 7,724 10.5%
+
+Hopewell 22,959 13.6%
+
+## What else is unusual about Bristol
+
+Measure Bristol Against U.S. cities and towns
+
+Share of households without internet 20.4% higher than about 96%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/why-homes-sit-empty/bristol-va](https://www.aptologia.com/us/studies/why-homes-sit-empty/bristol-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
