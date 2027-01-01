@@ -1,0 +1,96 @@
+---
+title: "Year Homes Were Built in Rochester, NH: 10.1% Built Since 2010"
+description: "In Rochester, NH, 10.1% of homes were built in 2010 or later. That is 1.3 percentage points below the U.S. share (11.4%). It also stands out on “1939 "
+---
+
+# Year Homes Were Built in Rochester, NH: 10.1% Built Since 2010
+
+In Rochester, NH, 10.1% of homes were built in 2010 or later. That is 1.3 percentage points below the U.S. share (11.4%). It also stands out on “1939 or…
+
+## Year Homes Were Built in Rochester, NH
+
+In Rochester, NH, 10.1% of homes were built in 2010 or later. That is 1.3 percentage points below the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 17.5%, against 11.7% nationwide.
+
+Rochester has the 16th highest share of 66 New Hampshire cities and towns.
+
+## How it compares
+
+Rochester 10.1% Strafford County 10.3% New Hampshire 7.9% United States 11.4%
+
+## The full picture in Rochester
+
+The dark line marks the U.S. share.
+
+2020 or later 2.0% 2010–2019 8.1% 2000–2009 11.9% 1990–1999 8.1% 1980–1989 17.7% 1970–1979 11.0% 1960–1969 9.8% 1950–1959 10.2% 1940–1949 3.7% 1939 or earlier 17.5% Group Homes Share New Hampshire U.S.
+
+2020 or later 298 2.0% 1.3% 2.0%
+
+2010–2019 1,192 8.1% 6.6% 9.4%
+
+2000–2009 1,748 11.9% 11.8% 13.6%
+
+1990–1999 1,194 8.1% 10.1% 12.4%
+
+1980–1989 2,601 17.7% 18.8% 12.9%
+
+1970–1979 1,624 11.0% 14.6% 14.2%
+
+1960–1969 1,435 9.8% 8.3% 9.9%
+
+1950–1959 1,498 10.2% 6.5% 9.5%
+
+1940–1949 542 3.7% 3.4% 4.4%
+
+1939 or earlier 2,566 17.5% 18.6% 11.7%
+
+## Where Rochester falls among New Hampshire cities and towns
+
+Each bar counts New Hampshire cities and towns. The purple bar is where Rochester falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 64 New Hampshire cities and towns with 1,000 or more residents, those with a higher share of renters paying $2,000 or more tend to have a higher share of homes built since 2010 (correlation 0.47). Rochester's share of renters paying $2,000 or more is 14.3%. Going by that alone, you would expect its share of homes built since 2010 to be about 6.2%. It is 10.1%.
+
+↑ Share of homes built since 2010 (0.0% to 25.7%) Share of renters paying $2,000 or more (0.0% to 64.0%) → Each dot is one of the New Hampshire cities and towns. The purple dot is Rochester. Two things moving together does not mean one causes the other.
+
+## Rochester's statistical twins
+
+We compared Rochester with 65 other New Hampshire cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Somersworth.
+
+City or town Residents Share of homes built since 2010
+
+Rochester 33,144 10.1%
+
+Somersworth 12,111 7.2%
+
+Milford 8,956 4.6%
+
+Manchester 115,643 4.5%
+
+Keene 22,939 5.1%
+
+Concord 44,375 6.3%
+
+## Highest and lowest in Strafford County
+
+City or town Share of homes built since 2010
+
+Durham 21.4%
+
+Dover 10.5%
+
+Rochester 10.1%
+
+Somersworth 7.2%
+
+Farmington 7.1%
+
+5 cities and towns in Strafford County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/rochester-nh](https://www.aptologia.com/us/studies/year-homes-were-built/rochester-nh)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,120 @@
+---
+title: "Year Homes Were Built in Marina del Rey, CA: 30.7% Built Since 2010"
+description: "In Marina del Rey, CA, 30.7% of homes were built in 2010 or later. That is 2.7 times the U.S. share (11.4%). It is the highest of the 133 cities and t"
+---
+
+# Year Homes Were Built in Marina del Rey, CA: 30.7% Built Since 2010
+
+In Marina del Rey, CA, 30.7% of homes were built in 2010 or later. That is 2.7 times the U.S. share (11.4%). It is the highest of the 133 cities and towns…
+
+## Year Homes Were Built in Marina del Rey, CA
+
+In Marina del Rey, CA, 30.7% of homes were built in 2010 or later. That is 2.7 times the U.S. share (11.4%).
+
+It is the highest of the 133 cities and towns measured in Los Angeles County.
+
+It also stands out on “2020 or later”: 8.5%, against 2.0% nationwide.
+
+Marina del Rey has the 19th highest share of 1,038 California cities and towns.
+
+It is higher than in about 96% of U.S. cities and towns.
+
+## How it compares
+
+Marina del Rey 30.7% Los Angeles County 5.8% California 7.9% United States 11.4%
+
+## The full picture in Marina del Rey
+
+The dark line marks the U.S. share.
+
+2020 or later 8.5% 2010–2019 22.2% 2000–2009 6.3% 1990–1999 6.7% 1980–1989 10.0% 1970–1979 24.6% 1960–1969 17.8% 1950–1959 3.6% 1940–1949 0.4% 1939 or earlier 0.0% Group Homes Share California U.S.
+
+2020 or later 645 8.5% 1.3% 2.0%
+
+2010–2019 1,682 22.2% 6.5% 9.4%
+
+2000–2009 475 6.3% 11.2% 13.6%
+
+1990–1999 511 6.7% 10.1% 12.4%
+
+1980–1989 756 10.0% 14.9% 12.9%
+
+1970–1979 1,870 24.6% 16.8% 14.2%
+
+1960–1969 1,350 17.8% 12.5% 9.9%
+
+1950–1959 272 3.6% 12.4% 9.5%
+
+1940–1949 29 0.4% 5.4% 4.4%
+
+1939 or earlier 0 0.0% 8.9% 11.7%
+
+## Where Marina del Rey falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where Marina del Rey falls. The ends group the lowest and highest 1%.
+
+## Marina del Rey's statistical twins
+
+We compared Marina del Rey with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Emeryville.
+
+City or town Residents Share of homes built since 2010
+
+Marina del Rey 9,176 30.7%
+
+Emeryville 13,081 18.8%
+
+Contra Costa Centre 6,893 15.3%
+
+West Hollywood 34,884 5.8%
+
+Santa Monica 91,169 6.7%
+
+Mountain View 83,732 16.6%
+
+## What else is unusual about Marina del Rey
+
+Measure Marina del Rey Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 65.0% higher than about 99%
+
+Share of households that moved in since 2020 56.0% higher than about 99%
+
+Share of homeowners with no mortgage 7.4% lower than about 99%
+
+Share of workers who work from home 55.0% higher than about 99%
+
+Share of renters paying $2,000 or more 92.5% higher than about 99%
+
+Share of households that rent 94.4% higher than about 99%
+
+## Highest and lowest in Los Angeles County
+
+City or town Share of homes built since 2010
+
+Marina del Rey 30.7%
+
+Santa Fe Springs 13.0%
+
+Santa Clarita 10.0%
+
+Azusa 9.4%
+
+Del Aire 9.3%
+
+Desert View Highlands 0.0%
+
+North El Monte 0.0%
+
+Quartz Hill 0.0%
+
+Rose Hills 0.0%
+
+Vincent 0.0%
+
+133 cities and towns in Los Angeles County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/marina-del-rey-ca](https://www.aptologia.com/us/studies/year-homes-were-built/marina-del-rey-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
