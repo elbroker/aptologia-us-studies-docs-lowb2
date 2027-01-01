@@ -1,0 +1,98 @@
+---
+title: "Rent Price Distribution in ZIP Code 15068 (New Kensington, PA)"
+description: "In ZIP Code 15068 (New Kensington, PA), 0.7% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out "
+---
+
+# Rent Price Distribution in ZIP Code 15068 (New Kensington, PA)
+
+In ZIP Code 15068 (New Kensington, PA), 0.7% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on…
+
+In ZIP Code 15068 (New Kensington, PA), 0.7% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “Under $500”: 24.6%, against 6.3% nationwide.
+
+ZIP 15068 has the 66th lowest share of 550 Pennsylvania ZIP codes.
+
+## How it compares
+
+ZIP 15068 0.7% Westmoreland County 2.5% Pennsylvania 13.1% United States 24.3%
+
+## The full picture in ZIP 15068
+
+The dark line marks the U.S. share.
+
+Under $500 24.6% $500–$999 42.0% $1,000–$1,499 25.1% $1,500–$1,999 7.6% $2,000–$2,499 0.6% $2,500–$2,999 0.1% $3,000 or more 0.0% Group Renter homes Share Pennsylvania U.S.
+
+Under $500 1,105 24.6% 8.3% 6.3%
+
+$500–$999 1,885 42.0% 26.4% 20.2%
+
+$1,000–$1,499 1,123 25.1% 32.9% 28.1%
+
+$1,500–$1,999 339 7.6% 19.3% 21.1%
+
+$2,000–$2,499 26 0.6% 7.7% 12.0%
+
+$2,500–$2,999 5 0.1% 2.6% 5.5%
+
+$3,000 or more 0 0.0% 2.8% 6.8%
+
+## Where ZIP 15068 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 15068 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 936 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of renters paying $2,000 or more (correlation 0.76). ZIP 15068's median home value is $174,400. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 3.6%. It is 0.7%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 61.7%) Median home value ($64,600 to $730,000) → Each dot is one of the Pennsylvania ZIP codes; 234 of 936 are drawn. The purple dot is ZIP 15068. Two things moving together does not mean one causes the other.
+
+## ZIP 15068's statistical twins
+
+We compared ZIP 15068 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 15001.
+
+ZIP code Residents Share of renters paying $2,000 or more
+
+ZIP 15068 36,203 0.7%
+
+ZIP 15001 31,976 6.1%
+
+ZIP 16001 39,234 2.6%
+
+ZIP 15010 28,542 4.8%
+
+ZIP 15122 18,816 0.8%
+
+ZIP 15644 18,512 3.6%
+
+## Highest and lowest in Westmoreland County
+
+ZIP code Share of renters paying $2,000 or more
+
+ZIP 15632 6.4%
+
+ZIP 15601 4.0%
+
+ZIP 15644 3.6%
+
+ZIP 15642 3.2%
+
+ZIP 15627 2.4%
+
+ZIP 15012 0.0%
+
+ZIP 15062 0.0%
+
+ZIP 15613 0.0%
+
+ZIP 15626 0.0%
+
+ZIP 15672 0.0%
+
+15 ZIP codes in Westmoreland County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/15068](https://www.aptologia.com/us/studies/rent-price-distribution/15068)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

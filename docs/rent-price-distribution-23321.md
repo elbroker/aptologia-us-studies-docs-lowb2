@@ -1,0 +1,98 @@
+---
+title: "Rent Price Distribution in ZIP Code 23321 (Chesapeake, VA)"
+description: "In ZIP Code 23321 (Chesapeake, VA), 15.9% of renters pay $2,000 or more a month. That is 8.4 percentage points below the U.S. share (24.3%). It also s"
+---
+
+# Rent Price Distribution in ZIP Code 23321 (Chesapeake, VA)
+
+In ZIP Code 23321 (Chesapeake, VA), 15.9% of renters pay $2,000 or more a month. That is 8.4 percentage points below the U.S. share (24.3%). It also stands
+
+In ZIP Code 23321 (Chesapeake, VA), 15.9% of renters pay $2,000 or more a month. That is 8.4 percentage points below the U.S. share (24.3%).
+
+It also stands out on “$1,500–$1,999”: 41.1%, against 21.1% nationwide.
+
+ZIP 23321 has the 147th highest share of 299 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 23321 15.9% Chesapeake city 22.6% Virginia 29.5% United States 24.3%
+
+## The full picture in ZIP 23321
+
+The dark line marks the U.S. share.
+
+Under $500 1.2% $500–$999 9.8% $1,000–$1,499 32.0% $1,500–$1,999 41.1% $2,000–$2,499 9.8% $2,500–$2,999 1.2% $3,000 or more 4.9% Group Renter homes Share Virginia U.S.
+
+Under $500 34 1.2% 5.0% 6.3%
+
+$500–$999 290 9.8% 16.1% 20.2%
+
+$1,000–$1,499 944 32.0% 25.0% 28.1%
+
+$1,500–$1,999 1,213 41.1% 24.4% 21.1%
+
+$2,000–$2,499 288 9.8% 15.5% 12.0%
+
+$2,500–$2,999 36 1.2% 6.9% 5.5%
+
+$3,000 or more 146 4.9% 7.0% 6.8%
+
+## Where ZIP 23321 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 23321 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 519 Virginia ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of renters paying $2,000 or more (correlation 0.84). ZIP 23321's median home value is $367,900. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 20.4%. It is 15.9%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 91.7%) Median home value ($86,200 to $1,064,500) → Each dot is one of the Virginia ZIP codes; 260 of 519 are drawn. The purple dot is ZIP 23321. Two things moving together does not mean one causes the other.
+
+## ZIP 23321's statistical twins
+
+We compared ZIP 23321 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 23323.
+
+ZIP code Residents Share of renters paying $2,000 or more
+
+ZIP 23321 40,176 15.9%
+
+ZIP 23323 43,043 31.1%
+
+ZIP 23831 39,529 17.5%
+
+ZIP 23464 75,061 26.7%
+
+ZIP 23836 15,298 19.3%
+
+ZIP 23455 49,977 28.8%
+
+## What else is unusual about ZIP 23321
+
+Measure ZIP 23321 Against U.S. ZIP codes
+
+Share of adults who are veterans 15.2% higher than about 97%
+
+Share of homeowners with no mortgage 25.6% lower than about 95%
+
+## Highest and lowest in Chesapeake city
+
+ZIP code Share of renters paying $2,000 or more
+
+ZIP 23322 40.0%
+
+ZIP 23323 31.1%
+
+ZIP 23320 28.0%
+
+ZIP 23321 15.9%
+
+ZIP 23325 14.0%
+
+ZIP 23324 8.8%
+
+6 ZIP codes in Chesapeake city have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/23321](https://www.aptologia.com/us/studies/rent-price-distribution/23321)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
