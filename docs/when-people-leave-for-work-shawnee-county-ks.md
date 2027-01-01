@@ -1,0 +1,96 @@
+---
+title: "When People Leave for Work in Shawnee County, KS: 10.7% Leave Before 6 a.m."
+description: "In Shawnee County, KS, 10.7% of commuters leave home before 6 a.m.. That is 3.6 percentage points below the U.S. share (14.4%). It also stands out on…"
+---
+
+# When People Leave for Work in Shawnee County, KS: 10.7% Leave Before 6 a.m.
+
+In Shawnee County, KS, 10.7% of commuters leave home before 6 a.m.. That is 3.6 percentage points below the U.S. share (14.4%). It also stands out on…
+
+## When People Leave for Work in Shawnee County, KS
+
+In Shawnee County, KS, 10.7% of commuters leave home before 6 a.m.. That is 3.6 percentage points below the U.S. share (14.4%).
+
+It also stands out on “7:00–7:59”: 35.6%, against 26.3% nationwide.
+
+Shawnee County has the 25th lowest share of 105 Kansas counties.
+
+## How it compares
+
+Shawnee County 10.7% Kansas 13.5% United States 14.4%
+
+## The full picture in Shawnee County
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 3.0% 5:00–5:59 7.7% 6:00–6:59 17.8% 7:00–7:59 35.6% 8:00–8:59 14.3% 9:00–9:59 3.9% 10 a.m.–3:59 p.m. 10.4% 4 p.m.–midnight 7.4% Group Workers Share Kansas U.S.
+
+Midnight–4:59 a.m. 2,210 3.0% 4.7% 5.5%
+
+5:00–5:59 5,663 7.7% 8.7% 8.9%
+
+6:00–6:59 13,035 17.8% 17.9% 18.1%
+
+7:00–7:59 26,092 35.6% 31.7% 26.3%
+
+8:00–8:59 10,480 14.3% 14.9% 16.9%
+
+9:00–9:59 2,895 3.9% 5.0% 6.8%
+
+10 a.m.–3:59 p.m. 7,595 10.4% 10.6% 11.4%
+
+4 p.m.–midnight 5,401 7.4% 6.6% 6.2%
+
+## Where Shawnee County falls among Kansas counties
+
+Each bar counts Kansas counties. The purple bar is where Shawnee County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 105 Kansas counties with 1,000 or more residents, those with a higher share of homes with nine or more rooms tend to have a lower share of commuters who leave before 6 a.m. (correlation -0.46). Shawnee County's share of homes with nine or more rooms is 14.7%. Going by that alone, you would expect its share of commuters who leave before 6 a.m. to be about 16.1%. It is 10.7%.
+
+↑ Share of commuters who leave before 6 a.m. (4.3% to 27.4%) Share of homes with nine or more rooms (9.0% to 28.1%) → Each dot is one of the Kansas counties. The purple dot is Shawnee County. Two things moving together does not mean one causes the other.
+
+## Shawnee County's statistical twins
+
+We compared Shawnee County with 104 other Kansas counties across up to 35 measures of housing, income, work and daily life. The closest match is Sedgwick County.
+
+County Residents Share of commuters who leave before 6 a.m.
+
+Shawnee County 178,025 10.7%
+
+Sedgwick County 528,226 14.3%
+
+Saline County 53,668 14.5%
+
+Reno County 61,553 16.8%
+
+Harvey County 33,756 17.9%
+
+Cowley County 34,411 18.5%
+
+## What else is unusual about Shawnee County
+
+Measure Shawnee County Against U.S. counties
+
+Share of vacant homes kept for seasonal use 1.5% lower than about 99%
+
+## Cities and towns in Shawnee County
+
+City or town Residents Share of commuters who leave before 6 a.m.
+
+Topeka 125,786 10.6%
+
+Silver Lake 1,553 16.3%
+
+Auburn 1,144 13.6%
+
+Rossville 1,106 8.0%
+
+Tecumseh 457 14.2%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/shawnee-county-ks](https://www.aptologia.com/us/studies/when-people-leave-for-work/shawnee-county-ks)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
